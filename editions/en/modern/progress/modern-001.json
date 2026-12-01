@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "cohort": "modern-001",
+  "status": "partial checkpoint",
+  "chapters": [
+    {
+      "chapter": "Ps.134",
+      "source_blob": "c74e43c9cc3dfe1d085a5c1874bf8a6fcbeed8d9",
+      "target_blob": "b1943d640dd366e5f14cb359d02d6fd7ab83210b",
+      "source_words": 1022,
+      "target_words": 1009,
+      "slots": 86,
+      "references": 8,
+      "translation": "complete",
+      "same_editor_comparative_review": "complete",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "osis_reinjection": "not_run"
+    }
+  ],
+  "notes": [
+    "Initial two-chapter commit attempt failed before branch update; Ps.134 recovered first. Ps.133 remains to be committed.",
+    "Modernize quoted biblical wording directly from the source rather than substituting another Bible translation. Preserve reference destinations (including Num.3.6-Num.3.10).",
+    "Same-editor review only; timing not reliably measured."
+  ],
+  "next": "Ps.133, then Ps.135; remaining earlier chapters are not translated",
+  "outside_chapter_text_and_header_reviewed": false,
+  "publication": false
+}
