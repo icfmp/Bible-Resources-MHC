@@ -1,0 +1,30 @@
+name: Compare reconstructed MHC SWORD with published module
+on:
+  push:
+    paths:
+      - '.github/workflows/sword-roundtrip.yml'
+      - 'scripts/check_sword_roundtrip.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml==5.4.0
+      - name: Install native SWORD tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y libsword-dev libsword-utils diatheke
+      - name: Reconstruct and compile OSIS; compare every native entry and adjacent link
+        run: python scripts/check_sword_roundtrip.py "$RUNNER_TEMP/sword-roundtrip.json"
+      - name: Retain metadata-only comparison receipt
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mhc-sword-roundtrip
+          path: ${{ runner.temp }}/sword-roundtrip.json
