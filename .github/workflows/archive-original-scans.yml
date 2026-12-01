@@ -1,0 +1,83 @@
+name: Preserve independent MHC original scan archive
+on:
+  push:
+    paths:
+      - '.github/workflows/archive-original-scans.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: mhc-original-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch and authenticate all six exact source volumes
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,concurrent.futures
+          from pathlib import Path
+          sys.path.insert(0,"scripts")
+          import inspect_historical_scans as scans
+          pins=json.loads(Path("witnesses/SCAN_RECEIPT.json").read_text())["volumes"]
+          out=Path(os.environ["RUNNER_TEMP"])/"originals";out.mkdir()
+          def get(pin):
+              v=pin["volume"];path=out/f"MHC-original-volume-{v}.djvu"
+              with scans.request(pin["source_url"]) as resp,path.open("xb") as f:
+                  while chunk:=resp.read(1<<20):f.write(chunk)
+              assert scans.digest(path,"sha256")==pin["source_sha256"]
+              assert scans.digest(path,"sha1")==pin["source_sha1"]
+              assert path.stat().st_size==pin["source_bytes"]
+              return {"volume":v,"name":path.name,"sha256":pin["source_sha256"],"sha1":pin["source_sha1"],"bytes":path.stat().st_size,"pages":pin["pages"],"provenance":pin["source_url"],"license_metadata":pin["license_metadata"]}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              files=list(pool.map(get,pins))
+          assert len(files)==6 and sum(x["pages"] for x in files)==5696
+          (out/"original-manifest.json").write_text(json.dumps({"schema":1,"sources":files,"source_page_count":5696,"publication":False},indent=2)+"\n")
+          print(json.dumps({"files":len(files),"bytes":sum(x["bytes"] for x in files),"pages":5696}))
+          PY
+      - name: Preserve originals beside existing chapter archives in unpublished release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          id=465257969
+          tag=$(gh api "repos/$GITHUB_REPOSITORY/releases/$id" --jq .tag_name)
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/$id" --jq .draft)" = true
+          gh release upload "$tag" "$RUNNER_TEMP"/originals/*.djvu --repo "$GITHUB_REPOSITORY" --clobber
+      - name: Verify server digests and preserve original source manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          repo=os.environ["GITHUB_REPOSITORY"];id=465257969
+          m=json.loads((Path(os.environ["RUNNER_TEMP"])/"originals/original-manifest.json").read_text())
+          rel=json.loads(subprocess.check_output(["gh","api",f"repos/{repo}/releases/{id}"]))
+          assert rel["draft"]
+          batches=json.loads(subprocess.check_output(["gh","api",f"repos/{repo}/releases/{id}/assets?per_page=100","--paginate","--slurp"]))
+          remote={a["name"]:a for batch in batches for a in batch}
+          collection=json.loads(Path("witnesses/pdf-collection/COLLECTION_RECEIPT.json").read_text())
+          for name,r in collection["archives"].items():
+              assert remote[name]["digest"]=="sha256:"+r["sha256"] and remote[name]["size"]==r["bytes"]
+          for r in m["sources"]:
+              a=remote[r["name"]]
+              assert a["digest"]=="sha256:"+r["sha256"] and a["size"]==r["bytes"] and a["state"]=="uploaded"
+              r["asset_id"]=a["id"]
+          m.update(draft_release_id=id,draft_release_url=rel["html_url"],remote_digests_verified=True,existing_chapter_archives_verified=True,workflow_run=os.environ["GITHUB_RUN_ID"])
+          p=Path("witnesses/ORIGINAL_ARCHIVE_RECEIPT.json");p.write_text(json.dumps(m,indent=2)+"\n")
+          print(json.dumps({"source_files":6,"source_pages":5696,"verified_chapter_archives":len(collection["archives"]),"release_id":id}))
+          PY
+          tag=$(gh api "repos/$GITHUB_REPOSITORY/releases/465257969" --jq .tag_name)
+          gh release upload "$tag" witnesses/ORIGINAL_ARCHIVE_RECEIPT.json --repo "$GITHUB_REPOSITORY" --clobber
+          git add witnesses/ORIGINAL_ARCHIVE_RECEIPT.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then git commit -m "Retain exact six-volume original archival receipt"; git fetch origin main; git rebase origin/main; git push origin HEAD:main; fi
