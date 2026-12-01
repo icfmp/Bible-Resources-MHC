@@ -1,0 +1,2776 @@
+{
+  "volume": 2,
+  "source_sha256": "8f429109b67a3870b95cd7d96305ed4dfe341381008fc4e827e71e2bfab0a0c1",
+  "chapters": [
+    {
+      "chapter": "Josh.1",
+      "first_candidate_page": 8,
+      "last_candidate_page": 19,
+      "pages": 12,
+      "page_images": [
+        {
+          "scan_page": 8,
+          "width": 2279,
+          "height": 3548,
+          "rgb_sha256": "52422c77f32d6c8aa7ff4397c824a975301a369d589863f54d90fa48cf1be757"
+        },
+        {
+          "scan_page": 9,
+          "width": 2279,
+          "height": 3548,
+          "rgb_sha256": "8dbeb8066c90deeb27f483c467f5ce1d7159d4dc9e0a8f8177cd22fd6a79bf67"
+        },
+        {
+          "scan_page": 10,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "0daabd42c28272066182683b391a5ccb9fcfec6e90a71b1a88d08611f2ad53f8"
+        },
+        {
+          "scan_page": 11,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c5eda25994a2541dd5feba71f4fbd3552364631e632c9e7e1d8c502646ea498c"
+        },
+        {
+          "scan_page": 12,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "fd38b3b56e8e10ecdca5e409fcea858cf66c5c859f090d0db2b943bb9d79eb8c"
+        },
+        {
+          "scan_page": 13,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "451fea0edcb2d44d424aa03caffa08992ca31a4b6e12113578b1d8f221d0bdf1"
+        },
+        {
+          "scan_page": 14,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "05a478a06f13e30892d9fd3ebeb278ae163619c824aa20a1942b7d30e60ab94d"
+        },
+        {
+          "scan_page": 15,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "95876b1c31f9f3c3b67788f66aba98c3b45ac3217957009828443c2fbadc2819"
+        },
+        {
+          "scan_page": 16,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "516dce2da04450a48f119042bd01dd4cad93bc431d836b4a68fcfbeaf542a846"
+        },
+        {
+          "scan_page": 17,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6ee104fe977e3215c88c5087da5b9ca2dd4b6d0cec68cb672ffd3ec5361512db"
+        },
+        {
+          "scan_page": 18,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6a63f7270d54daa0f8dd59cc46cc63d7c5b2cabeab86663be88a73294be97434"
+        },
+        {
+          "scan_page": 19,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "03e839a77c5155a04e2d457682498fe16122dbbe109eb57b42dcdc14403029fa"
+        }
+      ],
+      "pdf_sha256": "9de0fce4a82cff55ae1cda01b55e5198bd78af15027fa8508624286438c48fc2",
+      "pdf_bytes": 34859515,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.2",
+      "first_candidate_page": 17,
+      "last_candidate_page": 23,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 17,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6ee104fe977e3215c88c5087da5b9ca2dd4b6d0cec68cb672ffd3ec5361512db"
+        },
+        {
+          "scan_page": 18,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6a63f7270d54daa0f8dd59cc46cc63d7c5b2cabeab86663be88a73294be97434"
+        },
+        {
+          "scan_page": 19,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "03e839a77c5155a04e2d457682498fe16122dbbe109eb57b42dcdc14403029fa"
+        },
+        {
+          "scan_page": 20,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6b993c63f5f6135d0ce3cc8e0383ca33282692a171cf42b7a48939a8bc90ef7d"
+        },
+        {
+          "scan_page": 21,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7a1cb22e19a35f6c4ef6a98dd6d260ed77d9075ca3e8690b806b67974ab3aee3"
+        },
+        {
+          "scan_page": 22,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5d08aef9656484fce5f21062f4c8c00d38ce525166432e3e7e8c916c93c9bc80"
+        },
+        {
+          "scan_page": 23,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "baa23356b6ac1b4768faed72084119f3ec97c5a02d4eb1c57864c3868b8f6d27"
+        }
+      ],
+      "pdf_sha256": "4041ca5ea35e32b64c13b9d83fb6f55c93f53647556bde4ba5e262d81fdff417",
+      "pdf_bytes": 19421478,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.3",
+      "first_candidate_page": 22,
+      "last_candidate_page": 27,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 22,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5d08aef9656484fce5f21062f4c8c00d38ce525166432e3e7e8c916c93c9bc80"
+        },
+        {
+          "scan_page": 23,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "baa23356b6ac1b4768faed72084119f3ec97c5a02d4eb1c57864c3868b8f6d27"
+        },
+        {
+          "scan_page": 24,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "4e7bf5df8e6b90ccc3a9d6b2b80f6dfab62111b987db4a98e962f5dcb67faa7a"
+        },
+        {
+          "scan_page": 25,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "2f5d450d115df377a3702c479100c12d8281318ede9053bb9f995f9ff7871305"
+        },
+        {
+          "scan_page": 26,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a38065eceec0c1f708c94040452f01489197bc89cf993a67d5da00c0e0a595d4"
+        },
+        {
+          "scan_page": 27,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9fdd9a34639033cc17f021352282e77e3030415b4b2024d8c8d04ae8b7dfa887"
+        }
+      ],
+      "pdf_sha256": "db747744d6ba32257172805a109530062229b6b8b676e8f25d077efd571bd0ce",
+      "pdf_bytes": 14819250,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.4",
+      "first_candidate_page": 27,
+      "last_candidate_page": 30,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 27,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9fdd9a34639033cc17f021352282e77e3030415b4b2024d8c8d04ae8b7dfa887"
+        },
+        {
+          "scan_page": 28,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "af9db39fbe7d41cd3ad8773c36b50a3fcbaa8c549e731eabe6b97b098d93a37c"
+        },
+        {
+          "scan_page": 29,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "70a458bca8ed5b9e96cd8e506516cd55aacff5a0de320ec9a4ed11877ba91b3e"
+        },
+        {
+          "scan_page": 30,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5481f8041d7d4a8bfa1017d0e8b30c4b99dcfeeca37a830e0bc30bda4e5a9241"
+        }
+      ],
+      "pdf_sha256": "ab967e3502ac7f2c277c2ca832ab26ab9dbb01a1f4b67d643e67ded14801545d",
+      "pdf_bytes": 9492195,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.5",
+      "first_candidate_page": 29,
+      "last_candidate_page": 35,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 29,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "70a458bca8ed5b9e96cd8e506516cd55aacff5a0de320ec9a4ed11877ba91b3e"
+        },
+        {
+          "scan_page": 30,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5481f8041d7d4a8bfa1017d0e8b30c4b99dcfeeca37a830e0bc30bda4e5a9241"
+        },
+        {
+          "scan_page": 31,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e28d9664cb566d53291b2d1dcfe6797e46c0f6a9c7c17248dfe8f42d51f4c45e"
+        },
+        {
+          "scan_page": 32,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ae2b535a2ee96f5e1192b5b2158ed1de24cd2cd8dbbe47e18f39ce0fe2fb75b9"
+        },
+        {
+          "scan_page": 33,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "57f91d26b05191885196819afa118e8b2fc042920c27979afdf5ee986a1467b4"
+        },
+        {
+          "scan_page": 34,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7939140f4b06255e4321c88567331a0378c3427ef8fa1a6c87cf98db26efd72d"
+        },
+        {
+          "scan_page": 35,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "50ec10fa7c7d9c3b80382f1999735de04fdc54752da210b1da3b4f5afe918a3c"
+        }
+      ],
+      "pdf_sha256": "488c7eb8d3ed1db59b03a3a046ed38a195318fcf3e1027f0604563f6b67feab7",
+      "pdf_bytes": 16260141,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.6",
+      "first_candidate_page": 34,
+      "last_candidate_page": 39,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 34,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7939140f4b06255e4321c88567331a0378c3427ef8fa1a6c87cf98db26efd72d"
+        },
+        {
+          "scan_page": 35,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "50ec10fa7c7d9c3b80382f1999735de04fdc54752da210b1da3b4f5afe918a3c"
+        },
+        {
+          "scan_page": 36,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f2fa0d05427e562c2743372910a937e22dcb36f46aa5030ed78e6ee5a231b14f"
+        },
+        {
+          "scan_page": 37,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "49dbf71ac390e942a2e39e5d5b42fabae28c3dba321a0108973d0ec8992fd9cf"
+        },
+        {
+          "scan_page": 38,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "461e8e147138f60544363887c38a4060e332d9e4f98aac173cc2ce2fc27d453f"
+        },
+        {
+          "scan_page": 39,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "08445511b02a9f923fa884829c41f30923938e43203f519e7afd0e8cb2041287"
+        }
+      ],
+      "pdf_sha256": "aba7db8136353fc27cc503f057025b955ba01907d4e638d3f31560f11820aa5d",
+      "pdf_bytes": 13878023,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.7",
+      "first_candidate_page": 39,
+      "last_candidate_page": 47,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 39,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "08445511b02a9f923fa884829c41f30923938e43203f519e7afd0e8cb2041287"
+        },
+        {
+          "scan_page": 40,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6aa6bf754a24c42e954b0d563d7b7afed3474edda095637ed1e683bc40fcfeea"
+        },
+        {
+          "scan_page": 41,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5cd922481671bb03a34d47c43954301949845e9423f769aaede90762f5e29ca8"
+        },
+        {
+          "scan_page": 42,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6aaa7f9cd38acfab76965aef3cde73f0a3aa2d2f7336e6d2bf8edecdad12ceeb"
+        },
+        {
+          "scan_page": 43,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d4565eb90bfca977df0948c4f3d9779362562a9b4909839e223b882e67dc483f"
+        },
+        {
+          "scan_page": 44,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d06e9625f6c3c5e8f795eead697ded629e10d8dbda95eedc92362d5bc1f1c5fe"
+        },
+        {
+          "scan_page": 45,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "0b4a6732e2804d3d5a915845915fa662bd9e6110f6e7502700366e86b9e8f839"
+        },
+        {
+          "scan_page": 46,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "835f99942a5dccd515af1e3306d212ddc3601a641138b7da5c2198d9fa0e2468"
+        },
+        {
+          "scan_page": 47,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1edda8be5e5212112d15390d2a66e0377c0a4b186c31fb6657e863a98bea5545"
+        }
+      ],
+      "pdf_sha256": "10d7aa6978532d5e88615822c0e5887db2f5070b83fa5dea34a755062fb0fc5d",
+      "pdf_bytes": 21657887,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.8",
+      "first_candidate_page": 46,
+      "last_candidate_page": 51,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 46,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "835f99942a5dccd515af1e3306d212ddc3601a641138b7da5c2198d9fa0e2468"
+        },
+        {
+          "scan_page": 47,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1edda8be5e5212112d15390d2a66e0377c0a4b186c31fb6657e863a98bea5545"
+        },
+        {
+          "scan_page": 48,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "75354035d009f8cdb2a8b79970c39cae59b24ce92be0cca7c3c7a7dca3de245f"
+        },
+        {
+          "scan_page": 49,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7c6b09f90dc11aca914c82fe522fe1a9e0707d22a8f5f6f76b85b246d583b184"
+        },
+        {
+          "scan_page": 50,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "63f89a4c983ef1b851645b616f1396dad56ebd7da2dbf571447d3ad5d1b69812"
+        },
+        {
+          "scan_page": 51,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "47161268a5eb4f9446182e270e4d1c0b4421c9ee07e922c86ea52d4b32129fed"
+        }
+      ],
+      "pdf_sha256": "78a7e4ea855911d5b8c15e919ec65689402ee6ce95ff37f5686c39d983f5aa69",
+      "pdf_bytes": 14765313,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.9",
+      "first_candidate_page": 51,
+      "last_candidate_page": 56,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 51,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "47161268a5eb4f9446182e270e4d1c0b4421c9ee07e922c86ea52d4b32129fed"
+        },
+        {
+          "scan_page": 52,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7047aa4a3da7a8b1106fe0818a21b824bbbb94322397a36bddfcab9d7811ad01"
+        },
+        {
+          "scan_page": 53,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "01f067fae4b12cfa7ed17b2eacdfe011a92085538ac9049967125158405d3693"
+        },
+        {
+          "scan_page": 54,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "3b2c9ac9863963483ce82c9db8ed52c2387e9bba711cc145e8796e7ebf45502b"
+        },
+        {
+          "scan_page": 55,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "706f4d7ea72572fa4ccda3cb12ad11f70a3890bff0dce27a79f2bad076829ed4"
+        },
+        {
+          "scan_page": 56,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "168052dee62653a5acc73c01f014fb001f252e30b039d8ff2489d0dff4c442c2"
+        }
+      ],
+      "pdf_sha256": "0547df990865e1bbe483326e114a990a974521bec579767ad9deb33281932f27",
+      "pdf_bytes": 15401339,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.10",
+      "first_candidate_page": 56,
+      "last_candidate_page": 64,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 56,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "168052dee62653a5acc73c01f014fb001f252e30b039d8ff2489d0dff4c442c2"
+        },
+        {
+          "scan_page": 57,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c0b41e82478a0df48fbda8658d9a3179bb5a09eebddbce98ebd1ec142a1bcc7c"
+        },
+        {
+          "scan_page": 58,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "2a8ed4134a88c1d1864a1ad4f6509b7bac02c7e89f347f2b81626a913890d5ea"
+        },
+        {
+          "scan_page": 59,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "56e20a5af5e31db96ad94ad8df4576dd6b2fe628c3aeff98317602a58a6ecdee"
+        },
+        {
+          "scan_page": 60,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6c158a7acbdaeaa333cb4d879e899c6139782e190f5ef4960ed708acdaccefa3"
+        },
+        {
+          "scan_page": 61,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "861a18837bc1ba4830a3eb9b225eeb15a2900e28f6dfa89a264789e6f2ac106a"
+        },
+        {
+          "scan_page": 62,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e4a4f5502a2bc23e02743ecfad59ddad23459abb48c1088542e97a63600ec05c"
+        },
+        {
+          "scan_page": 63,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "2d5424f01d80923a04d21a4739fc05e08d3178c6fbaace18393436c283950b48"
+        },
+        {
+          "scan_page": 64,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "500adced73267a98aef76f09551745835c38f7543a6ec68cffbffe8009cb2573"
+        }
+      ],
+      "pdf_sha256": "f004326ee0f08ea904069f6eb3723cdbeb69e7a0e71c057c8f9946f6756a0fd4",
+      "pdf_bytes": 23207464,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.11",
+      "first_candidate_page": 62,
+      "last_candidate_page": 66,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 62,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e4a4f5502a2bc23e02743ecfad59ddad23459abb48c1088542e97a63600ec05c"
+        },
+        {
+          "scan_page": 63,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "2d5424f01d80923a04d21a4739fc05e08d3178c6fbaace18393436c283950b48"
+        },
+        {
+          "scan_page": 64,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "500adced73267a98aef76f09551745835c38f7543a6ec68cffbffe8009cb2573"
+        },
+        {
+          "scan_page": 65,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b179086229c389c755b407b44153f6e3c345df261dbe0c4e80b12b39fb7d28a0"
+        },
+        {
+          "scan_page": 66,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e37f325b2f120b8c381c147d358aafac1d7d0679fdffdb9bbf356001946f5d97"
+        }
+      ],
+      "pdf_sha256": "70144e45965a80c95421818196d9bc8d9871fbf43fc9e0b1aa6b58ed0db95d8f",
+      "pdf_bytes": 12641160,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.12",
+      "first_candidate_page": 66,
+      "last_candidate_page": 68,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 66,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e37f325b2f120b8c381c147d358aafac1d7d0679fdffdb9bbf356001946f5d97"
+        },
+        {
+          "scan_page": 67,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6ca521066a709d8f4afcba39dc1865cd7441a1d17f4bebf2e056527f3f32d935"
+        },
+        {
+          "scan_page": 68,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "89bb5a9a6d08d13f42ba6b03735177075397f50323c37cee8b01c85c13ab405b"
+        }
+      ],
+      "pdf_sha256": "f08f1f86386082acc2398c8afc041c56bec9ea4e71987203c136daae4aeddeb7",
+      "pdf_bytes": 7704361,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.13",
+      "first_candidate_page": 67,
+      "last_candidate_page": 72,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 67,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6ca521066a709d8f4afcba39dc1865cd7441a1d17f4bebf2e056527f3f32d935"
+        },
+        {
+          "scan_page": 68,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "89bb5a9a6d08d13f42ba6b03735177075397f50323c37cee8b01c85c13ab405b"
+        },
+        {
+          "scan_page": 69,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "970a437b5123dbb26cde67773dd64a00042e5c9a42fe54895cc25584d45e43bd"
+        },
+        {
+          "scan_page": 70,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c9c5c905946f7470afd81759cacedaad7715313f3cdc32a2ce70d530c848dd46"
+        },
+        {
+          "scan_page": 71,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7891f5f7246a74c8b52862f4ecd1dc7e6071b4165fbec7fec4e4a6d12f38811a"
+        },
+        {
+          "scan_page": 72,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "8b620f8bc8a80ed63e79e8c309d4e4c69c9c914b3f47b6791b3d5992349c0889"
+        }
+      ],
+      "pdf_sha256": "ff9169e254f80e10d81bb4d30e8acbd283db3c091fb62a7bd1cfb86c477212e7",
+      "pdf_bytes": 15165591,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.14",
+      "first_candidate_page": 70,
+      "last_candidate_page": 75,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 70,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c9c5c905946f7470afd81759cacedaad7715313f3cdc32a2ce70d530c848dd46"
+        },
+        {
+          "scan_page": 71,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7891f5f7246a74c8b52862f4ecd1dc7e6071b4165fbec7fec4e4a6d12f38811a"
+        },
+        {
+          "scan_page": 72,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "8b620f8bc8a80ed63e79e8c309d4e4c69c9c914b3f47b6791b3d5992349c0889"
+        },
+        {
+          "scan_page": 73,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f579f2a09cc435abcf27199f69e9138ba463800c28b2277581c0f2b6979b3449"
+        },
+        {
+          "scan_page": 74,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d354c85b46a2627e6da73c7eb440316719ca41e700bcea10a3aa3492493f1c24"
+        },
+        {
+          "scan_page": 75,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "457bb406b2de852cb708241181469ce1acecffd0e1eedf1d9ab0274cd7d4a10d"
+        }
+      ],
+      "pdf_sha256": "492b755d2b9ffb2c87cfc0328a6c709d6bf45f878c08524664de77535ee6c470",
+      "pdf_bytes": 15175059,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.15",
+      "first_candidate_page": 73,
+      "last_candidate_page": 79,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 73,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f579f2a09cc435abcf27199f69e9138ba463800c28b2277581c0f2b6979b3449"
+        },
+        {
+          "scan_page": 74,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d354c85b46a2627e6da73c7eb440316719ca41e700bcea10a3aa3492493f1c24"
+        },
+        {
+          "scan_page": 75,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "457bb406b2de852cb708241181469ce1acecffd0e1eedf1d9ab0274cd7d4a10d"
+        },
+        {
+          "scan_page": 76,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "41c8d164693f00043d27b39864a4ca910b0812e4ae17d990b6ba5c7dd6a750c0"
+        },
+        {
+          "scan_page": 77,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "bb076a90a69c0e435991a7a108dc07a649fca0e3a97d2020b3af2b38c2d31b5d"
+        },
+        {
+          "scan_page": 78,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "822fb04748408cd59e90222913143b1ea4e70080de13b26910fb146d99c43bc4"
+        },
+        {
+          "scan_page": 79,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5207c36f7b5e5a05c305aa31efb6bf27d4098d50b359f51333be00e2b63b5c95"
+        }
+      ],
+      "pdf_sha256": "8509becc3265cad8279d3d2811105288ce4e100e8337df014c83f1304046a461",
+      "pdf_bytes": 17307756,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.16",
+      "first_candidate_page": 78,
+      "last_candidate_page": 80,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 78,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "822fb04748408cd59e90222913143b1ea4e70080de13b26910fb146d99c43bc4"
+        },
+        {
+          "scan_page": 79,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5207c36f7b5e5a05c305aa31efb6bf27d4098d50b359f51333be00e2b63b5c95"
+        },
+        {
+          "scan_page": 80,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e72c12e95ec0500cc4699482341a082330e6377590ce7eb08ee4360d67265ee4"
+        }
+      ],
+      "pdf_sha256": "e06df6532f30b8efafbc6728cbb77353d465bc26716895a5e90de42e8d59df56",
+      "pdf_bytes": 7287400,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.17",
+      "first_candidate_page": 79,
+      "last_candidate_page": 81,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 79,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5207c36f7b5e5a05c305aa31efb6bf27d4098d50b359f51333be00e2b63b5c95"
+        },
+        {
+          "scan_page": 80,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e72c12e95ec0500cc4699482341a082330e6377590ce7eb08ee4360d67265ee4"
+        },
+        {
+          "scan_page": 81,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f50d13d0c9dab213e621f62feda49042f3709cb800af83bd919d216003381ef8"
+        }
+      ],
+      "pdf_sha256": "9560c5be47e2c8a47936cc1d7806c0fa9c919e5da3d380762e45ffdddb61b3f8",
+      "pdf_bytes": 7257878,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.18",
+      "first_candidate_page": 80,
+      "last_candidate_page": 84,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 80,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e72c12e95ec0500cc4699482341a082330e6377590ce7eb08ee4360d67265ee4"
+        },
+        {
+          "scan_page": 81,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f50d13d0c9dab213e621f62feda49042f3709cb800af83bd919d216003381ef8"
+        },
+        {
+          "scan_page": 82,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9291aab0502025be641f54f0c49cbf846692a6410e36cc0d2c5a80f2739217cb"
+        },
+        {
+          "scan_page": 83,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f70d84502ad12fb223aa16caea546ce5cadfeb8826433aad82eef8abbc56f313"
+        },
+        {
+          "scan_page": 84,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e10865bb6d483e8fbb90d1517c8bfab150455cf78374afae6378969b0ba5ed2d"
+        }
+      ],
+      "pdf_sha256": "907ad164ba310fc31647aa896c5a624a8d3ab4e7f125e2ec793771aace343c8b",
+      "pdf_bytes": 12192616,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.19",
+      "first_candidate_page": 84,
+      "last_candidate_page": 87,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 84,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e10865bb6d483e8fbb90d1517c8bfab150455cf78374afae6378969b0ba5ed2d"
+        },
+        {
+          "scan_page": 85,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "0aa4c0fdefdb13eb395d149d0e9dbd3e230f28cc7a00370a565081f4e42c5034"
+        },
+        {
+          "scan_page": 86,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b408c14d3947d80d33e41f029dffa512ff228962fb54b3449e666647aa3c687d"
+        },
+        {
+          "scan_page": 87,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "451e6d8509afaeb54042d5de081e250d4b46cba66a1a9169294de43920082e24"
+        }
+      ],
+      "pdf_sha256": "22546f3924d07cc48777d85708f0d751a77547276c7239d155c4a431330753e3",
+      "pdf_bytes": 10624223,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.20",
+      "first_candidate_page": 86,
+      "last_candidate_page": 89,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 86,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b408c14d3947d80d33e41f029dffa512ff228962fb54b3449e666647aa3c687d"
+        },
+        {
+          "scan_page": 87,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "451e6d8509afaeb54042d5de081e250d4b46cba66a1a9169294de43920082e24"
+        },
+        {
+          "scan_page": 88,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1b06186d3787dc6464975a51a775219ed59737f494a9f5a2292c53d6741aeeda"
+        },
+        {
+          "scan_page": 89,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ef0224550ef02c2d95de7e0c80d68e6ab1d22c184bd464bbbb3e59b92cb4428a"
+        }
+      ],
+      "pdf_sha256": "d8da81cda3523f67be9b2651a32a84fae7cfca7d6d35c5d6bf50b608eabed657",
+      "pdf_bytes": 10912824,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.21",
+      "first_candidate_page": 87,
+      "last_candidate_page": 91,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 87,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "451e6d8509afaeb54042d5de081e250d4b46cba66a1a9169294de43920082e24"
+        },
+        {
+          "scan_page": 88,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1b06186d3787dc6464975a51a775219ed59737f494a9f5a2292c53d6741aeeda"
+        },
+        {
+          "scan_page": 89,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ef0224550ef02c2d95de7e0c80d68e6ab1d22c184bd464bbbb3e59b92cb4428a"
+        },
+        {
+          "scan_page": 90,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "dfcb7d63e4a55d9185a94e532f93c8eb279ba1d9a1635b93c57a532b9a5d73c6"
+        },
+        {
+          "scan_page": 91,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "41a1461ac044cf7bdc18295b725ecd2b9558fa5ffb0d15667c57554a68343590"
+        }
+      ],
+      "pdf_sha256": "a5aec38f71fa54c5d91d3421ea38ebd805ebe2938e91d159cc5d1b6c4cfadcc4",
+      "pdf_bytes": 13639067,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.22",
+      "first_candidate_page": 91,
+      "last_candidate_page": 97,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 91,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "41a1461ac044cf7bdc18295b725ecd2b9558fa5ffb0d15667c57554a68343590"
+        },
+        {
+          "scan_page": 92,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "824d7762c7eaed9afc83a9b6654587496f2fe41f1b42921e225289b538cec9ee"
+        },
+        {
+          "scan_page": 93,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d4fedc782dd9bfc74efb6d7c7cc7b7ebef7ad584ea1d3ef9768d520317be0f36"
+        },
+        {
+          "scan_page": 94,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "31be317660efca904834c7945ba78a39a2365ca80e13ece15d64348d5493d75a"
+        },
+        {
+          "scan_page": 95,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "bef6ad9104f8b62563656e501c150ff821764d24eecacf46635e264440c7261a"
+        },
+        {
+          "scan_page": 96,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "614bb3d91e84cff327e66263da266fc91f256990243e9a9df34157506c713f73"
+        },
+        {
+          "scan_page": 97,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "caac7c17d54a9ccec793018cea96afb11c2a1fe611cdb316b946450e745ea364"
+        }
+      ],
+      "pdf_sha256": "dcf2ceaff413b7cd188c41318bc6a71d9b0959c4f1394b00d58b94080eb2c395",
+      "pdf_bytes": 18944577,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.23",
+      "first_candidate_page": 97,
+      "last_candidate_page": 101,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 97,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "caac7c17d54a9ccec793018cea96afb11c2a1fe611cdb316b946450e745ea364"
+        },
+        {
+          "scan_page": 98,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "009063f8fabd3f7787947e8a52b387a2d5549be4bab368245da151c8b504fcf3"
+        },
+        {
+          "scan_page": 99,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "59a45902d203410f8ea8c074f5d2a32c69117ced430820c85b16e8fd718a3f31"
+        },
+        {
+          "scan_page": 100,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1ca5cfa7e59861a62b2d6df9c07737dcf54a773387f7c4345204d7c402434a3b"
+        },
+        {
+          "scan_page": 101,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a9cb2211a7de06e54d441a8f81a21c91bf660ddd14d10367d3f6ea5b062145b5"
+        }
+      ],
+      "pdf_sha256": "a79bdfed72c0a224c1fbb35e30b777c36a16d7746912aad08a45087c8ccd932d",
+      "pdf_bytes": 14342317,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Josh.24",
+      "first_candidate_page": 100,
+      "last_candidate_page": 107,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 100,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1ca5cfa7e59861a62b2d6df9c07737dcf54a773387f7c4345204d7c402434a3b"
+        },
+        {
+          "scan_page": 101,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a9cb2211a7de06e54d441a8f81a21c91bf660ddd14d10367d3f6ea5b062145b5"
+        },
+        {
+          "scan_page": 102,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "48c87b3d637cc10a0917b0c0d7f25985c0038fa1bc273221ee65d73ec11dd071"
+        },
+        {
+          "scan_page": 103,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "183aa0c9a1233011e1a3570833b5533283b8a9b90cbfe13e977072dee429f32c"
+        },
+        {
+          "scan_page": 104,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5592902d6b5ad1b46eeb8eff46a43858500f6d90f6d5817d78e33fee07ea5206"
+        },
+        {
+          "scan_page": 105,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "04f39f4ccf1422509d8d4ca12ac7d35f419c8d7def7f33d42769384aeae0e3f2"
+        },
+        {
+          "scan_page": 106,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f8ae0958ac700e1687d9629343726fdd14df12734a7beec02739038e98d83b9c"
+        },
+        {
+          "scan_page": 107,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "fc7a34f592e1308cbd9ebe986f2c7b0f0ab26aaa693ea72f68b711c0f36807dc"
+        }
+      ],
+      "pdf_sha256": "1a23fd1709489b25ce6bf821fae3557f81547daacbde3964c0acbbe00df912fb",
+      "pdf_bytes": 23995936,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.1",
+      "first_candidate_page": 105,
+      "last_candidate_page": 112,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 105,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "04f39f4ccf1422509d8d4ca12ac7d35f419c8d7def7f33d42769384aeae0e3f2"
+        },
+        {
+          "scan_page": 106,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f8ae0958ac700e1687d9629343726fdd14df12734a7beec02739038e98d83b9c"
+        },
+        {
+          "scan_page": 107,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "fc7a34f592e1308cbd9ebe986f2c7b0f0ab26aaa693ea72f68b711c0f36807dc"
+        },
+        {
+          "scan_page": 108,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ab57fa29e094651187d1f2b4ea762031a53d93638f5d54fbb78cf05597199ba1"
+        },
+        {
+          "scan_page": 109,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f9e4679bbed03479689889bc73ab55eaf480ca568a1bc43a4b706baa4ead086c"
+        },
+        {
+          "scan_page": 110,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7c9fcf1017d02af0b010d7eb5dfaf0b141f0bbc22fe6a0af68edfde1f00fb60c"
+        },
+        {
+          "scan_page": 111,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f38bc9fd3b7b07bf5e63dbf000b6c13090d0b54e379aba29b3e0c8eba343dc08"
+        },
+        {
+          "scan_page": 112,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "65500f68286da468fa5c9f7b5d437437e76c62e005c8d6f1495779e257927ae0"
+        }
+      ],
+      "pdf_sha256": "22a6404a1fbf88b4b7fe07690bc66b855c92b1d9af5487e5e22868bd1b18c227",
+      "pdf_bytes": 24253766,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.2",
+      "first_candidate_page": 110,
+      "last_candidate_page": 115,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 110,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7c9fcf1017d02af0b010d7eb5dfaf0b141f0bbc22fe6a0af68edfde1f00fb60c"
+        },
+        {
+          "scan_page": 111,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f38bc9fd3b7b07bf5e63dbf000b6c13090d0b54e379aba29b3e0c8eba343dc08"
+        },
+        {
+          "scan_page": 112,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "65500f68286da468fa5c9f7b5d437437e76c62e005c8d6f1495779e257927ae0"
+        },
+        {
+          "scan_page": 113,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "26cca489d7147939b98486ed99684a3f867d18ef475bd3030c9f4f93291363ef"
+        },
+        {
+          "scan_page": 114,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "816a528b3360772c6788f5175a809ac2304ce637132cd3abd6b06b6bd0bd0440"
+        },
+        {
+          "scan_page": 115,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d0e28b146b6a7873126ab5895cf8296a2b55b05443a9a48d111b8b256a0f0d81"
+        }
+      ],
+      "pdf_sha256": "16fd9fb018838452e8c2bb0c84fdbfd8894736d345b8900ac5f1e020a291bdd1",
+      "pdf_bytes": 18449548,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.3",
+      "first_candidate_page": 114,
+      "last_candidate_page": 121,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 114,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "816a528b3360772c6788f5175a809ac2304ce637132cd3abd6b06b6bd0bd0440"
+        },
+        {
+          "scan_page": 115,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d0e28b146b6a7873126ab5895cf8296a2b55b05443a9a48d111b8b256a0f0d81"
+        },
+        {
+          "scan_page": 116,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1e7ebd174660456c73aacd186c0e2df3d81a4a5e446272d7c5f18c2474adc612"
+        },
+        {
+          "scan_page": 117,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e7b7dd6d44c9cb56bb177688dcc6e64e42a57a5c7a49f610c987e2f067bc40c9"
+        },
+        {
+          "scan_page": 118,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "2beb7f6ae010d0eaea9894d5f3650eb7a73ebd05d0dbb180b0a15b56c6e68fc4"
+        },
+        {
+          "scan_page": 119,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e72cfbebb1cb6f5279ac92a377398ca741c09a146328a5ebfcf85b5813de15f6"
+        },
+        {
+          "scan_page": 120,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "523ec41197e47d203796ba43bdda614741c74891159ac2cde6d3f12783f83d5f"
+        },
+        {
+          "scan_page": 121,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "2266647302dd6ee7ea867646e72f444fbaa079f3a8fd2e1d35e5c1df3ef05d2f"
+        }
+      ],
+      "pdf_sha256": "4861786b4f6da20e34de1a717378828cbfee582ba6a2d959ab63db773d6e95bc",
+      "pdf_bytes": 23225475,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.4",
+      "first_candidate_page": 120,
+      "last_candidate_page": 126,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 120,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "523ec41197e47d203796ba43bdda614741c74891159ac2cde6d3f12783f83d5f"
+        },
+        {
+          "scan_page": 121,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "2266647302dd6ee7ea867646e72f444fbaa079f3a8fd2e1d35e5c1df3ef05d2f"
+        },
+        {
+          "scan_page": 122,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c1cbe63070cd08d00b4a7c8480448ce419ce201b6036e12040abcc380fafa4d3"
+        },
+        {
+          "scan_page": 123,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5f4fa6a0efc997871b26cef545c278d1a27e62c07872975f2f732f9457b740ac"
+        },
+        {
+          "scan_page": 124,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "19ab1527a79807cc67217b0657ea2a2faaa5c231ff34c59f93f010d3192e97e9"
+        },
+        {
+          "scan_page": 125,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "36431dc0ab7b2ec0916b5be81e8190c45496c0453002b6049bf4de1d05ef7ab7"
+        },
+        {
+          "scan_page": 126,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "aef2c11877870c212e1d485d4f4ac739e71e90fc0b1d5e317405a0745f79010b"
+        }
+      ],
+      "pdf_sha256": "c6e11a4f1a366611b54ca954b15bced98103ce95d519b7c717476512619070cf",
+      "pdf_bytes": 19519975,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.5",
+      "first_candidate_page": 124,
+      "last_candidate_page": 131,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 124,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "19ab1527a79807cc67217b0657ea2a2faaa5c231ff34c59f93f010d3192e97e9"
+        },
+        {
+          "scan_page": 125,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "36431dc0ab7b2ec0916b5be81e8190c45496c0453002b6049bf4de1d05ef7ab7"
+        },
+        {
+          "scan_page": 126,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "aef2c11877870c212e1d485d4f4ac739e71e90fc0b1d5e317405a0745f79010b"
+        },
+        {
+          "scan_page": 127,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "903ff970ff4f15464d007ade43feee4bb9a6dff183de317aa04d5559e01fa989"
+        },
+        {
+          "scan_page": 128,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "068b83c359e2887f1f9292e7bcefcc76e6164ba15d0c901d3c8c008fdc4b0261"
+        },
+        {
+          "scan_page": 129,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b24b7fa2af20ac4e907a4f12dd6e773092018d74f465f6a3cbcbe4d82cd68bda"
+        },
+        {
+          "scan_page": 130,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6205b9a4ff0443540217a7de04e156db15237ab61ed3e09137d5ca2eb5c1d750"
+        },
+        {
+          "scan_page": 131,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5d043874319c06272c6d9b81cfa0521f31691ed0cc6823f426d56162f6578011"
+        }
+      ],
+      "pdf_sha256": "bb6f4991e975dafe017bf46ea572d87dbd8be1f12d74b39a5d731e90e29e72d9",
+      "pdf_bytes": 21965362,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.6",
+      "first_candidate_page": 132,
+      "last_candidate_page": 138,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 132,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "da6a7ebb6f05c96bcd0e382b0315e8ed33166db61d0c13cc087eff54b1df2e83"
+        },
+        {
+          "scan_page": 133,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c54dee646c3d856f5dee05e73c5d1f1616f464e480491ef01b17ca2b400815fd"
+        },
+        {
+          "scan_page": 134,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "73710ae20bf734a24335045ab02b61019d6b0964177ead66e7898ca4de9c787a"
+        },
+        {
+          "scan_page": 135,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "360a1196366909ff341a467910a3ee4fdc5e4e629058c4f29f0ba533b3505d93"
+        },
+        {
+          "scan_page": 136,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "affe0a67eaaab0cb8e49a010c83ac94ccc56689ea3cf6c75a8e40db7596fcf68"
+        },
+        {
+          "scan_page": 137,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f1bf11ee04861d904a335b657560883dc74312aa8002a28c2603b3127c71c2d3"
+        },
+        {
+          "scan_page": 138,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "75669964b254a0d923ae052e051392e85f03d1a4c1cbfcc8633964d5cc08f6c2"
+        }
+      ],
+      "pdf_sha256": "0b089b5c435910cf1af1f09694daaaebe0b99a00070042317d5acef02234b752",
+      "pdf_bytes": 22800469,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.7",
+      "first_candidate_page": 138,
+      "last_candidate_page": 144,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 138,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "75669964b254a0d923ae052e051392e85f03d1a4c1cbfcc8633964d5cc08f6c2"
+        },
+        {
+          "scan_page": 139,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e1c0c155b8ed6682a8e06fec81825c89a7cf82773b8b4435857539d47e3197c1"
+        },
+        {
+          "scan_page": 140,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "660cdee24f7da8215e34a4805d3e92aa719204e36bb0c8b11fe4d60a63c4753e"
+        },
+        {
+          "scan_page": 141,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "8761ee0aa10bcf0aea1f1a54254dcaa023c60618d72d1f7434479786252e161e"
+        },
+        {
+          "scan_page": 142,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "249018a57ba3f7db672132c805ccaab8a4959cfa306185949bb71a403d881f3c"
+        },
+        {
+          "scan_page": 143,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "00385a25ff5a82213fc27aae35a5d426af4381b5f256d5033b26f5c4a925e0f2"
+        },
+        {
+          "scan_page": 144,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9e60c9a0fc67b3a8e7cf717e1a735fc3167ff1dd36c7b870527018b04b1e4014"
+        }
+      ],
+      "pdf_sha256": "bfc3dcacd0671455f79269a28a0716d0415bc5a8c3f4f7f10ee8efa419a1486c",
+      "pdf_bytes": 24174910,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.8",
+      "first_candidate_page": 143,
+      "last_candidate_page": 148,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 143,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "00385a25ff5a82213fc27aae35a5d426af4381b5f256d5033b26f5c4a925e0f2"
+        },
+        {
+          "scan_page": 144,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9e60c9a0fc67b3a8e7cf717e1a735fc3167ff1dd36c7b870527018b04b1e4014"
+        },
+        {
+          "scan_page": 145,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "43c376e55afc64f2e0dea706099fcf56897744dce0f381ec1a8d9565cced66e3"
+        },
+        {
+          "scan_page": 146,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1f2d9f8e2c4e3a5065ed8eedd39e1e6a5ee9661f3738314bfe875ae15eaef6ff"
+        },
+        {
+          "scan_page": 147,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ab64823034afccc75d224abefdaeebd0b02db04ae5bf3dd1e5271b20ff0c22d5"
+        },
+        {
+          "scan_page": 148,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a83ac952784c5060706e0e08178042b4d98833df90de88beca1252260c22bd71"
+        }
+      ],
+      "pdf_sha256": "60aae272fa33ab327be480dcaafd0bf812f583db9aae5888325b60c8cb331998",
+      "pdf_bytes": 19675742,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.9",
+      "first_candidate_page": 148,
+      "last_candidate_page": 155,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 148,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a83ac952784c5060706e0e08178042b4d98833df90de88beca1252260c22bd71"
+        },
+        {
+          "scan_page": 149,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "cbf97e8ec1e5c0c1bfd379a781c7b8c4a09595d35adc7d04343f7f8263fc88ce"
+        },
+        {
+          "scan_page": 150,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "44df36295fd050ea4c16dc2819663c22ffbadad6c38a0a4dd561162fccb16a3f"
+        },
+        {
+          "scan_page": 151,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b0ff31c929492ba06331a4b73698da83bd42c991735dfc133d8827119ccd79df"
+        },
+        {
+          "scan_page": 152,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "4fadafaedb95396c60c054a55a7019289b0abb6e5b65bb0e305b2de37561e324"
+        },
+        {
+          "scan_page": 153,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f4c7b062994d8b37480f2abc01e79de6477d6d1cb7a7d0d4f537e27c6cd48cb0"
+        },
+        {
+          "scan_page": 154,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "cddd94f0641f522790d2f30c45f867a186f6794af932b79a6f7aa9ac2aed81e9"
+        },
+        {
+          "scan_page": 155,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9a81f6ce24909f19d93468b07c3b89ab9eb51e4e2ac8c189b829f84a5cd32631"
+        }
+      ],
+      "pdf_sha256": "fe6a5db55675956fcadd141bfea591af07ad5993192bc3c753bcced597edb1d0",
+      "pdf_bytes": 21284124,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.10",
+      "first_candidate_page": 154,
+      "last_candidate_page": 158,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 154,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "cddd94f0641f522790d2f30c45f867a186f6794af932b79a6f7aa9ac2aed81e9"
+        },
+        {
+          "scan_page": 155,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9a81f6ce24909f19d93468b07c3b89ab9eb51e4e2ac8c189b829f84a5cd32631"
+        },
+        {
+          "scan_page": 156,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c405647d7c1dbf48fece182f5f97219eb89065d1ed4c72e5a262d4ab12a46b8b"
+        },
+        {
+          "scan_page": 157,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "3447460321de834a9c8c40a9360176fddcccdcdb50d6673c3c80e084d657e54a"
+        },
+        {
+          "scan_page": 158,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "816ef7cc5849c353c60c869825964816e886756e434b21d39857f0ab99453043"
+        }
+      ],
+      "pdf_sha256": "d8adc884a778e1e34fc6f2e789a99453957a7b6a29adbca1076ce83dded7ac02",
+      "pdf_bytes": 13276459,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.11",
+      "first_candidate_page": 157,
+      "last_candidate_page": 165,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 157,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "3447460321de834a9c8c40a9360176fddcccdcdb50d6673c3c80e084d657e54a"
+        },
+        {
+          "scan_page": 158,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "816ef7cc5849c353c60c869825964816e886756e434b21d39857f0ab99453043"
+        },
+        {
+          "scan_page": 159,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "abf5ea35552855c337a61e1f5e12d5193ce20a2ea04d4ab6ca0f32408bf3b853"
+        },
+        {
+          "scan_page": 160,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "0f618ec41f098965524923f991893fa47855fb6f53e3f7b23f75b789706ae9c2"
+        },
+        {
+          "scan_page": 161,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7072e6b4ed579056986b942bb028b4f88db370f9d2f83f78f65d6dcc4ca9964d"
+        },
+        {
+          "scan_page": 162,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "63bb93a2908ddfd01266cb5843fd2d9fe445375df620ee468a75e8a5374aaf96"
+        },
+        {
+          "scan_page": 163,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a8a201ef103efcef3b7a1847ba377f9271291cd6696072f0a143cf8195152e99"
+        },
+        {
+          "scan_page": 164,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c5d25b11757b70e625acccef6e52c2f9eda2ffa64c1ec523aa012f2009d0196e"
+        },
+        {
+          "scan_page": 165,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a171a16143f95830d03977bef5ffb457265c8d2333e09b96b16082707eff9f0c"
+        }
+      ],
+      "pdf_sha256": "2c10b474dd2a378613216c1691d64ba786cf9fc711335d7e27b4e3a76cd00df4",
+      "pdf_bytes": 24956855,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.12",
+      "first_candidate_page": 164,
+      "last_candidate_page": 168,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 164,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c5d25b11757b70e625acccef6e52c2f9eda2ffa64c1ec523aa012f2009d0196e"
+        },
+        {
+          "scan_page": 165,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a171a16143f95830d03977bef5ffb457265c8d2333e09b96b16082707eff9f0c"
+        },
+        {
+          "scan_page": 166,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "792f1a1081d47383717f5cf2ab61663d0671e73ba047d8e9fa78621655f0ca52"
+        },
+        {
+          "scan_page": 167,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5c8ef7ea9f11c61474bc75facda243f3e6da4ef9cefba36040a141a5ccf4589c"
+        },
+        {
+          "scan_page": 168,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "26b140c2b9f21603e35c67cd085d0d90d89327cc628fd35bf2714dd5e9473ed6"
+        }
+      ],
+      "pdf_sha256": "785f1d78eeb6b0fad32ad19d1ab6faf9e4f830ac81fc4aed8059784a6b8fd71e",
+      "pdf_bytes": 14037709,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.13",
+      "first_candidate_page": 166,
+      "last_candidate_page": 172,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 166,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "792f1a1081d47383717f5cf2ab61663d0671e73ba047d8e9fa78621655f0ca52"
+        },
+        {
+          "scan_page": 167,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5c8ef7ea9f11c61474bc75facda243f3e6da4ef9cefba36040a141a5ccf4589c"
+        },
+        {
+          "scan_page": 168,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "26b140c2b9f21603e35c67cd085d0d90d89327cc628fd35bf2714dd5e9473ed6"
+        },
+        {
+          "scan_page": 169,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7cb8157051cd7bf3f93fdfcc98df5dabde69abbaa7d0574b3bc1e1c34ba86800"
+        },
+        {
+          "scan_page": 170,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "dc4e40363b317b5350413ca6492293048dd4e089e96338c4da6db160218743a8"
+        },
+        {
+          "scan_page": 171,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "21e4c310bd601f9abc42780f7e31df79a2a6924824393f9420e300751eca15af"
+        },
+        {
+          "scan_page": 172,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ae9114d6ee08c1a7bdcc1cf8e2f81d97ddbfa159a731c89569f1ff06773b2357"
+        }
+      ],
+      "pdf_sha256": "6f96ee93888484fe4f1563cb293e01494ffcc289402173f482c7dcbd3196ca7b",
+      "pdf_bytes": 19570574,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.14",
+      "first_candidate_page": 172,
+      "last_candidate_page": 176,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 172,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ae9114d6ee08c1a7bdcc1cf8e2f81d97ddbfa159a731c89569f1ff06773b2357"
+        },
+        {
+          "scan_page": 173,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "8b240d2202f296ac624fea37a1339a355d5aba4883020d2c6a90abee85172185"
+        },
+        {
+          "scan_page": 174,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a3ff046cb73e6b58912c75e7690cd33bcdb40d9f0b8fce34b3bd5d939a83fbcc"
+        },
+        {
+          "scan_page": 175,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "eb8f8164931817c46b1d8d2f5fc87c33c2ce648d90cef9b5cb30cf666beeb838"
+        },
+        {
+          "scan_page": 176,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7c963b53f32f7d60ffddbbed77e7f73547c5c5bc6ad4f15affa50f7b78ea7255"
+        }
+      ],
+      "pdf_sha256": "ce9b83effbca5505e512f2d8a8ad2784a563096f748b7adf8c8bef8a0be80296",
+      "pdf_bytes": 14420066,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.15",
+      "first_candidate_page": 175,
+      "last_candidate_page": 180,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 175,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "eb8f8164931817c46b1d8d2f5fc87c33c2ce648d90cef9b5cb30cf666beeb838"
+        },
+        {
+          "scan_page": 176,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7c963b53f32f7d60ffddbbed77e7f73547c5c5bc6ad4f15affa50f7b78ea7255"
+        },
+        {
+          "scan_page": 177,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6e0b14797d7de258f67a527ce8b29d90044b763c85163f4f8e25c8742f731318"
+        },
+        {
+          "scan_page": 178,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6305b89a59903050c773d3d6dd76aa685ab15c4bac1e657f0fda6bde9a85670c"
+        },
+        {
+          "scan_page": 179,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c20f5f42f687ee5169c7ef8748222aa6e9be725d899e393565495370febada43"
+        },
+        {
+          "scan_page": 180,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "209f80913961eba62d5bda2c557030172340995ebadfaea410a2b9d495dd73d7"
+        }
+      ],
+      "pdf_sha256": "081aa250cf5bdf0edb854752690e1f8113a716127d6993517614a85cf77ed692",
+      "pdf_bytes": 16519804,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.16",
+      "first_candidate_page": 180,
+      "last_candidate_page": 185,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 180,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "209f80913961eba62d5bda2c557030172340995ebadfaea410a2b9d495dd73d7"
+        },
+        {
+          "scan_page": 181,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "43c832a3a17a80a92380028917f8ce32c23f58067dd1d1eaa04b1217c8375bcb"
+        },
+        {
+          "scan_page": 182,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f920aab939debe8f6cb69496867f6c15634f95677a84f192210bd3bcf335099c"
+        },
+        {
+          "scan_page": 183,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5d5753563a9caa377a0f0b6350101b1699bff3505a4ab74d8d22a720e89edff8"
+        },
+        {
+          "scan_page": 184,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1fd8729eb1bab73d264a8730087e49be0e948b0fa8a4fbd196ea67cc00a09364"
+        },
+        {
+          "scan_page": 185,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "afca033a6e17de9eae269a1df99924ad90a824410b3aa50f2ff2c5fb95fa7b89"
+        }
+      ],
+      "pdf_sha256": "ce332b35f6b823c9d6d9152ba0d9440772a11879ab5af20a84dfd352b3afd838",
+      "pdf_bytes": 14547230,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.17",
+      "first_candidate_page": 185,
+      "last_candidate_page": 189,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 185,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "afca033a6e17de9eae269a1df99924ad90a824410b3aa50f2ff2c5fb95fa7b89"
+        },
+        {
+          "scan_page": 186,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "402beb071a05643fbe0a7fa88b6003a2153cbfa79bd94f1db97435d6c69b2a20"
+        },
+        {
+          "scan_page": 187,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ef69d9417845e997d126746dfcc8cc1d17a92aea946eccbf76dd3744c80c4605"
+        },
+        {
+          "scan_page": 188,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "3027f65b5692b2cedc2eec8700909ebfa9eb3c2c538ffe76e9c677d5d8cfb6b4"
+        },
+        {
+          "scan_page": 189,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "43d0151fff3bd9ff0ec39536464536daa091490fd31d0a96fad15c50d6346fc3"
+        }
+      ],
+      "pdf_sha256": "e7f67474e39886608ae424e321c5d8ae54207862e17cbfe07705aa3b24fe7505",
+      "pdf_bytes": 12737728,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.18",
+      "first_candidate_page": 188,
+      "last_candidate_page": 193,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 188,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "3027f65b5692b2cedc2eec8700909ebfa9eb3c2c538ffe76e9c677d5d8cfb6b4"
+        },
+        {
+          "scan_page": 189,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "43d0151fff3bd9ff0ec39536464536daa091490fd31d0a96fad15c50d6346fc3"
+        },
+        {
+          "scan_page": 190,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "998baf88efc18a35cc9ac4fef57a17e2607e1e4a28c113e7f2d769b1a116ea3f"
+        },
+        {
+          "scan_page": 191,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "831a9f5d55e79343ffe803241ccb7008a17d076120b74fb5b150cc927f0366ba"
+        },
+        {
+          "scan_page": 192,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "15d9dd52b9aa7b6e1a0e32af3a1348fe4ebba7a90fbe310d31088c3f1af17b0d"
+        },
+        {
+          "scan_page": 193,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1ab8f242189ea4b77dee713a6a2f0315f896d3c1681ddfd4f2f831471c4d0174"
+        }
+      ],
+      "pdf_sha256": "daf91e3187b90275af5114707778b44461f9e51ec78a0bdd2562362c1ce152ef",
+      "pdf_bytes": 15715697,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.19",
+      "first_candidate_page": 193,
+      "last_candidate_page": 198,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 193,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1ab8f242189ea4b77dee713a6a2f0315f896d3c1681ddfd4f2f831471c4d0174"
+        },
+        {
+          "scan_page": 194,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b6908a76ce778204f6072120d72be18536286ff1a86d8721ec0f026a3758a429"
+        },
+        {
+          "scan_page": 195,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f081fe800e14a46703c129240eb58d45bc19dc5cf35e3979f03874d08b5343d3"
+        },
+        {
+          "scan_page": 196,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "fe5225f1e230cdaf5e178f913adb1d4d9937d69a527b9c843cef39ac23422e8c"
+        },
+        {
+          "scan_page": 197,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d09846d38745ec3e95a2e00d81e83e50fea6c1519b43aa66fa03418bf8993ddb"
+        },
+        {
+          "scan_page": 198,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b2d3f514de6aefb18e03666faa61d4cf2d243a045a80d80e526a5f422f736e14"
+        }
+      ],
+      "pdf_sha256": "d4f1cb8253231f7f236d2986d853373a673a6c85bb34631d021bda15bc9e5d6e",
+      "pdf_bytes": 15693960,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.20",
+      "first_candidate_page": 198,
+      "last_candidate_page": 204,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 198,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b2d3f514de6aefb18e03666faa61d4cf2d243a045a80d80e526a5f422f736e14"
+        },
+        {
+          "scan_page": 199,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "229d488a0f70864e0e8399ad4c26ebfbf48943b1cb7dbec511b37244d34db8df"
+        },
+        {
+          "scan_page": 200,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9644d57ca77de2a93cb48fae3ca058899d6023acc64e3585d41fd3de756ccd3c"
+        },
+        {
+          "scan_page": 201,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "d51aea9d19f95225f66559dda5d3487432c7620bfca16a32f37bba2d529b8037"
+        },
+        {
+          "scan_page": 202,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "9443bd27b50194ee7d68718188b398386417f7bc4130da1c0f180b9c23c778d5"
+        },
+        {
+          "scan_page": 203,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "4d1df4b0b087a5c1ec2ae81f8c5e63610b2fbbe91d8c97c56d41cdc601ba1efd"
+        },
+        {
+          "scan_page": 204,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "75da386889bbbce3725ae742604db26fb2853c84593bc46a6898c5c7a383b7d0"
+        }
+      ],
+      "pdf_sha256": "37c3ae7b32c0dca8e97f928cf30e7452f4e197c4563cde3db6458c43c7441221",
+      "pdf_bytes": 18196095,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Judg.21",
+      "first_candidate_page": 204,
+      "last_candidate_page": 207,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 204,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "75da386889bbbce3725ae742604db26fb2853c84593bc46a6898c5c7a383b7d0"
+        },
+        {
+          "scan_page": 205,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "29990508f56b2c1cc6ef3e52bc090844ccd232046f5b9be5ec20646dfe8a22cc"
+        },
+        {
+          "scan_page": 206,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e46c13ae972d06411acd3b6f5eca373d62e01387326bd03dfb698ac744ed3c0c"
+        },
+        {
+          "scan_page": 207,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ea6acb3422400a7c0b23e0c680025d853e9060fae7122626ac7e604d7e6a9cc2"
+        }
+      ],
+      "pdf_sha256": "a540ca952bd76078d065b936ceae3df68cb4261354f648e4346f54c7aa868883",
+      "pdf_bytes": 9572081,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ruth.1",
+      "first_candidate_page": 208,
+      "last_candidate_page": 214,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 208,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "28fa169725afa5282a388f43e3402949ba054048d01e1c9cb3146f8738ed476f"
+        },
+        {
+          "scan_page": 209,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6d67d11b93dc1e63e533844e67e4e23508a81f8c1407ad748587889e2436cb9f"
+        },
+        {
+          "scan_page": 210,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "80c8213e66441c59bbcd4e767411c82c47de38525064150b00fad513ec5b23a6"
+        },
+        {
+          "scan_page": 211,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "55c143c5e526848c3d4f04e8874660f458dc289c2ac7661343a3c0e315d4d834"
+        },
+        {
+          "scan_page": 212,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f540a3db14a658592ba5d562423adb61a16732e8c66d27aa50637929f6e1eef6"
+        },
+        {
+          "scan_page": 213,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ecae72346381a796f0f575b8d208572695d1e0e851361a8b0633c7e596f4eea8"
+        },
+        {
+          "scan_page": 214,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "301612532282fbdbd281b941f47abae63b1df5b4bf95ade9cd64182de9a26fa8"
+        }
+      ],
+      "pdf_sha256": "50ebf558c9fe76bd2554657d44165dd48c447c42c46d87b5e84272eca9545282",
+      "pdf_bytes": 16958881,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ruth.2",
+      "first_candidate_page": 214,
+      "last_candidate_page": 219,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 214,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "301612532282fbdbd281b941f47abae63b1df5b4bf95ade9cd64182de9a26fa8"
+        },
+        {
+          "scan_page": 215,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "ee5b2bdc4ef170a4d6ff8fe49de68352c0cff8f2f0995a20bd79dcfba61e95a9"
+        },
+        {
+          "scan_page": 216,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "49f60f02f651d0e4293eb1eb35fcd41196ab3f4123b53cb4006e5da5b50851a5"
+        },
+        {
+          "scan_page": 217,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "06c26bab4ff42501e0b3155e8ae48a56f4a4bfab03cd1a1cb807e8cac106a286"
+        },
+        {
+          "scan_page": 218,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "45089076044c5472f44f1d954d28e359af2f9a22bdb7c97d78a79ab2d8ebba46"
+        },
+        {
+          "scan_page": 219,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "109ebf372d4c8d3df2e36c081fc1fad4cb6dbb81c72c2735beffa504c23fd43d"
+        }
+      ],
+      "pdf_sha256": "57a0866c960e7543fcce3b935cec03d3df8b56c18bea309ddea9885711b4526f",
+      "pdf_bytes": 14695243,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ruth.3",
+      "first_candidate_page": 219,
+      "last_candidate_page": 223,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 219,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "109ebf372d4c8d3df2e36c081fc1fad4cb6dbb81c72c2735beffa504c23fd43d"
+        },
+        {
+          "scan_page": 220,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "178e0a13974a4024350f865f90ea9aa926d908780bc211fac1f655694badaced"
+        },
+        {
+          "scan_page": 221,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "0247af12adb012cafc805a77d4f8037e4874f0f8e68da0995f46f2397c09ecf1"
+        },
+        {
+          "scan_page": 222,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1ea9e6d105ed371c760d91c3da1e05947af03688b97f36076c779d0bf1fd54a1"
+        },
+        {
+          "scan_page": 223,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "94087611465502bef4ecd0c81885e056bb4d5935b26202be0c3eabe9700d1271"
+        }
+      ],
+      "pdf_sha256": "1727f54f6495016b39532a4e49b6be4a452920a4ddee934ff600ed667c70a557",
+      "pdf_bytes": 12278429,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ruth.4",
+      "first_candidate_page": 221,
+      "last_candidate_page": 227,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 221,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "0247af12adb012cafc805a77d4f8037e4874f0f8e68da0995f46f2397c09ecf1"
+        },
+        {
+          "scan_page": 222,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "1ea9e6d105ed371c760d91c3da1e05947af03688b97f36076c779d0bf1fd54a1"
+        },
+        {
+          "scan_page": 223,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "94087611465502bef4ecd0c81885e056bb4d5935b26202be0c3eabe9700d1271"
+        },
+        {
+          "scan_page": 224,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "dc1a13af07bc6893585426abb39b32fa7b918b9e3e97ea1b4e51c8509cc9f7e8"
+        },
+        {
+          "scan_page": 225,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "217d934f5be96bcf93c3ca2eeb76796012d4819086489a96b01e61549585488a"
+        },
+        {
+          "scan_page": 226,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "317d50e13399e6adbccbc7a02829e722ff293a5038efd7fc956d841d81b393b5"
+        },
+        {
+          "scan_page": 227,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "0bc2052bc46614c0ad9407eb16e11a61581eedd3613c7b17ce1602736e4170e7"
+        }
+      ],
+      "pdf_sha256": "e34a8758d5dc20065f06a0bda5ede8776c6ba74dbcfe9af7b2a56a1291da9d71",
+      "pdf_bytes": 16355208,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "1Sam.1",
+      "first_candidate_page": 226,
+      "last_candidate_page": 233,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 226,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "317d50e13399e6adbccbc7a02829e722ff293a5038efd7fc956d841d81b393b5"
+        },
+        {
+          "scan_page": 227,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "0bc2052bc46614c0ad9407eb16e11a61581eedd3613c7b17ce1602736e4170e7"
+        },
+        {
+          "scan_page": 228,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "a567d2ec654d5e4ee765ecbbb4bee3039c7a8abb88fb7f949e461f22c76edf91"
+        },
+        {
+          "scan_page": 229,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "08587e2be29c5c964dc790712c5b6d97826780b1f668529698e5ec399988b52f"
+        },
+        {
+          "scan_page": 230,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "c92af642a5b419388e1fe71fc686550c29649d3e5992d1fd545454e2bd831309"
+        },
+        {
+          "scan_page": 231,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "658ec4c6427dd2c3a34a82d8992083014526b3aadb5b4f1af71ea616e9548aef"
+        },
+        {
+          "scan_page": 232,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "85b329175bba42d214cf17de6ea19c100b9f54675c4b38ac2ced10bb7d6d6132"
+        },
+        {
+          "scan_page": 233,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5e5a8f8984eca12c2a02bb0bb013cb9383acae0c2972e202fdfe43a1bab65573"
+        }
+      ],
+      "pdf_sha256": "849f5bb737331dcd8fef1b6181eb7bd8757e5ad624b45f054a7125a377aaf6da",
+      "pdf_bytes": 18992631,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "1Sam.2",
+      "first_candidate_page": 233,
+      "last_candidate_page": 241,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 233,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "5e5a8f8984eca12c2a02bb0bb013cb9383acae0c2972e202fdfe43a1bab65573"
+        },
+        {
+          "scan_page": 234,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "503b7cb9d4be55d9a54a076639a1cd3cb29f72f2b2c78ce2f91432aa7ef7545a"
+        },
+        {
+          "scan_page": 235,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "07aa141f3c010aad1e2423845dc4d442fff5db7e224c493e813330b7be2e8850"
+        },
+        {
+          "scan_page": 236,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "378d12786d7324823fb77c7cb9b9465c16542ca637b7269595706397c0feaabd"
+        },
+        {
+          "scan_page": 237,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "8831e33180f765df5079ba137a4e8fd60f9449655695dd44a6ac86e64c865351"
+        },
+        {
+          "scan_page": 238,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b329901ec6ba2619ed24acf6c4a0dacdc373ed3976296e5ab0f1ab704a4210fa"
+        },
+        {
+          "scan_page": 239,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "f21b58e2e7212b5773e0e8232a6fbeb4d04a182b0d8d4bbc6a59fdbc4a34bb79"
+        },
+        {
+          "scan_page": 240,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e11094e0c303af63a781853462e032d65f4e6d16ec9ef2f62f92cbad3e6bccdf"
+        },
+        {
+          "scan_page": 241,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b396dc27316979e653c44f987055815f36cfc97e4521d9e93887d1169b296133"
+        }
+      ],
+      "pdf_sha256": "55c5e4d85d90c1e6006ed77b61e1e1de57f60b21f095d8e2ac856b9a6d44b10b",
+      "pdf_bytes": 22628381,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "1Sam.3",
+      "first_candidate_page": 240,
+      "last_candidate_page": 246,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 240,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "e11094e0c303af63a781853462e032d65f4e6d16ec9ef2f62f92cbad3e6bccdf"
+        },
+        {
+          "scan_page": 241,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b396dc27316979e653c44f987055815f36cfc97e4521d9e93887d1169b296133"
+        },
+        {
+          "scan_page": 242,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "654bfa5d15506a2eade4f593e758e00bbf26a28b3053f4e4f75c00a45a98ed29"
+        },
+        {
+          "scan_page": 243,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "7fe42e1085f5dd005513f2636e4a38bc78fcf08e92df7a7c2986bddebe6dee4d"
+        },
+        {
+          "scan_page": 244,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "80651c3e37c6bfc86a4650e6a87429b2f6df1dff4b2d8c35a1dfd70ce5c3bf20"
+        },
+        {
+          "scan_page": 245,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "582bc961b4d5d2c82edef3752fb3f4ee25c582628724dd9f731964fa5b7d5a41"
+        },
+        {
+          "scan_page": 246,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b351c28df92e4f4ad12bc302a070e50c57a50cd3f817fb16dbc43d07b2c78d75"
+        }
+      ],
+      "pdf_sha256": "db0f566a279c2b4fad70a5e3c55b49b64a42493537105f1ae8959d9ca4b31ad2",
+      "pdf_bytes": 17140224,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "1Sam.4",
+      "first_candidate_page": 244,
+      "last_candidate_page": 250,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 244,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "80651c3e37c6bfc86a4650e6a87429b2f6df1dff4b2d8c35a1dfd70ce5c3bf20"
+        },
+        {
+          "scan_page": 245,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "582bc961b4d5d2c82edef3752fb3f4ee25c582628724dd9f731964fa5b7d5a41"
+        },
+        {
+          "scan_page": 246,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b351c28df92e4f4ad12bc302a070e50c57a50cd3f817fb16dbc43d07b2c78d75"
+        },
+        {
+          "scan_page": 247,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "6b68b7ac033c16453cdd9b754ddfd0a58649366ff1d10ee71c6405c309cc3b14"
+        },
+        {
+          "scan_page": 248,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "72466803d2f1f89bd8507ec25a34eafa8902780947b07fdd876c71b51e1efd5a"
+        },
+        {
+          "scan_page": 249,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "919ea58e27b781fed867d9e5226cfad43f7ae95927f818bd6b5ed94706cfd8b7"
+        },
+        {
+          "scan_page": 250,
+          "width": 2336,
+          "height": 3668,
+          "rgb_sha256": "b953f9ec21aec316e3fc62d914e2890a656cedac609a9cb3c3a86be0e19cf290"
+        }
+      ],
+      "pdf_sha256": "fea1e29e183b2b102db8e7fb45b41005e4071a4c777d1b70bc17add53dbe1c1f",
+      "pdf_bytes": 17284556,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    }
+  ],
+  "total_pdf_pages": 335,
+  "unique_scan_pages": 243,
+  "shared_page_copies": 92,
+  "boundary_verified": false,
+  "scan_bytes_published": false,
+  "part": 1,
+  "start": 0,
+  "end": 53,
+  "index_sha256": "f349393b202898bee1cfa3e5dfe445bd3ecb02403bc80038444610ab10101e8b",
+  "archives": [
+    {
+      "name": "mhc-v02-part01-01.zip",
+      "bytes": 891885716,
+      "sha256": "4040d8fa21810ed3b4896a5672dbbec6dc53032634f68ad593cae6b0562363ce",
+      "chapters": [
+        "Josh.1",
+        "Josh.2",
+        "Josh.3",
+        "Josh.4",
+        "Josh.5",
+        "Josh.6",
+        "Josh.7",
+        "Josh.8",
+        "Josh.9",
+        "Josh.10",
+        "Josh.11",
+        "Josh.12",
+        "Josh.13",
+        "Josh.14",
+        "Josh.15",
+        "Josh.16",
+        "Josh.17",
+        "Josh.18",
+        "Josh.19",
+        "Josh.20",
+        "Josh.21",
+        "Josh.22",
+        "Josh.23",
+        "Josh.24",
+        "Judg.1",
+        "Judg.2",
+        "Judg.3",
+        "Judg.4",
+        "Judg.5",
+        "Judg.6",
+        "Judg.7",
+        "Judg.8",
+        "Judg.9",
+        "Judg.10",
+        "Judg.11",
+        "Judg.12",
+        "Judg.13",
+        "Judg.14",
+        "Judg.15",
+        "Judg.16",
+        "Judg.17",
+        "Judg.18",
+        "Judg.19",
+        "Judg.20",
+        "Judg.21",
+        "Ruth.1",
+        "Ruth.2",
+        "Ruth.3",
+        "Ruth.4",
+        "1Sam.1",
+        "1Sam.2",
+        "1Sam.3",
+        "1Sam.4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2232 @@
+{
+  "volume": 1,
+  "source_sha256": "aa34e06b07fe15fb7157cccd775120104866f0aa739ba835d4f954c1c538f165",
+  "chapters": [
+    {
+      "chapter": "Num.23",
+      "first_candidate_page": 584,
+      "last_candidate_page": 590,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 584,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "100a80c5a8c88b688483c4c5ccbc198875ac68a4462e9bd565012ae5d49d2973"
+        },
+        {
+          "scan_page": 585,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "606e7e86cbc2c953e0af1d0f5c12f6585a48dfdaf6f5a0325bc8475b57cdabff"
+        },
+        {
+          "scan_page": 586,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "eef6e1d77a8ba608b5c56dbe64dc7f14fdd3f1e0a81fc0a69d08ae6b52e50a4e"
+        },
+        {
+          "scan_page": 587,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "5fb82faa1dc652fc35b251f0fa5a806bc0c7701fffb761ac7574f2cfb35027d2"
+        },
+        {
+          "scan_page": 588,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8924cb3e6341604742952104376a51a3a50e329896cdec226624c159b4afa16c"
+        },
+        {
+          "scan_page": 589,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "574b308577e8a9f226ac56f0d2d16eb6164f079e1ac61867c7c172f34f31744c"
+        },
+        {
+          "scan_page": 590,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "9bed181a858ec25709810fb3d5b5e3f2c581c42862206b94e9903268457ae79f"
+        }
+      ],
+      "pdf_sha256": "c727511cf7f067ad1cf27225e6d1c8d688309ad3e810a68439f7fee3cdcb4d2a",
+      "pdf_bytes": 16756716,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.24",
+      "first_candidate_page": 589,
+      "last_candidate_page": 593,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 589,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "574b308577e8a9f226ac56f0d2d16eb6164f079e1ac61867c7c172f34f31744c"
+        },
+        {
+          "scan_page": 590,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "9bed181a858ec25709810fb3d5b5e3f2c581c42862206b94e9903268457ae79f"
+        },
+        {
+          "scan_page": 591,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "daa7f2ab55b7400e1f0cfce676d96504c3a7b2e21faf62c50befde4c8fcbf337"
+        },
+        {
+          "scan_page": 592,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "0666040f4bfa101c409a7e886e2330793133f62f02c1524ef7a906ffb30459b4"
+        },
+        {
+          "scan_page": 593,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "418a92329f4cf7ec7cc5b6bea9528d777d744b317ebca84a11a07b274404fb25"
+        }
+      ],
+      "pdf_sha256": "57566e3dcda60b16ee8669768107f9b39d77b70509ecef457945015f4a1d6656",
+      "pdf_bytes": 12568775,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.25",
+      "first_candidate_page": 592,
+      "last_candidate_page": 595,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 592,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "0666040f4bfa101c409a7e886e2330793133f62f02c1524ef7a906ffb30459b4"
+        },
+        {
+          "scan_page": 593,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "418a92329f4cf7ec7cc5b6bea9528d777d744b317ebca84a11a07b274404fb25"
+        },
+        {
+          "scan_page": 594,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "db4a2dccba8b8540311cfebae87bf56ca0d077211d75a36d930c3ef7404df642"
+        },
+        {
+          "scan_page": 595,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f969eacf1baf7529fc98c924ad3b599a621f36f0cf035fda283792bf4428a0bd"
+        }
+      ],
+      "pdf_sha256": "c33c92eccb97729e2ee93c01a51e53f90988000a3bfc78f84c59a1ded2fd5ef1",
+      "pdf_bytes": 9959264,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.26",
+      "first_candidate_page": 593,
+      "last_candidate_page": 598,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 593,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "418a92329f4cf7ec7cc5b6bea9528d777d744b317ebca84a11a07b274404fb25"
+        },
+        {
+          "scan_page": 594,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "db4a2dccba8b8540311cfebae87bf56ca0d077211d75a36d930c3ef7404df642"
+        },
+        {
+          "scan_page": 595,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f969eacf1baf7529fc98c924ad3b599a621f36f0cf035fda283792bf4428a0bd"
+        },
+        {
+          "scan_page": 596,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "4a97b716ed021d32eec42a8cf03dd2292e430f33e62b94e0f4e888206ff0eb2c"
+        },
+        {
+          "scan_page": 597,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "e2bdf60d2dac00cd371c00ef0d5b8562deeac490d519648b25f2ac96d01ba496"
+        },
+        {
+          "scan_page": 598,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "99f49b576b9567ac22f6044c79662e9cc2961ccadcb596107d7371cb5b0f3527"
+        }
+      ],
+      "pdf_sha256": "b4d1d7ae726921479dd2ec9fe844c22f7895a0601af2684f96ea0b6e22ba1a5e",
+      "pdf_bytes": 15129871,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.27",
+      "first_candidate_page": 598,
+      "last_candidate_page": 602,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 598,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "99f49b576b9567ac22f6044c79662e9cc2961ccadcb596107d7371cb5b0f3527"
+        },
+        {
+          "scan_page": 599,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "0d417f29e5d86cc8d5ccf20d44cee06ade3922f2245c9627405a582f4fb3475b"
+        },
+        {
+          "scan_page": 600,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1908e4ac7b6038f5634c214b66c8ccb3f045031c1ddccaed83e18d5dfd4a21cd"
+        },
+        {
+          "scan_page": 601,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "c393fbe00e2abad529b09a9fae1f42241a9712ec0f5b22d17766530c47e2b534"
+        },
+        {
+          "scan_page": 602,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "cba0b7108793ca796a31a5fdc5d4fa5967acfd5a49ab08e0a8c7ca8b0248e4fb"
+        }
+      ],
+      "pdf_sha256": "e9191ccfcf6721434d4c2855ebed7c4a86957c1a09641a7871e351aae7b5fd53",
+      "pdf_bytes": 12479467,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.28",
+      "first_candidate_page": 600,
+      "last_candidate_page": 603,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 600,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1908e4ac7b6038f5634c214b66c8ccb3f045031c1ddccaed83e18d5dfd4a21cd"
+        },
+        {
+          "scan_page": 601,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "c393fbe00e2abad529b09a9fae1f42241a9712ec0f5b22d17766530c47e2b534"
+        },
+        {
+          "scan_page": 602,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "cba0b7108793ca796a31a5fdc5d4fa5967acfd5a49ab08e0a8c7ca8b0248e4fb"
+        },
+        {
+          "scan_page": 603,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "de2e4dc21a489e004798a650e3595ad60117830d11f096de9f40b363bd7e4eda"
+        }
+      ],
+      "pdf_sha256": "615ffcf27cd3bc19894d3aea40356bfb79c4c706ff52b7bb4508925738df13f5",
+      "pdf_bytes": 10120013,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.29",
+      "first_candidate_page": 602,
+      "last_candidate_page": 605,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 602,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "cba0b7108793ca796a31a5fdc5d4fa5967acfd5a49ab08e0a8c7ca8b0248e4fb"
+        },
+        {
+          "scan_page": 603,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "de2e4dc21a489e004798a650e3595ad60117830d11f096de9f40b363bd7e4eda"
+        },
+        {
+          "scan_page": 604,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "340b906ce7fb39134c519c3441ef0ed2a047c9b87b8cb3915e3710d84a74d841"
+        },
+        {
+          "scan_page": 605,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a75c7f1dd3c076a6081e6c3443dfdeb76ddb2c150e43b7c4e5f061c9ee82c0bf"
+        }
+      ],
+      "pdf_sha256": "f702787aedd9e0ba8849a2f1b9b78e7a26a252c9b38595642fc79b1737a4b0e5",
+      "pdf_bytes": 10274672,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.30",
+      "first_candidate_page": 605,
+      "last_candidate_page": 607,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 605,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a75c7f1dd3c076a6081e6c3443dfdeb76ddb2c150e43b7c4e5f061c9ee82c0bf"
+        },
+        {
+          "scan_page": 606,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "95f17ad25e08e87eda89b870af5eba1078692d8bca9e0ed02592ecbcd1288e33"
+        },
+        {
+          "scan_page": 607,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "00d75567425e2f2c35c5fdcba8e7f85af4117a957605d6470062153d45bf27ff"
+        }
+      ],
+      "pdf_sha256": "f4098044bc6cbb73fa829f113ed22fabec49af3c6f975bd9aa66180e7e395264",
+      "pdf_bytes": 7738730,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.31",
+      "first_candidate_page": 607,
+      "last_candidate_page": 611,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 607,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "00d75567425e2f2c35c5fdcba8e7f85af4117a957605d6470062153d45bf27ff"
+        },
+        {
+          "scan_page": 608,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f78160bd87c1c1a896a2fbbcb670eef33e1d3dcf70849ae59d78f5fd90cee7d0"
+        },
+        {
+          "scan_page": 609,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b3de0ab7de2dba87d5fc43d88b300abe7a75879842a192dc0f3563cb83b7852e"
+        },
+        {
+          "scan_page": 610,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a578ba94c0f2b64ddf071a020adc83eaab921ca100b3f08d69f386b5956cd684"
+        },
+        {
+          "scan_page": 611,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "63ddc6e7d66a933b52b0b8f4d76868acc6698fb8d6c84e634cc01a224ffb20e5"
+        }
+      ],
+      "pdf_sha256": "53aeee951dad6302aaac4cc3457edfecc005b7f9774e76c131d439209bbcdc87",
+      "pdf_bytes": 12915952,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.32",
+      "first_candidate_page": 610,
+      "last_candidate_page": 615,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 610,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a578ba94c0f2b64ddf071a020adc83eaab921ca100b3f08d69f386b5956cd684"
+        },
+        {
+          "scan_page": 611,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "63ddc6e7d66a933b52b0b8f4d76868acc6698fb8d6c84e634cc01a224ffb20e5"
+        },
+        {
+          "scan_page": 612,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a460c9b8a8f50aba9383d960b87e6318fb68455bb8b5d41c5d8ca07ae643ac76"
+        },
+        {
+          "scan_page": 613,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8cbd17a75da956172c8232a11323679b1768055c9ee655b9ace2c74b86798ca3"
+        },
+        {
+          "scan_page": 614,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f4dba6f89105996e248660203fb3d0a3f8803c8047078a366f78c87555cb6c49"
+        },
+        {
+          "scan_page": 615,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "0f4ba07bef1e1609c1ebdb93ffffd9c31eac2516853f2a5b584b840d38b244fe"
+        }
+      ],
+      "pdf_sha256": "3ff77b4ebb591ccd90f00d2b9d1754dec9a3bac6e17041a35cdacbff4bd7e3f9",
+      "pdf_bytes": 15643732,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.33",
+      "first_candidate_page": 613,
+      "last_candidate_page": 617,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 613,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8cbd17a75da956172c8232a11323679b1768055c9ee655b9ace2c74b86798ca3"
+        },
+        {
+          "scan_page": 614,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f4dba6f89105996e248660203fb3d0a3f8803c8047078a366f78c87555cb6c49"
+        },
+        {
+          "scan_page": 615,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "0f4ba07bef1e1609c1ebdb93ffffd9c31eac2516853f2a5b584b840d38b244fe"
+        },
+        {
+          "scan_page": 616,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8f18e509329bb1990c9079e1d8f69833d69eebcbf90ac29cb2d7f7cd728781ff"
+        },
+        {
+          "scan_page": 617,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "ced7c2e61de82b24e7c67ee156b3c40e05b50efc767ad9d4a42311dbbde4f01c"
+        }
+      ],
+      "pdf_sha256": "817872b9ba636ce9750ac48a9eb2567199ee6be9b0458a051e30921a0bb6a6c8",
+      "pdf_bytes": 13270074,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.34",
+      "first_candidate_page": 615,
+      "last_candidate_page": 619,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 615,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "0f4ba07bef1e1609c1ebdb93ffffd9c31eac2516853f2a5b584b840d38b244fe"
+        },
+        {
+          "scan_page": 616,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8f18e509329bb1990c9079e1d8f69833d69eebcbf90ac29cb2d7f7cd728781ff"
+        },
+        {
+          "scan_page": 617,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "ced7c2e61de82b24e7c67ee156b3c40e05b50efc767ad9d4a42311dbbde4f01c"
+        },
+        {
+          "scan_page": 618,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b67764d502f70d5c7f0fcae38fec1c18e319b8f4480abf96a5ebe7f510294d97"
+        },
+        {
+          "scan_page": 619,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "3c42416380f72c9743b44ea72b74561c18e0492793bcd64908f2947c243b3de1"
+        }
+      ],
+      "pdf_sha256": "4df3c197f60caf58de80737d8a011cb302b9b32c1cc4b6e5c71ae8ad80db88ca",
+      "pdf_bytes": 13071266,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.35",
+      "first_candidate_page": 618,
+      "last_candidate_page": 622,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 618,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b67764d502f70d5c7f0fcae38fec1c18e319b8f4480abf96a5ebe7f510294d97"
+        },
+        {
+          "scan_page": 619,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "3c42416380f72c9743b44ea72b74561c18e0492793bcd64908f2947c243b3de1"
+        },
+        {
+          "scan_page": 620,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7d06ddd8abdf5f19be9f53eb34d48afcd436d4caaf5638f64887471d09139238"
+        },
+        {
+          "scan_page": 621,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8a3553f905f6e0370e54e9e1596c9e29f78f4e4005c0c4b605759cebfc3a5e9a"
+        },
+        {
+          "scan_page": 622,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "104ab867d07869262b0734b8b667e63ba41b96013faa690e592a59eec0fad10d"
+        }
+      ],
+      "pdf_sha256": "b48614983cf335df50aa561fb51d7d3fc2e75f304402e6c5446084c6bf26e4df",
+      "pdf_bytes": 13040157,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Num.36",
+      "first_candidate_page": 621,
+      "last_candidate_page": 623,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 621,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8a3553f905f6e0370e54e9e1596c9e29f78f4e4005c0c4b605759cebfc3a5e9a"
+        },
+        {
+          "scan_page": 622,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "104ab867d07869262b0734b8b667e63ba41b96013faa690e592a59eec0fad10d"
+        },
+        {
+          "scan_page": 623,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "098c62bb1e52a74d2596d6129afe50013fad900ca73946f8d6f78f7f3c762060"
+        }
+      ],
+      "pdf_sha256": "7e2d119858bf3d58ae9c8131b368d92b903b1efc9bd02a7aa78d5b38f93f62e6",
+      "pdf_bytes": 7951079,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.1",
+      "first_candidate_page": 622,
+      "last_candidate_page": 629,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 622,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "104ab867d07869262b0734b8b667e63ba41b96013faa690e592a59eec0fad10d"
+        },
+        {
+          "scan_page": 623,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "098c62bb1e52a74d2596d6129afe50013fad900ca73946f8d6f78f7f3c762060"
+        },
+        {
+          "scan_page": 624,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "5f63f5cd661b6bfeb330731117a7256d35e5da0177424df1e624c7045dc5fccb"
+        },
+        {
+          "scan_page": 625,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b9b3efbe4b6fc5f4a99795680c849d646c1b44ba2f36064ec421cd66e4d02586"
+        },
+        {
+          "scan_page": 626,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8d86de4be2ee1b866aa0c9a87b324a97f2f43db2b95292813284ff7a50b61618"
+        },
+        {
+          "scan_page": 627,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "36a8670e89f192c869830bd93c30691ca9c310ab9d5b235e47f2b61c7edb6fa7"
+        },
+        {
+          "scan_page": 628,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "5593f9088d7e4d473f69a11ca423ee345a95da3ef1212d1e5d59294ba064ecb0"
+        },
+        {
+          "scan_page": 629,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "26485034d0272f0908780c793e739cb9e4670eb19befd7ca7e30aa2cd5abb80b"
+        }
+      ],
+      "pdf_sha256": "b13b2f8092c13258042a5aefac9e6753ef915494eeb49fb752593612117619b9",
+      "pdf_bytes": 21910795,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.2",
+      "first_candidate_page": 628,
+      "last_candidate_page": 631,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 628,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "5593f9088d7e4d473f69a11ca423ee345a95da3ef1212d1e5d59294ba064ecb0"
+        },
+        {
+          "scan_page": 629,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "26485034d0272f0908780c793e739cb9e4670eb19befd7ca7e30aa2cd5abb80b"
+        },
+        {
+          "scan_page": 630,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "344915c4443c5d11a778b86036d2dc8ad2d3431e4b7f06d6814e04c3dfff4ff9"
+        },
+        {
+          "scan_page": 631,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1f6ca99e4f9b7ee5f07714e95d8b113fbb3ac6cd3029a492e5fde9c6183d0834"
+        }
+      ],
+      "pdf_sha256": "ff409711ef1eb353bae740583579b765dc0a2b965cbb8dc99b32c62912eb9067",
+      "pdf_bytes": 11253842,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.3",
+      "first_candidate_page": 630,
+      "last_candidate_page": 634,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 630,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "344915c4443c5d11a778b86036d2dc8ad2d3431e4b7f06d6814e04c3dfff4ff9"
+        },
+        {
+          "scan_page": 631,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1f6ca99e4f9b7ee5f07714e95d8b113fbb3ac6cd3029a492e5fde9c6183d0834"
+        },
+        {
+          "scan_page": 632,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "4543020b464d37e93899e6cf5108e16eaf150d374ebe87ebe42a925d79fb4f76"
+        },
+        {
+          "scan_page": 633,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d23728b4f61dc61ec0ba28a5a062af77b8ae7813f5ff34ec62001fc9e0e4bd82"
+        },
+        {
+          "scan_page": 634,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d3e9ec760fea67bd25aedf4676a3e2785c7a88d3137778fc046ab9bf3ea4e953"
+        }
+      ],
+      "pdf_sha256": "b13d07fc6aac98696ca4a9b23d1eab0a0a79868ae6bb3ea911d030d260cbe1c4",
+      "pdf_bytes": 14622435,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.4",
+      "first_candidate_page": 633,
+      "last_candidate_page": 640,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 633,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d23728b4f61dc61ec0ba28a5a062af77b8ae7813f5ff34ec62001fc9e0e4bd82"
+        },
+        {
+          "scan_page": 634,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d3e9ec760fea67bd25aedf4676a3e2785c7a88d3137778fc046ab9bf3ea4e953"
+        },
+        {
+          "scan_page": 635,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f7e891b85970bd72354af2efef356b00cd25fa8075fe28766ceeb3f730bce3d2"
+        },
+        {
+          "scan_page": 636,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "de08cf02f7d5e22891401ea116c2567893ef1ce2a79f167d12524559380a5340"
+        },
+        {
+          "scan_page": 637,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "452f58c1aca1d32528c423ecd584f17550e2eac4a89eb27f8d4accca00ceb01c"
+        },
+        {
+          "scan_page": 638,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "6fef86eaa6a0caa0d268becbf80bf02ecf83ffc4b07d59f4574507b3c9c5c68e"
+        },
+        {
+          "scan_page": 639,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "3568cc86a72aa2193619fb60f6eefd5acf190faa27e5bccb45667ff554bc7599"
+        },
+        {
+          "scan_page": 640,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b2743c6c66020ce27f90d08dd5f0ec1f50ece0026458633a3c1f00bd3d1f6e12"
+        }
+      ],
+      "pdf_sha256": "73ee4693b371c3cc115ee790106f7fbc0eff73565e2d65445196ab29fccfef22",
+      "pdf_bytes": 24382369,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.5",
+      "first_candidate_page": 639,
+      "last_candidate_page": 642,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 639,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "3568cc86a72aa2193619fb60f6eefd5acf190faa27e5bccb45667ff554bc7599"
+        },
+        {
+          "scan_page": 640,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b2743c6c66020ce27f90d08dd5f0ec1f50ece0026458633a3c1f00bd3d1f6e12"
+        },
+        {
+          "scan_page": 641,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a87901c05e8e4c59cdb1d8040b651ccf06d7a414f40cfea2a3da438412453701"
+        },
+        {
+          "scan_page": 642,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f6be7d77a3f47b2e948cd97b7f69a88ae7f9024c61029f684874212d4559195a"
+        }
+      ],
+      "pdf_sha256": "ef19cf9020964bc9aa2cf069aca2a0f6b68e028f703c9967f3b55ffb0f6b6d05",
+      "pdf_bytes": 12769566,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.6",
+      "first_candidate_page": 642,
+      "last_candidate_page": 645,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 642,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f6be7d77a3f47b2e948cd97b7f69a88ae7f9024c61029f684874212d4559195a"
+        },
+        {
+          "scan_page": 643,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "11aab374d49a1faf11c9ec838cc899ad61627d2610c741dcb047e77fa064b189"
+        },
+        {
+          "scan_page": 644,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "6475b54ea5afc49ddc354c315be36208cebff7ef6383add85b1ab247d2bbe159"
+        },
+        {
+          "scan_page": 645,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "bbcc42972717255f93d06d0eefeaf54e00e2c4000730f88b0f9a1a937fe756f7"
+        }
+      ],
+      "pdf_sha256": "ff60e182a04a8e0f3d3bfd463b633d7c071545db46c1c6ee54c66fd0252182aa",
+      "pdf_bytes": 11879747,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.7",
+      "first_candidate_page": 645,
+      "last_candidate_page": 649,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 645,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "bbcc42972717255f93d06d0eefeaf54e00e2c4000730f88b0f9a1a937fe756f7"
+        },
+        {
+          "scan_page": 646,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "e9709bc465f18c23c8e1199fb4e6e3b41cc98f0d4c033f19048ad340bb543276"
+        },
+        {
+          "scan_page": 647,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a69ea7755cdddb60b4468daf00d5ecb7fcd0d09ae8837c9a14076ad0f3c5620c"
+        },
+        {
+          "scan_page": 648,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "5365df777b1cf4f3537beb9855368e29c5cc237d76438ca6fc7221d0304c6150"
+        },
+        {
+          "scan_page": 649,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "deea80e400dded0e732fe44e4f1901cce7ef2cc0f86d1df5279b03560fe5c355"
+        }
+      ],
+      "pdf_sha256": "56c60853166a1f0d0ab6f38d2587e114dca72767b73cc8a09d718170d656bcbf",
+      "pdf_bytes": 15031037,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.8",
+      "first_candidate_page": 649,
+      "last_candidate_page": 652,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 649,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "deea80e400dded0e732fe44e4f1901cce7ef2cc0f86d1df5279b03560fe5c355"
+        },
+        {
+          "scan_page": 650,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "761c1b914973914bd365286d24cabb86473ab6fd088ec29ae62ac2a1e33eb7ad"
+        },
+        {
+          "scan_page": 651,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "56a1d9a0d4784c0abcf6fa4ebde33f87af3db3a27a0e15e6317f06ef2f19ed6f"
+        },
+        {
+          "scan_page": 652,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d361b5549ca300e965f9450e57536b95e29e518e9823d0746a0526331f3ae05d"
+        }
+      ],
+      "pdf_sha256": "55c9aa3244dd31af7b46f676a47257383a1a54150e970279cb0d382486180298",
+      "pdf_bytes": 12386372,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.9",
+      "first_candidate_page": 652,
+      "last_candidate_page": 655,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 652,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d361b5549ca300e965f9450e57536b95e29e518e9823d0746a0526331f3ae05d"
+        },
+        {
+          "scan_page": 653,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "4e649b045a63d368c16d3853f1eaa0f6aaa18aa8889b0721caf267a2b44c242d"
+        },
+        {
+          "scan_page": 654,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "62c2d123c07e2e68f8fa5df692a2de9223b3134822f0703dcadc2bb5ba97d7aa"
+        },
+        {
+          "scan_page": 655,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "c3395c81e3a95562c4a4e1ac40c52b0bc321ddf7c0e499414044d796eaf34276"
+        }
+      ],
+      "pdf_sha256": "803c711881e948116117ed14dd3c7e3a57aff35c94db4bd600827d7fc59a7b89",
+      "pdf_bytes": 13025233,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.10",
+      "first_candidate_page": 654,
+      "last_candidate_page": 657,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 654,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "62c2d123c07e2e68f8fa5df692a2de9223b3134822f0703dcadc2bb5ba97d7aa"
+        },
+        {
+          "scan_page": 655,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "c3395c81e3a95562c4a4e1ac40c52b0bc321ddf7c0e499414044d796eaf34276"
+        },
+        {
+          "scan_page": 656,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "afbc7f78cd34ccb061cf012c8f3b7a81cd50ff8bd667919750ae4e4027f2a916"
+        },
+        {
+          "scan_page": 657,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "ef1de2c9fa9ff4ea8a0ec1e0c83eacc7706cb46f84b1b99c84cfef1842f8836b"
+        }
+      ],
+      "pdf_sha256": "7d116f90335654666ab8fab145e1c469adb4877d28d3f9b8ec9ac567c81adfbe",
+      "pdf_bytes": 12219812,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.11",
+      "first_candidate_page": 657,
+      "last_candidate_page": 661,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 657,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "ef1de2c9fa9ff4ea8a0ec1e0c83eacc7706cb46f84b1b99c84cfef1842f8836b"
+        },
+        {
+          "scan_page": 658,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "3a1eef37a89e414f66a9d94298163576438fed8b7660f3ecd88e4a5e3b3bb96c"
+        },
+        {
+          "scan_page": 659,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "6a0cdccaacda77827a1876167402b306ce196d5b49d62f19a24ca3f19915fd6b"
+        },
+        {
+          "scan_page": 660,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d8fa5ab61ff683b6e3dcc824606c3c0fad8681064b3a3930ebe714632dc47f51"
+        },
+        {
+          "scan_page": 661,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "ef06ab7b3400cd310f06192d940f4f667204402660d218a498f4a8974867503e"
+        }
+      ],
+      "pdf_sha256": "58512b0bad425d65029af51c1bc4bab381d9c34d12cadede57b7b49284b03428",
+      "pdf_bytes": 13938764,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.12",
+      "first_candidate_page": 661,
+      "last_candidate_page": 666,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 661,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "ef06ab7b3400cd310f06192d940f4f667204402660d218a498f4a8974867503e"
+        },
+        {
+          "scan_page": 662,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "e82755d94c01f8b8b0b0f3326d7b0322ae9200fd3543e24e31e05042e9c90c1c"
+        },
+        {
+          "scan_page": 663,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "34c701357dea25c93a06904887656daae81fa2f1e751e92c59b5e15d13e85528"
+        },
+        {
+          "scan_page": 664,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "22b6b9f96d1171e017eacf876ae9f0d0fd72ff950da64f404721232f81dab00d"
+        },
+        {
+          "scan_page": 665,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d335fe5ad13ebe55f337937d8422f8278323d2014525310fc50c6c5298934a06"
+        },
+        {
+          "scan_page": 666,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "010b0e0aaaf4af33ec038faa2d2fe63110135c2b21d7abc7bca28c1786a67ba4"
+        }
+      ],
+      "pdf_sha256": "26e1dcbfc5d6bfccc51e1b0848a6f50453d4e0fed696bd179ff2c90e6259d31e",
+      "pdf_bytes": 16965370,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.13",
+      "first_candidate_page": 665,
+      "last_candidate_page": 668,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 665,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d335fe5ad13ebe55f337937d8422f8278323d2014525310fc50c6c5298934a06"
+        },
+        {
+          "scan_page": 666,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "010b0e0aaaf4af33ec038faa2d2fe63110135c2b21d7abc7bca28c1786a67ba4"
+        },
+        {
+          "scan_page": 667,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "5436cea8786c57a674220cbfb8c650cfd6b92c2a4d6cdef738ae270605f8f82d"
+        },
+        {
+          "scan_page": 668,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "28e2d6c5b607bda2813306a4f48e6bb9c7cdd9f028337f822d017483ad5f5282"
+        }
+      ],
+      "pdf_sha256": "c2a83a8193e5cc29dbf621947f9ca437251dc7d06af9f97cf7afec367c48c525",
+      "pdf_bytes": 11957391,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.14",
+      "first_candidate_page": 666,
+      "last_candidate_page": 671,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 666,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "010b0e0aaaf4af33ec038faa2d2fe63110135c2b21d7abc7bca28c1786a67ba4"
+        },
+        {
+          "scan_page": 667,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "5436cea8786c57a674220cbfb8c650cfd6b92c2a4d6cdef738ae270605f8f82d"
+        },
+        {
+          "scan_page": 668,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "28e2d6c5b607bda2813306a4f48e6bb9c7cdd9f028337f822d017483ad5f5282"
+        },
+        {
+          "scan_page": 669,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d4bb2df03fd884d386e703f658911bc499c877da6a985f566270377e87b5a847"
+        },
+        {
+          "scan_page": 670,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "4875e4ce9f9b5f63ed1012985642a9bc35178e6c64f09cbfffd0aa14cc953949"
+        },
+        {
+          "scan_page": 671,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "32dc2bb7628c1eed329e1d7ee588e3a944cffad74378739ad67f200da25b232a"
+        }
+      ],
+      "pdf_sha256": "d6ad1ea760418aa76859ff793e488cb06eacc8f92a34a328922e9f65dcb2b476",
+      "pdf_bytes": 17798388,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.15",
+      "first_candidate_page": 670,
+      "last_candidate_page": 673,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 670,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "4875e4ce9f9b5f63ed1012985642a9bc35178e6c64f09cbfffd0aa14cc953949"
+        },
+        {
+          "scan_page": 671,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "32dc2bb7628c1eed329e1d7ee588e3a944cffad74378739ad67f200da25b232a"
+        },
+        {
+          "scan_page": 672,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "78f712a7a1ca07f9b62c0fe981643d745eac9681d1d83ade2746b22371010632"
+        },
+        {
+          "scan_page": 673,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "9d1b98e5fbeef3f7336c9d66fd38967a8c56e41e9643dbf96c589d16b566fa86"
+        }
+      ],
+      "pdf_sha256": "afc9123e4169dd6df8ffe606377d1783488edb01f02cf0807c1ad765cd73bbca",
+      "pdf_bytes": 11164292,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.16",
+      "first_candidate_page": 672,
+      "last_candidate_page": 675,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 672,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "78f712a7a1ca07f9b62c0fe981643d745eac9681d1d83ade2746b22371010632"
+        },
+        {
+          "scan_page": 673,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "9d1b98e5fbeef3f7336c9d66fd38967a8c56e41e9643dbf96c589d16b566fa86"
+        },
+        {
+          "scan_page": 674,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "605f168d3c78e79e4228d4d72332c4c1168767c3ee2622d76c96b3f41e3d5c64"
+        },
+        {
+          "scan_page": 675,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1e397f7fa5088561a7f933ee690ca18d5379fb6f2cc1a357f77394e3cde3e133"
+        }
+      ],
+      "pdf_sha256": "fc62f2ac9974f9d62621e67905bdfc1ff9c971837f9decc5a1894ae890609149",
+      "pdf_bytes": 10424248,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.17",
+      "first_candidate_page": 674,
+      "last_candidate_page": 680,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 674,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "605f168d3c78e79e4228d4d72332c4c1168767c3ee2622d76c96b3f41e3d5c64"
+        },
+        {
+          "scan_page": 675,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1e397f7fa5088561a7f933ee690ca18d5379fb6f2cc1a357f77394e3cde3e133"
+        },
+        {
+          "scan_page": 676,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8070875d5028c3f38262b1775f6c08cc9e4403165c6bb54a06bf5f11bab625b0"
+        },
+        {
+          "scan_page": 677,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "e48206325fb22446200c22121f7f270b5f5099ebad3351263a1eda08a1c2ce59"
+        },
+        {
+          "scan_page": 678,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1899d566b8249b4677a3472d348fba9da5ae54b6a0eab2e78e9dcb49950dde27"
+        },
+        {
+          "scan_page": 679,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1f99d232fff3774197aa45cc26ad67dc9de46fbce4daac81e9baa329c0e6a7f3"
+        },
+        {
+          "scan_page": 680,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7d6fc35db669beda1e29473dd661bbeb88fd7b495f17b2424c3121f76f944649"
+        }
+      ],
+      "pdf_sha256": "397c4a54770f7b981d6e9e51e16f3afd7c6f05defda650945711ef0a5240debc",
+      "pdf_bytes": 18923808,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.18",
+      "first_candidate_page": 679,
+      "last_candidate_page": 682,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 679,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1f99d232fff3774197aa45cc26ad67dc9de46fbce4daac81e9baa329c0e6a7f3"
+        },
+        {
+          "scan_page": 680,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7d6fc35db669beda1e29473dd661bbeb88fd7b495f17b2424c3121f76f944649"
+        },
+        {
+          "scan_page": 681,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "92baa1bf98cfd7b50f0d2590adca261e1a5828e635532b15df367db22914d8ca"
+        },
+        {
+          "scan_page": 682,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "fd090a03029a69d5955ea7343c72fbdf11083a447140e7bb31f6f87dd5ae8af4"
+        }
+      ],
+      "pdf_sha256": "7473f4bec362842403857d2d89e6b216be40dd2a300c605f12f3a5f31c1324d9",
+      "pdf_bytes": 11526634,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.19",
+      "first_candidate_page": 682,
+      "last_candidate_page": 685,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 682,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "fd090a03029a69d5955ea7343c72fbdf11083a447140e7bb31f6f87dd5ae8af4"
+        },
+        {
+          "scan_page": 683,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "fe57df448b504815cb4f4387b8fb8b44a68a6b0da46506b80092c99a9b8fd013"
+        },
+        {
+          "scan_page": 684,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1592b244e2f8736482ad70cef439cb8dc13fad47aaef9791bda32f50fbfcaeb6"
+        },
+        {
+          "scan_page": 685,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "be0162fbb865e7e2150862229189121ea5a74803db9dbb92a02265802505cb5e"
+        }
+      ],
+      "pdf_sha256": "352df6a03f53d078c9dff85e9e03f2b47e729fb5a4f1f3be4b6c1cc3aa104db9",
+      "pdf_bytes": 11051885,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.20",
+      "first_candidate_page": 685,
+      "last_candidate_page": 689,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 685,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "be0162fbb865e7e2150862229189121ea5a74803db9dbb92a02265802505cb5e"
+        },
+        {
+          "scan_page": 686,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "54f07673cffe7d99ea01b21600bd06658607e0496baed3d1a41908cad9a87e8d"
+        },
+        {
+          "scan_page": 687,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "885e7d361b75cccb2ae3b47d82faa4a2294b1c8b8a45bb80b0a281b4b343a60f"
+        },
+        {
+          "scan_page": 688,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7482b6cad88b9601de4b223ac912dcb53bcaa88bc984e5ed8dc5a9c15ebf12f6"
+        },
+        {
+          "scan_page": 689,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "c95babf8c0ddfd9163dc497ce45aa5d19863ebb608fa0ec09bb0500a84a9cf88"
+        }
+      ],
+      "pdf_sha256": "41d0ef0011699089b54fde76d4f469e63749b8de1ac95ceb46f6dc679b39834d",
+      "pdf_bytes": 13596985,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.21",
+      "first_candidate_page": 688,
+      "last_candidate_page": 692,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 688,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7482b6cad88b9601de4b223ac912dcb53bcaa88bc984e5ed8dc5a9c15ebf12f6"
+        },
+        {
+          "scan_page": 689,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "c95babf8c0ddfd9163dc497ce45aa5d19863ebb608fa0ec09bb0500a84a9cf88"
+        },
+        {
+          "scan_page": 690,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "559821cb28ca90dbbd659966718783cf2f19c493bc42d2e6a366f11d73761a76"
+        },
+        {
+          "scan_page": 691,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1c261d2860e5493e8755e71add6c1ec9ae03337a3f03de49a12edad7820e1b74"
+        },
+        {
+          "scan_page": 692,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b7bf50dc6b665aee0ef364f42e9f2f247c50de3fa79c0c89afb657334a092cff"
+        }
+      ],
+      "pdf_sha256": "6ae59dda213cb203a320fe353a3abaaed5f29d1b138e8776e70aa50740965e49",
+      "pdf_bytes": 13557025,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.22",
+      "first_candidate_page": 691,
+      "last_candidate_page": 696,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 691,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1c261d2860e5493e8755e71add6c1ec9ae03337a3f03de49a12edad7820e1b74"
+        },
+        {
+          "scan_page": 692,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b7bf50dc6b665aee0ef364f42e9f2f247c50de3fa79c0c89afb657334a092cff"
+        },
+        {
+          "scan_page": 693,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "e9c16fd7670275606dfb0ad5c03432a0f386d5e4baa1d8dd6df782cbb6bceefd"
+        },
+        {
+          "scan_page": 694,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "bc6b842c103e3c4b65a9a4326239213bad496a0d72cf37d2a40476e50b900295"
+        },
+        {
+          "scan_page": 695,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8547607cab3fd99e23114891af47504ffe82d83e6f1e4a023f800dfc0e3bb240"
+        },
+        {
+          "scan_page": 696,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d75c8d1f4e7352ac274428742ba510a341a0f36efd7b62081d251431d70122e6"
+        }
+      ],
+      "pdf_sha256": "a3362edf7c34c70d3541d5c25ada38decc07384aceb559b9f3d791700e4af355",
+      "pdf_bytes": 16272686,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.23",
+      "first_candidate_page": 694,
+      "last_candidate_page": 699,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 694,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "bc6b842c103e3c4b65a9a4326239213bad496a0d72cf37d2a40476e50b900295"
+        },
+        {
+          "scan_page": 695,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8547607cab3fd99e23114891af47504ffe82d83e6f1e4a023f800dfc0e3bb240"
+        },
+        {
+          "scan_page": 696,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d75c8d1f4e7352ac274428742ba510a341a0f36efd7b62081d251431d70122e6"
+        },
+        {
+          "scan_page": 697,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "66370a1360c15b2c9eab7bd9750e63e75dc9dd05ed35fa70bfcbac7441c5b1c6"
+        },
+        {
+          "scan_page": 698,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "50a43267f673ebd6944274eec8e8ef6b708efaaf25cf838101216754602f0a18"
+        },
+        {
+          "scan_page": 699,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8ea95257b2553c69bb1f435b10f46e8ef8e313eb8ef8915037c2f38ed97270fd"
+        }
+      ],
+      "pdf_sha256": "7178f3b264c85c7847ca9a797462f41f1bfe7a19f70a8c55da52ff11502e5beb",
+      "pdf_bytes": 16240205,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.24",
+      "first_candidate_page": 697,
+      "last_candidate_page": 701,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 697,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "66370a1360c15b2c9eab7bd9750e63e75dc9dd05ed35fa70bfcbac7441c5b1c6"
+        },
+        {
+          "scan_page": 698,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "50a43267f673ebd6944274eec8e8ef6b708efaaf25cf838101216754602f0a18"
+        },
+        {
+          "scan_page": 699,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "8ea95257b2553c69bb1f435b10f46e8ef8e313eb8ef8915037c2f38ed97270fd"
+        },
+        {
+          "scan_page": 700,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "5c6357f9c8163e5f1a451872265e6f7f523f7504b14e7e7d01cbb12f4fdd7c01"
+        },
+        {
+          "scan_page": 701,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b25427ac6b6aeeef2af680f2be07f1bc6fb7bd9577cc11a2057f6a47e7827c41"
+        }
+      ],
+      "pdf_sha256": "ecc5e2b670e9beb29b85993a54b9814f34611c6ece5ff6632863af45779831a4",
+      "pdf_bytes": 13116210,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.25",
+      "first_candidate_page": 701,
+      "last_candidate_page": 705,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 701,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b25427ac6b6aeeef2af680f2be07f1bc6fb7bd9577cc11a2057f6a47e7827c41"
+        },
+        {
+          "scan_page": 702,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "261cdfe079f67c4e129aa44fb4fee7182767578d880828119b4e15ffc5baa740"
+        },
+        {
+          "scan_page": 703,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "4d1708e76f2d8f1321ab73072f4fc87c18b275c9873ad09d44bddf8d72acf074"
+        },
+        {
+          "scan_page": 704,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "79695f254a7507ef9788ab502c4259a6a3cc51d0df2373a3e92c7456b80bd17f"
+        },
+        {
+          "scan_page": 705,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "fdc88829e5897059eaca77a5f833047e5391abcdd5eda7f820ed0973d3b358be"
+        }
+      ],
+      "pdf_sha256": "9e2e7933c468d4752737bab074e6498abc881e0c67d47867d3034214c9333d00",
+      "pdf_bytes": 13423366,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.26",
+      "first_candidate_page": 704,
+      "last_candidate_page": 707,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 704,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "79695f254a7507ef9788ab502c4259a6a3cc51d0df2373a3e92c7456b80bd17f"
+        },
+        {
+          "scan_page": 705,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "fdc88829e5897059eaca77a5f833047e5391abcdd5eda7f820ed0973d3b358be"
+        },
+        {
+          "scan_page": 706,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "0a1457d96b3b50929bb3b4c545a050e5d2c255ace8a5902f88e98ec331d70694"
+        },
+        {
+          "scan_page": 707,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b7d0306a464d88989ecbcad339716eeb08447f154a978ddf29a5f06cce784dbe"
+        }
+      ],
+      "pdf_sha256": "bbf2c6976e4edc9ea6fda3c27e47fb58480467d90c726aa02e6c7b44cedce28c",
+      "pdf_bytes": 10763019,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.27",
+      "first_candidate_page": 707,
+      "last_candidate_page": 710,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 707,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b7d0306a464d88989ecbcad339716eeb08447f154a978ddf29a5f06cce784dbe"
+        },
+        {
+          "scan_page": 708,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d3a76078ad60b69d69339238f2e32ed4f68f7ed727d19cc2ce90859418d86230"
+        },
+        {
+          "scan_page": 709,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "17bdbd9d1fcdb706de40fb8f5f3e9bc33a673e3279e24a98f36ac3ce12d92063"
+        },
+        {
+          "scan_page": 710,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b8af52a0690241791a2708ada5388a322fe5f266862e190cb494f097209e44c8"
+        }
+      ],
+      "pdf_sha256": "3db083bee56dc10a202dad2d7ab4fe14e26a3251bc34144716bdce36a4ba8571",
+      "pdf_bytes": 10960652,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.28",
+      "first_candidate_page": 709,
+      "last_candidate_page": 718,
+      "pages": 10,
+      "page_images": [
+        {
+          "scan_page": 709,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "17bdbd9d1fcdb706de40fb8f5f3e9bc33a673e3279e24a98f36ac3ce12d92063"
+        },
+        {
+          "scan_page": 710,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b8af52a0690241791a2708ada5388a322fe5f266862e190cb494f097209e44c8"
+        },
+        {
+          "scan_page": 711,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "091ec6c85f2a5ab6d7634e9a6f8177707834ab5d6c586c1a53fcb0f96d255528"
+        },
+        {
+          "scan_page": 712,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7af38cea4322b24b6cf99b447e3290db58382fbfd1d4761db8eb82a7af1ae7c6"
+        },
+        {
+          "scan_page": 713,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "fdc3a4389d90b694cc360961747026204d375a6332fa42129e878cf5157f73a1"
+        },
+        {
+          "scan_page": 714,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "cb34d1e76f75245a17145b474d98a7ab8cad2e57d12aafee1bea3eb4021b27b4"
+        },
+        {
+          "scan_page": 715,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "eb74965fff0a1d99b843b436889ec1a337afe8f2d1361805da771bd28baff1ff"
+        },
+        {
+          "scan_page": 716,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "ebe4943a71e2f79a8d28ca6d504222c1bf3e1a4e8a0b034ab8c215b6ed957210"
+        },
+        {
+          "scan_page": 717,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "af4ab1c0b2e062b5ae5b5b2ea6fa5102e801236c3398b93bda57392fef6c2d7a"
+        },
+        {
+          "scan_page": 718,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "826a07cff331e48e1ff76181ff298892f5b64b355120d06ab9e3b3c90cfbf9e2"
+        }
+      ],
+      "pdf_sha256": "79ad55668369f7444306c8862d4e5e7533c03b6de6a5e11cee554da2a93049da",
+      "pdf_bytes": 27849779,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.29",
+      "first_candidate_page": 717,
+      "last_candidate_page": 721,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 717,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "af4ab1c0b2e062b5ae5b5b2ea6fa5102e801236c3398b93bda57392fef6c2d7a"
+        },
+        {
+          "scan_page": 718,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "826a07cff331e48e1ff76181ff298892f5b64b355120d06ab9e3b3c90cfbf9e2"
+        },
+        {
+          "scan_page": 719,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "cb446ce9be013471772e081a66e1d3a50f336cda6e24d14664ca707204c6b847"
+        },
+        {
+          "scan_page": 720,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "119e515c8c7d8c7a166626feea199f68f92d773c2ca639bc240ea78424d98502"
+        },
+        {
+          "scan_page": 721,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d64ad67f163e991be6afa0e2385b06d7f935f463926f152a5ba07eeebcf1dfe6"
+        }
+      ],
+      "pdf_sha256": "86d2a1777fa020fd43b407fffe619521779290c331f115c34ed0b3fd9c87b8e2",
+      "pdf_bytes": 14260724,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.30",
+      "first_candidate_page": 720,
+      "last_candidate_page": 725,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 720,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "119e515c8c7d8c7a166626feea199f68f92d773c2ca639bc240ea78424d98502"
+        },
+        {
+          "scan_page": 721,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d64ad67f163e991be6afa0e2385b06d7f935f463926f152a5ba07eeebcf1dfe6"
+        },
+        {
+          "scan_page": 722,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7267fbedce5b16379cd54b3f1caaad67730e8f3d03566a6f5125a473d79ccb91"
+        },
+        {
+          "scan_page": 723,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "bf3642e65d80155776e010617f09ec383fa87fa1747c2922915802c1bf089e41"
+        },
+        {
+          "scan_page": 724,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d4cf12f2e91de5053c34abf78df444d9c6ad75e361baf0497b42eabcdac4eff3"
+        },
+        {
+          "scan_page": 725,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7b17cc48b3b4396c4893857d4f4735da2cd1746c557fb1908c2f5d990a98f9cd"
+        }
+      ],
+      "pdf_sha256": "07974cb1c95d1ea2e1d899e22b5fe5c0e4976b1f1faa6db226b013a6e34df68e",
+      "pdf_bytes": 19144166,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.31",
+      "first_candidate_page": 723,
+      "last_candidate_page": 730,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 723,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "bf3642e65d80155776e010617f09ec383fa87fa1747c2922915802c1bf089e41"
+        },
+        {
+          "scan_page": 724,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d4cf12f2e91de5053c34abf78df444d9c6ad75e361baf0497b42eabcdac4eff3"
+        },
+        {
+          "scan_page": 725,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "7b17cc48b3b4396c4893857d4f4735da2cd1746c557fb1908c2f5d990a98f9cd"
+        },
+        {
+          "scan_page": 726,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b566c2f3ac72dd311c4464dedfde6f9de262a68edc26f28836b708790c693f7d"
+        },
+        {
+          "scan_page": 727,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "2a175cdd8af75ad73d8e1f2f8744b95acafd57abad9a4c655b602e127fe8cf0b"
+        },
+        {
+          "scan_page": 728,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "90069459e32464cfb54da7c1b9edba24005ddf375db16251c3f054d67eaddaae"
+        },
+        {
+          "scan_page": 729,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a805a86840c93ee3420a4c0e1abd40a96713f20322bc3564a898b486fc61da7d"
+        },
+        {
+          "scan_page": 730,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "815ee5aace9eccb3a99d981c17b7f05ea2f222c3c6f427954af054d32457f3f7"
+        }
+      ],
+      "pdf_sha256": "be465a257ff2264cdb94af8a445685a9846f3e3ad7b964019e8f37715f9cd295",
+      "pdf_bytes": 26708957,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.32",
+      "first_candidate_page": 728,
+      "last_candidate_page": 738,
+      "pages": 11,
+      "page_images": [
+        {
+          "scan_page": 728,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "90069459e32464cfb54da7c1b9edba24005ddf375db16251c3f054d67eaddaae"
+        },
+        {
+          "scan_page": 729,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a805a86840c93ee3420a4c0e1abd40a96713f20322bc3564a898b486fc61da7d"
+        },
+        {
+          "scan_page": 730,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "815ee5aace9eccb3a99d981c17b7f05ea2f222c3c6f427954af054d32457f3f7"
+        },
+        {
+          "scan_page": 731,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "ffb8961ac1657831a16a017fd9d083bd308de6bc0496892b3ee05313d447971c"
+        },
+        {
+          "scan_page": 732,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "568eae431543959b1e9293194a244faf60806852fb94bbb3fbb1323157d6436c"
+        },
+        {
+          "scan_page": 733,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "79ca4e174d6c544ce953228123920a8942ed8acf57240e68785654eec8afb97c"
+        },
+        {
+          "scan_page": 734,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b2c3e92551ab0d09e7e83dcfaab1c68ab4ccf4bf3b7907d40f6346017da3d2ed"
+        },
+        {
+          "scan_page": 735,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "c16846e253b6383da2d5f84b48e3a51b8fe146583803557444377bebf3a7920c"
+        },
+        {
+          "scan_page": 736,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "68d84d8583295f1c766988af35c03ee5f5e5c68bddfdfcd162a33ac2263ca19a"
+        },
+        {
+          "scan_page": 737,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "d0ed467ed5fbf1c6b9fbc9bd3fc74ccc49bddafb9891feea88e7b078accb1eee"
+        },
+        {
+          "scan_page": 738,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b241b980dfbc516b2df575980a044f80cf9e2f6981c3569b71cd93291ae57d9e"
+        }
+      ],
+      "pdf_sha256": "83f0dec655e4f45db7cf5fd8699295907a6cd9bc2b3653ea5ce97890d8847d17",
+      "pdf_bytes": 36121396,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.33",
+      "first_candidate_page": 738,
+      "last_candidate_page": 747,
+      "pages": 10,
+      "page_images": [
+        {
+          "scan_page": 738,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "b241b980dfbc516b2df575980a044f80cf9e2f6981c3569b71cd93291ae57d9e"
+        },
+        {
+          "scan_page": 739,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "490f73b2f73081616b910c00343b49180bb6efd6271c4ca0d3781d84dd73bc75"
+        },
+        {
+          "scan_page": 740,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "6795731600d10874e2b3775a4f721e5e1a988d833901a55e83a00dfb8d036945"
+        },
+        {
+          "scan_page": 741,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "bd8e16670fe5d9fcfca2d2f2ae85c37f2568ae2c96820c918de431050d509ed9"
+        },
+        {
+          "scan_page": 742,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "a4258bf414076c5c8e4db2032fcc7cb70cd1f18cf2d04348ee4e7ebab06b6519"
+        },
+        {
+          "scan_page": 743,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "afaefe662457a96f627984ad4f2e6844797bfd0b480be91e9c12bf58d2a19f85"
+        },
+        {
+          "scan_page": 744,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "582f6c645c96177523a6071e96dbfc73e0556427cc18e9510bc7dd1a34bc0b39"
+        },
+        {
+          "scan_page": 745,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "6d143fc9b73c69599010a2a706f67e2c6a71f8e9350d2b8f2102274efe9d3ffa"
+        },
+        {
+          "scan_page": 746,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "73f7e51dde540d0737e03bdfffc9798affd10a6a3a8b8cf5319ea25ee6831110"
+        },
+        {
+          "scan_page": 747,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "88ad3978768a537ff01d0a3f907b58b343ccc69abfeb3b3140243f9c4a92e10b"
+        }
+      ],
+      "pdf_sha256": "5353d419dc70184127c2d60070123cde5fd6b77b8ed9dfc941683ca33edddeda",
+      "pdf_bytes": 29626839,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Deut.34",
+      "first_candidate_page": 746,
+      "last_candidate_page": 750,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 746,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "73f7e51dde540d0737e03bdfffc9798affd10a6a3a8b8cf5319ea25ee6831110"
+        },
+        {
+          "scan_page": 747,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "88ad3978768a537ff01d0a3f907b58b343ccc69abfeb3b3140243f9c4a92e10b"
+        },
+        {
+          "scan_page": 748,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "75e70b2a0d03c4def7b269b2cf11891687501bae94d964ad884e2eaff692aafd"
+        },
+        {
+          "scan_page": 749,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "f0ff4ff0c1a26dd949d19d65f4094b4a4f2f9d44c2e41da1d6706972a0f5b489"
+        },
+        {
+          "scan_page": 750,
+          "width": 2294,
+          "height": 3674,
+          "rgb_sha256": "1d89e46ae78161e565d34894c5bb3ad65caf5b9c40beef1ae0e3b50e22057ddd"
+        }
+      ],
+      "pdf_sha256": "93dd03ef128a204416674443b10e509fdef410706b9d547c8d27c273e278d770",
+      "pdf_bytes": 16690177,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    }
+  ],
+  "total_pdf_pages": 256,
+  "unique_scan_pages": 167,
+  "shared_page_copies": 89,
+  "boundary_verified": false,
+  "scan_bytes_published": false,
+  "part": 4,
+  "start": 139,
+  "end": 187,
+  "index_sha256": "f349393b202898bee1cfa3e5dfe445bd3ecb02403bc80038444610ab10101e8b",
+  "archives": [
+    {
+      "name": "mhc-v01-part04-01.zip",
+      "bytes": 722488622,
+      "sha256": "549a3ec81b713c19da79b7b8abecd347cdfbba4f6e33a47d63325268462e4ca7",
+      "chapters": [
+        "Num.23",
+        "Num.24",
+        "Num.25",
+        "Num.26",
+        "Num.27",
+        "Num.28",
+        "Num.29",
+        "Num.30",
+        "Num.31",
+        "Num.32",
+        "Num.33",
+        "Num.34",
+        "Num.35",
+        "Num.36",
+        "Deut.1",
+        "Deut.2",
+        "Deut.3",
+        "Deut.4",
+        "Deut.5",
+        "Deut.6",
+        "Deut.7",
+        "Deut.8",
+        "Deut.9",
+        "Deut.10",
+        "Deut.11",
+        "Deut.12",
+        "Deut.13",
+        "Deut.14",
+        "Deut.15",
+        "Deut.16",
+        "Deut.17",
+        "Deut.18",
+        "Deut.19",
+        "Deut.20",
+        "Deut.21",
+        "Deut.22",
+        "Deut.23",
+        "Deut.24",
+        "Deut.25",
+        "Deut.26",
+        "Deut.27",
+        "Deut.28",
+        "Deut.29",
+        "Deut.30",
+        "Deut.31",
+        "Deut.32",
+        "Deut.33",
+        "Deut.34"
+      ]
+    }
+  ]
+}

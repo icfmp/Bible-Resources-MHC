@@ -1,0 +1,2160 @@
+{
+  "volume": 5,
+  "source_sha256": "04c0322902b1c95fd89f61007831b20e7e8c30d47e90cd64057cf6c65ea3c531",
+  "chapters": [
+    {
+      "chapter": "Matt.22",
+      "first_candidate_page": 251,
+      "last_candidate_page": 265,
+      "pages": 15,
+      "page_images": [
+        {
+          "scan_page": 251,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "1ddb92c3bca6baa801710fc7ac9bef6f95ea1e8fb207d72440edb36bd73a7d12"
+        },
+        {
+          "scan_page": 252,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ff762f203d1ff26aecbf2c66deda818bf8ada95692f2d5467b2cbe615c7028d0"
+        },
+        {
+          "scan_page": 253,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f094140f42a6541fdd95f86a3d246745b97b51b1e4f1ca49f2b88e56f5b64684"
+        },
+        {
+          "scan_page": 254,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "75acb72b25b5dc6f73ea5bc490ade98285eb67c2d8869e64fce343f016656a58"
+        },
+        {
+          "scan_page": 255,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "936db49559e50e591daabf6c4aef98df6e5d004d50ece5684b3f971ed1c4681e"
+        },
+        {
+          "scan_page": 256,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "45c9f0d1895843031df46e09a2e72cf1d6c51dc22096afd316fe0572f2457bbb"
+        },
+        {
+          "scan_page": 257,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "881ebaa10a8bc33bb491a053425d0e48397a109d4abbafd6d55d3ade2a265af4"
+        },
+        {
+          "scan_page": 258,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9a4d593b2881d7046c30d9381b11cb4dd57b8ebf5ff7cdb8c5a8be9e958f4eba"
+        },
+        {
+          "scan_page": 259,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "128459864e13552b0877855b91abbd962b5afd2ee93022c30652b0fa16a773d1"
+        },
+        {
+          "scan_page": 260,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "20251ae42ea7ff419dc791eec00e33f1ef5187b59a14de6be2cbfa9bcf7f8353"
+        },
+        {
+          "scan_page": 261,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "13727449f69bff7af1a679cdda9b0c0dd7e514c82885870e2e22fad6c4f9dcc3"
+        },
+        {
+          "scan_page": 262,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ae2f3e79e23c1276b4796c77cd49b8087657e3f17ec709a8310f00edcff13b3e"
+        },
+        {
+          "scan_page": 263,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "03573802f19ae7b237569bad7997af22b523cbb6089402bb18062cd3417a404e"
+        },
+        {
+          "scan_page": 264,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9cd54504381edcdc0315645557ca5d054f01d209ae8ac65d70882c3cae6dca22"
+        },
+        {
+          "scan_page": 265,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "df45fd727a71812a2704b701483c09a89e081d49f3ae50d637f27b6da29f50e5"
+        }
+      ],
+      "pdf_sha256": "7c0d6618e321de640bb7acb69d2f7b58b7fe27bc5d4bf79d2d524a35f1fb3fb5",
+      "pdf_bytes": 27224178,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Matt.23",
+      "first_candidate_page": 264,
+      "last_candidate_page": 277,
+      "pages": 14,
+      "page_images": [
+        {
+          "scan_page": 264,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9cd54504381edcdc0315645557ca5d054f01d209ae8ac65d70882c3cae6dca22"
+        },
+        {
+          "scan_page": 265,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "df45fd727a71812a2704b701483c09a89e081d49f3ae50d637f27b6da29f50e5"
+        },
+        {
+          "scan_page": 266,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "7d22ed70c956c31ed85481772a9308f3252f87edd506bfd6c8b332546818c456"
+        },
+        {
+          "scan_page": 267,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "fb777ed49a94cb4edfad98bb2995b38649d800fc8d12574381cd88a85efcea15"
+        },
+        {
+          "scan_page": 268,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "00d30a89fe67897001ce58695c2f8986751078a902e3067cd264af129d5c0ee7"
+        },
+        {
+          "scan_page": 269,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "72e2dc7d12068f8377278a8cbea286c499de2a1168ea4ca768969c7d0a3d39fa"
+        },
+        {
+          "scan_page": 270,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a58eca3461284b2cef75215ca62fb73fc9613d9920dfb1e60f5bea1fc4713c8e"
+        },
+        {
+          "scan_page": 271,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "38cc3a778a4935a24f88ee0be245b16d33cad507ae4c461fdfe8c8cd87990478"
+        },
+        {
+          "scan_page": 272,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c551e36cc704e5309e4279eb4082841d4b59aa6b493f160ab016b264a393dcf9"
+        },
+        {
+          "scan_page": 273,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "352b6bc110fc3d416464cbaee87f0b82c3b71937d0174980fd4d24a37ea3e9a8"
+        },
+        {
+          "scan_page": 274,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "104eb9b198392d5dfbbccb5daf281b80bf2fc1a9f0fd90e084e028dc7ff47fe5"
+        },
+        {
+          "scan_page": 275,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2467e54296f9635fbdff7f1ff9c7cc52028d8b4541a9932d84b832ec944b675f"
+        },
+        {
+          "scan_page": 276,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "e004d377f9c008c1ce858b80b65d212520594b10e9fc91f4da701e7bb051bf42"
+        },
+        {
+          "scan_page": 277,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "b33fd51815112c80090d24e82cc4d9bc48f4c30f554b6500ee5f05f1d074ec8e"
+        }
+      ],
+      "pdf_sha256": "d660ff0693253e28ac1e3647cc40d0a28b5d610d884ae1341b52cfa5a77ad91a",
+      "pdf_bytes": 26029609,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Matt.24",
+      "first_candidate_page": 277,
+      "last_candidate_page": 295,
+      "pages": 19,
+      "page_images": [
+        {
+          "scan_page": 277,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "b33fd51815112c80090d24e82cc4d9bc48f4c30f554b6500ee5f05f1d074ec8e"
+        },
+        {
+          "scan_page": 278,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "00d6efd66d513daca8863292e97a0d811f4da6c5d4848eebd2e871afd498e314"
+        },
+        {
+          "scan_page": 279,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "043173e616ac2ac328ac30b43a29e9ba8e4132c44ef22404d0cbccdf2c54fdda"
+        },
+        {
+          "scan_page": 280,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "b23013bc58ba895a3f0b4171b24ca9cede2d54327a3b58e899a3a978ca1349d6"
+        },
+        {
+          "scan_page": 281,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "6f76bd45cae6f959fc5f96b44b66643a10bd996318f2cb349cfcfab37f8834e8"
+        },
+        {
+          "scan_page": 282,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "10000deddc7cae068b1a9e31aca6c9792f4ee0b61b719febfb9d3b382abae5b9"
+        },
+        {
+          "scan_page": 283,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4acc09d771b42cbdc362ad9a05b6ccc0cda49761c45366fc5fb10422597e59ad"
+        },
+        {
+          "scan_page": 284,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c510c761da6c7e01992fb06661f3fb8f1f084a1baaf03236e1a58e04def19f41"
+        },
+        {
+          "scan_page": 285,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "08d943f2a39b08b0823999573a7584d6ee769c158fc7fd447d4ae0d249c5ee22"
+        },
+        {
+          "scan_page": 286,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "460a682029ac069d8d0e8a7b83d64f30c8a11750dbbbbf58ed9b82cfd4c59b87"
+        },
+        {
+          "scan_page": 287,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c76c49096f2a23326a0bcfc8fff86c839c60f2866b1920f966a52e05c3974382"
+        },
+        {
+          "scan_page": 288,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4312c859ce206c6af8a847fc4f5f7cb2425c422ff9d9f4ef14845eee6cb37571"
+        },
+        {
+          "scan_page": 289,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3690bc72f4665ae8c396f39d58a67dcc592844a7085843584661f46782a03e18"
+        },
+        {
+          "scan_page": 290,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "38ea8542b482377b79e64085c3d57f7ef80809e4a7b236b6824a0739eefe1d18"
+        },
+        {
+          "scan_page": 291,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ebbbc9286524d741c1e5ab96be853051578ac386a36a6e93a5e4d45070a86f54"
+        },
+        {
+          "scan_page": 292,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "6b7261f199dd9b4d66873b6cbfe49e6a432b4c1b161791eb244f6fe5d95c26e1"
+        },
+        {
+          "scan_page": 293,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "315d209a79f58dd8e9d7117c61807d6e458fc90f5ff92d5d704fd387508a6fb6"
+        },
+        {
+          "scan_page": 294,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "0c26b940089b9651fa760c3ffe70b118fed6cccd3c0707a12747532acaa2fb54"
+        },
+        {
+          "scan_page": 295,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "847baf4892fdab19f5d283bf98f846ead611725be65f241b09f0f9c51c497df1"
+        }
+      ],
+      "pdf_sha256": "b39bcc8d1a91efd1f005ac850ecc48176cb8c8b8a8569d58e874b1a93dbdec70",
+      "pdf_bytes": 31483387,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Matt.25",
+      "first_candidate_page": 295,
+      "last_candidate_page": 308,
+      "pages": 14,
+      "page_images": [
+        {
+          "scan_page": 295,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "847baf4892fdab19f5d283bf98f846ead611725be65f241b09f0f9c51c497df1"
+        },
+        {
+          "scan_page": 296,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f884e660d755fd290485237bcd5cf69fabd20b086bd86ce0c78a4d6cbe8a0a98"
+        },
+        {
+          "scan_page": 297,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "1e6d5ca0152bf37c2e52cafb852eae045d0e386c4b6ce596cd625bd74607d473"
+        },
+        {
+          "scan_page": 298,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c0d94d10306ab02e9187fad8664186d7099708d45a8baf6a815319c9dacbb1fc"
+        },
+        {
+          "scan_page": 299,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f1096f5e4a072c31d5ca894d51d865558fae09154e89d26c7efe2fd05ac58b65"
+        },
+        {
+          "scan_page": 300,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8c3454b7d294b32e9e0f1542696714fb3ffe9ca7906935c1a29409c1dee96329"
+        },
+        {
+          "scan_page": 301,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ac981ba014550679dd277b5db8545e3073f6aee5d4d0ccc2f7fa3ebbd6ae6baf"
+        },
+        {
+          "scan_page": 302,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "719eb267219ad6f26f79e4124d665c8b470704720040b62c0ddafd2004a23ad4"
+        },
+        {
+          "scan_page": 303,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d788c4a82639a1b811a8ffcded1e6fc4ffcd3793d32b4ad71446618d895cbb23"
+        },
+        {
+          "scan_page": 304,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d5969bd42f2f3aeb35e3c7f90869b1f7f3623e31a5f2795191df20022fcad460"
+        },
+        {
+          "scan_page": 305,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "701f87f984b9917bd10beeb966350f3070434044ef124bcdd2dc97b69366b416"
+        },
+        {
+          "scan_page": 306,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "b855afa59c2aca622bed2307726039418cbf7a68786d9f9e61707344e8d182a9"
+        },
+        {
+          "scan_page": 307,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c38ee09efd295f5c97f8e0ff3af0cb4a32a96f6844d8f4121d681934ab7d3bf8"
+        },
+        {
+          "scan_page": 308,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2dfe201fdc3db318970e8e18947f296e93a5d585091d008b3eeb8d31521957e1"
+        }
+      ],
+      "pdf_sha256": "e33797d6f9de7b229267d03c81445f9001c2abc272325a59a21e6244aafedbc3",
+      "pdf_bytes": 25318833,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Matt.26",
+      "first_candidate_page": 308,
+      "last_candidate_page": 328,
+      "pages": 21,
+      "page_images": [
+        {
+          "scan_page": 308,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2dfe201fdc3db318970e8e18947f296e93a5d585091d008b3eeb8d31521957e1"
+        },
+        {
+          "scan_page": 309,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "00a9bc8dbfd1bd6bd56f2031565ddf71d5e1d00c3932b8f3177a951086d92cf9"
+        },
+        {
+          "scan_page": 310,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "0dc9a89bb0fcbccec6accb0a78a30ae417ae64d3dbbc2dfed19498e240f1823a"
+        },
+        {
+          "scan_page": 311,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "81723edecfb0f9278627f26165c6b877f44bd402e7c7172c31be1eae4beb1240"
+        },
+        {
+          "scan_page": 312,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "aa3459540e632151350c189758d6b60c22681f706ed031a561c71e6c9d307d3f"
+        },
+        {
+          "scan_page": 313,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "768d5870c6690eff2c10eb7b42386b70445e1489a7c8d0a0b705b0827bd67106"
+        },
+        {
+          "scan_page": 314,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8890563fa08b86f58f168002e3466297482535eb6ef4c16451bd8f686d58ab6d"
+        },
+        {
+          "scan_page": 315,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2005de66437d66faa23d96cf11dcfa4090acf5dcb4d721319f35d3cbedfe6f3f"
+        },
+        {
+          "scan_page": 316,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9f11ebd4c107a83b2fca6e957955ba4332af804717fa10b9db54d697d945496c"
+        },
+        {
+          "scan_page": 317,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "6ededd6ab7677015aed190916119c5cb70e441e07d432a68e26a2a18c7722fe7"
+        },
+        {
+          "scan_page": 318,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "246e32242a2a54bfd676ff60f9f64f134feffe7fd3722f5c0eeeca0b3e09847b"
+        },
+        {
+          "scan_page": 319,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "29decccc8e4a8b718561b3dbf65f4a9196e242441fc1dc046a6896f2ffe251a1"
+        },
+        {
+          "scan_page": 320,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c5f614226473c070c69aac492dbf206ea2fd7ceaf5446392b30f1b233e113b39"
+        },
+        {
+          "scan_page": 321,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4f3d380effb781a0cb7bc4da779150deb89ca1ea112dbdc1582be0198218ab75"
+        },
+        {
+          "scan_page": 322,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "08ce8602e72019d195f2b96e20fe317a86cbd1ccefe409bc2f12b1d9cac1610d"
+        },
+        {
+          "scan_page": 323,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "008e07d617354d68a5a5e02fe09c249eda932fd4a54ce7f7d409ae86b5bad713"
+        },
+        {
+          "scan_page": 324,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ad1bcf6c14a64a1ff6ecad1759c317de92f323a74cebf0f9ebccf50587d194e4"
+        },
+        {
+          "scan_page": 325,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c13ee07c1bfffe4bbad97be6b08b89f6f75ce698d493176114537c82b69346b5"
+        },
+        {
+          "scan_page": 326,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "97331da24865cf4e32cdd2c57175fc094a7044648b7e0bed90f5ff5af22a29d5"
+        },
+        {
+          "scan_page": 327,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c9555e445244ba9558e36036ddfe112d230b2d3774dacc6f5cf29df849d9800f"
+        },
+        {
+          "scan_page": 328,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d339e7247c2a2cab2a8d3e7f367c3cdc61d204b124f4914bb4a0bd205c1c0716"
+        }
+      ],
+      "pdf_sha256": "f61dbffebc3f7fff207d8a59f231f718f454f0bcca880cf0e3b3d7a1a4e2ad80",
+      "pdf_bytes": 40569949,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Matt.27",
+      "first_candidate_page": 328,
+      "last_candidate_page": 348,
+      "pages": 21,
+      "page_images": [
+        {
+          "scan_page": 328,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d339e7247c2a2cab2a8d3e7f367c3cdc61d204b124f4914bb4a0bd205c1c0716"
+        },
+        {
+          "scan_page": 329,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "00251448ceae5abd4aceef338a48e39fb97925a62a25d414968d267e72cee677"
+        },
+        {
+          "scan_page": 330,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "504e4fbbc4ea4feb36f243db66f0092be0d05f1c8183477fdf48f5677623f3bd"
+        },
+        {
+          "scan_page": 331,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "0b3257fa44f0fd4ece79c81ce98db91cf33fdbfae5a4ebb87d137c37f61b32ca"
+        },
+        {
+          "scan_page": 332,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "57467e97de38f0ee885482e3399ef44f5b38f0b93f8f82719be4901d357b46b3"
+        },
+        {
+          "scan_page": 333,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "01f269435ea39aab99879f9fb8acdf4234d9f7f6fc146091910e2d603f50a716"
+        },
+        {
+          "scan_page": 334,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "99df3fb6fb4ef9f081e3ce9106095367aaaea9dcf90f41e0e3760fbf6492b646"
+        },
+        {
+          "scan_page": 335,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "fee95b52f95ea50e881da0aed36af81cdda5153767e42188e1a88808f687ea84"
+        },
+        {
+          "scan_page": 336,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c5ce331c00fa6b0629495fc00be76a43ee64300d2a761c5e846b651c44d97d02"
+        },
+        {
+          "scan_page": 337,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "870ea97c216cb207efd77a97cb043ef108d8410991267bc8072dfcbc29530dfa"
+        },
+        {
+          "scan_page": 338,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "35900324388c8c5eb47afd11de2f60c678d53c2eb4120484b18601a79203685f"
+        },
+        {
+          "scan_page": 339,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2b118047c536209fef987ee56de6f5807efb6e58d1b8dcc4717388a10aff8df1"
+        },
+        {
+          "scan_page": 340,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c7245e0477ecf20957ff9b7532e393e2f925814c0b5a0b479bf6cb5bae04fb5c"
+        },
+        {
+          "scan_page": 341,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ae9bb841761aafdade2524a154fd6e659db09a354591b409d0022abb13e8e426"
+        },
+        {
+          "scan_page": 342,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "87b6d4e3dd53dfcd1d157164171fef1af8860a3a34ddce746e49e72d5f5c1a91"
+        },
+        {
+          "scan_page": 343,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "460fd46963f5786c46b4bfef9eb9914d794c8b38bbc09f8c3e49a39d12ff26e8"
+        },
+        {
+          "scan_page": 344,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "73d744662aabf3f1c6b9f65c57ba9e498f24fb2e74c504d651c9ed56ccbb5ce9"
+        },
+        {
+          "scan_page": 345,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "b9e6d2c4785287edb01f11031e70b866b4683b038208a898ec23ce0d755474c5"
+        },
+        {
+          "scan_page": 346,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "fc03ca771913fecd2e22b413866bda15ba35ff65324ca7512b69ace9bc71f8c2"
+        },
+        {
+          "scan_page": 347,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "854c48ddc4f69d57092d4d4277014a3b45feaf227659ec8fde3e70d6496a0d14"
+        },
+        {
+          "scan_page": 348,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "77e392d5a157811a357599b4a20cc90163e473500bc39c879200d2355aad34b3"
+        }
+      ],
+      "pdf_sha256": "209c3a95f894cf594fc1bf2d22bd7edeb36124677162e71a74bea5dfd1b932f0",
+      "pdf_bytes": 31662623,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Matt.28",
+      "first_candidate_page": 347,
+      "last_candidate_page": 357,
+      "pages": 11,
+      "page_images": [
+        {
+          "scan_page": 347,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "854c48ddc4f69d57092d4d4277014a3b45feaf227659ec8fde3e70d6496a0d14"
+        },
+        {
+          "scan_page": 348,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "77e392d5a157811a357599b4a20cc90163e473500bc39c879200d2355aad34b3"
+        },
+        {
+          "scan_page": 349,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3aad7d396ca91380bae2a050508d89b5415f08b0630778170ed4b388ccce969f"
+        },
+        {
+          "scan_page": 350,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "0ef2d7fc10d78ed63887462a78cb24aca01c38c796449170e718c87c0973aae0"
+        },
+        {
+          "scan_page": 351,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "bf7461d9aec7f308ba4ac80de554995268e1f4e8ac0b07dc0c1dfd1f3778d164"
+        },
+        {
+          "scan_page": 352,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4c2cb43a744bd31625c78d8472339e80f3738e44e3b81f9aabaa503b18d9b0f8"
+        },
+        {
+          "scan_page": 353,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4fde4a657967ea416c185f057831455b8b77f0c075103fe43f19ef122f288ebf"
+        },
+        {
+          "scan_page": 354,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "cb184dae02e37ba686ca63da314d6a2deb321cea65dce2e2955dac115755acb5"
+        },
+        {
+          "scan_page": 355,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8a0a246542e87203d061c6f19f60a167e3f37a62eb1e7930509e4c9ebceb282c"
+        },
+        {
+          "scan_page": 356,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "820a2500c61f21a742c08a947b4c48672e892ac7b113cf25b7d11ee5fea06ed7"
+        },
+        {
+          "scan_page": 357,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "78ad6c07cc078fc42285732adbd1d1e6017755ae74ec439a2e219a7267bc65a7"
+        }
+      ],
+      "pdf_sha256": "e209fd750784d157d569060b6000363468b5239b01e0b90490359da424986f7c",
+      "pdf_bytes": 17933753,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.1",
+      "first_candidate_page": 358,
+      "last_candidate_page": 366,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 358,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f1473095772d6ac4ef3cbddb36f11e264d79ae667ecbe1b9ed0fd01e1abfd2b8"
+        },
+        {
+          "scan_page": 359,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "e065ff387d44ba3376c802f7d3bb953b5a8830fd2e110991682dcb111bc4cf36"
+        },
+        {
+          "scan_page": 360,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "6f012b94ed627d2fa99275bbfaccc2f4c7ac6ccae993d8745fb407ed1a2801a9"
+        },
+        {
+          "scan_page": 361,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "1c179f682fb0ebc984a2663714345af9c18d4d02319e2993b9235593cb53300d"
+        },
+        {
+          "scan_page": 362,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "faa6e3f75bf770588014e1bc24079d4aada4820dafab3942f7b1d9ba676af285"
+        },
+        {
+          "scan_page": 363,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ab99dee3c53771c886e8636324d6f287c7ee00dd87b7242f3f5d9f41eb76fd11"
+        },
+        {
+          "scan_page": 364,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "da9d1afd195a359351ebbe71c194a36d0c061c0899ac606171d42ff99764521d"
+        },
+        {
+          "scan_page": 365,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "98b9cec6c3ef43d90e710e42c9ae89ef49c8ebffc2b6ca395aec398981de2cc7"
+        },
+        {
+          "scan_page": 366,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "62f8ceb572a591c8eb806cd673c695591326fc332fc7cc19f3dad94e67bbf6c6"
+        }
+      ],
+      "pdf_sha256": "83c814b90a158d48bebf9472aa467954d8d5c2c6abeb66ce934347c02544273c",
+      "pdf_bytes": 12708871,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.2",
+      "first_candidate_page": 364,
+      "last_candidate_page": 370,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 364,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "da9d1afd195a359351ebbe71c194a36d0c061c0899ac606171d42ff99764521d"
+        },
+        {
+          "scan_page": 365,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "98b9cec6c3ef43d90e710e42c9ae89ef49c8ebffc2b6ca395aec398981de2cc7"
+        },
+        {
+          "scan_page": 366,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "62f8ceb572a591c8eb806cd673c695591326fc332fc7cc19f3dad94e67bbf6c6"
+        },
+        {
+          "scan_page": 367,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a2f7ec74403a7ef172a3045a692014d7cfbb6b599b03778661be4ee2db8dea04"
+        },
+        {
+          "scan_page": 368,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c4bcfaeddfd298a26b44f52f36fa0fab4a1531f9a7faf370ea4db38ea9ae0e0d"
+        },
+        {
+          "scan_page": 369,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f7e01a1bb38ee90c70f52a859c8349db5d4ba800abf208d4109b208dedf80698"
+        },
+        {
+          "scan_page": 370,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3285f44f8b7d944a1c880dccdd6ea42466024e4bba3973f58a92cf7c3a3a05af"
+        }
+      ],
+      "pdf_sha256": "ac8641069ec336bed5fca4b12f85a655d181fe68b156812845753dbe0cd9fd3e",
+      "pdf_bytes": 9903022,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.3",
+      "first_candidate_page": 368,
+      "last_candidate_page": 375,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 368,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c4bcfaeddfd298a26b44f52f36fa0fab4a1531f9a7faf370ea4db38ea9ae0e0d"
+        },
+        {
+          "scan_page": 369,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f7e01a1bb38ee90c70f52a859c8349db5d4ba800abf208d4109b208dedf80698"
+        },
+        {
+          "scan_page": 370,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3285f44f8b7d944a1c880dccdd6ea42466024e4bba3973f58a92cf7c3a3a05af"
+        },
+        {
+          "scan_page": 371,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3a9c0aec2e94d341259935520eb40d3aa53cc3a83c8a8fa3deb6db5e23b8f83a"
+        },
+        {
+          "scan_page": 372,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "0beb1da7d4474840671cd7c25abdeaecc2b61bb6e77e5f4948735aca06adc732"
+        },
+        {
+          "scan_page": 373,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8e58248718dcd040c49cb7cdc65230beed7d35732377e00441e40f7cd1a12057"
+        },
+        {
+          "scan_page": 374,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f596235f834ca77eba72ec6c09c65142fe0f4c97fb7cbc28b01cdef5ffa92850"
+        },
+        {
+          "scan_page": 375,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8a727b8074d8a12ee66c4089988bbccf86a44907256e12ebe2fb1f52e390c602"
+        }
+      ],
+      "pdf_sha256": "e03cddd00f55e8b8ab13bd24cca7165065fd7ad0394b6899c795dd78df332c78",
+      "pdf_bytes": 10508046,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.4",
+      "first_candidate_page": 374,
+      "last_candidate_page": 381,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 374,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f596235f834ca77eba72ec6c09c65142fe0f4c97fb7cbc28b01cdef5ffa92850"
+        },
+        {
+          "scan_page": 375,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8a727b8074d8a12ee66c4089988bbccf86a44907256e12ebe2fb1f52e390c602"
+        },
+        {
+          "scan_page": 376,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2de0b1c1940ccc418c8e6b29d0a580fb5ce9385f5ec5f0542be5291cb0cdac48"
+        },
+        {
+          "scan_page": 377,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "6982f57e7cf2c744975fc93330b2cfd8919b502b434c35627d4f8852b98c71aa"
+        },
+        {
+          "scan_page": 378,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "1270160b1f52e37ec49586d0ba689b1f4f171e6edacae57c6cb9d9ece4b5f2d6"
+        },
+        {
+          "scan_page": 379,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "900a8c5948c2e478fe470328a4733df588e0c6d136bc51f7203e225270bda25b"
+        },
+        {
+          "scan_page": 380,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a82b43fb2de4bdceaf92f138d332fb8b3465f655968b04ba11651b0bad662b66"
+        },
+        {
+          "scan_page": 381,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c8ff33b6bad249c16652a013c5f63468dea7c4de6556c1c5b63276ae4964a932"
+        }
+      ],
+      "pdf_sha256": "b5394081b8845c707757ec5504bb4b678834f570554c80b31016f0893733f8f2",
+      "pdf_bytes": 12589462,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.5",
+      "first_candidate_page": 380,
+      "last_candidate_page": 386,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 380,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a82b43fb2de4bdceaf92f138d332fb8b3465f655968b04ba11651b0bad662b66"
+        },
+        {
+          "scan_page": 381,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c8ff33b6bad249c16652a013c5f63468dea7c4de6556c1c5b63276ae4964a932"
+        },
+        {
+          "scan_page": 382,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "6913846aa95a10e185d92843d506cff509ffdaa4b803113794cbc081086bf870"
+        },
+        {
+          "scan_page": 383,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "10f864dcb88ddcdfe94653e17095360f5558b2c18714a70172d9d31ef2a18b75"
+        },
+        {
+          "scan_page": 384,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "7fcc5964be610fbaabb0c676141d2d28512f59d5b0163641a615180f0f2f525d"
+        },
+        {
+          "scan_page": 385,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "534b28e847ee71d18aeaed68fd7fc1926bd445e52ac6499948e3d647104183c6"
+        },
+        {
+          "scan_page": 386,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "60fb3e6c9f5d065debdda4f3bd59bdaeb62139b0cd44e6af638848ce0ce0c0a3"
+        }
+      ],
+      "pdf_sha256": "38d6d38b2caaeb01eceab981f78277f8b94c66196bcc8f88e69869b03d8c4886",
+      "pdf_bytes": 13187346,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.6",
+      "first_candidate_page": 385,
+      "last_candidate_page": 394,
+      "pages": 10,
+      "page_images": [
+        {
+          "scan_page": 385,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "534b28e847ee71d18aeaed68fd7fc1926bd445e52ac6499948e3d647104183c6"
+        },
+        {
+          "scan_page": 386,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "60fb3e6c9f5d065debdda4f3bd59bdaeb62139b0cd44e6af638848ce0ce0c0a3"
+        },
+        {
+          "scan_page": 387,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "df68e622356df7ab655787872b7b35b045d101856b198dffe92f8ef36b3ab474"
+        },
+        {
+          "scan_page": 388,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3328b6db95c9f0b57ac506f9c575ea80738133372000137c86fb5d8d1191ceb6"
+        },
+        {
+          "scan_page": 389,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3d9300a4d63ba7089c4941b6300831b70c0d13ec4a317913a287eec72763ba38"
+        },
+        {
+          "scan_page": 390,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "632b308fa594456cb8b3f41ed3d0a622536e923e9fe6a558a689fe430f9aea34"
+        },
+        {
+          "scan_page": 391,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ae4aad630c257e51bcf8febd45500d4843e92bb41d02bd94469b333c775ae474"
+        },
+        {
+          "scan_page": 392,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2571d73dfbcb9e616989959f8a3809250032962e645307a6aac15813b1cab3cf"
+        },
+        {
+          "scan_page": 393,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8862dcbd4144074b00d0ceca141a8f9c3ee32eeeee63c1267b916fe7413062e7"
+        },
+        {
+          "scan_page": 394,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "16541c8507ec74bd7b3241e16225aba45f1b4a9471105e414dab636f8c307c14"
+        }
+      ],
+      "pdf_sha256": "b6557644389f382d477f36496f97576de1b73be9c8b1389d5d86ff21bd4861bd",
+      "pdf_bytes": 18634517,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.7",
+      "first_candidate_page": 393,
+      "last_candidate_page": 399,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 393,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8862dcbd4144074b00d0ceca141a8f9c3ee32eeeee63c1267b916fe7413062e7"
+        },
+        {
+          "scan_page": 394,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "16541c8507ec74bd7b3241e16225aba45f1b4a9471105e414dab636f8c307c14"
+        },
+        {
+          "scan_page": 395,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f434526ce9dfc3e58db780a347f59e83fa22db75ddcf18d84b40fdd89f995434"
+        },
+        {
+          "scan_page": 396,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f0b5a0829fae042703ad1850a2e8cbebe87d339372531374a5a06e52964c28e1"
+        },
+        {
+          "scan_page": 397,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "52198013625c765bd64c3627553f61bfefc0e274f72c99b3b6e908fea2af98b8"
+        },
+        {
+          "scan_page": 398,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9c6b62b6461760149b2629bf575876e509ec44fc2e90db3e74ada612cbfc6a0a"
+        },
+        {
+          "scan_page": 399,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "45bacbc9399b0d20cc18d3269367ebae6bc8cfd429fbd5e08a71d18338f07236"
+        }
+      ],
+      "pdf_sha256": "24880f8327477d6d4fb2ac779b2de63bfc52a7ce2c545dad1aee433c4c065399",
+      "pdf_bytes": 9810614,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.8",
+      "first_candidate_page": 398,
+      "last_candidate_page": 404,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 398,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9c6b62b6461760149b2629bf575876e509ec44fc2e90db3e74ada612cbfc6a0a"
+        },
+        {
+          "scan_page": 399,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "45bacbc9399b0d20cc18d3269367ebae6bc8cfd429fbd5e08a71d18338f07236"
+        },
+        {
+          "scan_page": 400,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ca379bc33657d940069211a0c407a7a2a3d1cefdbb941d522521416375433970"
+        },
+        {
+          "scan_page": 401,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "47ea9fb18bebbe3dce71f15775a41108aa833bb5aa1e11d659942d986f2e32fa"
+        },
+        {
+          "scan_page": 402,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "146e35054356b77911cdcf0b6eab4883fd35e3ec72192c2975a0679a55eb886e"
+        },
+        {
+          "scan_page": 403,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4cc185eee1d560b7e7031fb062d5500c886d6230602e866f83525e3e83e770aa"
+        },
+        {
+          "scan_page": 404,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "27a5e9856d08fca355eeddcb4ac03ff023c2d66422785f3283f359b4431103cb"
+        }
+      ],
+      "pdf_sha256": "5baad728cc50e9bf7cf601d9897e136e4d8abe4d4d1ea8e887e5feb025a43790",
+      "pdf_bytes": 9674073,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.9",
+      "first_candidate_page": 403,
+      "last_candidate_page": 412,
+      "pages": 10,
+      "page_images": [
+        {
+          "scan_page": 403,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4cc185eee1d560b7e7031fb062d5500c886d6230602e866f83525e3e83e770aa"
+        },
+        {
+          "scan_page": 404,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "27a5e9856d08fca355eeddcb4ac03ff023c2d66422785f3283f359b4431103cb"
+        },
+        {
+          "scan_page": 405,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ac14531c9743db60105f4023db7e58c16de6254bdde898df6a4c56f553f04f3a"
+        },
+        {
+          "scan_page": 406,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2187d1014fa032f928ef07764670145bff275dd26af00c4d4607f8ff47892174"
+        },
+        {
+          "scan_page": 407,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "121604ef0d5ca4a20dae2100b15815ffe61f85bbab6ebd9847be3f1417f0cb13"
+        },
+        {
+          "scan_page": 408,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "de6ee2058796daf178c14f2c7d1cce3b48bb8d596456d20cc1b5b0d96e4afb43"
+        },
+        {
+          "scan_page": 409,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a965059151fe7a60d76cac36ef0f46fb45195967bcf0ff85f0cde7a12dafe7a0"
+        },
+        {
+          "scan_page": 410,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8602ba52937e93af9815f2ffe410ea3fcda24bbb1d2cbbebb83c793f9a292cc8"
+        },
+        {
+          "scan_page": 411,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d0f698dd9be04d66aa893009ea4c2bf68d3213d2f57061128d1409d3afb076f3"
+        },
+        {
+          "scan_page": 412,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "48e7b1806961e91b698ef1fb7d9639aa2a79e2ea933b167a4cee67575c181bf5"
+        }
+      ],
+      "pdf_sha256": "27d84bc7c294e2ffbc1abc0a17dd73ba299b319111db8017856f1007f4cfe30c",
+      "pdf_bytes": 15248580,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.10",
+      "first_candidate_page": 411,
+      "last_candidate_page": 418,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 411,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d0f698dd9be04d66aa893009ea4c2bf68d3213d2f57061128d1409d3afb076f3"
+        },
+        {
+          "scan_page": 412,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "48e7b1806961e91b698ef1fb7d9639aa2a79e2ea933b167a4cee67575c181bf5"
+        },
+        {
+          "scan_page": 413,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "32b568ed541c61d6c8cc179428a8d6348564e366b100a0b35f86b8ef23e43f35"
+        },
+        {
+          "scan_page": 414,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "955c7bbe0ca71c8bd9a37144d403dcef69bf1424e4377d5a176ad135b0e2eac4"
+        },
+        {
+          "scan_page": 415,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "5a34257f3789e738a7e85ff6a90507a201d82df314d527f79b631f8cef9103cf"
+        },
+        {
+          "scan_page": 416,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "97129bd41faa9cdc25901e67068c21dd0b4eaac522a3f2059a361f888b096026"
+        },
+        {
+          "scan_page": 417,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "934d36886132597d1640e0571f1ab36e86547855c1b13c7a47f3dfe9b609bbb6"
+        },
+        {
+          "scan_page": 418,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c66c24242390dc5d517e826434d2d7def01671a93b685d4e16bee28ee6197f46"
+        }
+      ],
+      "pdf_sha256": "167bcaa112585ad6f12fae9c24b2335b6bf2bdd0b3ed1a1e6aed83bf789dd497",
+      "pdf_bytes": 12383005,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "second_pass_research_range"
+    },
+    {
+      "chapter": "Mark.11",
+      "first_candidate_page": 417,
+      "last_candidate_page": 422,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 417,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "934d36886132597d1640e0571f1ab36e86547855c1b13c7a47f3dfe9b609bbb6"
+        },
+        {
+          "scan_page": 418,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c66c24242390dc5d517e826434d2d7def01671a93b685d4e16bee28ee6197f46"
+        },
+        {
+          "scan_page": 419,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2408c2b4f401f2edd8aef4aa031c9350a4870200d81ad7b6545f5cc181323871"
+        },
+        {
+          "scan_page": 420,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c26309b53ac3693e4d0cbcbd34a87c422597245a08a8182c5b5dfd767c93705b"
+        },
+        {
+          "scan_page": 421,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "41bc04f21df16dd737fa93201c3dc2ab41e2a92d37a5f2e6f570ae451bb44ea1"
+        },
+        {
+          "scan_page": 422,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d07e2847cda712718423768cf5716f6b0cd531b6cd854869e34c732dfb619e83"
+        }
+      ],
+      "pdf_sha256": "1797fec0c43384d02871a0e4ca82af4a2d63952726daff5d0f55a5f11b1a7305",
+      "pdf_bytes": 10171515,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.12",
+      "first_candidate_page": 422,
+      "last_candidate_page": 430,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 422,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d07e2847cda712718423768cf5716f6b0cd531b6cd854869e34c732dfb619e83"
+        },
+        {
+          "scan_page": 423,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "b636c8ed64588bea0581291e6e07ee70adc1c702650e1071b063d7e85485baf0"
+        },
+        {
+          "scan_page": 424,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "501fdfd7176abbe18baac0fe6d6e62fe88fb35299d0503a48bb1f91f15c7a87d"
+        },
+        {
+          "scan_page": 425,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9bebb7a744d5035b281c39523b7ed9a0ffcc26d40f622bca211ea712ab94a82d"
+        },
+        {
+          "scan_page": 426,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "eb3e92204967890ff2ed06e6b4808c56316a2550fa8ac38cd5a17763c4cf6cc0"
+        },
+        {
+          "scan_page": 427,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "61ef9d8704b6813abc1deb5ee235ab3deec94f38be12911e26f53b7cff723cc3"
+        },
+        {
+          "scan_page": 428,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a0b3bf0a5714e03d876e6e5bc8503fa33062249292caef1d78f651dae569925a"
+        },
+        {
+          "scan_page": 429,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "effcb02cac3303572f3fe1aea83cbe624b4e7bd2fd3d0863e01419479cf9c393"
+        },
+        {
+          "scan_page": 430,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "673945188cad8b4216abc9bbaeb45844e1f3bffc868e20821330e5b8860b3a73"
+        }
+      ],
+      "pdf_sha256": "0ebce3f2a28d0164d5e005c781b916a980eb7d29a39d51892abe61c95d8ceed0",
+      "pdf_bytes": 16151612,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.13",
+      "first_candidate_page": 428,
+      "last_candidate_page": 434,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 428,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a0b3bf0a5714e03d876e6e5bc8503fa33062249292caef1d78f651dae569925a"
+        },
+        {
+          "scan_page": 429,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "effcb02cac3303572f3fe1aea83cbe624b4e7bd2fd3d0863e01419479cf9c393"
+        },
+        {
+          "scan_page": 430,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "673945188cad8b4216abc9bbaeb45844e1f3bffc868e20821330e5b8860b3a73"
+        },
+        {
+          "scan_page": 431,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "0a1eb7ce36e8f464e70a5f70fde6155c045dddc9dd01f9faa830d0127d054c4e"
+        },
+        {
+          "scan_page": 432,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f2add48016c861f40b9e395f67ef44483c8654f73245ad601379daa9d0271765"
+        },
+        {
+          "scan_page": 433,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "09362537664ec91e5dc02acdabeb209a8514f1993c8e72086d9216b25169eaff"
+        },
+        {
+          "scan_page": 434,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f94b52b05905f2b7693b909de7c8bf54687201497bc2d5cecec0a2ed2087e621"
+        }
+      ],
+      "pdf_sha256": "0c96da782da2f58cb8d35eeb8955ee6dfd2c0572ec87522305861450bf5dddcf",
+      "pdf_bytes": 10201162,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.14",
+      "first_candidate_page": 434,
+      "last_candidate_page": 445,
+      "pages": 12,
+      "page_images": [
+        {
+          "scan_page": 434,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f94b52b05905f2b7693b909de7c8bf54687201497bc2d5cecec0a2ed2087e621"
+        },
+        {
+          "scan_page": 435,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "84595f574fddfd10317e449943740be7557f71d6d947f38d8864d297d524f6bc"
+        },
+        {
+          "scan_page": 436,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4a18888feefb195c977e9695111f5ee797aa7e0b4cd3420a2d9ec43b08024dfd"
+        },
+        {
+          "scan_page": 437,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "db28694dff2a8f7adeb833aca3dead6651ad2bf0a826e081e1a1ecb5ef6fc534"
+        },
+        {
+          "scan_page": 438,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "389cc115b76fe0a54ac7f77a0532057cdba5082f5dce7d36e7f1e4ed09b9ed11"
+        },
+        {
+          "scan_page": 439,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "b889f10be016229800de9dd56b2e02baaafa142ced26c63b0b93ec530311ff91"
+        },
+        {
+          "scan_page": 440,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9b9d8677ed5ecabf21ea5cd04b0cc9e6c6f3e3ad0db015975327f28732e591d3"
+        },
+        {
+          "scan_page": 441,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "4a3e0a9b54f98903d4ab7b61d32717e2373b82b1df594150d11791a70bf0768d"
+        },
+        {
+          "scan_page": 442,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "db5d50080938350bb038fa8f1172bbc5305b3a39242f700a4b8011deb361881c"
+        },
+        {
+          "scan_page": 443,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8df9f5860ed703fc3f1d6e60f646e31e961d56cc61bec6964ac2bba4d7daf390"
+        },
+        {
+          "scan_page": 444,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f62a472d517acab707df8c781a6cd3825b66f9104dbbb7b44d5134ee018e12ef"
+        },
+        {
+          "scan_page": 445,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "100b3459f75b814934e25e597e358411aea302a19dc944f335c295a154de87e1"
+        }
+      ],
+      "pdf_sha256": "1f1f1df841d7bc541abab682ba3f24c280c98e750c5435116f2e0bd9a56b402b",
+      "pdf_bytes": 18380135,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.15",
+      "first_candidate_page": 444,
+      "last_candidate_page": 452,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 444,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f62a472d517acab707df8c781a6cd3825b66f9104dbbb7b44d5134ee018e12ef"
+        },
+        {
+          "scan_page": 445,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "100b3459f75b814934e25e597e358411aea302a19dc944f335c295a154de87e1"
+        },
+        {
+          "scan_page": 446,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d6f92c4e7527ef5f9f96903ed99a7f2fc17de2b9e7b1ca3b3b5faf726effc411"
+        },
+        {
+          "scan_page": 447,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3ef2970434cea055e6a78f3e0594837c9157742358a1dd80800f2258524ce58b"
+        },
+        {
+          "scan_page": 448,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "077c90f24354b3c0b95132e65591e6b4e33a161c00f4bc6c7aa5306c31620f62"
+        },
+        {
+          "scan_page": 449,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "08eb8a855c2331b06dc6e87d1fbb0fba036cd62c58cfc42dcd38dab5a93adbac"
+        },
+        {
+          "scan_page": 450,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "53894641ad3a2bce538b33c2992126dc334d70a9a2228029665133c7dbed8e66"
+        },
+        {
+          "scan_page": 451,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "182669ff2c3dcd00b8f1137661456e3863ba4a6a0db3127af85ce84c3ce22740"
+        },
+        {
+          "scan_page": 452,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "6af52164b2d58b6eb483561036e76542474cc3e6f99817fceed36dd1509075cf"
+        }
+      ],
+      "pdf_sha256": "540aaeae86a268f884515fc9cc08f023414e207fc45fbb64735bcb435e13f81d",
+      "pdf_bytes": 16383457,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Mark.16",
+      "first_candidate_page": 451,
+      "last_candidate_page": 455,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 451,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "182669ff2c3dcd00b8f1137661456e3863ba4a6a0db3127af85ce84c3ce22740"
+        },
+        {
+          "scan_page": 452,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "6af52164b2d58b6eb483561036e76542474cc3e6f99817fceed36dd1509075cf"
+        },
+        {
+          "scan_page": 453,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "7462e44b7a97446d54e472e6e9d090d8f8d23872e855b758f75cd5db019aa32e"
+        },
+        {
+          "scan_page": 454,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "5066db433f2efa6f16fa7b8c1f2b5483a226ea5e4e68056ce4cd4ed1a3a9a6f4"
+        },
+        {
+          "scan_page": 455,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ca95c885c7aa071f7401ea60072fa86a1036c86570787caa2239df381c98da08"
+        }
+      ],
+      "pdf_sha256": "fcc6fcc70f62d99f891b4c9c22c6a4ee5622c5d5458c651daf150237058db214",
+      "pdf_bytes": 8653533,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Luke.1",
+      "first_candidate_page": 456,
+      "last_candidate_page": 473,
+      "pages": 18,
+      "page_images": [
+        {
+          "scan_page": 456,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "84dbb8adb1affbd08336714f60db770c630b7f0357aeff3b3eb1de1e24d12d03"
+        },
+        {
+          "scan_page": 457,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a11755543a3b69dc569b6c14104b01fa589eaf53546fd8c987075b12e6f2dc38"
+        },
+        {
+          "scan_page": 458,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "08668f174a65caa23031da8a786fa1d214a13e9169e13b3ffbd9a33d0e6d2206"
+        },
+        {
+          "scan_page": 459,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "cd0683b0a3404bafefe4c0b8ba825765043319be8b695b4153e597bfcdf52cc6"
+        },
+        {
+          "scan_page": 460,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "94410819f2794b304d9fe8f41ebee965051b16368ea918349c2d781cf38913bb"
+        },
+        {
+          "scan_page": 461,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "0ca96c4a216ba245c3a7c6617206f04f4293c1cce6dbd1a35f4228776d68370e"
+        },
+        {
+          "scan_page": 462,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c08322280fe7e0b729f147ccb8746a802239761f6b52ee57b09bc428d351d139"
+        },
+        {
+          "scan_page": 463,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a6812f165f52b7424ae3d7132820dd35ab4391fdd9db992c3938f1d7f7745897"
+        },
+        {
+          "scan_page": 464,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2d17cb46e51066d9d663534d4d7c2c7892f2e221d7bdc25c66f43a82aa497b63"
+        },
+        {
+          "scan_page": 465,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c0968c69919ecd199bd5da475e9553fcba340e3fd9f870ed14a22dc6b61d0a15"
+        },
+        {
+          "scan_page": 466,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "e791efe32b59d3206561d4f0e4d191771e6b2b49b00101ae0c657bc8a15f3779"
+        },
+        {
+          "scan_page": 467,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a7be823f5bf623b1e6a642c3fd9c7c5860e6dc8bf8521ba880e1d8410aa45ac3"
+        },
+        {
+          "scan_page": 468,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f4e013ec18621a3690d14c7d7ebca19f459ab22179f95eaa943d3306a9a1bcad"
+        },
+        {
+          "scan_page": 469,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "cacda0f75dbb76b307d6df5833429edc8794f9f6f4221b6fe31427aa7048944e"
+        },
+        {
+          "scan_page": 470,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "25bdf3fc2f00a0bc312686a067041475532e39f269e5f812e220539951d4f9a7"
+        },
+        {
+          "scan_page": 471,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8989ed9622a815401442d2893d99451b9cb79418be5c974160455338fd1746ed"
+        },
+        {
+          "scan_page": 472,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "19b917c79871f66d88f9297d3383a1a61555ee4374d4c695e1b88842c6d66cad"
+        },
+        {
+          "scan_page": 473,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9cec03cad3bb4b6128f51c2a4dc28583a7bab1572c155aeb9d03188e19b7c251"
+        }
+      ],
+      "pdf_sha256": "896f2990d21a03692ae735aa18180f2ec989f9fd787ce2105c2f351ab597ee11",
+      "pdf_bytes": 24222548,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Luke.2",
+      "first_candidate_page": 473,
+      "last_candidate_page": 484,
+      "pages": 12,
+      "page_images": [
+        {
+          "scan_page": 473,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9cec03cad3bb4b6128f51c2a4dc28583a7bab1572c155aeb9d03188e19b7c251"
+        },
+        {
+          "scan_page": 474,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "8eec443fffb737d1d8672a2882008d896370196d32f9e5861a17a473b711e570"
+        },
+        {
+          "scan_page": 475,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d3c917dae9dd41815c56d20614d49da2c4ee91cdc249c11d8252a277e7a3456a"
+        },
+        {
+          "scan_page": 476,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2977df15db6323b2368ebe1d4cf47c0259064c55efa19e3091a9c755bf46fe0b"
+        },
+        {
+          "scan_page": 477,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "7ba721f7fb80577ca683cdfe61e7ceab3270e088e80470d37131cc44ad4d9afe"
+        },
+        {
+          "scan_page": 478,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "1daa47a6c95df5941b6216b39477779f485860c87e6be9ddba8a532fbfeb946e"
+        },
+        {
+          "scan_page": 479,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f2ef24d422904607aa8d8394065d39eeb2b57d8135055defcd80d03ae9f06ce2"
+        },
+        {
+          "scan_page": 480,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ffe3e19912ee90f4bdc6d7c1fcffa692590d4537e6c18df25b4f4be4e933e40d"
+        },
+        {
+          "scan_page": 481,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "c5b4b32293741bcbd6eb20b7795c18a091f01340739a1ab6a3040febcb786088"
+        },
+        {
+          "scan_page": 482,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "163477ea9bedc8d5f7a49e2efbb66648315f5fe3bca067e78ebbe955efe696f3"
+        },
+        {
+          "scan_page": 483,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "28ee74f0b8910cc9acd5ba743335e9251bd0cab918bdfadcc0f81fba89cf197b"
+        },
+        {
+          "scan_page": 484,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "93a54d81804f9c517167b64f2cb948711bc14f2eeabc6d0c849e970c0a676ac6"
+        }
+      ],
+      "pdf_sha256": "571b8059ea0af0d272e6024e15423f6389c98626d4c7df1ec8fc4845391286d6",
+      "pdf_bytes": 21815007,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Luke.3",
+      "first_candidate_page": 483,
+      "last_candidate_page": 491,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 483,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "28ee74f0b8910cc9acd5ba743335e9251bd0cab918bdfadcc0f81fba89cf197b"
+        },
+        {
+          "scan_page": 484,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "93a54d81804f9c517167b64f2cb948711bc14f2eeabc6d0c849e970c0a676ac6"
+        },
+        {
+          "scan_page": 485,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "75e74aafe244e59eee10ce1f8d22e3a625aa0ebf490e2b72c5d8d61e23e9ec04"
+        },
+        {
+          "scan_page": 486,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "758198629c50f23ff8f2828b03ef527c3e83031d2e70ad17a37ac1a7aecda9de"
+        },
+        {
+          "scan_page": 487,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ebeac70a33175babbc173fff1af48922a3b970ebb6c567513ce5a37f8db54ce8"
+        },
+        {
+          "scan_page": 488,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "20226e692a0f2f72aa8b0bb2ede2f907818af56d86479cefc980bbddd93d647e"
+        },
+        {
+          "scan_page": 489,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "d30f1d1af74539bf095529547d82d7107fc827524ba589a04e742e5e869ce2cd"
+        },
+        {
+          "scan_page": 490,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9e829e43115cbf0113c95ba74aa46f560e092c86ffa6b988761c45ca77247194"
+        },
+        {
+          "scan_page": 491,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f730d4dcb4c8fd75ccaf9dea2dbb317c1505da1c1fb2d26c6bf4287fd7116baf"
+        }
+      ],
+      "pdf_sha256": "4a1834c80ae3e052b3c9dee52c6727c7b875fde31f32dfd46954ba84e0cd0385",
+      "pdf_bytes": 15729136,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Luke.4",
+      "first_candidate_page": 490,
+      "last_candidate_page": 499,
+      "pages": 10,
+      "page_images": [
+        {
+          "scan_page": 490,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9e829e43115cbf0113c95ba74aa46f560e092c86ffa6b988761c45ca77247194"
+        },
+        {
+          "scan_page": 491,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "f730d4dcb4c8fd75ccaf9dea2dbb317c1505da1c1fb2d26c6bf4287fd7116baf"
+        },
+        {
+          "scan_page": 492,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2fe4023d0f61575344717380401c78ad64b0200555245cff9e467153bb1ee2f1"
+        },
+        {
+          "scan_page": 493,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "a5e3af17b4f34b3da9bb5e6a2b66cb11edc4380fad3487aff764312bd8af4db6"
+        },
+        {
+          "scan_page": 494,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "2488fddbca9319c4392b62d8591481092c407d60f73576ba582341ad2281edc7"
+        },
+        {
+          "scan_page": 495,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "9e45d440bc5172fbfb2481e6b490dc589d66291a669fe3a01bcda8d90460b192"
+        },
+        {
+          "scan_page": 496,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ab4945afd82499709d12ade88728531b94238419ebee16bba5fcd1faff6a2f20"
+        },
+        {
+          "scan_page": 497,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "de8d12c419b6bcdb268cd700da90d2c6911d9ffb1c33b7a34d7700f3f3307ac5"
+        },
+        {
+          "scan_page": 498,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "ad1531ee3797cc57a4e76fa6c7a92157179a65dd5bd723b17d07af21770e046b"
+        },
+        {
+          "scan_page": 499,
+          "width": 1717,
+          "height": 2761,
+          "rgb_sha256": "3241f07870efa43a1941e07d589630362fcd6f8706e71c11c5e3b74bc3da8c50"
+        }
+      ],
+      "pdf_sha256": "03347862c4524c9d264deec77ba5f429aff6abd7e113df34b279959da9e78fc4",
+      "pdf_bytes": 15936791,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    }
+  ],
+  "total_pdf_pages": 293,
+  "unique_scan_pages": 249,
+  "shared_page_copies": 44,
+  "boundary_verified": false,
+  "scan_bytes_published": false,
+  "part": 2,
+  "start": 21,
+  "end": 48,
+  "index_sha256": "f349393b202898bee1cfa3e5dfe445bd3ecb02403bc80038444610ab10101e8b",
+  "archives": [
+    {
+      "name": "mhc-v05-part02-01.zip",
+      "bytes": 482517406,
+      "sha256": "2c9f26f9605ca2b0213e290a3691ff6a2a3f46b10e0114c3da7ee8ac6016c6fa",
+      "chapters": [
+        "Matt.22",
+        "Matt.23",
+        "Matt.24",
+        "Matt.25",
+        "Matt.26",
+        "Matt.27",
+        "Matt.28",
+        "Mark.1",
+        "Mark.2",
+        "Mark.3",
+        "Mark.4",
+        "Mark.5",
+        "Mark.6",
+        "Mark.7",
+        "Mark.8",
+        "Mark.9",
+        "Mark.10",
+        "Mark.11",
+        "Mark.12",
+        "Mark.13",
+        "Mark.14",
+        "Mark.15",
+        "Mark.16",
+        "Luke.1",
+        "Luke.2",
+        "Luke.3",
+        "Luke.4"
+      ]
+    }
+  ]
+}

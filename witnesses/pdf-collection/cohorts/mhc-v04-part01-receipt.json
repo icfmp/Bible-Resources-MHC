@@ -1,0 +1,3360 @@
+{
+  "volume": 4,
+  "source_sha256": "902755059ea4f029af4418a71258c9c342faca9e4899613afe793cb566061bc6",
+  "chapters": [
+    {
+      "chapter": "Isa.1",
+      "first_candidate_page": 10,
+      "last_candidate_page": 27,
+      "pages": 18,
+      "page_images": [
+        {
+          "scan_page": 10,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "97e9f669fdc1e1d5d2bb02e28702d780d705de261b36b6bc36fdd0c7755055c3"
+        },
+        {
+          "scan_page": 11,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "04155caadb3794e28455f4cdce57f43e3b0c0a014338150c7b95dec2fc4000e9"
+        },
+        {
+          "scan_page": 12,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1cf67beaf8d14876ecb10043bf739d42e83527b48caff30cde40a82573fb5b67"
+        },
+        {
+          "scan_page": 13,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "beee8395b5db5baa65d155484a4ad7aff804d7a0b20f2e762555681e6da5f758"
+        },
+        {
+          "scan_page": 14,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "99b145c642949829c7d6fb943fc58436adc43cce5acd555470aad3166e0b67d1"
+        },
+        {
+          "scan_page": 15,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "75add51e9286d3cdfa9ec0f8e0114a22872506e8e09523831ace12c58f7bc35c"
+        },
+        {
+          "scan_page": 16,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e8dae66646648877ac68c03d3a7c0c8f3a1bd75ee502fd4d3d0857add5b45d71"
+        },
+        {
+          "scan_page": 17,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "855b1be98a7d7d0285393eaa7d3b3ed3287163566bbf34afaf5a3d069f587725"
+        },
+        {
+          "scan_page": 18,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9462d7fee26e917f2583573bcaab1c4a5c33947dd1c2815680958c07055ed0e1"
+        },
+        {
+          "scan_page": 19,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d42bf4542883715c106887af97113cc2d2710a54731ad4c9ebf61b5de9401f1a"
+        },
+        {
+          "scan_page": 20,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0996cc568f872755af8a32996d10b5322bccefd272a296b71c2f1301cba486d2"
+        },
+        {
+          "scan_page": 21,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1daf07542716b3e92fa6ecf28873ef1ab375cf8b01f4017156a13eea87549310"
+        },
+        {
+          "scan_page": 22,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a0b4485a0f4bf1fe44cde2978f130b2b45ac5279bb88ff3275de8872a9f4ed64"
+        },
+        {
+          "scan_page": 23,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "fc4381e51cd71b30e0a985646f2a1468b76574fb584ad02c7a7525ff44553965"
+        },
+        {
+          "scan_page": 24,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b313b39becfaa6c87f2cd7acc1f6c4573f482fc372b084c0ac6835aa7c52cf02"
+        },
+        {
+          "scan_page": 25,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b7236a053aa2fa2a4bd0e6b06f0c0104af618703e0c919b2f6dfc364082c67fc"
+        },
+        {
+          "scan_page": 26,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "74203854ee8d7fcc11482cbff51bf32038853e23e405ea8a671d83ed59ea0d5f"
+        },
+        {
+          "scan_page": 27,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "69ae1a5bcd8865ed7d8041aca6038a241b024bc981658e79bd3ca04456795f63"
+        }
+      ],
+      "pdf_sha256": "111712da45cbcc69d7b55f88a15ceaab218a5281d99a45cdb747b6551d684b72",
+      "pdf_bytes": 29218676,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.2",
+      "first_candidate_page": 26,
+      "last_candidate_page": 33,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 26,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "74203854ee8d7fcc11482cbff51bf32038853e23e405ea8a671d83ed59ea0d5f"
+        },
+        {
+          "scan_page": 27,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "69ae1a5bcd8865ed7d8041aca6038a241b024bc981658e79bd3ca04456795f63"
+        },
+        {
+          "scan_page": 28,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "bc76b4ee30905eef8fae4750bbcfc196f37201f049dd1750b78afec430df85a1"
+        },
+        {
+          "scan_page": 29,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9662861d9d1a2da90d5a37fbd7b8a1e98f45174ed73c4ccfff7f881578240644"
+        },
+        {
+          "scan_page": 30,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "6dc4a186d8fdcbd05eab296df1fa68a0574f4f3918dfbe6b715d3ab06215ee70"
+        },
+        {
+          "scan_page": 31,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f8817485362968fca9c091afa54c5c0a375aaaa7bcac3b53c2cf1b680195446b"
+        },
+        {
+          "scan_page": 32,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "49ccda873f4a1a0de1c9a72aa7d67306c996165c4a2b5bd2a6a71fc68754dd3f"
+        },
+        {
+          "scan_page": 33,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c019a46b6d8aefb7c31f83c53ae9b7fee65f26203b737695e1124616259e661a"
+        }
+      ],
+      "pdf_sha256": "b939f922741a5eaeafb6b6795799cb6071d997fe32b5f17eb4db7c9afabbe7d3",
+      "pdf_bytes": 14258010,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.3",
+      "first_candidate_page": 32,
+      "last_candidate_page": 38,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 32,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "49ccda873f4a1a0de1c9a72aa7d67306c996165c4a2b5bd2a6a71fc68754dd3f"
+        },
+        {
+          "scan_page": 33,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c019a46b6d8aefb7c31f83c53ae9b7fee65f26203b737695e1124616259e661a"
+        },
+        {
+          "scan_page": 34,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "37ee9d41ab546706397e7f43f5dca5d39098cc7f831075472f963ce541b59f69"
+        },
+        {
+          "scan_page": 35,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c17e22123a95c2a817324f8772f588559d4cfb70aeec0958fcd61a191ba1102a"
+        },
+        {
+          "scan_page": 36,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "29556e74b765706431ffb615ba4e127447d5c80de592bd4cde1e8539356505c1"
+        },
+        {
+          "scan_page": 37,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8f892877d1ab34a968e9abe1271d5e62a55fc429688e0f76e83580ec2b5910f4"
+        },
+        {
+          "scan_page": 38,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d6642b7ce82c2d1ff88ece88b6ce7b57a9c6424bfa4c999d5cd08796091b68de"
+        }
+      ],
+      "pdf_sha256": "9d8910a3e01574215a2c8845e20d01d6a879962f1834967c5a27a768ea6e62a9",
+      "pdf_bytes": 12580761,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.4",
+      "first_candidate_page": 37,
+      "last_candidate_page": 40,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 37,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8f892877d1ab34a968e9abe1271d5e62a55fc429688e0f76e83580ec2b5910f4"
+        },
+        {
+          "scan_page": 38,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d6642b7ce82c2d1ff88ece88b6ce7b57a9c6424bfa4c999d5cd08796091b68de"
+        },
+        {
+          "scan_page": 39,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8f2022547d2814943345d362e06322474cc53fa508d50df52971c598eb7cf492"
+        },
+        {
+          "scan_page": 40,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2f21297cb31edc155375a16c9a03daa7f5abf9dd0ebeb756c224ceb7896880bb"
+        }
+      ],
+      "pdf_sha256": "d0463de1471b4535478496fd43860e58223afcc927c2ef05ba70955cd620a0e7",
+      "pdf_bytes": 7490400,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.5",
+      "first_candidate_page": 39,
+      "last_candidate_page": 46,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 39,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8f2022547d2814943345d362e06322474cc53fa508d50df52971c598eb7cf492"
+        },
+        {
+          "scan_page": 40,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2f21297cb31edc155375a16c9a03daa7f5abf9dd0ebeb756c224ceb7896880bb"
+        },
+        {
+          "scan_page": 41,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "184d7cc76185aa828ce700157c959127fa57ea5db642774122ccddbdba9d8168"
+        },
+        {
+          "scan_page": 42,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "78fcd7627c59223c1455fca846f560b43419b83ff7119b71ed0dd91f563f1dbd"
+        },
+        {
+          "scan_page": 43,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "01bdbf4accfadf46aead9ee80f41f30cb9972e7201fb3fbafd90c82d8cff43b0"
+        },
+        {
+          "scan_page": 44,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "34bd58cc73f5f26d0d314907cf71917f83e9d6b65382478be0acfc09c2380c82"
+        },
+        {
+          "scan_page": 45,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "630448b4b360f8094447a5f35536a5ceb13dfec54081f719046fb199611921b7"
+        },
+        {
+          "scan_page": 46,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ab780949c7571af970e2fd87b29045ab1c6b9575a795195d64a103fe875cc88a"
+        }
+      ],
+      "pdf_sha256": "cc6151c66cb739c94bdf4bfd74cc327951ff0f57d93f3ab33acb0fc7f09ffc6a",
+      "pdf_bytes": 16294884,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.6",
+      "first_candidate_page": 45,
+      "last_candidate_page": 52,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 45,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "630448b4b360f8094447a5f35536a5ceb13dfec54081f719046fb199611921b7"
+        },
+        {
+          "scan_page": 46,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ab780949c7571af970e2fd87b29045ab1c6b9575a795195d64a103fe875cc88a"
+        },
+        {
+          "scan_page": 47,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b83ba4eeb5a50681d8d4ef4c590a7ff7996dd992d625cdbe5d0ade64075edfce"
+        },
+        {
+          "scan_page": 48,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "66e81f86f2967242effa12ed21d953bb92f2873a1cf89d8ba71eee38871e8576"
+        },
+        {
+          "scan_page": 49,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "08b2bfc4f7e5e9a05b5331fdd848d1ef188337a7b9cc09e52f14b974edc5459f"
+        },
+        {
+          "scan_page": 50,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8afe1b9a9d16e26c02bb31d6eb9612d61dc774789b23fc84566f4531a3b837e0"
+        },
+        {
+          "scan_page": 51,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c3fe1ecb8ac7a7db3f1828e1614b760729b652e9f2742aedd77581cf56d0f0a2"
+        },
+        {
+          "scan_page": 52,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5c4ca2bbc52b99d5cacb532e26eb4ab720e0b1ebd06e3991d3b2ade596862ed6"
+        }
+      ],
+      "pdf_sha256": "3fbe941f7d37f3f639a45e19608538a7b617846d5d645ffb8bacdb31b4bac82a",
+      "pdf_bytes": 16061107,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.7",
+      "first_candidate_page": 50,
+      "last_candidate_page": 57,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 50,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8afe1b9a9d16e26c02bb31d6eb9612d61dc774789b23fc84566f4531a3b837e0"
+        },
+        {
+          "scan_page": 51,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c3fe1ecb8ac7a7db3f1828e1614b760729b652e9f2742aedd77581cf56d0f0a2"
+        },
+        {
+          "scan_page": 52,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5c4ca2bbc52b99d5cacb532e26eb4ab720e0b1ebd06e3991d3b2ade596862ed6"
+        },
+        {
+          "scan_page": 53,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "41ab08469d15e3da21ea5b48fecd1ebae3a55ae6a78a03e72526079e1753f61a"
+        },
+        {
+          "scan_page": 54,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b6de1ba434d303d2a8175cae23ec5184c55f4093d1c0a227e99a638843701cf5"
+        },
+        {
+          "scan_page": 55,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d23159b6c42720d1f90a639566b09e0a8283e30510b9abe43b8d5c7026502743"
+        },
+        {
+          "scan_page": 56,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d2d9f78a23d72dab43ae17084ecafdd73927e03c21370f5c12812f4324d979cf"
+        },
+        {
+          "scan_page": 57,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b328537a38f0468844cda36695313d178cc74c8fc8a9b21219ace8aa7d41575a"
+        }
+      ],
+      "pdf_sha256": "d59b127129ba23bc570c9bee43f3a91419a36c628912957a058e46d37eeeb40e",
+      "pdf_bytes": 15339878,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.8",
+      "first_candidate_page": 56,
+      "last_candidate_page": 61,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 56,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d2d9f78a23d72dab43ae17084ecafdd73927e03c21370f5c12812f4324d979cf"
+        },
+        {
+          "scan_page": 57,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b328537a38f0468844cda36695313d178cc74c8fc8a9b21219ace8aa7d41575a"
+        },
+        {
+          "scan_page": 58,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a7b2fb490d546492265fc01a2b90985c2ad2406a54f1bbe35f30f86cd0f39165"
+        },
+        {
+          "scan_page": 59,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "14ba3cf5f08727316f6f37f49e5d3f55a7c13345845baacd1fdd30cda2714c41"
+        },
+        {
+          "scan_page": 60,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5018960b756501bc26b95df6baa2f7507302acfd91a4cbb3ab72e3500770d303"
+        },
+        {
+          "scan_page": 61,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "33fbcfa5e2a5fbd0e8d2cf863ea8da86e6a907e6baae609a8e42107d15e7d6dd"
+        }
+      ],
+      "pdf_sha256": "1ec5f68e8223d3975c924a626cba00d0eca53b485f74142be47a4d274c4eca70",
+      "pdf_bytes": 11540710,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.9",
+      "first_candidate_page": 61,
+      "last_candidate_page": 66,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 61,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "33fbcfa5e2a5fbd0e8d2cf863ea8da86e6a907e6baae609a8e42107d15e7d6dd"
+        },
+        {
+          "scan_page": 62,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e738ad16b67d21519320de949d427afe437a6ebc7613815c60b538119150097d"
+        },
+        {
+          "scan_page": 63,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9784fbe60dfad90d7cd8f27d2e79b4e67d0424ae993f29e792d7b538a95f7302"
+        },
+        {
+          "scan_page": 64,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9a1da6ecc6717b7671234f0e55290b644989a3dee943092841571f472c7db78b"
+        },
+        {
+          "scan_page": 65,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "35586e5f95195d48cfcfe1044805af79349d8cbc37633de295a6471d7e47039d"
+        },
+        {
+          "scan_page": 66,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "de5ce293940911112ece1fd0b298c15f04c03f3a3c531a914c3d7886fdd95f12"
+        }
+      ],
+      "pdf_sha256": "892e240bd32535b33c8e9b7442f0efe3ad8937fd06cf1949971bf26deb254896",
+      "pdf_bytes": 11214929,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.10",
+      "first_candidate_page": 65,
+      "last_candidate_page": 73,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 65,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "35586e5f95195d48cfcfe1044805af79349d8cbc37633de295a6471d7e47039d"
+        },
+        {
+          "scan_page": 66,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "de5ce293940911112ece1fd0b298c15f04c03f3a3c531a914c3d7886fdd95f12"
+        },
+        {
+          "scan_page": 67,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d83f9db6e9b8964a70e72896d628fece9bfb2e37929c7acb14ead5bbcc2981ca"
+        },
+        {
+          "scan_page": 68,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "99e484d081c7f9a77055c85ac178702f1aca47c09955e81ce8b7c589f43b7ab1"
+        },
+        {
+          "scan_page": 69,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b30208020f4c4a333acdb74251fdd42ea2bcffba69dbc073e7311e669bbc21ad"
+        },
+        {
+          "scan_page": 70,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ef2646fbfdcfe55786222c9db707b21409ef9b9259c21bc0341a9757b9720f4a"
+        },
+        {
+          "scan_page": 71,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "fbd191505eea6229c38819fa06f12b97cd724cab7f9a409f86a691ec2d0d07fc"
+        },
+        {
+          "scan_page": 72,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "92bb9ae7200cf888bd455b0b081d8211060573e5936df86565db50d35fcaff96"
+        },
+        {
+          "scan_page": 73,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e632213dfa6bb4a6f32f9b880248954c9c44faa2f5c6aba0ff537a13e3b0510c"
+        }
+      ],
+      "pdf_sha256": "c7bad2d179cece09b26526018ba84167d47dbafde92d7372ccda442099b07d6a",
+      "pdf_bytes": 16189396,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.11",
+      "first_candidate_page": 72,
+      "last_candidate_page": 77,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 72,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "92bb9ae7200cf888bd455b0b081d8211060573e5936df86565db50d35fcaff96"
+        },
+        {
+          "scan_page": 73,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e632213dfa6bb4a6f32f9b880248954c9c44faa2f5c6aba0ff537a13e3b0510c"
+        },
+        {
+          "scan_page": 74,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8f591b058e1ad56459706b703ce1138a8ba6352c41074948e4836bddff61b223"
+        },
+        {
+          "scan_page": 75,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "79bc218a1b628fae468c9de2c01b3b616824ecf819588a19a31d04559c1e8306"
+        },
+        {
+          "scan_page": 76,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "31695dca0aab3be95bff5861083e89456f15c10718a5b4b86bf29ce3ca6c4638"
+        },
+        {
+          "scan_page": 77,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "842fecdf58a9d928cf0b91fdeb7db419f11ad45f518e05726354633c0cb147f7"
+        }
+      ],
+      "pdf_sha256": "b553d4e288c1ae23754d14cc4d90599f3f42b7fefaa0e75878a30f1741f140af",
+      "pdf_bytes": 10678449,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.12",
+      "first_candidate_page": 76,
+      "last_candidate_page": 78,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 76,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "31695dca0aab3be95bff5861083e89456f15c10718a5b4b86bf29ce3ca6c4638"
+        },
+        {
+          "scan_page": 77,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "842fecdf58a9d928cf0b91fdeb7db419f11ad45f518e05726354633c0cb147f7"
+        },
+        {
+          "scan_page": 78,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a29667006bae1b8808a77472c662b56a29fc52b13efd9aea1420233c6802f739"
+        }
+      ],
+      "pdf_sha256": "4d2ec58cd1ca0f4fb85d57607b503ff2eb151af32b72f2f5ba7848653577fc62",
+      "pdf_bytes": 5372383,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.13",
+      "first_candidate_page": 78,
+      "last_candidate_page": 82,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 78,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a29667006bae1b8808a77472c662b56a29fc52b13efd9aea1420233c6802f739"
+        },
+        {
+          "scan_page": 79,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e99aa15cbf62f680b448b27eeca6bc233efe3fc67d73e77f1a803a3d35bd2646"
+        },
+        {
+          "scan_page": 80,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ea13b918812abd3c9d935b97f26584a6be3d91e8acb72ef97ef2469e34a40808"
+        },
+        {
+          "scan_page": 81,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cea98e4ee187e92ded6aa4dccb7ecf527fd37ab0145d12fd1cdd6207fe5af641"
+        },
+        {
+          "scan_page": 82,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cdec403b09e50a34ff6ae7df48cc37fd7891b1ba66b44e412140c6081da34520"
+        }
+      ],
+      "pdf_sha256": "a060f97a7bbda5f0e80e3861a42954ed8d2606829f8b7e356bfc8206078df15e",
+      "pdf_bytes": 8883390,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.14",
+      "first_candidate_page": 82,
+      "last_candidate_page": 87,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 82,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cdec403b09e50a34ff6ae7df48cc37fd7891b1ba66b44e412140c6081da34520"
+        },
+        {
+          "scan_page": 83,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3eddbdc40e5190b078649fb4cd0e854a81c430b1dea90e4aa3ac285769443711"
+        },
+        {
+          "scan_page": 84,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f954038108afeb5b314ed135076e40250b3f38de7a6484e33e4f7eb0d5d9d27e"
+        },
+        {
+          "scan_page": 85,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a032ffc0c462bf3007ee42486577318ec3bf03d8e41175d1848af973e1001031"
+        },
+        {
+          "scan_page": 86,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8a613d52de7c0307b0198d064a896988117c2ea3c5b728aa3e8e9fa5a280ac8c"
+        },
+        {
+          "scan_page": 87,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3e081e8aed7c3fd595bb8964ea990bd63c3e3e69793187aadc608a9de5ebc55a"
+        }
+      ],
+      "pdf_sha256": "8544b4183e66311c3ef311791fb07870d9fc1f24d99c4c5c8a014285f4964051",
+      "pdf_bytes": 10494129,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.15",
+      "first_candidate_page": 86,
+      "last_candidate_page": 89,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 86,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8a613d52de7c0307b0198d064a896988117c2ea3c5b728aa3e8e9fa5a280ac8c"
+        },
+        {
+          "scan_page": 87,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3e081e8aed7c3fd595bb8964ea990bd63c3e3e69793187aadc608a9de5ebc55a"
+        },
+        {
+          "scan_page": 88,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d3a03cb9a9f40c455b5ec0582d1d5ba6e35b3dd55727fc61241e5e646e9fc382"
+        },
+        {
+          "scan_page": 89,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c059cd2b3c53ddf8eed06a858ef629e37511dbc72beb9b9c2ba41b0c74c31e76"
+        }
+      ],
+      "pdf_sha256": "6a2559948089313bac53793e4af2536d3185279c4190495277da8820886949fe",
+      "pdf_bytes": 6722668,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.16",
+      "first_candidate_page": 88,
+      "last_candidate_page": 93,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 88,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d3a03cb9a9f40c455b5ec0582d1d5ba6e35b3dd55727fc61241e5e646e9fc382"
+        },
+        {
+          "scan_page": 89,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c059cd2b3c53ddf8eed06a858ef629e37511dbc72beb9b9c2ba41b0c74c31e76"
+        },
+        {
+          "scan_page": 90,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7be5fbcb8439dee2762bc74d474b549f32007fca64055a98b5f5f90e96f87418"
+        },
+        {
+          "scan_page": 91,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "13c494b6e232f0ca901f2020a95391c70ae95f69403b0ca334a0e99a789fa8f0"
+        },
+        {
+          "scan_page": 92,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9c75228065424bcae2b642d08b6d3102c7ade489bfe87af1af701d629d4b53a0"
+        },
+        {
+          "scan_page": 93,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ffec95c158ccdd2faa26517d092684df2d44a82ddf4637a7e0a332044fdc7eb2"
+        }
+      ],
+      "pdf_sha256": "1e48da2b22d7fcbec92a143d7c44673992d6ddb9f71bc23abc77541cce74f33e",
+      "pdf_bytes": 10276580,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.17",
+      "first_candidate_page": 91,
+      "last_candidate_page": 95,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 91,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "13c494b6e232f0ca901f2020a95391c70ae95f69403b0ca334a0e99a789fa8f0"
+        },
+        {
+          "scan_page": 92,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9c75228065424bcae2b642d08b6d3102c7ade489bfe87af1af701d629d4b53a0"
+        },
+        {
+          "scan_page": 93,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ffec95c158ccdd2faa26517d092684df2d44a82ddf4637a7e0a332044fdc7eb2"
+        },
+        {
+          "scan_page": 94,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5e353906b95ab6b0814c4f85a94bd8aa8faa98a2e46fe9b8eaa36e4bdab64f6d"
+        },
+        {
+          "scan_page": 95,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1d629b7405615b546b87e2782318f6167363bad76d4f2b06ae576e9ccfc2f31f"
+        }
+      ],
+      "pdf_sha256": "7ce3ed9f7b4fd3986855d16ddfb7a739cb2243461a23b2c7ad776fefee8093a6",
+      "pdf_bytes": 8874271,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.18",
+      "first_candidate_page": 95,
+      "last_candidate_page": 98,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 95,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1d629b7405615b546b87e2782318f6167363bad76d4f2b06ae576e9ccfc2f31f"
+        },
+        {
+          "scan_page": 96,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "fd091c1b9479f60a2d0d90ff93f29b6d20acd7ce014b323fafbdc67e103fed23"
+        },
+        {
+          "scan_page": 97,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0fe9446534ecbf73e24d82fb120635aaa53581bbfcf4f5da680cc6c8d3e59732"
+        },
+        {
+          "scan_page": 98,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "53a7b4c9bfda8c43b1fc2ecb9a9efa73e8959cd7e99d98b99aad1c70d69cac28"
+        }
+      ],
+      "pdf_sha256": "c4d440da80339e52dbab88e12f8b55bba5e0c10142c3aff0254d729bb6251b60",
+      "pdf_bytes": 6868155,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.19",
+      "first_candidate_page": 97,
+      "last_candidate_page": 101,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 97,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0fe9446534ecbf73e24d82fb120635aaa53581bbfcf4f5da680cc6c8d3e59732"
+        },
+        {
+          "scan_page": 98,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "53a7b4c9bfda8c43b1fc2ecb9a9efa73e8959cd7e99d98b99aad1c70d69cac28"
+        },
+        {
+          "scan_page": 99,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "229bcf55c439dfbd52502b9275a88d618eca99a189f15a9468b806335452db0d"
+        },
+        {
+          "scan_page": 100,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b8e7865695df94d3d84d83fbe81961eccc218292bbf555c6d76c4a936864b82e"
+        },
+        {
+          "scan_page": 101,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8955e529e6b59faa2fe8dfdccd9eaed4a402c804418f711693bc83c708fd3473"
+        }
+      ],
+      "pdf_sha256": "d432cb4540edd91d04bf92d3c77c2a9c7ffdc2a4f0183954449c2209e055db9a",
+      "pdf_bytes": 8153760,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.20",
+      "first_candidate_page": 100,
+      "last_candidate_page": 103,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 100,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b8e7865695df94d3d84d83fbe81961eccc218292bbf555c6d76c4a936864b82e"
+        },
+        {
+          "scan_page": 101,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8955e529e6b59faa2fe8dfdccd9eaed4a402c804418f711693bc83c708fd3473"
+        },
+        {
+          "scan_page": 102,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b7294b9a0012c8b606fdc12e0ccf1b847eb1f3c901394336f1bf12a40640d374"
+        },
+        {
+          "scan_page": 103,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3fefd9375aa9d3a9fb93fe4e93c688acc8d21a2125aded619ea1f12b051f5b7d"
+        }
+      ],
+      "pdf_sha256": "82100d49301d896d655713fcb612551abbfc0a697bc563e719bb8b89798d96a0",
+      "pdf_bytes": 5996440,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.21",
+      "first_candidate_page": 103,
+      "last_candidate_page": 106,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 103,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3fefd9375aa9d3a9fb93fe4e93c688acc8d21a2125aded619ea1f12b051f5b7d"
+        },
+        {
+          "scan_page": 104,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4c89f7e8f10eadcb1471866913c435d5d2070911d096ec546d7e5d6a9388c0f3"
+        },
+        {
+          "scan_page": 105,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "249e3c10b4885b1ce03151de3b6362754257b7c091a6933cf588d081323a4042"
+        },
+        {
+          "scan_page": 106,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c5940eedd9378744cf928e431b0aca2d6583a0585db2a7b6e2da49415fadafb1"
+        }
+      ],
+      "pdf_sha256": "e15358ccdd592ca1bcf96ce6c751c68dc71dcdb65f87e99146fffa4d2323f7c5",
+      "pdf_bytes": 5969777,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.22",
+      "first_candidate_page": 105,
+      "last_candidate_page": 111,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 105,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "249e3c10b4885b1ce03151de3b6362754257b7c091a6933cf588d081323a4042"
+        },
+        {
+          "scan_page": 106,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c5940eedd9378744cf928e431b0aca2d6583a0585db2a7b6e2da49415fadafb1"
+        },
+        {
+          "scan_page": 107,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d43b385851f7f140514e471e1d05c0530f92f673fcabae6d2342d8b36cccff97"
+        },
+        {
+          "scan_page": 108,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "536dd9023894cc666fdd4e3cadf8f41aaa66faa113a0c4d360df02040523f7d8"
+        },
+        {
+          "scan_page": 109,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "55445b6f7cfaa358202edd519751a5bba492367c3ad953272bb82933235d4083"
+        },
+        {
+          "scan_page": 110,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "715ce781124de0a0d725d59edb4dc6f23d13a1ddf28fd7571179282b63cc4fcc"
+        },
+        {
+          "scan_page": 111,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e3696fc90a324e122f2d3ab43cb00e3074f52ba9f0c4c2ec563e906ecde5764e"
+        }
+      ],
+      "pdf_sha256": "7f3bb0a4fad4d16bf56e41d3f60ac7bb05292c5de9985b32634c950bcd061878",
+      "pdf_bytes": 10743584,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.23",
+      "first_candidate_page": 111,
+      "last_candidate_page": 115,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 111,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e3696fc90a324e122f2d3ab43cb00e3074f52ba9f0c4c2ec563e906ecde5764e"
+        },
+        {
+          "scan_page": 112,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0951fcf7e48182e4c9b0e8c4d2565e9607db10527d82202e48d4a50708a0f6bf"
+        },
+        {
+          "scan_page": 113,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "bfe6db455dc76631d9588166e5a75b748c6278c0c074110b54a3ef9b5fb1e4f1"
+        },
+        {
+          "scan_page": 114,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "84c939fcaa8531a700d4eb5eb493f906507963180b0b956a938075f4cfc8f349"
+        },
+        {
+          "scan_page": 115,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e0d38dce558ef4fd7f5b150bdfcb7226900b3363921f4484f06a94357fe426cb"
+        }
+      ],
+      "pdf_sha256": "dae3692c32d1412d60805fed841a129cc87eaaa5dda24382a21cfbf3f9f77a5d",
+      "pdf_bytes": 7061474,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.24",
+      "first_candidate_page": 114,
+      "last_candidate_page": 119,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 114,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "84c939fcaa8531a700d4eb5eb493f906507963180b0b956a938075f4cfc8f349"
+        },
+        {
+          "scan_page": 115,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e0d38dce558ef4fd7f5b150bdfcb7226900b3363921f4484f06a94357fe426cb"
+        },
+        {
+          "scan_page": 116,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "98602181bf754f75f7bd26c883d4345f9a7fec059b04d7f0bd0169fc7491d6e2"
+        },
+        {
+          "scan_page": 117,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8ceb9ebf72fd08bc46cb67b295d1fe6b00a524942a22c1c317eaf8275464b84c"
+        },
+        {
+          "scan_page": 118,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "78da891ab1f482e5307ae002df0d46e0e287e7656829010872d7bb1cecb28288"
+        },
+        {
+          "scan_page": 119,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "717d84d5cfbe4269bd7fca7d79e257733e0e3c7a4a70415781a9351588e86c96"
+        }
+      ],
+      "pdf_sha256": "26fecbbfcccb9f181aea9e30f700d8c3ab577e1ed02cdade36caf77cd3328c1f",
+      "pdf_bytes": 8569635,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.25",
+      "first_candidate_page": 118,
+      "last_candidate_page": 123,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 118,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "78da891ab1f482e5307ae002df0d46e0e287e7656829010872d7bb1cecb28288"
+        },
+        {
+          "scan_page": 119,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "717d84d5cfbe4269bd7fca7d79e257733e0e3c7a4a70415781a9351588e86c96"
+        },
+        {
+          "scan_page": 120,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ff1233b14f14ebf16e4e1acddc4df252829500afdf879661fa5f70e6a1f176dc"
+        },
+        {
+          "scan_page": 121,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f60b52fec91d7fdfdc1011950f10884bdb6833736bd6efad994f8a416da3a97c"
+        },
+        {
+          "scan_page": 122,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "346bad2ccd708a3aa700e08ed7f1d8058f1aa44c5ec94c0d2691402f05011f57"
+        },
+        {
+          "scan_page": 123,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b20bc30fb11ae64ce61e5e1cf9ac28470347508097144e856aa345e37b2046ac"
+        }
+      ],
+      "pdf_sha256": "d6c02708594b6abc20f79916b2810db69b97fff869d46dc9c5f748c0ed0e5eff",
+      "pdf_bytes": 10248633,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.26",
+      "first_candidate_page": 122,
+      "last_candidate_page": 129,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 122,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "346bad2ccd708a3aa700e08ed7f1d8058f1aa44c5ec94c0d2691402f05011f57"
+        },
+        {
+          "scan_page": 123,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b20bc30fb11ae64ce61e5e1cf9ac28470347508097144e856aa345e37b2046ac"
+        },
+        {
+          "scan_page": 124,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "99fc6cc96904676eab187e218da49d6b9bf00197e41396369080bb6271b92002"
+        },
+        {
+          "scan_page": 125,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8a3d7800f484ec0fb4b6d227ba299d2226c65544d4d3b4e466f821d3b5ab3b85"
+        },
+        {
+          "scan_page": 126,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "52e2b82c25b6f27036cb297eebbb133789b94b37306c546239c012bc4b37311a"
+        },
+        {
+          "scan_page": 127,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "99cf1fdf8ae77d0fff78fa83b660f1b51b4339a50286c9c0c22179c65682eb6c"
+        },
+        {
+          "scan_page": 128,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7f6bc3358585a3dd8a3d2147443c813c59897868d8f57f5b53570abd3861cade"
+        },
+        {
+          "scan_page": 129,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5faa92354c7bba8a1983247406e37a47caf1c03913a8c117e83c930b0628f8a0"
+        }
+      ],
+      "pdf_sha256": "61abc38463bb62beb822858e7e9b814963dfd250b62d0c4f3e793d1dc9429d4c",
+      "pdf_bytes": 14646381,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.27",
+      "first_candidate_page": 127,
+      "last_candidate_page": 131,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 127,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "99cf1fdf8ae77d0fff78fa83b660f1b51b4339a50286c9c0c22179c65682eb6c"
+        },
+        {
+          "scan_page": 128,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7f6bc3358585a3dd8a3d2147443c813c59897868d8f57f5b53570abd3861cade"
+        },
+        {
+          "scan_page": 129,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5faa92354c7bba8a1983247406e37a47caf1c03913a8c117e83c930b0628f8a0"
+        },
+        {
+          "scan_page": 130,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8412a2b87082497526d0b3d0426b9dd1f67532fa1fa479e7c14e124dbe7fb265"
+        },
+        {
+          "scan_page": 131,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "858aa659628261e3ce10d7c547f5976932963257c06315231c5cf0ad060fc744"
+        }
+      ],
+      "pdf_sha256": "443b37554fd935d58056f7145fe7819bd401a58e7f009f4950bec888781af577",
+      "pdf_bytes": 9061059,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.28",
+      "first_candidate_page": 131,
+      "last_candidate_page": 138,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 131,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "858aa659628261e3ce10d7c547f5976932963257c06315231c5cf0ad060fc744"
+        },
+        {
+          "scan_page": 132,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cc22d12df692be4f15f3b98d60e2b1d40c1f9f589bc50bedfb22bc73d367ebba"
+        },
+        {
+          "scan_page": 133,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "793658429c8e9b5ad168a8a3422f77d10729cc8e42c689b98e8546b1c871146e"
+        },
+        {
+          "scan_page": 134,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4ba1e4d424112e8e3290a69026ca9718e5f01c6f9739388783c6e2f1bca0afe5"
+        },
+        {
+          "scan_page": 135,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3f69ea248d34181e3c958ad82aea022991be4c43544ff5502fb4b2407c7aef78"
+        },
+        {
+          "scan_page": 136,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7aae8ef2123b1e5ae28628b58e87e52fffcfedb050736d7d0dc3f78c8d1ce4cb"
+        },
+        {
+          "scan_page": 137,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5b03f33d3a83f6a58632f90107efd43b1e40850973d99d605a320b213e18bd2b"
+        },
+        {
+          "scan_page": 138,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e3ed9a42654d8d5b952e0298404a37435479198c147edfdf98e942781f8f5b3f"
+        }
+      ],
+      "pdf_sha256": "8d43efe37a966a6c17f071b36d84db636e7f2e75de39fff90d7a8833af1166f3",
+      "pdf_bytes": 12823240,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.29",
+      "first_candidate_page": 137,
+      "last_candidate_page": 143,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 137,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5b03f33d3a83f6a58632f90107efd43b1e40850973d99d605a320b213e18bd2b"
+        },
+        {
+          "scan_page": 138,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e3ed9a42654d8d5b952e0298404a37435479198c147edfdf98e942781f8f5b3f"
+        },
+        {
+          "scan_page": 139,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "23ce45683707e99a08c2df3813f4226dc6d534218985b7190fcc7ce8fb086798"
+        },
+        {
+          "scan_page": 140,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "6c4f5fce008241b9b061dafd5858c6e854c38ccca46088b9cbd846c9bdc36a40"
+        },
+        {
+          "scan_page": 141,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "536f938722298f6af939516986842c22c6ae2f88a477d92f87dd4cf9899ee38b"
+        },
+        {
+          "scan_page": 142,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "eff283680391a4d4fc2a8cb5b85e72afca38e6d2a37269f975d2dd479c6dc7a8"
+        },
+        {
+          "scan_page": 143,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5fe1137725cc4f44b8c9494493945f7488c7456f343ed967b1b77262dde869a4"
+        }
+      ],
+      "pdf_sha256": "bc01800062eeb75520d2a174dc4c28395ade9a75740a6f92d8f2ce7d886ed4e9",
+      "pdf_bytes": 10632315,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.30",
+      "first_candidate_page": 143,
+      "last_candidate_page": 150,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 143,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5fe1137725cc4f44b8c9494493945f7488c7456f343ed967b1b77262dde869a4"
+        },
+        {
+          "scan_page": 144,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ae5d4e0a29e2d86d0c83212b5af63a1c2d406800fd5cedb26c25e7787e231b0c"
+        },
+        {
+          "scan_page": 145,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c49d2d32ad2b0b9ca8daa49a6a8ae6c67732d183d210e612ef6293a25e4c59ff"
+        },
+        {
+          "scan_page": 146,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f467872df3c18abb1386c503bda6545aadb86070c369e7a3f1980802c8846cab"
+        },
+        {
+          "scan_page": 147,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "85a454af5652680cf1bbc895aa6308c0f8dfe7576dc1c21d9aa1c7e91d73699c"
+        },
+        {
+          "scan_page": 148,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "24b6ae7b2bbe4f1371d0ca863cfcb3e0a613a45ac49293edd908cce4fbddb93e"
+        },
+        {
+          "scan_page": 149,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ee5931cedfa45681d3926fae44ce9d27eb95fd04d9e0bc6a5975ce66af71d265"
+        },
+        {
+          "scan_page": 150,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "72b86122231edd922fc05d37ecebef387ce9e88aaeaecf4cf06bf3d433a79a8c"
+        }
+      ],
+      "pdf_sha256": "0c473dd88734c97aaf86b5910d54b288b4a8b6c57ef1d8f62f29392ba15207ed",
+      "pdf_bytes": 13301559,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.31",
+      "first_candidate_page": 149,
+      "last_candidate_page": 153,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 149,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ee5931cedfa45681d3926fae44ce9d27eb95fd04d9e0bc6a5975ce66af71d265"
+        },
+        {
+          "scan_page": 150,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "72b86122231edd922fc05d37ecebef387ce9e88aaeaecf4cf06bf3d433a79a8c"
+        },
+        {
+          "scan_page": 151,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "bb4b2e837962266678a2ce88ec7adf1dbd4a600771f809704fd4217fd691914b"
+        },
+        {
+          "scan_page": 152,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0420be9786960950df8ac066d05eb743dd59dbc9d844cee23abfb026151e6e7e"
+        },
+        {
+          "scan_page": 153,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0e927f4b1ee38bfff7e1985fa5616545510b575b75beaf7eaa0ec56eccc532ed"
+        }
+      ],
+      "pdf_sha256": "13dbff74b153fbe9ee84d8b315bb3df0525fec38543fe3cf1a2d1f7cdd6602b7",
+      "pdf_bytes": 8465176,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.32",
+      "first_candidate_page": 153,
+      "last_candidate_page": 157,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 153,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0e927f4b1ee38bfff7e1985fa5616545510b575b75beaf7eaa0ec56eccc532ed"
+        },
+        {
+          "scan_page": 154,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c95dde5e6ff850e76dd15782243f35ca4aaaa979526ec9c08782a07548ec3eae"
+        },
+        {
+          "scan_page": 155,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5cfbd05d5aa9ac8b0f3445929ce4780d7c1a30e9bdeaa3ec2bc5755aa484aa12"
+        },
+        {
+          "scan_page": 156,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "91ea99608585df5cbe7c4da921004a97cb8ee35fd4b747b7cde85491510b1958"
+        },
+        {
+          "scan_page": 157,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b4266f62b05061e4e13d9cd229bcef14945f72ca7fb4741323f1d0df4faa5641"
+        }
+      ],
+      "pdf_sha256": "ca20e2ce1b6daccb1187591b735b7693d98d4ad35c49f8da702d2a0e4ebb6791",
+      "pdf_bytes": 8608035,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.33",
+      "first_candidate_page": 157,
+      "last_candidate_page": 163,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 157,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b4266f62b05061e4e13d9cd229bcef14945f72ca7fb4741323f1d0df4faa5641"
+        },
+        {
+          "scan_page": 158,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "527920ea3b453e4991b4c40a19eda2c262f9d54732a3893ed16394f3aa63f065"
+        },
+        {
+          "scan_page": 159,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "63effdccf765ede21157bd5606c983b6ec36d3035c0410c728c3d32a3083d656"
+        },
+        {
+          "scan_page": 160,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1a40d50f8545b31b529e6586a6fe8e94c0f45d01afa9e04ab76fae29592e2148"
+        },
+        {
+          "scan_page": 161,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ac3a622a3edc4dd68455464d52728f75c92272ed86fa6c31da5c2e1d631ab0e2"
+        },
+        {
+          "scan_page": 162,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "635e552997789a09eb320c3b6bfdac1d5a82dbc293a2d0568801dff23cf49459"
+        },
+        {
+          "scan_page": 163,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "155dd2372411fdcb782c5677086d473e903397654e47981a39107aa02d652bc5"
+        }
+      ],
+      "pdf_sha256": "ef60e76e66b1610992d6c299a9a543fb76d2baae29e36c7caaa8768f3a0013b8",
+      "pdf_bytes": 11954451,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.34",
+      "first_candidate_page": 162,
+      "last_candidate_page": 166,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 162,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "635e552997789a09eb320c3b6bfdac1d5a82dbc293a2d0568801dff23cf49459"
+        },
+        {
+          "scan_page": 163,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "155dd2372411fdcb782c5677086d473e903397654e47981a39107aa02d652bc5"
+        },
+        {
+          "scan_page": 164,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "15edbab2e72e091efb4f207b54d034d87e48d299bf5c0dc6eebd26430a6c6ad6"
+        },
+        {
+          "scan_page": 165,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "23944028d9c3dbe7ad0695344fc1a632b9875303ae3d090c148a2b8351c59896"
+        },
+        {
+          "scan_page": 166,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f8767ebe09d3d9217c401c27753821da171ee0a2893241a4faf44dd40d7b6805"
+        }
+      ],
+      "pdf_sha256": "4f7cae548082a3de89dc6ed9dd6c8f9167629334f161f191a329937fb311ad50",
+      "pdf_bytes": 8479766,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.35",
+      "first_candidate_page": 165,
+      "last_candidate_page": 168,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 165,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "23944028d9c3dbe7ad0695344fc1a632b9875303ae3d090c148a2b8351c59896"
+        },
+        {
+          "scan_page": 166,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f8767ebe09d3d9217c401c27753821da171ee0a2893241a4faf44dd40d7b6805"
+        },
+        {
+          "scan_page": 167,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b7e3579545ff772ed79f8c8863279247d926bee038a9c156cb3049f435b16721"
+        },
+        {
+          "scan_page": 168,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a60f485da6aa84e9de32f7aec7043dc5fa997f22a53c1bc86527a381f51a7a82"
+        }
+      ],
+      "pdf_sha256": "2afa72f50571390facf104f508ad4d7278080e0771ed805703c4a55cb8e80d73",
+      "pdf_bytes": 6669752,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.36",
+      "first_candidate_page": 167,
+      "last_candidate_page": 170,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 167,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b7e3579545ff772ed79f8c8863279247d926bee038a9c156cb3049f435b16721"
+        },
+        {
+          "scan_page": 168,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a60f485da6aa84e9de32f7aec7043dc5fa997f22a53c1bc86527a381f51a7a82"
+        },
+        {
+          "scan_page": 169,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2469aee742cdb0878f7ac101ef3aa01997e36042752e1c75f97c843faa413f78"
+        },
+        {
+          "scan_page": 170,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d0af50b77745124f64ec869602beb0bfe58cf7d39fdc84e4b54fdbddd570b1e3"
+        }
+      ],
+      "pdf_sha256": "6f7f65f46e1b36b2ea48bc7611c96d09d11260bfe105e828a63e1f2ce1b94771",
+      "pdf_bytes": 6425783,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.37",
+      "first_candidate_page": 169,
+      "last_candidate_page": 174,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 169,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2469aee742cdb0878f7ac101ef3aa01997e36042752e1c75f97c843faa413f78"
+        },
+        {
+          "scan_page": 170,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d0af50b77745124f64ec869602beb0bfe58cf7d39fdc84e4b54fdbddd570b1e3"
+        },
+        {
+          "scan_page": 171,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ff1b04b4f5a49ad523cc67e98ef0315e9a1d7a72eda2697e73d76b571a337072"
+        },
+        {
+          "scan_page": 172,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "36aff046bd5e40126abc0a2b447a71aad3c4748eb7a3802f7de0f87cf099bb0e"
+        },
+        {
+          "scan_page": 173,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b179a29a0c9e30fb8c3ff5502f785acfb355a4d5858a81aac72192bc4d88231a"
+        },
+        {
+          "scan_page": 174,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b83563c586e70a8c3cb1c3b93a571061400d526a50c780a38e4867cec7563fe2"
+        }
+      ],
+      "pdf_sha256": "088696c2137e140e690b4939859ab416aa5b0a48f3d635ea6dce06ce2723b1fb",
+      "pdf_bytes": 10022974,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.38",
+      "first_candidate_page": 172,
+      "last_candidate_page": 178,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 172,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "36aff046bd5e40126abc0a2b447a71aad3c4748eb7a3802f7de0f87cf099bb0e"
+        },
+        {
+          "scan_page": 173,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b179a29a0c9e30fb8c3ff5502f785acfb355a4d5858a81aac72192bc4d88231a"
+        },
+        {
+          "scan_page": 174,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b83563c586e70a8c3cb1c3b93a571061400d526a50c780a38e4867cec7563fe2"
+        },
+        {
+          "scan_page": 175,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2c9ee35cdd6a30b13bf6a4fed94d6c3e19dc94347dd0a06a262a666af47ec660"
+        },
+        {
+          "scan_page": 176,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "466c7e2d7c207f0ba80aac4ea2abab8f97af1c901403a0b96a20823773c60897"
+        },
+        {
+          "scan_page": 177,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "51edc004d37d14b54a50a2d350a30844e150675eaf44623773cc36c14d468f7b"
+        },
+        {
+          "scan_page": 178,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "648061beaff9273fc4cfb3a52c482ae79a89bb56f53339b006741abf3e586ea0"
+        }
+      ],
+      "pdf_sha256": "9af28900cc9c4dd8d51c52290c2073bb152fb3a2dfe00336d46f316951b70db3",
+      "pdf_bytes": 12484273,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.39",
+      "first_candidate_page": 178,
+      "last_candidate_page": 179,
+      "pages": 2,
+      "page_images": [
+        {
+          "scan_page": 178,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "648061beaff9273fc4cfb3a52c482ae79a89bb56f53339b006741abf3e586ea0"
+        },
+        {
+          "scan_page": 179,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0e9f2e586a2e9673f20380aee9263c287f4e8fd3d8dcb41c5012faf30a33ef98"
+        }
+      ],
+      "pdf_sha256": "b32dcf7080e1d60e2ec9f8d307a5279343d622bf7e8589e7c3aa0d5f69a4b517",
+      "pdf_bytes": 3980539,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.40",
+      "first_candidate_page": 179,
+      "last_candidate_page": 186,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 179,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0e9f2e586a2e9673f20380aee9263c287f4e8fd3d8dcb41c5012faf30a33ef98"
+        },
+        {
+          "scan_page": 180,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2a1485778c127a68c74a5fb45d34c749b3607103be5b14bce6e568fc4c966d59"
+        },
+        {
+          "scan_page": 181,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "bc94bca79913b54fd5fe98f5c2c119c9aad94eb6615e842cb387348ac8d51962"
+        },
+        {
+          "scan_page": 182,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3a843e133b1e0689b2567020fb8ef3fc230f2d54cd34a3c3f8a5e01a46c0856d"
+        },
+        {
+          "scan_page": 183,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f6d56c329355e75ca4415cf6aa37486c5dcf04336bbc5fd75be6d3a585cf8198"
+        },
+        {
+          "scan_page": 184,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1816e60423e48734bb1ed89e09fdc48d6e0c269b63b09011aba97e7ec672a630"
+        },
+        {
+          "scan_page": 185,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9413439d1259755be7ca7dcc55557278e245e0a9e6ca164d551f888dd024de4b"
+        },
+        {
+          "scan_page": 186,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "de74dc9e5a9ab088cebadb126b9e6fa76514deceb8580890be7d6cfb6aa2b116"
+        }
+      ],
+      "pdf_sha256": "df695396ed90bcb70039b5ff76381020c873c018314bfa848cd98d09bc968b2e",
+      "pdf_bytes": 12954467,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.41",
+      "first_candidate_page": 185,
+      "last_candidate_page": 192,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 185,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9413439d1259755be7ca7dcc55557278e245e0a9e6ca164d551f888dd024de4b"
+        },
+        {
+          "scan_page": 186,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "de74dc9e5a9ab088cebadb126b9e6fa76514deceb8580890be7d6cfb6aa2b116"
+        },
+        {
+          "scan_page": 187,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "6af5e04d94f55adfa181674743efc50257fff686324c7c4591dde39147503d41"
+        },
+        {
+          "scan_page": 188,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a322de6bdd2b8007c75e2434aba1cb40362406abe43a1ce107f8f2f05a75935c"
+        },
+        {
+          "scan_page": 189,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "99b1d12777e8f51a9ac5097b928e8fda6a9de30abc55806076d68e45d93b70ad"
+        },
+        {
+          "scan_page": 190,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8a2cdcba31f218867dda9182b73674aee43f029528ac71dfd5423b7f2266131e"
+        },
+        {
+          "scan_page": 191,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4ffc6bc6d0458469f9e3e2ade15886055aeeadad2e21850c21489d7a299d7d5c"
+        },
+        {
+          "scan_page": 192,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "76612f19c5766d721d5ba0fd5fbac1280a918a2bdf5950813de94b4a677942e3"
+        }
+      ],
+      "pdf_sha256": "50c3255a71aed11858fefdf5f2ad3ad4003b942ea11a5932d64c7c40a521c5e6",
+      "pdf_bytes": 12490391,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.42",
+      "first_candidate_page": 190,
+      "last_candidate_page": 197,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 190,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8a2cdcba31f218867dda9182b73674aee43f029528ac71dfd5423b7f2266131e"
+        },
+        {
+          "scan_page": 191,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4ffc6bc6d0458469f9e3e2ade15886055aeeadad2e21850c21489d7a299d7d5c"
+        },
+        {
+          "scan_page": 192,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "76612f19c5766d721d5ba0fd5fbac1280a918a2bdf5950813de94b4a677942e3"
+        },
+        {
+          "scan_page": 193,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "6be1121545eaf90c748897e01011f9e55e83a50adc03dec829f6a8105972306e"
+        },
+        {
+          "scan_page": 194,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "98ae20ae29cca7fd18353decc41db6b3ad458e04b6aa321f3e7151d420e834a8"
+        },
+        {
+          "scan_page": 195,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d26e590a56edbba173129a9f6ecd0f855aabd737247015a4fbad5ee2e0069917"
+        },
+        {
+          "scan_page": 196,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e5d5f7a68f77762ad08126bb0d61e59feab4b56c134f8af1981a4fd5b0ffc83c"
+        },
+        {
+          "scan_page": 197,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3305e37aa221aeb265014068aeaa7749d14aeac028a4ac45ed19b0c68f6ac605"
+        }
+      ],
+      "pdf_sha256": "4a3eec214d6640de88df15a2734c39444a97a934dfee4e41d9e23988e31419a6",
+      "pdf_bytes": 12275640,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.43",
+      "first_candidate_page": 195,
+      "last_candidate_page": 203,
+      "pages": 9,
+      "page_images": [
+        {
+          "scan_page": 195,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d26e590a56edbba173129a9f6ecd0f855aabd737247015a4fbad5ee2e0069917"
+        },
+        {
+          "scan_page": 196,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e5d5f7a68f77762ad08126bb0d61e59feab4b56c134f8af1981a4fd5b0ffc83c"
+        },
+        {
+          "scan_page": 197,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3305e37aa221aeb265014068aeaa7749d14aeac028a4ac45ed19b0c68f6ac605"
+        },
+        {
+          "scan_page": 198,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ba7b64df7f87e6b388e80f14940d1c4414b53120a3243aad8b30c38c107acc0b"
+        },
+        {
+          "scan_page": 199,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0288af76ac95226565d991a56b679abf1c87b89c344aac8ea8d96572f95b11be"
+        },
+        {
+          "scan_page": 200,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ae7ccbf189f26cb9e5c170c5aa74c69ec73da4eb1ab08d89fc8e9c34e95f90a9"
+        },
+        {
+          "scan_page": 201,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a74b3a023b13b6b8b2f7ef4ab99d2ba8a28f3a25f23b5dc0b0655d6e0c81f128"
+        },
+        {
+          "scan_page": 202,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "80ab547753683c6b48ea6e304b3572dd2e1a52ae972bc37155e17868f2333075"
+        },
+        {
+          "scan_page": 203,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0f40a914b9ac3faf07c757a9eeb0f791e7a0bf9d36afc62b517f6558581ab786"
+        }
+      ],
+      "pdf_sha256": "64c53e330663f4c7302b9ff00f088fe3ec76f33be0d872ed0d827b43194b973d",
+      "pdf_bytes": 14668634,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.44",
+      "first_candidate_page": 202,
+      "last_candidate_page": 209,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 202,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "80ab547753683c6b48ea6e304b3572dd2e1a52ae972bc37155e17868f2333075"
+        },
+        {
+          "scan_page": 203,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0f40a914b9ac3faf07c757a9eeb0f791e7a0bf9d36afc62b517f6558581ab786"
+        },
+        {
+          "scan_page": 204,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "957de1d0cb988330bf4e0601459bf6f18969bb1d4616b234e6924396fa14ab24"
+        },
+        {
+          "scan_page": 205,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "28bdb0b6281a4cf0c218505166dd3052a477cabcb6e634342d2fb1c57745904d"
+        },
+        {
+          "scan_page": 206,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4434b1d4ed769b13edb01a18054baa27918ed7a99befbeab29961b5ca4cc70de"
+        },
+        {
+          "scan_page": 207,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5717aa006a6ce53a27e75ef00a5c24fc9d2897cc56d21ab3a2b7a4122a7c6ec6"
+        },
+        {
+          "scan_page": 208,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4734e64213ca02357c33a45803a2f338ff0b3620ebf3a64fd04a40a397404554"
+        },
+        {
+          "scan_page": 209,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "aaa25a9c5a183f59fdc4784a6ca586ad4e502fa6b74457126715933bdb402563"
+        }
+      ],
+      "pdf_sha256": "07aa98a85eadead5fdd24d24357c86e25c5da28c53491e8e3bc3fb30c7f52d87",
+      "pdf_bytes": 13114458,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.45",
+      "first_candidate_page": 208,
+      "last_candidate_page": 215,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 208,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4734e64213ca02357c33a45803a2f338ff0b3620ebf3a64fd04a40a397404554"
+        },
+        {
+          "scan_page": 209,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "aaa25a9c5a183f59fdc4784a6ca586ad4e502fa6b74457126715933bdb402563"
+        },
+        {
+          "scan_page": 210,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a6adefcc6cb436174f0f00dbc19f13439205c6ee8b563fbb676bf9bcc18386ae"
+        },
+        {
+          "scan_page": 211,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f88f207e99dbd21590eb1a105b3bf6e5cfb0a71e0fdfde6feb51d4a205611b16"
+        },
+        {
+          "scan_page": 212,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "6c1492a00caf9181755ae52b326466147fdd25a7d45dc0f85672c0e7e3bcbded"
+        },
+        {
+          "scan_page": 213,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2a081da0093053ecbae9b3745a07d68f2bdf1567e1cfb79c991788f38246a872"
+        },
+        {
+          "scan_page": 214,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "838e2e3b053d17145bcbd3681f0ab66f9f989716b2ae33e2d451699774f6f756"
+        },
+        {
+          "scan_page": 215,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4fcdb00afec227cf0b65bd4a9de76aec0e2dc0ddd52db47a6c60f807df02ef38"
+        }
+      ],
+      "pdf_sha256": "8311e7bc5da09827c0cb226cbedd0a32f4f878d33d81cdd8a903baa9f0e725f8",
+      "pdf_bytes": 13079635,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.46",
+      "first_candidate_page": 214,
+      "last_candidate_page": 219,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 214,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "838e2e3b053d17145bcbd3681f0ab66f9f989716b2ae33e2d451699774f6f756"
+        },
+        {
+          "scan_page": 215,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4fcdb00afec227cf0b65bd4a9de76aec0e2dc0ddd52db47a6c60f807df02ef38"
+        },
+        {
+          "scan_page": 216,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e047ddd8f83336b4c3c45f44b994c1dd833d253d75f57d25d0150be1ab02f6b1"
+        },
+        {
+          "scan_page": 217,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4e5621bff1bc183cd8c3e2d84914ebead5e831358ae9745a9fb961fc5e9651e2"
+        },
+        {
+          "scan_page": 218,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ff159c5d33ef56af29680077c58c4a1d6a2ec2b79ca255a297e2a6668d7f4659"
+        },
+        {
+          "scan_page": 219,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ca2b30af757aa2895b51dbf0f0339133d0e8639f0b9016dded6552f512c25736"
+        }
+      ],
+      "pdf_sha256": "47b90ed5cd0338da0b41083facb2d407f4303dac3f608f20e422888f6b82a60a",
+      "pdf_bytes": 11240016,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.47",
+      "first_candidate_page": 218,
+      "last_candidate_page": 223,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 218,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ff159c5d33ef56af29680077c58c4a1d6a2ec2b79ca255a297e2a6668d7f4659"
+        },
+        {
+          "scan_page": 219,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ca2b30af757aa2895b51dbf0f0339133d0e8639f0b9016dded6552f512c25736"
+        },
+        {
+          "scan_page": 220,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "059b3499b23c27522627fcc273b66ceb4305b08f917013e993617a91715ba2fe"
+        },
+        {
+          "scan_page": 221,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d511c0bd210acfbb2e7eb17e55af2b3d74265859eeda78b719178a1302f1bef2"
+        },
+        {
+          "scan_page": 222,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f91e30be5921ad53c8a979bcb5529cad55768e039ab5537fa32583ebed74d580"
+        },
+        {
+          "scan_page": 223,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7832a598170da6b587c9804c0113f2f1e7ec6cf1b007d20b9a5dd641e89ece69"
+        }
+      ],
+      "pdf_sha256": "1f5628832d7fe570686190456f212625c561c5dda54cdf3c76917748069ea3ea",
+      "pdf_bytes": 11551963,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.48",
+      "first_candidate_page": 221,
+      "last_candidate_page": 228,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 221,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d511c0bd210acfbb2e7eb17e55af2b3d74265859eeda78b719178a1302f1bef2"
+        },
+        {
+          "scan_page": 222,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f91e30be5921ad53c8a979bcb5529cad55768e039ab5537fa32583ebed74d580"
+        },
+        {
+          "scan_page": 223,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7832a598170da6b587c9804c0113f2f1e7ec6cf1b007d20b9a5dd641e89ece69"
+        },
+        {
+          "scan_page": 224,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cb93796d7c572d23d4ec46bcb839f89b077bded343efdbe44356e9c3037465fc"
+        },
+        {
+          "scan_page": 225,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "99c04650f9e7b4972fcf253703c2aae8326c420dc26f49ebd3509f74b6b25c63"
+        },
+        {
+          "scan_page": 226,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cd378a5133b72b3dc61d987322835efad04fd0837fb85a083fc4dc70cc2ee6b8"
+        },
+        {
+          "scan_page": 227,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "66752a0546e23cf627f24f3a78e76cfd28e64a013371ee7322a559d6e62d8de9"
+        },
+        {
+          "scan_page": 228,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "867d0c0da185c2b3fc9d40d2c7fe2d9b0c8bc5b9d3a8a2b105f7dbb3d8db8d87"
+        }
+      ],
+      "pdf_sha256": "b76b15bbcd660ab9a4bcfa393a5a489d8820e2c62346d40a7d838e5a99f986bc",
+      "pdf_bytes": 15316960,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.49",
+      "first_candidate_page": 226,
+      "last_candidate_page": 235,
+      "pages": 10,
+      "page_images": [
+        {
+          "scan_page": 226,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cd378a5133b72b3dc61d987322835efad04fd0837fb85a083fc4dc70cc2ee6b8"
+        },
+        {
+          "scan_page": 227,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "66752a0546e23cf627f24f3a78e76cfd28e64a013371ee7322a559d6e62d8de9"
+        },
+        {
+          "scan_page": 228,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "867d0c0da185c2b3fc9d40d2c7fe2d9b0c8bc5b9d3a8a2b105f7dbb3d8db8d87"
+        },
+        {
+          "scan_page": 229,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cd66cbcc0e82a92e8b304836f3c617928507c9558f62469f1a15b31444b9ab9a"
+        },
+        {
+          "scan_page": 230,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9e49d0aa327aa4637502c5a8224b388ff852f810789e18436409420635bf6ec9"
+        },
+        {
+          "scan_page": 231,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7a86e9c966f01b6f937e226f9a5d3b7f69dba5828a55d7b9a2a73e41367ebfd4"
+        },
+        {
+          "scan_page": 232,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "369c36b29e60d61ddde148381d3fd8d2f02b987063f083bea6d8b09e52072c39"
+        },
+        {
+          "scan_page": 233,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8f8fa30ae3af67441701d454205720ac9a703166219a19e9575e27c2cee0166b"
+        },
+        {
+          "scan_page": 234,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3cdac2840de157284572a5e51539e2922607c4054b0bd83a8012f0798b3811d0"
+        },
+        {
+          "scan_page": 235,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "6e5c751f2b92834782ff3f212a410206f0f01a156334f5af020fc237bcef1039"
+        }
+      ],
+      "pdf_sha256": "0eba1c0e742860f60f14bce1c649a9decb1708b985de3edcc318a3c378f2dd64",
+      "pdf_bytes": 18375118,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.50",
+      "first_candidate_page": 234,
+      "last_candidate_page": 237,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 234,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3cdac2840de157284572a5e51539e2922607c4054b0bd83a8012f0798b3811d0"
+        },
+        {
+          "scan_page": 235,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "6e5c751f2b92834782ff3f212a410206f0f01a156334f5af020fc237bcef1039"
+        },
+        {
+          "scan_page": 236,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1ae6a4af4f0e1db07b58659fdbf43f6733d848b490260a9baeb5bc8d7651e35f"
+        },
+        {
+          "scan_page": 237,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8dcf851543d975d060138a3a723cd13c2cd5e5ac9a73487faf936c5491b532cd"
+        }
+      ],
+      "pdf_sha256": "5d1738eeab2c36132740c616f8edea55dcfdc7d5735414fa24a5dcc189cb971e",
+      "pdf_bytes": 7116965,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.51",
+      "first_candidate_page": 237,
+      "last_candidate_page": 244,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 237,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8dcf851543d975d060138a3a723cd13c2cd5e5ac9a73487faf936c5491b532cd"
+        },
+        {
+          "scan_page": 238,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ece8380f8475760389cdb3fc7043ab60f0fa2e08f6a3faad1136f0249bac1de5"
+        },
+        {
+          "scan_page": 239,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "731d155c554172c42a8d76c71690edf04e76cf44fb0f91df9c4280c0ece549dc"
+        },
+        {
+          "scan_page": 240,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "11ea57fc42fa0eb515a32b3f42b2d77fe52f77651b360e7a6e906817f4a47984"
+        },
+        {
+          "scan_page": 241,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "bc853c780461781eb2ad87fcc07694a911b5c9bf6b224caa722681d0e8ac6b59"
+        },
+        {
+          "scan_page": 242,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2ecfe3496816de9ac4682287c14adfe6fd531c04d47b966d5077b836189eb04f"
+        },
+        {
+          "scan_page": 243,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7ae32659ab29aab9d9bbad9b146e423c86d4174f8f82c8c88f1b1eda43fcdc62"
+        },
+        {
+          "scan_page": 244,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e12d32b7bb621b52b9327e0833fd16fd138140235516f20a6781bbe7740d5548"
+        }
+      ],
+      "pdf_sha256": "e87e33ec9297dfc8fd3b78078715ed132285c3003b4df51e4741fefee605f865",
+      "pdf_bytes": 14676766,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.52",
+      "first_candidate_page": 242,
+      "last_candidate_page": 249,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 242,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2ecfe3496816de9ac4682287c14adfe6fd531c04d47b966d5077b836189eb04f"
+        },
+        {
+          "scan_page": 243,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7ae32659ab29aab9d9bbad9b146e423c86d4174f8f82c8c88f1b1eda43fcdc62"
+        },
+        {
+          "scan_page": 244,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e12d32b7bb621b52b9327e0833fd16fd138140235516f20a6781bbe7740d5548"
+        },
+        {
+          "scan_page": 245,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b6c91c829ec15205691cabf87c8f146a8711b8f1eb5388c64b736aecd5610bd6"
+        },
+        {
+          "scan_page": 246,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "4fdf74144ed4ac7a8228fa6def6b53daf519ab90e5ebfbcb9f091131f82a2d78"
+        },
+        {
+          "scan_page": 247,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0fa82268960fe3a816c59270cf1550b0b7438694a21b0e69170dbb90bd6a4e27"
+        },
+        {
+          "scan_page": 248,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "35f1aea37553f639bba8fee9f6bd18fcbb42445c2b2695b5f9c101859e515277"
+        },
+        {
+          "scan_page": 249,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d505e12bde1f8b490d5ff2c4b8743c794c004d82a188620714bd863102d6a98a"
+        }
+      ],
+      "pdf_sha256": "88c506ccbf2e82585299fdad828bff8fd720ad1033ea05b6dcb25633592f0f24",
+      "pdf_bytes": 13578178,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.53",
+      "first_candidate_page": 249,
+      "last_candidate_page": 256,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 249,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d505e12bde1f8b490d5ff2c4b8743c794c004d82a188620714bd863102d6a98a"
+        },
+        {
+          "scan_page": 250,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "949f16455ebbd9ab7bd90f1f7d51138209ebd331f454fdd6e91d9357cfbaa6dd"
+        },
+        {
+          "scan_page": 251,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "dc492a8cdd36a22f9f78ca71d8da6202240dd23fee36259184d1bde93f19f858"
+        },
+        {
+          "scan_page": 252,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a531ae4c3f0db582b77129cea4658031ebde3bd30685d689d0a8c25212ea92a9"
+        },
+        {
+          "scan_page": 253,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0489f6421cc3b7549fb83e69661fbe88da7a1721acae6bbcc036adaad11bbbbe"
+        },
+        {
+          "scan_page": 254,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ed1dc8c986877197ae1d6d509f3960d3354b9f03bc13003dd77adfe2e2c0aca3"
+        },
+        {
+          "scan_page": 255,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2e5bcc137e3e0f9e87bdf78ac5fdcb803ad5be1488b31e1f9b0a021a42b0adaa"
+        },
+        {
+          "scan_page": 256,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1883eeed85d373b86108599e2117388a2f9d0591957e767d14050b4796ee6e7b"
+        }
+      ],
+      "pdf_sha256": "3db4a84960ee3736a21a267d28fc08d76eae08847e7899069fe8940425934aa6",
+      "pdf_bytes": 13649713,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.54",
+      "first_candidate_page": 255,
+      "last_candidate_page": 262,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 255,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2e5bcc137e3e0f9e87bdf78ac5fdcb803ad5be1488b31e1f9b0a021a42b0adaa"
+        },
+        {
+          "scan_page": 256,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1883eeed85d373b86108599e2117388a2f9d0591957e767d14050b4796ee6e7b"
+        },
+        {
+          "scan_page": 257,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f5001de28906dc66ad17d285a46cf2e0b2c8e152ededbfc1cb30f9fe71781107"
+        },
+        {
+          "scan_page": 258,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "db4d7e9125fbf0a5024654dbb1f3bb08e39cdd365a01fbae43a45b0091d62e18"
+        },
+        {
+          "scan_page": 259,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a461aec8fa481f26a656c497e81c05e9f137ad68e48b845b6a3bb9b6d2219653"
+        },
+        {
+          "scan_page": 260,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e2939a1277407dbb143cbe2484d50e0d656ff138b8b0ff3fa170391de616c4e8"
+        },
+        {
+          "scan_page": 261,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2d5c9625a46f57a9ff61dd79df3910c9edb52a1b744d4dd44259d8398b420115"
+        },
+        {
+          "scan_page": 262,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3b9462ce44819d739aa7ab67e75cd5fd97d7c34a571bb572a900fae2a7301061"
+        }
+      ],
+      "pdf_sha256": "debea0e89d2da49438a93ceb454e72359b2e326ff6f887aa38d317db87f63e1e",
+      "pdf_bytes": 13967213,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.55",
+      "first_candidate_page": 261,
+      "last_candidate_page": 266,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 261,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2d5c9625a46f57a9ff61dd79df3910c9edb52a1b744d4dd44259d8398b420115"
+        },
+        {
+          "scan_page": 262,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3b9462ce44819d739aa7ab67e75cd5fd97d7c34a571bb572a900fae2a7301061"
+        },
+        {
+          "scan_page": 263,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c2e290255c1aea4b23b646420e2be37e4acba74bbe1f6e982c5890d7d748db30"
+        },
+        {
+          "scan_page": 264,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "5d30d20543731ca1cae6ae05bfe89f9d60fefa2090782f1f0caeb2ef902821bb"
+        },
+        {
+          "scan_page": 265,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d24b55a3785a803139af6289d0dc9bfd7597cbed85b6c5bd65ff1ebd28e95ffd"
+        },
+        {
+          "scan_page": 266,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0c282654892e83ab441330d5652908522c09223d69c191c228438971e6e7174f"
+        }
+      ],
+      "pdf_sha256": "e1148c46645b552f530c68e5321a8aff9c128e7f823ec05e93ff1fb7767a1230",
+      "pdf_bytes": 11361619,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "second_pass_research_range"
+    },
+    {
+      "chapter": "Isa.56",
+      "first_candidate_page": 265,
+      "last_candidate_page": 268,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 265,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d24b55a3785a803139af6289d0dc9bfd7597cbed85b6c5bd65ff1ebd28e95ffd"
+        },
+        {
+          "scan_page": 266,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0c282654892e83ab441330d5652908522c09223d69c191c228438971e6e7174f"
+        },
+        {
+          "scan_page": 267,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "43cd48014d96f050bbb7a81ade254e3a43b5d2c171e857de4690c54035fe965a"
+        },
+        {
+          "scan_page": 268,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ae9579149427850e9bd47298e70a37bf584c6f86a921962136c0b4969a721c42"
+        }
+      ],
+      "pdf_sha256": "41f2465a7b71217d6b626d75f93ee7e2954afcc5891eb9ea926630780db5071d",
+      "pdf_bytes": 9587622,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "second_pass_research_range"
+    },
+    {
+      "chapter": "Isa.57",
+      "first_candidate_page": 268,
+      "last_candidate_page": 274,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 268,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "ae9579149427850e9bd47298e70a37bf584c6f86a921962136c0b4969a721c42"
+        },
+        {
+          "scan_page": 269,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "987ecfd2e692de0b0f48a6fd52c93d949ee47fe6a1e0722abb18d16f41be3d33"
+        },
+        {
+          "scan_page": 270,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f2cd56d68610c09623683e12b0a9424888477a2fade2136affcb57d22bfb5685"
+        },
+        {
+          "scan_page": 271,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9e4d4f59ecd3d5efc67264b3a78e677832d29d12d3af1e801ed77768576af677"
+        },
+        {
+          "scan_page": 272,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d6160c912f7f87971515fbebe621a741b6eeceef6657510674e9a386471a2c10"
+        },
+        {
+          "scan_page": 273,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "30c34fe59f5d6b2034c06a11333627a39cb3e019bfe62ec46207d9c8584cb5aa"
+        },
+        {
+          "scan_page": 274,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0f1bbb9223095033808e8e965501f1325123f06abb1aaa05772aefe856fa4148"
+        }
+      ],
+      "pdf_sha256": "8ac066a4ea933c7176f3ab0bb4a28cd3aa74c64d4dc4b1df0723812edce11624",
+      "pdf_bytes": 18489820,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.58",
+      "first_candidate_page": 274,
+      "last_candidate_page": 281,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 274,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0f1bbb9223095033808e8e965501f1325123f06abb1aaa05772aefe856fa4148"
+        },
+        {
+          "scan_page": 275,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f045bce35856194f93217f1142db5d0ca5859fe0dc76e6b6e36adb44029986ce"
+        },
+        {
+          "scan_page": 276,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "d61ffd69a96aceb02632189a7db723f87410ac7bfb74e1f807d15570115bed17"
+        },
+        {
+          "scan_page": 277,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1881424135897bba12742cf44ed6432b2964e066b11c23f58bd6a48a04390f40"
+        },
+        {
+          "scan_page": 278,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "615bc48cad5f3df7ade07be75c4a84e77cec6bb5cde35d1b5d360ecbe21f6ca9"
+        },
+        {
+          "scan_page": 279,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "6d8e32a6c572f05633177a99b74a2a218bfc1708cd2e409e3bc5ea7af67c59b3"
+        },
+        {
+          "scan_page": 280,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1dcadaa5d10a6320bdb08233644dbb2a870d2e94717297bc195c0d521d00fd6b"
+        },
+        {
+          "scan_page": 281,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "dd12449cd69ca0b2a5d496374a31f4edeef635dbee2dd3fc6a713670aa1a7e3e"
+        }
+      ],
+      "pdf_sha256": "7adbd1f6fbf6dd0b2743b5340e3f0d47d1746eec4758da568d2d61d8f69b89cb",
+      "pdf_bytes": 18183384,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.59",
+      "first_candidate_page": 280,
+      "last_candidate_page": 285,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 280,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "1dcadaa5d10a6320bdb08233644dbb2a870d2e94717297bc195c0d521d00fd6b"
+        },
+        {
+          "scan_page": 281,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "dd12449cd69ca0b2a5d496374a31f4edeef635dbee2dd3fc6a713670aa1a7e3e"
+        },
+        {
+          "scan_page": 282,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "58cd8f9f2ddacd86c5534c117cdb08512df231af5743d46c4368fe28e98c7fc8"
+        },
+        {
+          "scan_page": 283,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "b53a35ed10b98a1bad580f47c061ee66fe9b2cab272a28b1753b924e3e5a54f3"
+        },
+        {
+          "scan_page": 284,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "f794b8cb3bd2c7e7c7e7499c591afe4ab10f4a5abd7160982501550edc647f17"
+        },
+        {
+          "scan_page": 285,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9b9035a245e78a6e7a089e32cecd4073b036bd1080c540ff644235a9822a4b16"
+        }
+      ],
+      "pdf_sha256": "3d9ddff9560be5ec8fa8278490c885dacf72049a73af83603a91aa68d91171c2",
+      "pdf_bytes": 10858274,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.60",
+      "first_candidate_page": 285,
+      "last_candidate_page": 291,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 285,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9b9035a245e78a6e7a089e32cecd4073b036bd1080c540ff644235a9822a4b16"
+        },
+        {
+          "scan_page": 286,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "9e015b84d51c4bf4b6d5422c6387043b7db0c7fcf7a6b6b2d39f72983ff6f947"
+        },
+        {
+          "scan_page": 287,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "0adaaf9b59ff6a8a215f35f356b57304ba92ec26baa5a8fe40a33e8afbf96c6a"
+        },
+        {
+          "scan_page": 288,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "7e2ee973cc9ab6f8d3de42d9c639044d38d2748dc43d5d4928566b4c4b9e9b44"
+        },
+        {
+          "scan_page": 289,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "3f88f8daa3f5c86fdfd5895776b6361555ab06f31e269e3d71a686f957df2606"
+        },
+        {
+          "scan_page": 290,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "cb5527c5ee26602146f7beb10d3ef1ca0ac9c41d99b97e849fff2c9dcb97c380"
+        },
+        {
+          "scan_page": 291,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "418c2e5b332f0e38f461587d77492073c05eb9ff3cdbaac8db8ecf7e8ce52673"
+        }
+      ],
+      "pdf_sha256": "4d8400ac1398b976d8b653640531d8357984a3ef40aad448738ae0d1b56bc09d",
+      "pdf_bytes": 13294706,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.61",
+      "first_candidate_page": 291,
+      "last_candidate_page": 295,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 291,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "418c2e5b332f0e38f461587d77492073c05eb9ff3cdbaac8db8ecf7e8ce52673"
+        },
+        {
+          "scan_page": 292,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "920999d7cbe31e8fcf374067b7c86cd8ed8373240ca28e53fffd802bc623af6f"
+        },
+        {
+          "scan_page": 293,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "336bf035c44fa9bacd835c0ab3e29d0c718c1cc2c62ccfe7292adf5c32cacaf3"
+        },
+        {
+          "scan_page": 294,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "8b4ea45104eaac0149d216555da504d8e2bda2134276a1332b891c93d2c6692b"
+        },
+        {
+          "scan_page": 295,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "49ba3cc74aefbece9ccdf49fb1405ade27e021a5f4b8fc11204d4fc70e50dd82"
+        }
+      ],
+      "pdf_sha256": "f8f10af238eb1e764216f45dcb18ad9a8a9cd6bef609e647b1f058c185d37943",
+      "pdf_bytes": 9133093,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.62",
+      "first_candidate_page": 295,
+      "last_candidate_page": 298,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 295,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "49ba3cc74aefbece9ccdf49fb1405ade27e021a5f4b8fc11204d4fc70e50dd82"
+        },
+        {
+          "scan_page": 296,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "db67f8899e1272a4d39c3cb37ae9eaeec48247ef19bccdcbb6d06b1f7ffa8874"
+        },
+        {
+          "scan_page": 297,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2396a8ccedd484141f87602af7d2f409e6f6c52a5ab68797dd64b595ca00cb94"
+        },
+        {
+          "scan_page": 298,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e19a38a871adc652561ce63bdab7efcb561a1d75cb0d5c30536fbd9ad2deec12"
+        }
+      ],
+      "pdf_sha256": "eb42a0e80211f6ff93f0bd537a2008316d89c43b700e6c2ed968c5c617499ee3",
+      "pdf_bytes": 6350650,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Isa.63",
+      "first_candidate_page": 297,
+      "last_candidate_page": 304,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 297,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "2396a8ccedd484141f87602af7d2f409e6f6c52a5ab68797dd64b595ca00cb94"
+        },
+        {
+          "scan_page": 298,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e19a38a871adc652561ce63bdab7efcb561a1d75cb0d5c30536fbd9ad2deec12"
+        },
+        {
+          "scan_page": 299,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "c0eb5ac8770d4b1a982f3c67d2848fbd1f90cd1304e5029fbb325a9a3fb94931"
+        },
+        {
+          "scan_page": 300,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "e4a6ed51115d8d44682ad442bf874b57c8547ce47b11ec8632301e8105078af2"
+        },
+        {
+          "scan_page": 301,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "fc980282a0897e2f1b1bfab404877a7b1677e8312bca3764211570d787fb234d"
+        },
+        {
+          "scan_page": 302,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "682c85a37e1b532a0942938ab59c2cbb6661ce2ad3c7dc681259c09a713e0a9e"
+        },
+        {
+          "scan_page": 303,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "132fd120671c7602de5e50b0acd38cd46c386909ab4c6bdacd15e2256a953508"
+        },
+        {
+          "scan_page": 304,
+          "width": 1742,
+          "height": 2781,
+          "rgb_sha256": "a4198d10d9ea4f5c6ece58bfb5ce64f0a1fe5ec5d417c8ba725e79eadb1c8bc3"
+        }
+      ],
+      "pdf_sha256": "c8f8cbdd1e78644dc619ace71bc52f2aee446f9436a95a132d19dbee0ef94766",
+      "pdf_bytes": 12935345,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    }
+  ],
+  "total_pdf_pages": 409,
+  "unique_scan_pages": 295,
+  "shared_page_copies": 114,
+  "boundary_verified": false,
+  "scan_bytes_published": false,
+  "part": 1,
+  "start": 0,
+  "end": 63,
+  "index_sha256": "f349393b202898bee1cfa3e5dfe445bd3ecb02403bc80038444610ab10101e8b",
+  "archives": [
+    {
+      "name": "mhc-v04-part01-01.zip",
+      "bytes": 720914064,
+      "sha256": "de3f53f07b447fa6d71f3ad226bf04aeb6546d217de5b990130c5cbb577190a2",
+      "chapters": [
+        "Isa.1",
+        "Isa.2",
+        "Isa.3",
+        "Isa.4",
+        "Isa.5",
+        "Isa.6",
+        "Isa.7",
+        "Isa.8",
+        "Isa.9",
+        "Isa.10",
+        "Isa.11",
+        "Isa.12",
+        "Isa.13",
+        "Isa.14",
+        "Isa.15",
+        "Isa.16",
+        "Isa.17",
+        "Isa.18",
+        "Isa.19",
+        "Isa.20",
+        "Isa.21",
+        "Isa.22",
+        "Isa.23",
+        "Isa.24",
+        "Isa.25",
+        "Isa.26",
+        "Isa.27",
+        "Isa.28",
+        "Isa.29",
+        "Isa.30",
+        "Isa.31",
+        "Isa.32",
+        "Isa.33",
+        "Isa.34",
+        "Isa.35",
+        "Isa.36",
+        "Isa.37",
+        "Isa.38",
+        "Isa.39",
+        "Isa.40",
+        "Isa.41",
+        "Isa.42",
+        "Isa.43",
+        "Isa.44",
+        "Isa.45",
+        "Isa.46",
+        "Isa.47",
+        "Isa.48",
+        "Isa.49",
+        "Isa.50",
+        "Isa.51",
+        "Isa.52",
+        "Isa.53",
+        "Isa.54",
+        "Isa.55",
+        "Isa.56",
+        "Isa.57",
+        "Isa.58",
+        "Isa.59",
+        "Isa.60",
+        "Isa.61",
+        "Isa.62",
+        "Isa.63"
+      ]
+    }
+  ]
+}

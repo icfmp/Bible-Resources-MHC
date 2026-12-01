@@ -1,0 +1,2716 @@
+{
+  "volume": 3,
+  "source_sha256": "70396aabfeb977ab22b07e6a1f2e116f67af77f71da223f0bbb0ace0e8d7f252",
+  "chapters": [
+    {
+      "chapter": "Job.1",
+      "first_candidate_page": 12,
+      "last_candidate_page": 27,
+      "pages": 16,
+      "page_images": [
+        {
+          "scan_page": 12,
+          "width": 2253,
+          "height": 3648,
+          "rgb_sha256": "590b41b59be2c38a739a62829c83b36648688c0491ffe5804085fbd607d1fbb3"
+        },
+        {
+          "scan_page": 13,
+          "width": 2253,
+          "height": 3648,
+          "rgb_sha256": "3306eee3c896303d611f1ae07ee6e8e152f9e9c8aad73a1d84dbb5923be19a52"
+        },
+        {
+          "scan_page": 14,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7d7e7610564f49f73b981c976d4ac6ca992583a77705d6e8a3d0423168b91593"
+        },
+        {
+          "scan_page": 15,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "86cdbc5f7b73cc14d0bee1a91ff6b6ea84e08bcfbd69cf8af5da2f27ea41f402"
+        },
+        {
+          "scan_page": 16,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "b67cb5de9de1890042f8d7dec3090e2fa20be9ac8c64315ccb538139ce5013ad"
+        },
+        {
+          "scan_page": 17,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "df157b51271de6da678382953a93c8e558f5d8853118c2d1f873153add3b63b0"
+        },
+        {
+          "scan_page": 18,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3d7317c1eabc7e0b9c05ac9bb0583a513fec02b5d2a957f240a5a91aa8901bd6"
+        },
+        {
+          "scan_page": 19,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "526aa7782157ad83128a20076d41512553200cc919868bd28d04146c3cb649b1"
+        },
+        {
+          "scan_page": 20,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "5980dd695528d2dcaeac638b99c948e6b0e5d207aed0808178073637c6f801a9"
+        },
+        {
+          "scan_page": 21,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "55c8aa0b2e1ab81e5065e17d08eb0d83f2f067b0bfb804ff34f047704f98950f"
+        },
+        {
+          "scan_page": 22,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0cadecbdf49c6cc6caa8e17a80007aea67371a73d3acfa2950434fae78b1a63d"
+        },
+        {
+          "scan_page": 23,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "2f1cb23ece69fa98f5f2a3cb22e8063c50e05befeddfa9b2a76b7f0896e556da"
+        },
+        {
+          "scan_page": 24,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "9a4598b6ff1f97a5ee0e4e92ac98e18f928703ce83339b31f2bcfad3a63b529b"
+        },
+        {
+          "scan_page": 25,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "e4bd29be305fc4e3d14c3dfe365a5beaf87284e68569d8c7221d2ebbc38fca21"
+        },
+        {
+          "scan_page": 26,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "92e0e10a07f776928c719588b8b2645dde69ccea05cb6866e8d0d63308c684e8"
+        },
+        {
+          "scan_page": 27,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "681cffa3ea4e0fb782865b381a2d90354ab03f9bac112fa85f7ed596d7141ac5"
+        }
+      ],
+      "pdf_sha256": "88f1862c82d6fe069f40a42c5c9c3453bf3bfe61cad21d22d5810be15943ca7f",
+      "pdf_bytes": 36378129,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.2",
+      "first_candidate_page": 26,
+      "last_candidate_page": 31,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 26,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "92e0e10a07f776928c719588b8b2645dde69ccea05cb6866e8d0d63308c684e8"
+        },
+        {
+          "scan_page": 27,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "681cffa3ea4e0fb782865b381a2d90354ab03f9bac112fa85f7ed596d7141ac5"
+        },
+        {
+          "scan_page": 28,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "15e088b0c2e01cf03ea8a060fe734e971f9dd3f8b3e8a7370fc325f4fd2604b3"
+        },
+        {
+          "scan_page": 29,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d60a2d77ec476eae98a7c0549790bd1d4c4435c5bf2863d46fcc42a8bf478ece"
+        },
+        {
+          "scan_page": 30,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "04b17c4b5428ae5e54f78713ba226c5a405a16d316cb2634f9776b3dde0e132d"
+        },
+        {
+          "scan_page": 31,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "bc0468f325def6a04a724e062e3bcfaaf62a4d8ec23c4fb48af07ff3659b0782"
+        }
+      ],
+      "pdf_sha256": "944e7f4ac143ea2a63443a1ff9b4120804ce2c157035c6f9a1dfad055d64e10e",
+      "pdf_bytes": 15475829,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.3",
+      "first_candidate_page": 30,
+      "last_candidate_page": 36,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 30,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "04b17c4b5428ae5e54f78713ba226c5a405a16d316cb2634f9776b3dde0e132d"
+        },
+        {
+          "scan_page": 31,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "bc0468f325def6a04a724e062e3bcfaaf62a4d8ec23c4fb48af07ff3659b0782"
+        },
+        {
+          "scan_page": 32,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6efe2441b12eadea105fa0d060d570609db83dade7cfae72c4285e7be002bf67"
+        },
+        {
+          "scan_page": 33,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "2308819ce0d90eeb3c592d5737d4cdfdb0536d50f98164247ad98226d786fbd1"
+        },
+        {
+          "scan_page": 34,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ee30cb2b35017edb6e486780d655eab5c4deec06dd926473d9b000d755ee0d18"
+        },
+        {
+          "scan_page": 35,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "00ec8ab542ed45d25b7daf6244a720b28d3c7fd5c0ad1b92a39847f154ebd1c0"
+        },
+        {
+          "scan_page": 36,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c717ad4b1caebf7d1c45fef34f71994cb921ab3036834891572167797066c0b3"
+        }
+      ],
+      "pdf_sha256": "3ddee36a0c1b30b02fa7d08db884057baabcab486a6f8c4d248a8a6f070e9407",
+      "pdf_bytes": 19208840,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.4",
+      "first_candidate_page": 35,
+      "last_candidate_page": 41,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 35,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "00ec8ab542ed45d25b7daf6244a720b28d3c7fd5c0ad1b92a39847f154ebd1c0"
+        },
+        {
+          "scan_page": 36,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c717ad4b1caebf7d1c45fef34f71994cb921ab3036834891572167797066c0b3"
+        },
+        {
+          "scan_page": 37,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "e0eef74c8670543bf85f4702e7d10209ab65e970cebafbaeafa4436c6c520dd4"
+        },
+        {
+          "scan_page": 38,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "44093e8d252570be32222969e52a750bafe70da4e61d658543d7e83edeb96e47"
+        },
+        {
+          "scan_page": 39,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c83c4b05dc01fc9e1e84706ba7fe3934c9270b1f4299766bf431d2c3eb1c06bb"
+        },
+        {
+          "scan_page": 40,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f26d3510e58e8d940f83e28a312efabcf5f145071d34e2da6d54ce7712e49f4e"
+        },
+        {
+          "scan_page": 41,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "56cc9e820a438108b2460a64f1ba5384c2acad18e24c80af0fcb15f14b43cc52"
+        }
+      ],
+      "pdf_sha256": "db30b5a3050afa1f184686234aa011ba9ef016f7a032cf6a56d6406a6af8182f",
+      "pdf_bytes": 18756972,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.5",
+      "first_candidate_page": 39,
+      "last_candidate_page": 46,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 39,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c83c4b05dc01fc9e1e84706ba7fe3934c9270b1f4299766bf431d2c3eb1c06bb"
+        },
+        {
+          "scan_page": 40,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f26d3510e58e8d940f83e28a312efabcf5f145071d34e2da6d54ce7712e49f4e"
+        },
+        {
+          "scan_page": 41,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "56cc9e820a438108b2460a64f1ba5384c2acad18e24c80af0fcb15f14b43cc52"
+        },
+        {
+          "scan_page": 42,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d74cef4f3ce7455c1e03ba67aadf9215dfe2d6ebadbc89959071475726246de9"
+        },
+        {
+          "scan_page": 43,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "8d1097eb52d6922ed0147520c2bfa17590b48fc10c7fd2398012b72b3163103f"
+        },
+        {
+          "scan_page": 44,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "399f69c6d59020918e4606ef9e20565f148776eb92176f96fc0aca6baef745e7"
+        },
+        {
+          "scan_page": 45,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1aa5fadd574bc0059ae2abc385cdc4b051c8d0c6b4617f762983205507c65a92"
+        },
+        {
+          "scan_page": 46,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ee6d7e70645e216bf1684069b76a5b69d4048bd0559c4503b2b5ad34b06be95d"
+        }
+      ],
+      "pdf_sha256": "2616569482b69beb24c7253612eee4b063142851aa78abdf168305c9b4b82052",
+      "pdf_bytes": 22123440,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.6",
+      "first_candidate_page": 45,
+      "last_candidate_page": 51,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 45,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1aa5fadd574bc0059ae2abc385cdc4b051c8d0c6b4617f762983205507c65a92"
+        },
+        {
+          "scan_page": 46,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ee6d7e70645e216bf1684069b76a5b69d4048bd0559c4503b2b5ad34b06be95d"
+        },
+        {
+          "scan_page": 47,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d676a11bbca9a78a9e629474e82d45f2bb7bc37b44bd981af2ee3fd98a404814"
+        },
+        {
+          "scan_page": 48,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0748b5fdd7b92e366daa46190b26b4ebc6059099b06a7b65f529520c2a05e81b"
+        },
+        {
+          "scan_page": 49,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "06b7f7a4db0bc812b7491e526fe8a2350f4bddabdaa4952f996c21cab155694f"
+        },
+        {
+          "scan_page": 50,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1b3f115487c3f30e7d25f64878ec3e9a87485b9e68264b761dd0f52f40be133a"
+        },
+        {
+          "scan_page": 51,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "8a8543a74c8b4aaac7fb4667c19d3513d90b4218ba67913b3e42f1518c4a6d73"
+        }
+      ],
+      "pdf_sha256": "e2557d8e1f76387f4f94646dca1fb8be8f05cab398b74df0a0ccf5fabc48c6c6",
+      "pdf_bytes": 18821926,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.7",
+      "first_candidate_page": 50,
+      "last_candidate_page": 55,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 50,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1b3f115487c3f30e7d25f64878ec3e9a87485b9e68264b761dd0f52f40be133a"
+        },
+        {
+          "scan_page": 51,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "8a8543a74c8b4aaac7fb4667c19d3513d90b4218ba67913b3e42f1518c4a6d73"
+        },
+        {
+          "scan_page": 52,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "fb7d4fcb5c225c094ef88060136659f50a8d4455b1f5cb7dfc0bb6c99c84eb6f"
+        },
+        {
+          "scan_page": 53,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c322b502ec202b82094e45493a9c5b2d55800406d84e41daa36a105c2e7ca76a"
+        },
+        {
+          "scan_page": 54,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "895c947f001aefe15a1a2d79607732ba8fceed3e6424a557079b2b7c43f1f86d"
+        },
+        {
+          "scan_page": 55,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "076a788edb515749fcd8e7335b17eeca05db2bfdbfd5ac421ba866474e2e9d41"
+        }
+      ],
+      "pdf_sha256": "3c98ec439d98f69c1d7c8165147cccc218296ef7b233a1a56b273678eb4988ae",
+      "pdf_bytes": 15483628,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.8",
+      "first_candidate_page": 53,
+      "last_candidate_page": 58,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 53,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c322b502ec202b82094e45493a9c5b2d55800406d84e41daa36a105c2e7ca76a"
+        },
+        {
+          "scan_page": 54,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "895c947f001aefe15a1a2d79607732ba8fceed3e6424a557079b2b7c43f1f86d"
+        },
+        {
+          "scan_page": 55,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "076a788edb515749fcd8e7335b17eeca05db2bfdbfd5ac421ba866474e2e9d41"
+        },
+        {
+          "scan_page": 56,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3ac2d6ca023b0edc79d764539ed49a1d5baa24b06e8e6c7e03745b3087f8c713"
+        },
+        {
+          "scan_page": 57,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7f5136927cc48d7b67298389e52e077468a9f2e423ffe50ead5b35cfb527de95"
+        },
+        {
+          "scan_page": 58,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "aed537c3bf215935790476f4c8558eb2bb55f3af77236f0571021c78e82c2849"
+        }
+      ],
+      "pdf_sha256": "dc8a0f1a7a85d78497acfbebb4985e04cbb0556113a8aaa766183bd9b0fc1250",
+      "pdf_bytes": 15150317,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.9",
+      "first_candidate_page": 57,
+      "last_candidate_page": 64,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 57,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7f5136927cc48d7b67298389e52e077468a9f2e423ffe50ead5b35cfb527de95"
+        },
+        {
+          "scan_page": 58,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "aed537c3bf215935790476f4c8558eb2bb55f3af77236f0571021c78e82c2849"
+        },
+        {
+          "scan_page": 59,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "02a708fdd212035de71c90fe8a2755c099b4a0be7e9ace12bbfaa381b502c462"
+        },
+        {
+          "scan_page": 60,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ab29c3fcf749ff0d6fd8173c5dcc0de2c3c3b02092b7ff41eb186ac8ed54161d"
+        },
+        {
+          "scan_page": 61,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "14ba6c4e19768de9cb73c93d85fdb59a668a90acc0c37fc1c3b7ae0485d819a4"
+        },
+        {
+          "scan_page": 62,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d776b3b1c797e8592ee96e8581f4cde5476f9cf8c49d603a4af2e339deb3d93a"
+        },
+        {
+          "scan_page": 63,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ea5be212a0bb38caa32d0edac995138881905f42e04d0194f935cf95543e34c1"
+        },
+        {
+          "scan_page": 64,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0903a3224831f903ef68ce07bd39b6343e7a92069ac34cc4b5d65f8330e6fef5"
+        }
+      ],
+      "pdf_sha256": "300012435b6e79c983e322841a826714d54b3822435a7b71c7e4a24d3d626f24",
+      "pdf_bytes": 21995925,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.10",
+      "first_candidate_page": 63,
+      "last_candidate_page": 68,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 63,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ea5be212a0bb38caa32d0edac995138881905f42e04d0194f935cf95543e34c1"
+        },
+        {
+          "scan_page": 64,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0903a3224831f903ef68ce07bd39b6343e7a92069ac34cc4b5d65f8330e6fef5"
+        },
+        {
+          "scan_page": 65,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "083636ac97f8e31d5fb90983fa187aa7955baba857c3624cc17c807a55db71f5"
+        },
+        {
+          "scan_page": 66,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f9ec9bb195fbffda76efbb8b71191bc56ac02bea79761bc47caf154085664672"
+        },
+        {
+          "scan_page": 67,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "89671e3a19f9bc11496c24c19c0221c5f61ad1bc7020c07ce3aeecf27e8408ff"
+        },
+        {
+          "scan_page": 68,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "533ee12cddf045b30e8c448dccd587da8c0cd309816e71c85223efacbb137dc7"
+        }
+      ],
+      "pdf_sha256": "868cb2cb18e8bf5acb52a25ea123f0d9fec107820d1a0578a76f32b12b3b8fb0",
+      "pdf_bytes": 17829772,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.11",
+      "first_candidate_page": 67,
+      "last_candidate_page": 71,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 67,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "89671e3a19f9bc11496c24c19c0221c5f61ad1bc7020c07ce3aeecf27e8408ff"
+        },
+        {
+          "scan_page": 68,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "533ee12cddf045b30e8c448dccd587da8c0cd309816e71c85223efacbb137dc7"
+        },
+        {
+          "scan_page": 69,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "955c024ff3cd2e1417ab505371d559858472fd1755df6c06a4973141643226ef"
+        },
+        {
+          "scan_page": 70,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d8a9ed6aa97b72c77750bb24b038465fbc63f22e0a2ebea81baf806ee1d80627"
+        },
+        {
+          "scan_page": 71,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "a1af8306493bcf00e84056923fa50c71a398a3626226eea1b4945da239815d1d"
+        }
+      ],
+      "pdf_sha256": "585cba8315b0797e780ee5f6cfcdc3fe3ad37cf3c7b75cb2ee18f5688cf5b40f",
+      "pdf_bytes": 14655133,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.12",
+      "first_candidate_page": 70,
+      "last_candidate_page": 76,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 70,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d8a9ed6aa97b72c77750bb24b038465fbc63f22e0a2ebea81baf806ee1d80627"
+        },
+        {
+          "scan_page": 71,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "a1af8306493bcf00e84056923fa50c71a398a3626226eea1b4945da239815d1d"
+        },
+        {
+          "scan_page": 72,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "092daf483a5bc9b40127aadda17aee91857e96211891ad327f67a247d73e9f53"
+        },
+        {
+          "scan_page": 73,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "31e9bd862dc48b6eeae86887a7aab79aff3b970b822ab299b20c15cc4cc7a5e3"
+        },
+        {
+          "scan_page": 74,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d4845c6a2a0d1530a613533d99ba105f9e6af884e0085168b0c3c7e5a12941e8"
+        },
+        {
+          "scan_page": 75,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "b6ce1c18c64a5d5e69f3c1b8e386243e77f203aa094e312fb3afb592506ccf12"
+        },
+        {
+          "scan_page": 76,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3c2e4525aacbda944d8f15d4798d4f8e668f447abf010095c7689f16e3310554"
+        }
+      ],
+      "pdf_sha256": "59a71cc54f2b460583e6c5fa9748ff8e544edaa32ffe80a6eada3fdf72ae921d",
+      "pdf_bytes": 17660708,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.13",
+      "first_candidate_page": 75,
+      "last_candidate_page": 79,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 75,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "b6ce1c18c64a5d5e69f3c1b8e386243e77f203aa094e312fb3afb592506ccf12"
+        },
+        {
+          "scan_page": 76,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3c2e4525aacbda944d8f15d4798d4f8e668f447abf010095c7689f16e3310554"
+        },
+        {
+          "scan_page": 77,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "61fcfc6fedeb42f8cdc6e8bdb3d435f6f156ca4eee292ad26bdbe478e9e0ebea"
+        },
+        {
+          "scan_page": 78,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7aed032ac4a927a27bd75a6f5f0ca27e6c7928bbc16a1adfc8a6b37c5068dd01"
+        },
+        {
+          "scan_page": 79,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "fd464cd9295c0161d128668f98b8fe3f755e16f1ebc1acf974e3a77f9d0e38bd"
+        }
+      ],
+      "pdf_sha256": "572b0f36ca5f3a3b4480911cc4cabc40bfe594f5ae94c85498bb6565ae90397f",
+      "pdf_bytes": 12757326,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.14",
+      "first_candidate_page": 79,
+      "last_candidate_page": 83,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 79,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "fd464cd9295c0161d128668f98b8fe3f755e16f1ebc1acf974e3a77f9d0e38bd"
+        },
+        {
+          "scan_page": 80,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d65c5ea1317e49d1e6602ea5f592e099402f207841b4a48cd6a6e85e843fa797"
+        },
+        {
+          "scan_page": 81,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "9dc4115390d99a97d7b2a895f2b8131c34840fc76696ed88d69ed84365a7f446"
+        },
+        {
+          "scan_page": 82,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "688fd007a22c37ee6ad52b551a283f72551a423d7effd13188c6ad577ea32c5c"
+        },
+        {
+          "scan_page": 83,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "da8e8e3cb1eec3821d77218bacb19c7e5be71a31114cc49a9575a535d5f3db52"
+        }
+      ],
+      "pdf_sha256": "f0af0f706c0ad832c844150019527dea7138e8fef507a8f1214c21dbf19f08de",
+      "pdf_bytes": 13581087,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.15",
+      "first_candidate_page": 83,
+      "last_candidate_page": 89,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 83,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "da8e8e3cb1eec3821d77218bacb19c7e5be71a31114cc49a9575a535d5f3db52"
+        },
+        {
+          "scan_page": 84,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "418bab74c78bc8f21b51ce13c86a5d79e9c3289b5107a073a01d26e36c35595a"
+        },
+        {
+          "scan_page": 85,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6d5dff2e91d667d3ee685c3b12a5404d073dbf0ed81ff46d0f030b3229453d7e"
+        },
+        {
+          "scan_page": 86,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "54bd20e9e7bb8e321730043c64d7f93370138b8b47540c4d2e5360a880275388"
+        },
+        {
+          "scan_page": 87,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "78693b9465b30eadc8af2c3d53caaee65ee44b9194aeb447209741e03e43e313"
+        },
+        {
+          "scan_page": 88,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "32adacb4ace333cabf1b25323dbae8b92e857b0222949168710ab8fe2a266fd1"
+        },
+        {
+          "scan_page": 89,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c1584480af5b4aaadff52abaa6aff7ada57399d49a70929ff22c70e11f91f8be"
+        }
+      ],
+      "pdf_sha256": "77e178d9c6bb9dbcf903583d8fdf3a698b479ce9c48bb477129f17513a4e98f8",
+      "pdf_bytes": 17146906,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.16",
+      "first_candidate_page": 88,
+      "last_candidate_page": 92,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 88,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "32adacb4ace333cabf1b25323dbae8b92e857b0222949168710ab8fe2a266fd1"
+        },
+        {
+          "scan_page": 89,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c1584480af5b4aaadff52abaa6aff7ada57399d49a70929ff22c70e11f91f8be"
+        },
+        {
+          "scan_page": 90,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "514d93fcd911c6c0ea2966c00287bc4985ac0a35d1855d60bba0a1ef157f8489"
+        },
+        {
+          "scan_page": 91,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1381aecdc49780d88f6451675967e95f7807525ae89e42fe5440714eb09827c2"
+        },
+        {
+          "scan_page": 92,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "a4249b8776038b1c6432ad5237219226a6b4b09292070d05a9138132ffb771f3"
+        }
+      ],
+      "pdf_sha256": "e318b84e9688952c216ed41b6a9be2243b5530a8a603f7c4dc1c622cb4881ed1",
+      "pdf_bytes": 12502149,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.17",
+      "first_candidate_page": 92,
+      "last_candidate_page": 95,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 92,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "a4249b8776038b1c6432ad5237219226a6b4b09292070d05a9138132ffb771f3"
+        },
+        {
+          "scan_page": 93,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ce578ee85c802c74bc52e4eba036f5e68cc158d0d22f6fce35eb040580389bd8"
+        },
+        {
+          "scan_page": 94,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ab7f4984bf0b85a84074b055005cdbdb6c761b97f52030f2019a973636bf2248"
+        },
+        {
+          "scan_page": 95,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "597c17e667f907a96f4bf1b42cd6ce8911ad5b0601f3c7a3b72449ef1ed545c6"
+        }
+      ],
+      "pdf_sha256": "5b6bb80837bfe094312d1a4b1eafb89c00abfb212ea1a9a89c272467b08faea1",
+      "pdf_bytes": 11440166,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.18",
+      "first_candidate_page": 95,
+      "last_candidate_page": 98,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 95,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "597c17e667f907a96f4bf1b42cd6ce8911ad5b0601f3c7a3b72449ef1ed545c6"
+        },
+        {
+          "scan_page": 96,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "4b738d43027ee4e6762c62b7d4734d1083be68bf74fab36bb4efc38524b42683"
+        },
+        {
+          "scan_page": 97,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1e174a839a8bb6b6681a42f6cafdc11cc3571bd3e3620853ee6084ac9a38f628"
+        },
+        {
+          "scan_page": 98,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6571b0d9ec1897658abe91e2c7978ba74fe96f3cd3747298d1e956dbe274728e"
+        }
+      ],
+      "pdf_sha256": "bd1375b11aa7875270706ecb02289a7f929f79b10d1409721452f28e8343334e",
+      "pdf_bytes": 12352487,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.19",
+      "first_candidate_page": 98,
+      "last_candidate_page": 104,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 98,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6571b0d9ec1897658abe91e2c7978ba74fe96f3cd3747298d1e956dbe274728e"
+        },
+        {
+          "scan_page": 99,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "2e4784d1c0cb87254e7da6c3875b21b9975da232c82444d0412fe9c19688a189"
+        },
+        {
+          "scan_page": 100,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7f0f53d1307fa5a8d503cf73b41759c124ff1ace1ce0ef791686d67fd81879c0"
+        },
+        {
+          "scan_page": 101,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "15d52117495b24a83db809670be38bb9781c419893db70fc6bb479947b16f9d8"
+        },
+        {
+          "scan_page": 102,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "e2bd51c78a28a463ebd946ae4b146274e635f9e0b3031dd86d4e3bc7428515fd"
+        },
+        {
+          "scan_page": 103,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "eda6b22ebc2012d0e7038dc82ece11f28f71d35308f3d413f860914945816e90"
+        },
+        {
+          "scan_page": 104,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "9222b4ce6957d69b831c6f7fcc59b2f5a7d48a476aa7dbf16f981f6114ad865f"
+        }
+      ],
+      "pdf_sha256": "2bbcc4fe5927bd3131acc780adaf2aeee335d80cb3bad3b032185c87c3d9d0ca",
+      "pdf_bytes": 21665499,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.20",
+      "first_candidate_page": 104,
+      "last_candidate_page": 108,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 104,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "9222b4ce6957d69b831c6f7fcc59b2f5a7d48a476aa7dbf16f981f6114ad865f"
+        },
+        {
+          "scan_page": 105,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ac795c67e78babd38cb305dab2d2502afcadda66f9d95d34a1fb11ea68334b82"
+        },
+        {
+          "scan_page": 106,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "413437d65f940a56b3f8c22cba92c3bc284a3cdb921c7bee89e7b8f16e17763f"
+        },
+        {
+          "scan_page": 107,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "941ee513d48d9a9ffa37bb9c3ff83a68bbd3d62207e27951fcb0c9a69d376371"
+        },
+        {
+          "scan_page": 108,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "e6b7f1fa2023a700d0c602a9c25a9843d872f0ed840cbbba305d010b1df4b1a6"
+        }
+      ],
+      "pdf_sha256": "bdbb217039774e81c1792dd1aa00b9014f419c27a3ef9a241be6731413a2367f",
+      "pdf_bytes": 14126256,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.21",
+      "first_candidate_page": 107,
+      "last_candidate_page": 112,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 107,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "941ee513d48d9a9ffa37bb9c3ff83a68bbd3d62207e27951fcb0c9a69d376371"
+        },
+        {
+          "scan_page": 108,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "e6b7f1fa2023a700d0c602a9c25a9843d872f0ed840cbbba305d010b1df4b1a6"
+        },
+        {
+          "scan_page": 109,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "e66ef50b5ec212d59682b4ce9932088e35935e5e51bc483c3ab1875eddd64003"
+        },
+        {
+          "scan_page": 110,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "60114c0338c147cc734bf2038bf2a429203d185f20547d4bbe4602f845da389d"
+        },
+        {
+          "scan_page": 111,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c42852204bcc991baf3d4807c6c39df8de632f0af8feed6e1e6e509cdc562baa"
+        },
+        {
+          "scan_page": 112,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6fd461c3f867de95a8e924af7d9f7c2e80f773dc9858cc572e01bacc1c24333a"
+        }
+      ],
+      "pdf_sha256": "7c2d0a0847d4fbf47ab2133e38e88fd088ab73e8aaa9951efb2184b5a5df24d5",
+      "pdf_bytes": 15756319,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.22",
+      "first_candidate_page": 112,
+      "last_candidate_page": 119,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 112,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6fd461c3f867de95a8e924af7d9f7c2e80f773dc9858cc572e01bacc1c24333a"
+        },
+        {
+          "scan_page": 113,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "9f8a614db74ad05ee052cf3f7efbf2bf40e6540e1caad877364a70c4bc4f42a5"
+        },
+        {
+          "scan_page": 114,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "846325a00cd2f619d746bf15b281637bfeb21a5af07ddb33f3aac2dc3ce80d31"
+        },
+        {
+          "scan_page": 115,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d430055ae4ae45d53ca81fdcd77b4e179f50062b2d8c759163eaa0f2f922db95"
+        },
+        {
+          "scan_page": 116,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "866fc8d499431a7546032672842cb455fb822b8f4f47a4b6761f60fac3a2e3f4"
+        },
+        {
+          "scan_page": 117,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f9638b3b4261ddfa69efe1a1e42869a512f0ffd82e167d801646d2258494da06"
+        },
+        {
+          "scan_page": 118,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "438cad1181e1079253585ad23de09a6f3ca62f294c907a934552819f7c67f116"
+        },
+        {
+          "scan_page": 119,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ddb953e4843f59b29205d080031f208aef45be6dcec75466a013e51d10b1b711"
+        }
+      ],
+      "pdf_sha256": "b5f0f6297731426f29b1a57525474ba4413f05a76858e2ec6d4b526b635389fd",
+      "pdf_bytes": 21940132,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.23",
+      "first_candidate_page": 118,
+      "last_candidate_page": 122,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 118,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "438cad1181e1079253585ad23de09a6f3ca62f294c907a934552819f7c67f116"
+        },
+        {
+          "scan_page": 119,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ddb953e4843f59b29205d080031f208aef45be6dcec75466a013e51d10b1b711"
+        },
+        {
+          "scan_page": 120,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "2424ddad4ba24c8a69e8942e3130e37b6ac7bc5813047ac87ff8f260cb14d36c"
+        },
+        {
+          "scan_page": 121,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "820a4e40d7730f456993c1915a652e48287037479c275c6abf4aa283e83f8532"
+        },
+        {
+          "scan_page": 122,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "2bcd939aabb80bbd24c163a97817930c43696ce0978201b6475702e9369a2b76"
+        }
+      ],
+      "pdf_sha256": "cb9f7662596c532d0584b5493e6d5d577a93f289ab9e201cae1738c1d93d2aae",
+      "pdf_bytes": 12341726,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.24",
+      "first_candidate_page": 121,
+      "last_candidate_page": 125,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 121,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "820a4e40d7730f456993c1915a652e48287037479c275c6abf4aa283e83f8532"
+        },
+        {
+          "scan_page": 122,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "2bcd939aabb80bbd24c163a97817930c43696ce0978201b6475702e9369a2b76"
+        },
+        {
+          "scan_page": 123,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ecae5d71522098482006bebb30540dc11cac3bf66a2ddfadebcb57026be9b1c6"
+        },
+        {
+          "scan_page": 124,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f158d77c3fc9ee498e26355aa2b74769e95d7d0f03ada51a468edcb342053677"
+        },
+        {
+          "scan_page": 125,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "56ae26a69b5cc4020aa7c57021d145b693cb0a6b25a0a92b8a0ab114e425357a"
+        }
+      ],
+      "pdf_sha256": "22c93fc595dbb549de2a63c0d83a5d0f8ef8a8b46f160b704c5318b04f7302d4",
+      "pdf_bytes": 12582136,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.25",
+      "first_candidate_page": 125,
+      "last_candidate_page": 126,
+      "pages": 2,
+      "page_images": [
+        {
+          "scan_page": 125,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "56ae26a69b5cc4020aa7c57021d145b693cb0a6b25a0a92b8a0ab114e425357a"
+        },
+        {
+          "scan_page": 126,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f02a5255ca82581efaa3ed375ed27a5255a1111b4372ab3583fd3fada56cc37d"
+        }
+      ],
+      "pdf_sha256": "cd29e9e9e7fd6b89b3e3ecf5adc416d22b542b749854aab6b385b48b96f6e022",
+      "pdf_bytes": 5432951,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.26",
+      "first_candidate_page": 127,
+      "last_candidate_page": 129,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 127,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0a27ce4b893867b96ea7a7e1b8462084a11f98ea7b89bce7bbb273039ff5c9eb"
+        },
+        {
+          "scan_page": 128,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7e94473e7c83e5e8a6ec71928e13a04c8e184ec03434dc5a87d6e8cd96d534b5"
+        },
+        {
+          "scan_page": 129,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "539054039e72528509282af5843776d7112b84fb3d275715a6d82f093dbe5303"
+        }
+      ],
+      "pdf_sha256": "9d9dcbf519d8da3996403896068298ea96eca3ad4da8419001883459ffc31099",
+      "pdf_bytes": 7898840,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.27",
+      "first_candidate_page": 128,
+      "last_candidate_page": 133,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 128,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7e94473e7c83e5e8a6ec71928e13a04c8e184ec03434dc5a87d6e8cd96d534b5"
+        },
+        {
+          "scan_page": 129,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "539054039e72528509282af5843776d7112b84fb3d275715a6d82f093dbe5303"
+        },
+        {
+          "scan_page": 130,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f1fe1c9ed9b7e3bf24e620f7718e18f300f6736eae4082d0d3ba7ed676cadd37"
+        },
+        {
+          "scan_page": 131,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "9bb74e8f7e761a81ae078446b98babd983e5e5c3a52d8fc816ba6631551063c3"
+        },
+        {
+          "scan_page": 132,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "860c9c2b8cd9a89ed045a88e063ae66d77074cfdcca29630956a155e452f4ac2"
+        },
+        {
+          "scan_page": 133,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "cbe90bbbfd10fc4302d96e09944bcd96ebb4228a9231376305543768fd5b9cb7"
+        }
+      ],
+      "pdf_sha256": "6dfdd019408f6688b8b77127806c2cb58ee019d364412262bacd0f0f04a56dec",
+      "pdf_bytes": 15305374,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.28",
+      "first_candidate_page": 133,
+      "last_candidate_page": 137,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 133,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "cbe90bbbfd10fc4302d96e09944bcd96ebb4228a9231376305543768fd5b9cb7"
+        },
+        {
+          "scan_page": 134,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "30f82b638b0be68e67dd5d3e1c9ac144d73406ab00363303bd24aea02934c9c1"
+        },
+        {
+          "scan_page": 135,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7f47acd1ac46669a94e25433909fc191085a1ab0b37dfb9ded1ea2076a55fca8"
+        },
+        {
+          "scan_page": 136,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "89d04fa84fa7c496857e5aba2d0bbd846710e78163f5c66c4660017d16af527e"
+        },
+        {
+          "scan_page": 137,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d0c57ecfb2336f5b5d672613b83c0ee7d6c34a668e79a4c3319263b7c7ffd9e1"
+        }
+      ],
+      "pdf_sha256": "df5608f4f121e61f86cc6424b5fb667ad7febcd03a4d055f9dda267b3d8d13ba",
+      "pdf_bytes": 11759234,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.29",
+      "first_candidate_page": 136,
+      "last_candidate_page": 141,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 136,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "89d04fa84fa7c496857e5aba2d0bbd846710e78163f5c66c4660017d16af527e"
+        },
+        {
+          "scan_page": 137,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d0c57ecfb2336f5b5d672613b83c0ee7d6c34a668e79a4c3319263b7c7ffd9e1"
+        },
+        {
+          "scan_page": 138,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1bc9ab46d0adb5466143bf582f3b7bdc7ddf5fc86d31ce75a7ff13fc5da1dac5"
+        },
+        {
+          "scan_page": 139,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "19f38a461f5ac238e4c521e95c67051af2bab10b20248a6fc1db0ca5158166f8"
+        },
+        {
+          "scan_page": 140,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "24e003b36aef3ae2b1e049f6aed67bc7e40197d08563a84595f682d36f2b01db"
+        },
+        {
+          "scan_page": 141,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "e4f6f2d9619caab52d04ca60d7db5f96ecb460d7cdcbbc5371a9e90bb97750a3"
+        }
+      ],
+      "pdf_sha256": "7303e4203ae835259699051482cc1946fd75160cf90417b28340865db33529f3",
+      "pdf_bytes": 16011226,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.30",
+      "first_candidate_page": 140,
+      "last_candidate_page": 145,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 140,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "24e003b36aef3ae2b1e049f6aed67bc7e40197d08563a84595f682d36f2b01db"
+        },
+        {
+          "scan_page": 141,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "e4f6f2d9619caab52d04ca60d7db5f96ecb460d7cdcbbc5371a9e90bb97750a3"
+        },
+        {
+          "scan_page": 142,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c58826072ffbf7537a13bb6b2351423248253bcee84103e9920b778d5b1d0d31"
+        },
+        {
+          "scan_page": 143,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "60c26df47cbf248d22ea5144cfebe2d558c118c42a02f3b8db9e6b419457267a"
+        },
+        {
+          "scan_page": 144,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "4903a565979c9ba5fc6c22b6287b71dd7ff6c4b3d6ca38543cedcd2d8847f621"
+        },
+        {
+          "scan_page": 145,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "bde8ad78e803d91b8bfab68f045cc566df854322e5b4c98582eaa13791a0da7e"
+        }
+      ],
+      "pdf_sha256": "564b32b9b75434d476c56f710acc375cf8864fc1f16f43acf9c505592cc39c2b",
+      "pdf_bytes": 16989222,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.31",
+      "first_candidate_page": 145,
+      "last_candidate_page": 152,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 145,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "bde8ad78e803d91b8bfab68f045cc566df854322e5b4c98582eaa13791a0da7e"
+        },
+        {
+          "scan_page": 146,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "854839d9cc40432ddc0bf5c707c3fa985a6578d4353b82901a26935fbc250fba"
+        },
+        {
+          "scan_page": 147,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "dccab17429d24f243d39aa7e506760df11e485db8ba0a94436f451a28198b5dc"
+        },
+        {
+          "scan_page": 148,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "aaad032d640ea518b1ab2cbd43a013e1018afc38c6f3dbb403d3853ba8207dff"
+        },
+        {
+          "scan_page": 149,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f08e3e61d10e6b98cb6fa27b747a00a248fa1dff24921dc4843b62ddfeaa372d"
+        },
+        {
+          "scan_page": 150,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f08965f3ec91725665546f5cb55f7cb0e77dbf828108300e1b217c0a91548b2c"
+        },
+        {
+          "scan_page": 151,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "4d63e8814f8c62c302e58303881f5f4573aeab3e04e9b339b57798517927a2dd"
+        },
+        {
+          "scan_page": 152,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "fba203183ab02dce83fa6beacac343fe7002ee7ce784a2bc88cf019e90ee3045"
+        }
+      ],
+      "pdf_sha256": "32133a4b34c6826c3b01b1bb4b0a9a0fae3b4f7b262a160510271d949541af04",
+      "pdf_bytes": 24690159,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.32",
+      "first_candidate_page": 152,
+      "last_candidate_page": 155,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 152,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "fba203183ab02dce83fa6beacac343fe7002ee7ce784a2bc88cf019e90ee3045"
+        },
+        {
+          "scan_page": 153,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "4a7036ef82e569ab505a390e96075e82c7c59bdde23dfd177e53afdea84a87fe"
+        },
+        {
+          "scan_page": 154,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "20da32af17bb9c55ed3c97be6f001846c7a5b89c443a4038a22f9ed5c9bdcbd3"
+        },
+        {
+          "scan_page": 155,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "27095bb582583c9bb3d62a77e3814f3871330663732e2d2132d9c3c230737161"
+        }
+      ],
+      "pdf_sha256": "3f39571eb37babf933041d01200b94155b9fd188c902a3a03f8055c0b10a8ac4",
+      "pdf_bytes": 10551346,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.33",
+      "first_candidate_page": 155,
+      "last_candidate_page": 161,
+      "pages": 7,
+      "page_images": [
+        {
+          "scan_page": 155,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "27095bb582583c9bb3d62a77e3814f3871330663732e2d2132d9c3c230737161"
+        },
+        {
+          "scan_page": 156,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d8938fe0447dc6cab4d8253dd1db11f5f4ce01c23a1d17b752b5882c30317a94"
+        },
+        {
+          "scan_page": 157,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "26049b21bd652dc938b96b7f3ba7ac04d43997a365cf32ac7550431902a81e4d"
+        },
+        {
+          "scan_page": 158,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "166cf74b7ea124436eaf2e28728dd8a9f9d6176057e4ddb4c6c043b7b07c744a"
+        },
+        {
+          "scan_page": 159,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "b604ab28d0fec049569907a02e6ac718fd9165f85ad3f7c0415be0214ff7c282"
+        },
+        {
+          "scan_page": 160,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0728699a8fd648d31e4d772f70c64a9c9fe7c7fdcf3a0a78434c5c87ef3893b8"
+        },
+        {
+          "scan_page": 161,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "63592476cf8cc8fe2f714233429ab71796d27f7413ddc30ae2a205ed9a64cd29"
+        }
+      ],
+      "pdf_sha256": "02433876748e34f076db5e7d216fd7cca0c474d8f89a06c8985b14e668d98660",
+      "pdf_bytes": 18337078,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.34",
+      "first_candidate_page": 160,
+      "last_candidate_page": 167,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 160,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0728699a8fd648d31e4d772f70c64a9c9fe7c7fdcf3a0a78434c5c87ef3893b8"
+        },
+        {
+          "scan_page": 161,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "63592476cf8cc8fe2f714233429ab71796d27f7413ddc30ae2a205ed9a64cd29"
+        },
+        {
+          "scan_page": 162,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3b5b0d3a496263b15caf9f6ab4329ce0dd4ad99cdba7a21857c129e2d9d1fd14"
+        },
+        {
+          "scan_page": 163,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7b081cf12acf0d3906993095391c584632f15173370d31382298d1eb02bc9482"
+        },
+        {
+          "scan_page": 164,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "678f3f917fea4c77ee87377694355e2611f806b16fc1dcd2cbed4affab6e3d03"
+        },
+        {
+          "scan_page": 165,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "db5d2fd0ab4a533829d73a05dcaa7e375f4b0bcd3f9098cd52eb85bda2b46008"
+        },
+        {
+          "scan_page": 166,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1810bb932eb3ca0015302ced7e03e512005418b5a237403b0db64f63e84eed30"
+        },
+        {
+          "scan_page": 167,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "44433dc806cac4861ab439376ca2d99b7d188ff5ce60f9ea2104b5911847bdc6"
+        }
+      ],
+      "pdf_sha256": "2d6d1fc96d54c4acc11eb43c934dd60bb0c6f17eacbb0dee44b8b26c972f50c3",
+      "pdf_bytes": 20401701,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.35",
+      "first_candidate_page": 165,
+      "last_candidate_page": 169,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 165,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "db5d2fd0ab4a533829d73a05dcaa7e375f4b0bcd3f9098cd52eb85bda2b46008"
+        },
+        {
+          "scan_page": 166,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1810bb932eb3ca0015302ced7e03e512005418b5a237403b0db64f63e84eed30"
+        },
+        {
+          "scan_page": 167,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "44433dc806cac4861ab439376ca2d99b7d188ff5ce60f9ea2104b5911847bdc6"
+        },
+        {
+          "scan_page": 168,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c1b289031a2b9772e7c947293115c646413e81dabbc00c2f01dd0b5032966180"
+        },
+        {
+          "scan_page": 169,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "007b021a73dfc2189b8b549c1474726737622ab513976380ebdd026e0294a5c7"
+        }
+      ],
+      "pdf_sha256": "656e054365a48573af2e7fd9135edc480c96f83e6d4104f5dfaac90ededd9fa9",
+      "pdf_bytes": 12262012,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.36",
+      "first_candidate_page": 168,
+      "last_candidate_page": 175,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 168,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "c1b289031a2b9772e7c947293115c646413e81dabbc00c2f01dd0b5032966180"
+        },
+        {
+          "scan_page": 169,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "007b021a73dfc2189b8b549c1474726737622ab513976380ebdd026e0294a5c7"
+        },
+        {
+          "scan_page": 170,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "81fd928f76552018cdff8049ed9001815d365432428ff5c8838e37b3f1bfef54"
+        },
+        {
+          "scan_page": 171,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "40197d10b463b3521232d8575f3d171e837c01b4160ea0cd16c02977d641a3b2"
+        },
+        {
+          "scan_page": 172,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "b5a51ee601c97b8590abd3ae201dd29034a47cf31165d1d03f460c4773450da4"
+        },
+        {
+          "scan_page": 173,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "53e2c4979352fbb557424af7e48235d200e4aa22863a0b70edbd199f5f717625"
+        },
+        {
+          "scan_page": 174,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "75ab3e7e14925a052c809daddbc3dc6e24bce2548c99802cfd3e62718952dc6a"
+        },
+        {
+          "scan_page": 175,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "507b03f9ec79970637bbbd20fbedf41602b139554edf32a65f0cc383a0caa1b2"
+        }
+      ],
+      "pdf_sha256": "02f4b4a1e1c06b86760b1c6510056aed30bb934e8df19d307d07bd70757ca07c",
+      "pdf_bytes": 17778145,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.37",
+      "first_candidate_page": 175,
+      "last_candidate_page": 179,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 175,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "507b03f9ec79970637bbbd20fbedf41602b139554edf32a65f0cc383a0caa1b2"
+        },
+        {
+          "scan_page": 176,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "302b81f2560d259eec1aaf9c6e6eb07fc0f10ff1b993b13a8351cba11f7ab8df"
+        },
+        {
+          "scan_page": 177,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "221ce8b70a969f52e5ee12eeff575a3b22397c35a1b487625918b1dd866420eb"
+        },
+        {
+          "scan_page": 178,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "381f9d620f0f033f4fe8b3f2f7ce1b2a3ff317696f710e68b47b96c3f08592c2"
+        },
+        {
+          "scan_page": 179,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "960a2563b2c81b28ed6d7aa8706354fe11b207e93c126df0872777d470fcb694"
+        }
+      ],
+      "pdf_sha256": "0286c6882a067506ae9e85ec248dd7ea4c80072b84b76ead326aa55e8ca62c45",
+      "pdf_bytes": 11192493,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.38",
+      "first_candidate_page": 179,
+      "last_candidate_page": 186,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 179,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "960a2563b2c81b28ed6d7aa8706354fe11b207e93c126df0872777d470fcb694"
+        },
+        {
+          "scan_page": 180,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "840dbda1404723876fc62e4062e3311fabe4062a9315527dbe563110df82b964"
+        },
+        {
+          "scan_page": 181,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "12719bc568649ef5237b39f7a8940facaea8139dd87fbdd913fe636c2e7ff53e"
+        },
+        {
+          "scan_page": 182,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "a65d1ede20262b3ec67c920b7f4673714624514c49b364dd262ceba017154dd1"
+        },
+        {
+          "scan_page": 183,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "42781da57bc0fb394c022f7299ba91232766160f5a1643a797f45f775080bd91"
+        },
+        {
+          "scan_page": 184,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ce9d913f6b25be0980e779f3790c17a561adbdc1aef34429020902e17dfb0e29"
+        },
+        {
+          "scan_page": 185,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f752e326185790c16fde02385604f5fc11207018626872fb2c7865615a4f3238"
+        },
+        {
+          "scan_page": 186,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1d4485bcf6da1b6177044140a05bc33ea4e585b5909ad06aa9de34c93212deb5"
+        }
+      ],
+      "pdf_sha256": "09995e675e26b2d4a0259c0fc313c3e235aedff79f775469c7ea7fbe0a7cf77c",
+      "pdf_bytes": 17536860,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.39",
+      "first_candidate_page": 185,
+      "last_candidate_page": 189,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 185,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f752e326185790c16fde02385604f5fc11207018626872fb2c7865615a4f3238"
+        },
+        {
+          "scan_page": 186,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1d4485bcf6da1b6177044140a05bc33ea4e585b5909ad06aa9de34c93212deb5"
+        },
+        {
+          "scan_page": 187,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3990e254fc15d6ea483ca3f1ae32074074881b4e13af6dc0a79ee58fbe818e11"
+        },
+        {
+          "scan_page": 188,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "2426b3644879f6cd061d6afd39cb45b351517820a8f6db7edee0c7d10bb994ae"
+        },
+        {
+          "scan_page": 189,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "676fab8cc402674b54efa22752b37a032e9046666f5607b4f8fd7ec6a3bb3db7"
+        }
+      ],
+      "pdf_sha256": "5282bc8612afbf7cea632d3b47f99055fdc9f894a150fe34ee260324cbd18216",
+      "pdf_bytes": 12063474,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.40",
+      "first_candidate_page": 189,
+      "last_candidate_page": 193,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 189,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "676fab8cc402674b54efa22752b37a032e9046666f5607b4f8fd7ec6a3bb3db7"
+        },
+        {
+          "scan_page": 190,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "82f5740c7e7f4c439f318f3cd5f78b79e8dfe62739b03f02598849cc3135d47d"
+        },
+        {
+          "scan_page": 191,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "65f9ee70b4afc957ed95636dcd19fee180160cf0200d4dc96168505bddecec76"
+        },
+        {
+          "scan_page": 192,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "064450601443bbab9e36fc3e2564f17ea1fd52257e8ed10425dfb9fb284ce6bc"
+        },
+        {
+          "scan_page": 193,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6556a295457c6eaa9ec13eac96898f1c6242ec43071540f2a333a6c0885cc157"
+        }
+      ],
+      "pdf_sha256": "6b73edcb8da10ea73c003bc98e48cf946663a2c71720d1f6ed855f6b72c190a0",
+      "pdf_bytes": 12585966,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.41",
+      "first_candidate_page": 192,
+      "last_candidate_page": 196,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 192,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "064450601443bbab9e36fc3e2564f17ea1fd52257e8ed10425dfb9fb284ce6bc"
+        },
+        {
+          "scan_page": 193,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6556a295457c6eaa9ec13eac96898f1c6242ec43071540f2a333a6c0885cc157"
+        },
+        {
+          "scan_page": 194,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ffd5bcf84f74eee143f6a1989a7e0097b71e13dfed696b9e4fe0ec7c2452267a"
+        },
+        {
+          "scan_page": 195,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "9fea8ed617e47020486577f9ade447be593620fa8ec703a877dc323196cb04da"
+        },
+        {
+          "scan_page": 196,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1cea83a5faa489ad462c265847ffafeccbcb7fb6aa91df8697537dab60df5525"
+        }
+      ],
+      "pdf_sha256": "8e567159a646ead7fbf3747583fde2ecf4f3d59e2eef1a3a1864da29e0407e2b",
+      "pdf_bytes": 12766140,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Job.42",
+      "first_candidate_page": 196,
+      "last_candidate_page": 203,
+      "pages": 8,
+      "page_images": [
+        {
+          "scan_page": 196,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1cea83a5faa489ad462c265847ffafeccbcb7fb6aa91df8697537dab60df5525"
+        },
+        {
+          "scan_page": 197,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "63116a4b00754b51a14547620fda6154fc1aa8ce6d57a06f40520e79af71de55"
+        },
+        {
+          "scan_page": 198,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ced1b9a195cd4204d1426078961d436e359d233a5cda67bae8fcad2af984bee7"
+        },
+        {
+          "scan_page": 199,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6792a67ddeff9f00b1e71bd25dc1469982378a3b1f2347f13b339780ff4765b7"
+        },
+        {
+          "scan_page": 200,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3122ff397fa11fd763610d0df3b2ee8143ac89b6089be59ac025e83b7f0275c6"
+        },
+        {
+          "scan_page": 201,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "dca163f6bf57dcb93585d5352c22b05d8b4c88934cc0f05265e117d0fc8a0dee"
+        },
+        {
+          "scan_page": 202,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "6e3eea21729d057d6ff3524b6ef0b60ddf44a9648c0cc3d4b315f57d147d7c20"
+        },
+        {
+          "scan_page": 203,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "791fd307078a335927b143d34d54f771914925a0a4f5e4591f25bf58e5190275"
+        }
+      ],
+      "pdf_sha256": "74e6d93fc92698825a58a149127a51bd282841f58bfa53c45597f2f0abcd0e45",
+      "pdf_bytes": 18520961,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.1",
+      "first_candidate_page": 203,
+      "last_candidate_page": 207,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 203,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "791fd307078a335927b143d34d54f771914925a0a4f5e4591f25bf58e5190275"
+        },
+        {
+          "scan_page": 204,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0946b1b31537f55170e741787cdb63423b5108d2014a1816e598e525d9e9917c"
+        },
+        {
+          "scan_page": 205,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "99668777f93ccb695111efd11a9e49779232572c3a6b13492f7da4c7ae766c07"
+        },
+        {
+          "scan_page": 206,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "bd9eb2107a871dd34a791633bdad9bcd57b3506e84df4886a88b39925fea6fb4"
+        },
+        {
+          "scan_page": 207,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "47c3682d15e569e21806fb1f04340b7d63b0e1d2eb4545501039b1ed7011223e"
+        }
+      ],
+      "pdf_sha256": "e3f4d6853eabfdea5659dc0aa8a10f4d18ed8f699e00402587bf366224c1b258",
+      "pdf_bytes": 11575047,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.2",
+      "first_candidate_page": 206,
+      "last_candidate_page": 211,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 206,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "bd9eb2107a871dd34a791633bdad9bcd57b3506e84df4886a88b39925fea6fb4"
+        },
+        {
+          "scan_page": 207,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "47c3682d15e569e21806fb1f04340b7d63b0e1d2eb4545501039b1ed7011223e"
+        },
+        {
+          "scan_page": 208,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d051f8c4dd0967b2a1fcbaae4988f61bdef3d443e112b8851c19fa307edbeeea"
+        },
+        {
+          "scan_page": 209,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "be22e952ca161bd6117bcb69686c6fccc6e062e59096b262fb581e45e7bf0318"
+        },
+        {
+          "scan_page": 210,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "7abf34858ce11dc31bf3b56fa0db5bed7c1b33f0c0e146bd82c6cf4776878f85"
+        },
+        {
+          "scan_page": 211,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "8142108cddad3b9d9d0a76857a3c74939e1a39c7fdc8492f01c4e41b01624a20"
+        }
+      ],
+      "pdf_sha256": "6631b7716b3a2d73bddf589dcb80dad0f1c6885c261f445ef965f1cb2dca6772",
+      "pdf_bytes": 13891293,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.3",
+      "first_candidate_page": 211,
+      "last_candidate_page": 214,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 211,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "8142108cddad3b9d9d0a76857a3c74939e1a39c7fdc8492f01c4e41b01624a20"
+        },
+        {
+          "scan_page": 212,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "083ddeb5c4f9b54ff76e426b79183cb8665d1ba67ccaaf92d27f12f6794b9c53"
+        },
+        {
+          "scan_page": 213,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "f32fe04dcdc0506996effc7b40160b24242ac6f2cc7b9e6660cf241560df7d53"
+        },
+        {
+          "scan_page": 214,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "302ddaaa9962e36d35fae670fe876552b2216bc243767f0a1070cd78c094e443"
+        }
+      ],
+      "pdf_sha256": "37ccb0c69ecd55614cedb478a1d2b9dab8a73878b6595690cfc26b0016c6b0de",
+      "pdf_bytes": 9661302,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.4",
+      "first_candidate_page": 214,
+      "last_candidate_page": 217,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 214,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "302ddaaa9962e36d35fae670fe876552b2216bc243767f0a1070cd78c094e443"
+        },
+        {
+          "scan_page": 215,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3f70f499ed9f51f6b33baa3e9d05060c3392de1c2a517589864847cc3c4de000"
+        },
+        {
+          "scan_page": 216,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "31bfc234afb6274b848fffcd20e22012cced6012e5510b044fb60d289f5aae13"
+        },
+        {
+          "scan_page": 217,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "90eae496f7c23799a3ee96eaa98a613735ad68836203a419dba08d52efed0c0a"
+        }
+      ],
+      "pdf_sha256": "0325ae54f645293b65fac500169602f369c6cfb4ef88fd4eb392206e240ad50f",
+      "pdf_bytes": 10608991,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.5",
+      "first_candidate_page": 216,
+      "last_candidate_page": 221,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 216,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "31bfc234afb6274b848fffcd20e22012cced6012e5510b044fb60d289f5aae13"
+        },
+        {
+          "scan_page": 217,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "90eae496f7c23799a3ee96eaa98a613735ad68836203a419dba08d52efed0c0a"
+        },
+        {
+          "scan_page": 218,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "bdf253e4caa12d3a2957f011d298e9ed695e0dddd4d351eb2fd687e34ef64c03"
+        },
+        {
+          "scan_page": 219,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ad80dbf1303fb0e9964ad5fc844f8ee4095c3f40d40dc0068376259d662499c5"
+        },
+        {
+          "scan_page": 220,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d474cc4982550f122319a70095e80d58b7ac3e6dc2985b3f425c3e73c637dbd4"
+        },
+        {
+          "scan_page": 221,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "863ad276b2b314d2443b9bd2914e19db4ac5122b9ae37ec98cab62a2cece8a51"
+        }
+      ],
+      "pdf_sha256": "9bf1f1fc13461a70f883e97f6f46d8d583c98dcc0d5b7bc08b03f3228dd55470",
+      "pdf_bytes": 16233239,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.6",
+      "first_candidate_page": 220,
+      "last_candidate_page": 222,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 220,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "d474cc4982550f122319a70095e80d58b7ac3e6dc2985b3f425c3e73c637dbd4"
+        },
+        {
+          "scan_page": 221,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "863ad276b2b314d2443b9bd2914e19db4ac5122b9ae37ec98cab62a2cece8a51"
+        },
+        {
+          "scan_page": 222,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ca004824dbdd5ba0cfe06e53be027ede4bac04400427e437c83cff932bfe5faf"
+        }
+      ],
+      "pdf_sha256": "ef543281fd642d775e009c35775ea26d49d8cf0614eb21518ca9b58a5b418024",
+      "pdf_bytes": 7926729,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.7",
+      "first_candidate_page": 222,
+      "last_candidate_page": 226,
+      "pages": 5,
+      "page_images": [
+        {
+          "scan_page": 222,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ca004824dbdd5ba0cfe06e53be027ede4bac04400427e437c83cff932bfe5faf"
+        },
+        {
+          "scan_page": 223,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "bdb101fb39a004867132ac6689044c83e1df7158cd3081a390c543fa7fdd35eb"
+        },
+        {
+          "scan_page": 224,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "a57e7bfa850ff209737d3885a89346563b708dd93f0bdfad2fa1db8d2137f008"
+        },
+        {
+          "scan_page": 225,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "b467efddf5f4ed0206586721e107dcdd5ba5781395d85faff41b9697d3ef321e"
+        },
+        {
+          "scan_page": 226,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "b84109a31b768762d932f4f027aa1294bf9518d904ecc66b8bfe44ddd3d440db"
+        }
+      ],
+      "pdf_sha256": "8dd441a2a7a220ae48cbb1cd7da92d2066b1f0f0f178faccf42cabfdd0d9306f",
+      "pdf_bytes": 14428023,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.8",
+      "first_candidate_page": 226,
+      "last_candidate_page": 228,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 226,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "b84109a31b768762d932f4f027aa1294bf9518d904ecc66b8bfe44ddd3d440db"
+        },
+        {
+          "scan_page": 227,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "42c4ea61de4f3ca773bcbd861f4a4d16567a598da366d7b4161402e1d2bb37e9"
+        },
+        {
+          "scan_page": 228,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1cee5c2d5bee75cf92fcfbb2f47020e216d5141e47f5f152defee942e8701e79"
+        }
+      ],
+      "pdf_sha256": "c323891e0da5ecc26206e2287a9033ef5740ef22a7d883e25478f78abbd67f23",
+      "pdf_bytes": 8314430,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.9",
+      "first_candidate_page": 228,
+      "last_candidate_page": 231,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 228,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "1cee5c2d5bee75cf92fcfbb2f47020e216d5141e47f5f152defee942e8701e79"
+        },
+        {
+          "scan_page": 229,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "86c0a0625c36bf6bcbfd3dae4bbe59efe71fa2481b574a12169b7cc2812f80d6"
+        },
+        {
+          "scan_page": 230,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "84c439bc6d5fcae957cf0392957e4c4c2fe791172e2fbccbcf8482e8aa2ad3c2"
+        },
+        {
+          "scan_page": 231,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "676b7fa175e3dd03442e479d1c10e54040ed0da430d91496a2c0f31affc0e805"
+        }
+      ],
+      "pdf_sha256": "0bfce9f013c9d263da192644480b3f94db7857c937f1e993c28234c276915a5b",
+      "pdf_bytes": 10628603,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.10",
+      "first_candidate_page": 230,
+      "last_candidate_page": 235,
+      "pages": 6,
+      "page_images": [
+        {
+          "scan_page": 230,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "84c439bc6d5fcae957cf0392957e4c4c2fe791172e2fbccbcf8482e8aa2ad3c2"
+        },
+        {
+          "scan_page": 231,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "676b7fa175e3dd03442e479d1c10e54040ed0da430d91496a2c0f31affc0e805"
+        },
+        {
+          "scan_page": 232,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "fb983a6fd4759b661b57e76a4336b770f61794f21c9fd4add7cd9041c5d3e655"
+        },
+        {
+          "scan_page": 233,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "70bdf9e9668fc695206cdc0fdd6f73e0663b52817526632d8755a346ceb81664"
+        },
+        {
+          "scan_page": 234,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "07e210558f87c75800a17b648bc0eae201772e08d11e16cb2d1f9b7d028817e9"
+        },
+        {
+          "scan_page": 235,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3c7cfddf41ca08cf73a998911cbe73fe069be56f033307131023e21212c2a703"
+        }
+      ],
+      "pdf_sha256": "c9370f463a1236ff4b9ede59e6e88661ece71a4847d46f1ea2181119f11b4a5a",
+      "pdf_bytes": 17008585,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.11",
+      "first_candidate_page": 235,
+      "last_candidate_page": 237,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 235,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3c7cfddf41ca08cf73a998911cbe73fe069be56f033307131023e21212c2a703"
+        },
+        {
+          "scan_page": 236,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0172d9599fac094c77aaab0b1145b0aef2a9399cee6376b3f9f2202a44718f63"
+        },
+        {
+          "scan_page": 237,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "03a65a28785197430653ab204fdacee80739ef2bed5d33a6bee487a0fef0eee6"
+        }
+      ],
+      "pdf_sha256": "2af4ef6ccd6172e30b9e4859f3c72e788bd0a2bd3f1a771d767812168abfe6cd",
+      "pdf_bytes": 9590518,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.12",
+      "first_candidate_page": 236,
+      "last_candidate_page": 239,
+      "pages": 4,
+      "page_images": [
+        {
+          "scan_page": 236,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "0172d9599fac094c77aaab0b1145b0aef2a9399cee6376b3f9f2202a44718f63"
+        },
+        {
+          "scan_page": 237,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "03a65a28785197430653ab204fdacee80739ef2bed5d33a6bee487a0fef0eee6"
+        },
+        {
+          "scan_page": 238,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "3316bd31f452e3205f44d93360b2fca7feac6853a4e57091c97555ed27ed239a"
+        },
+        {
+          "scan_page": 239,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ce2cf58436130aa384958a0d4ce1f8a559ebd751dcde7ec8d42d4345d2ff788d"
+        }
+      ],
+      "pdf_sha256": "d9253d94ade9b0a4b583b0d8ca1d17af12d8407fc98d861b2fcf696bf17bd906",
+      "pdf_bytes": 13441456,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.13",
+      "first_candidate_page": 239,
+      "last_candidate_page": 241,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 239,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "ce2cf58436130aa384958a0d4ce1f8a559ebd751dcde7ec8d42d4345d2ff788d"
+        },
+        {
+          "scan_page": 240,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "75741118d36d70d5a0a6008793065bfc05cc3939d077439e27e4f251f0f06d3c"
+        },
+        {
+          "scan_page": 241,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "5bb1f7acaeb3b05afe81d7532e82f519819f43279e85945d4e7466e076921fd6"
+        }
+      ],
+      "pdf_sha256": "3225b6826e5815f1178a947f86a8f42e28a702220fb54f0c89a82de55372dcb3",
+      "pdf_bytes": 10539996,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    },
+    {
+      "chapter": "Ps.14",
+      "first_candidate_page": 240,
+      "last_candidate_page": 242,
+      "pages": 3,
+      "page_images": [
+        {
+          "scan_page": 240,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "75741118d36d70d5a0a6008793065bfc05cc3939d077439e27e4f251f0f06d3c"
+        },
+        {
+          "scan_page": 241,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "5bb1f7acaeb3b05afe81d7532e82f519819f43279e85945d4e7466e076921fd6"
+        },
+        {
+          "scan_page": 242,
+          "width": 2315,
+          "height": 3643,
+          "rgb_sha256": "a4cc97d86d673a98956809cc6cee20ba6fa27893dbb62b75abc6315a6c610bf2"
+        }
+      ],
+      "pdf_sha256": "2a1128bc7f58faec8561dd384326640444aca1a15efcaf5cd77bfc611d1df23f",
+      "pdf_bytes": 10545188,
+      "source_raster_exact": true,
+      "boundary_verified": false,
+      "range_status": "provisional_anchor_range"
+    }
+  ],
+  "total_pdf_pages": 318,
+  "unique_scan_pages": 231,
+  "shared_page_copies": 87,
+  "boundary_verified": false,
+  "scan_bytes_published": false,
+  "part": 1,
+  "start": 0,
+  "end": 56,
+  "index_sha256": "f349393b202898bee1cfa3e5dfe445bd3ecb02403bc80038444610ab10101e8b",
+  "archives": [
+    {
+      "name": "mhc-v03-part01-01.zip",
+      "bytes": 838214724,
+      "sha256": "a11cf48cbe385897ea408045ab4cfc4a1f316ef77fa42d943fc71266c3588479",
+      "chapters": [
+        "Job.1",
+        "Job.2",
+        "Job.3",
+        "Job.4",
+        "Job.5",
+        "Job.6",
+        "Job.7",
+        "Job.8",
+        "Job.9",
+        "Job.10",
+        "Job.11",
+        "Job.12",
+        "Job.13",
+        "Job.14",
+        "Job.15",
+        "Job.16",
+        "Job.17",
+        "Job.18",
+        "Job.19",
+        "Job.20",
+        "Job.21",
+        "Job.22",
+        "Job.23",
+        "Job.24",
+        "Job.25",
+        "Job.26",
+        "Job.27",
+        "Job.28",
+        "Job.29",
+        "Job.30",
+        "Job.31",
+        "Job.32",
+        "Job.33",
+        "Job.34",
+        "Job.35",
+        "Job.36",
+        "Job.37",
+        "Job.38",
+        "Job.39",
+        "Job.40",
+        "Job.41",
+        "Job.42",
+        "Ps.1",
+        "Ps.2",
+        "Ps.3",
+        "Ps.4",
+        "Ps.5",
+        "Ps.6",
+        "Ps.7",
+        "Ps.8",
+        "Ps.9",
+        "Ps.10",
+        "Ps.11",
+        "Ps.12",
+        "Ps.13",
+        "Ps.14"
+      ]
+    }
+  ]
+}
