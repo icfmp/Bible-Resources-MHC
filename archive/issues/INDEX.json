@@ -1,0 +1,74 @@
+[
+  {
+    "number": 12,
+    "title": "[Pilot] Validate Segond 1910 (eBible) and full Matthew Henry (CrossWire) end-to-end",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/12",
+    "comments": 18,
+    "successor": null,
+    "shared_central_tooling": true
+  },
+  {
+    "number": 285,
+    "title": "[Import] Matthew Henry Complete Commentary (MHC) — faithful English SWORD module",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/285",
+    "comments": 87,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 287,
+    "title": "[MHC source audit] Triage 10 CCEL-to-SWORD commentary address mismatches",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/287",
+    "comments": 3,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 288,
+    "title": "[MHC reference erratum] CCEL volume II misindexes 2 Chronicles 28–29 as 27–28",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/288",
+    "comments": 5,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 289,
+    "title": "[MHC reference errata] Out-of-range CCEL endpoints in Proverbs 31, Isaiah 7 and Acts 26",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/289",
+    "comments": 2,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 290,
+    "title": "[MHC post-release QA] Verify three authorial first-verse aliases in curated 0.1.0",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/290",
+    "comments": 19,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 295,
+    "title": "[MHC post-release parity] Recheck exceptional authoring OSIS scopes in curated 0.1.0",
+    "state": "closed",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/295",
+    "comments": 11,
+    "successor": null,
+    "shared_central_tooling": false
+  },
+  {
+    "number": 606,
+    "title": "[Translation infrastructure] Prepare high-throughput commentary translation for the complete Matthew Henry (MHC)",
+    "state": "open",
+    "url": "https://github.com/icfmp/Bible-Resources/issues/606",
+    "comments": 1,
+    "successor": "https://github.com/icfmp/Bible-Resources-MHC/issues/2",
+    "shared_central_tooling": false
+  }
+]

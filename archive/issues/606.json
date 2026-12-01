@@ -1,0 +1,25 @@
+{
+  "number": 606,
+  "title": "[Translation infrastructure] Prepare high-throughput commentary translation for the complete Matthew Henry (MHC)",
+  "body": "## Objective\nPrepare the existing generic commentary translation tools for substantially larger resources before starting the French MHC. Follow the updated `docs/workflows/COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md` (CCMH integration branch; do not start a parallel production pipeline).\n\n## Accepted input to verify\n- Existing MHC English 1.0.0, curated from CrossWire MHC 2.2, Public Domain / Copy Freely declaration; derivative distribution rights to be documented separately.\n- `sources/cleaned/commentaries/en/mhc-crosswire/mhc.osis.xml`, 48,020,800 bytes, Git blob `89f56896b78a00b7598df20dc4d320c69e1f7a70`, expected SHA-256 `069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749` from CLEANUP_MANIFEST.json. Verify exact bytes in repository environment; no full source in model context.\n- Direct contemporary French translation from the accepted MHC source; use that source as authorial authority, without requiring an artificial English modernization or a second duplicate witness. Preserve existing source decisions; no silent corrections.\n\n## Readiness gates (before production translation)\n- [ ] Inspect actual XML chapter/verse container vs paired milestone representation, scope, non-chapter material and authorial units; inventory actual word counts, paragraph counts, notes, reference occurrences, and distribution of chapter/entry lengths.\n- [ ] Extend existing `scripts/commentary_translation_packets.py` generically as needed for single-source and source-representation support. Never flatten or manufacture verse associations. Establish reversible no-translation packet roundtrip with exact content, order, namespaces, attributes, text/tails and protected anchors.\n- [ ] Generate reusable indexed JSONL cache with bounded records, stable IDs, source hashes and optional reading projection; source remains authoritative. Keep disposable cache outside production branch.\n- [ ] Implement generic numbered text-slot extraction and XML-library reinjection; include text/tails, titles, note bodies and visible reference labels, preserve references and semantic inline boundaries; fail on missing/duplicate/unknown/reordered slots, invalid escapes, placeholders or unexpected markup changes. If a reviewed semantic reanchor is necessary, record reversible evidence.\n- [ ] Add positive and negative regression tests, including long entries, paired markers, nonchapter text, nested inline emphasis/references, repeated targets, and source/hash drift. Test representative real MHC passages without introducing per-edition code exceptions.\n- [ ] Run a small complete real translation pilot (narrative, argument, long exposition, introduction, reference-dense unit); measure actual words/tokens and complete two-pass throughput. Calibrate word-budgeted cohorts, allowing oversized units to split at existing paragraph/exposition boundaries without changing scope. A chapter is complete only after all of its units pass.\n- [ ] Use one durable atomic commit per complete cohort with compact progress, exact IDs, metrics, review evidence, SHA and resume cursor; partial checkpoints explicitly partial. Do not open PR per cohort. Sync issue once per cohort.\n- [ ] Confirm full assembly and existing native/reader/release route using the pilot in isolation, registry and tests; no publication or claim of corpus completion from pilot.\n\n## Non-goals\nNo MHC production translation started here; no redundant source-cleaning or modern-English translation, no new independent full-corpus audit requirement by default, no new publisher. No license or release approval inferred. Preserve the existing published MHC and CCMH bytes. One implementation issue, then open the production tracking issue when readiness is demonstrated.",
+  "html_url": "https://github.com/icfmp/Bible-Resources/issues/606",
+  "state": "open",
+  "state_reason": null,
+  "created_at": "2026-12-01T00:27:51Z",
+  "updated_at": "2026-12-01T00:29:04Z",
+  "closed_at": null,
+  "author": "icfmp",
+  "labels": [],
+  "comments": [
+    {
+      "id": 7296386794,
+      "html_url": "https://github.com/icfmp/Bible-Resources/issues/606#issuecomment-7296386794",
+      "body": "The canonical translation guide is updated in the CCMH integration PR #607: https://github.com/icfmp/Bible-Resources/blob/9017af688f5a65e6f786fedb80b36df632b9d2dd/docs/workflows/COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md. The MHC source is 48,020,800 bytes (6.7× the classical concise XML), so chapter-count-only cohorts are not an adequate workload metric. Start from the exact published source and implement/test the generic packet and slot improvements before the production translation issue.",
+      "created_at": "2026-12-01T00:29:04Z",
+      "updated_at": "2026-12-01T00:29:04Z",
+      "author": "icfmp"
+    }
+  ],
+  "successor": "https://github.com/icfmp/Bible-Resources-MHC/issues/2",
+  "shared_central_tooling": false
+}
