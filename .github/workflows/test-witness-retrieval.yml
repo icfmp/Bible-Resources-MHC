@@ -1,0 +1,22 @@
+name: Test independent historical witness retrieval
+on:
+  push:
+    paths:
+      - '.github/workflows/test-witness-retrieval.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  retrieve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover original and chapter exclusively from archived assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python scripts/retrieve_historical_witness.py --original --volume 1 --out "$RUNNER_TEMP/volume1.djvu"
+          python scripts/retrieve_historical_witness.py --chapter Gen.1 --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/Gen.1.pdf"
+          python scripts/retrieve_historical_witness.py --chapter Gen.2 --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/Gen.2.pdf"
+          python scripts/retrieve_historical_witness.py --chapter Gen.1 --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/Gen.1.pdf"
