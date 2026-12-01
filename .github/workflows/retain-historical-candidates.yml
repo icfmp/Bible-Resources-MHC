@@ -21,6 +21,12 @@ jobs:
           pattern: chapter-candidates-volume-*
           merge-multiple: true
           path: candidate-input
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46718086311
+          name: chapter-candidates-volume-4
+          path: candidate-input
       - name: Validate source pins and retain chapter navigation candidates
         run: |
           python - <<'PY'
@@ -51,9 +57,9 @@ jobs:
                   records[k]={"volume":v["volume"],**r}
               (out/p.name).write_text(json.dumps(v,indent=2)+"\n")
               volumes.append(v["volume"])
-          assert records and len(volumes)==len(set(volumes))
+          assert set(records)==set(expected) and sorted(volumes)==list(range(1,7))
           ordered=[records[k] for k in expected if k in records]
-          result={"schema":1,"locator_run":46717116740,"volumes":volumes,"chapter_count":len(ordered),"expected":len(expected),"status_counts":dict(Counter(r["status"] for r in ordered)),"missing_chapters":[k for k in expected if k not in records],"chapter_intervals_verified":False,"chapters":ordered}
+          result={"schema":1,"locator_runs":[46717116740,46718086311],"volumes":volumes,"chapter_count":len(ordered),"expected":len(expected),"status_counts":dict(Counter(r["status"] for r in ordered)),"missing_chapters":[k for k in expected if k not in records],"chapter_intervals_verified":False,"chapters":ordered}
           (out/"INDEX.json").write_text(json.dumps(result,indent=2)+"\n")
           lines=["# Provisional historical chapter navigation","","These are source-text-based page candidates, not certified chapter boundaries. Adjacent pages are included conservatively where the text edge does not match exactly. Inspect the facsimile before relying on an interval; unresolved chapters are listed in INDEX.json.",""]
           import urllib.parse
