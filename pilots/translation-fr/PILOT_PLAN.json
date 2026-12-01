@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "cases": [
+    {
+      "chapter": "Ps.117",
+      "format": "full-markdown",
+      "manuscript": "pilots/translation-fr/Ps.117.md",
+      "review_receipt": "pilots/translation-fr/RECEIPT.json",
+      "native_marker": "Ce psaume est court et doux",
+      "allowed_changed_native_keys": [
+        [
+          "I",
+          "Ps.117"
+        ],
+        [
+          "K",
+          "Ps.117.1"
+        ],
+        [
+          "K",
+          "Ps.117.2"
+        ]
+      ]
+    },
+    {
+      "chapter": "Esth.10",
+      "format": "full-markdown",
+      "manuscript": "pilots/translation-fr/Esth.10.md",
+      "review_receipt": "pilots/translation-fr/Esth.10-RECEIPT.json",
+      "native_marker": "Ce n’est qu’une partie de chapitre",
+      "allowed_changed_native_keys": [
+        [
+          "I",
+          "Esth.10"
+        ],
+        [
+          "K",
+          "Esth.10.1"
+        ],
+        [
+          "K",
+          "Esth.10.2"
+        ],
+        [
+          "K",
+          "Esth.10.3"
+        ]
+      ]
+    },
+    {
+      "chapter": "Ps.119",
+      "format": "selected-slots",
+      "review_receipt": "pilots/translation-fr/Ps.119-units.json",
+      "native_marker": "Ce psaume est à part",
+      "allowed_changed_native_keys": [
+        [
+          "I",
+          "Ps.119"
+        ],
+        [
+          "K",
+          "Ps.119.1"
+        ],
+        [
+          "K",
+          "Ps.119.2"
+        ],
+        [
+          "K",
+          "Ps.119.3"
+        ]
+      ]
+    }
+  ]
+}
