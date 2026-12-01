@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "scope": "isolated narrative pilot",
+  "chapter": "Esth.10",
+  "source_path": "editions/en/classic/Esth.10.md",
+  "source_git_blob": "bc196ed9440e3a4b19ff73a808445ca769e1fbcf",
+  "source_words": 1005,
+  "target_words": 1040,
+  "slots": 64,
+  "source_reference_occurrences": 9,
+  "translation_pass": "complete",
+  "same_editor_review": "complete",
+  "independent_editorial_review": false,
+  "review_notes": [
+    "Complete chapter compared with the English source. Preserve the author's classification of the Greek additions, the historical English political comparison, the dates, the distinction between greatness and goodness, the original Esth.10.4 target and the four literal angle brackets at the end. No silent source correction."
+  ],
+  "publication": false
+}
