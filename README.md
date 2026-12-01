@@ -15,3 +15,7 @@ Migration tracking: #1. Source and PDF witness identity/rights are separate; his
 - [Original issue history](archive/issues/INDEX.json): eight issues and 146 comments; active readiness work in #2.
 
 The complete Markdown → OSIS → SWORD baseline regression passed: all seven published module members and the complete native entry/adjacent-link streams are byte-identical. See [native receipt](migration/SWORD_ROUNDTRIP.json). The six historical scans are authenticated and pinned; all 1,189 chapter research PDFs have been generated, raster-verified and retained in 24 unpublished ZIP assets. See [collection receipt](witnesses/pdf-collection/COLLECTION_RECEIPT.json). Exact visual boundary review and central catalogue cutover remain open. Existing releases remain unchanged.
+
+## Source layout
+
+The exact upstream OSIS and provenance are in `sources/original/`; the maintained OSIS, cleanup manifest and editorial evidence are in `sources/cleaned/`. CrossWire is a provenance identifier, not a directory level. The original and cleaned XML blobs are unchanged. Historical import receipts and dated editorial evidence retain their recorded former paths; see `migration/SOURCE_LAYOUT.json` for the relocation mapping.

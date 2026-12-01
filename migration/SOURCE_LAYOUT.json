@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "prior_commit": "bdbb37ecfd1e7f5c66a00ce9f1ed6ad9b550ae3d",
+  "moves": {
+    "sources/original/commentaries/en/mhc-crosswire/": "sources/original/",
+    "sources/cleaned/commentaries/en/mhc-crosswire/": "sources/cleaned/"
+  },
+  "immutable_xml_blobs": {
+    "sources/original/mhc.osis.xml": "bb97ee8ff099e0db1c55a4ea914de76da8eacead",
+    "sources/cleaned/mhc.osis.xml": "89f56896b78a00b7598df20dc4d320c69e1f7a70"
+  },
+  "historical_receipts": "Historical paths are relative to the recorded snapshot; do not rewrite historical proof.",
+  "publication": false
+}

@@ -4,6 +4,8 @@ on:
     paths:
       - '.github/workflows/sword-roundtrip.yml'
       - 'scripts/check_sword_roundtrip.py'
+      - 'scripts/chapter_markdown.py'
+      - 'sources/cleaned/mhc.osis.xml'
   workflow_dispatch:
 permissions:
   contents: read

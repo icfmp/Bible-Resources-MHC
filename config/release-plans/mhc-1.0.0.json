@@ -8,7 +8,7 @@
   "editorial_path": "modules/mhc-crosswire/EDITORIAL.md",
   "evidence_path": "modules/mhc-crosswire/SOURCE_VALIDATION.json",
   "module_id": "mhc-crosswire",
-  "notes_path": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/releases/MHC-1.0.0.md",
+  "notes_path": "sources/cleaned/editorial/releases/MHC-1.0.0.md",
   "package_sha256": "f501403e520b8e35b8fc14438950561ec2e7f266b165e4b151a0606cf38dda7e",
   "package_size_bytes": 16409097,
   "schema_version": 1,

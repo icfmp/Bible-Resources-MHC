@@ -3,7 +3,7 @@
   "editions": {
     "en/classic": {
       "version": "1.0.0",
-      "template": "sources/cleaned/commentaries/en/mhc-crosswire/mhc.osis.xml",
+      "template": "sources/cleaned/mhc.osis.xml",
       "template_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
       "chapters": [
         {

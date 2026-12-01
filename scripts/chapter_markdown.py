@@ -18,7 +18,7 @@ OSIS = "{http://www.bibletechnologies.net/2003/OSIS/namespace}"
 KEY = re.compile(r"[1-4]?[A-Za-z][A-Za-z0-9]*\.[1-9][0-9]*")
 SLOT = re.compile(r"<!--s:(\d{4,})-->(.*?)<!--/s:\1-->", re.S)
 PINS = {
-    "en/classic": ("sources/cleaned/commentaries/en/mhc-crosswire/mhc.osis.xml", "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749", "1.0.0"),
+    "en/classic": ("sources/cleaned/mhc.osis.xml", "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749", "1.0.0"),
 }
 def digest(data):
     return hashlib.sha256(data).hexdigest()

@@ -1,5 +1,10 @@
 name: Verify published MHC Markdown to OSIS baseline
 on:
+  push:
+    paths:
+      - 'sources/cleaned/mhc.osis.xml'
+      - 'scripts/chapter_markdown.py'
+      - '.github/workflows/markdown-roundtrip.yml'
   workflow_dispatch:
 permissions:
   contents: read
