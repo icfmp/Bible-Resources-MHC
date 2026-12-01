@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "editions": [
+    {
+      "edition": "en/classic",
+      "master": "sources/cleaned/mhc.osis.xml",
+      "sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+      "chapters": 1189
+    }
+  ],
+  "resolved_config_paths": 4,
+  "original_file_hash_verified": true,
+  "live_catalogue_packages": [
+    {
+      "id": "mhc-crosswire",
+      "sword_id": "MHC",
+      "version": "1.0.0",
+      "url": "https://icfmp.github.io/Bible-Resources/sword/packages/MHC.zip",
+      "sha256": "f501403e520b8e35b8fc14438950561ec2e7f266b165e4b151a0606cf38dda7e",
+      "bytes": 16409097
+    }
+  ],
+  "publication": false,
+  "verification_run": 46743869509,
+  "verified_commit": "333c888f06a22e7caad1dd430bacdad26c24075a"
+}
