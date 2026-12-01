@@ -14,4 +14,4 @@ Migration tracking: #1. Source and PDF witness identity/rights are separate; his
 - [Translation workflow](docs/TRANSLATION_WORKFLOW.md) and [historical witness sources](witnesses/README.md).
 - [Original issue history](archive/issues/INDEX.json): eight issues and 146 comments; active readiness work in #2.
 
-Historical PDF chapter extraction, standalone SWORD build and central catalogue cutover are not yet completed. Existing releases remain unchanged.
+The complete Markdown → OSIS → SWORD baseline regression passed: all seven published module members and the complete native entry/adjacent-link streams are byte-identical. See [native receipt](migration/SWORD_ROUNDTRIP.json). The six historical scans are authenticated and pinned; chapter interval review, PDF extraction and central catalogue cutover remain open. Existing releases remain unchanged.
