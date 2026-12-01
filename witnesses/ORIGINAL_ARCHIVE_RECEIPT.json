@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "volume": 1,
+      "name": "MHC-original-volume-1.djvu",
+      "sha256": "aa34e06b07fe15fb7157cccd775120104866f0aa739ba835d4f954c1c538f165",
+      "sha1": "a9a25ed797ec18579afef17339827c28078b765f",
+      "bytes": 61653982,
+      "pages": 756,
+      "provenance": "https://upload.wikimedia.org/wikipedia/commons/1/14/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_1.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "asset_id": 818946259
+    },
+    {
+      "volume": 2,
+      "name": "MHC-original-volume-2.djvu",
+      "sha256": "8f429109b67a3870b95cd7d96305ed4dfe341381008fc4e827e71e2bfab0a0c1",
+      "sha1": "e4d7b51f35eaec284a78f4a0523c170990c4cc73",
+      "bytes": 70438088,
+      "pages": 930,
+      "provenance": "https://upload.wikimedia.org/wikipedia/commons/5/5c/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_2.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "asset_id": 818946257
+    },
+    {
+      "volume": 3,
+      "name": "MHC-original-volume-3.djvu",
+      "sha256": "70396aabfeb977ab22b07e6a1f2e116f67af77f71da223f0bbb0ace0e8d7f252",
+      "sha1": "3faa7a3b690e86826fc13720fb3bc58b72e5a256",
+      "bytes": 69338766,
+      "pages": 896,
+      "provenance": "https://upload.wikimedia.org/wikipedia/commons/8/8d/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_3.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "asset_id": 818946258
+    },
+    {
+      "volume": 4,
+      "name": "MHC-original-volume-4.djvu",
+      "sha256": "902755059ea4f029af4418a71258c9c342faca9e4899613afe793cb566061bc6",
+      "sha1": "4824b9ae5694eda1fef9cc65d0886140752b45d4",
+      "bytes": 71899518,
+      "pages": 1194,
+      "provenance": "https://upload.wikimedia.org/wikipedia/commons/b/b9/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_4.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "asset_id": 818946254
+    },
+    {
+      "volume": 5,
+      "name": "MHC-original-volume-5.djvu",
+      "sha256": "04c0322902b1c95fd89f61007831b20e7e8c30d47e90cd64057cf6c65ea3c531",
+      "sha1": "5ca29eae83672121ce671e6472b1ae53bdde5fc8",
+      "bytes": 60953313,
+      "pages": 974,
+      "provenance": "https://upload.wikimedia.org/wikipedia/commons/d/d3/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_5.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "asset_id": 818946260
+    },
+    {
+      "volume": 6,
+      "name": "MHC-original-volume-6.djvu",
+      "sha256": "3fdcb2777b5b71395200669ce39b710e9e5f3fd5299648c3bce75b6c75468dcb",
+      "sha1": "1f24ec0abf96f0c98e50e7a183db4477b667659d",
+      "bytes": 72139935,
+      "pages": 946,
+      "provenance": "https://upload.wikimedia.org/wikipedia/commons/c/c9/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_6.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "asset_id": 818946431
+    }
+  ],
+  "source_page_count": 5696,
+  "publication": false,
+  "draft_release_id": 465257969,
+  "draft_release_url": "https://github.com/icfmp/Bible-Resources-MHC/releases/tag/untagged-a2b5461e47de5c815368",
+  "remote_digests_verified": true,
+  "existing_chapter_archives_verified": true,
+  "workflow_run": "46729597909"
+}
