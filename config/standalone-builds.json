@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "shared_toolchain_commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+  "editions": [
+    {
+      "edition": "en/classic",
+      "source": "sources/cleaned/mhc.osis.xml",
+      "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+      "conf": "modules/mhc/module.conf",
+      "conf_sha256": "31359473a5fd5d3b2ffeca51c0fe35eb06019cb324e148360f847c7189cc7b75",
+      "release_plan": "config/release-plans/mhc-1.0.0.json",
+      "compiler_flags": [
+        "-C",
+        "-z",
+        "z",
+        "-s",
+        "4",
+        "-b",
+        "3",
+        "-v",
+        "KJV",
+        "-N"
+      ]
+    }
+  ]
+}
