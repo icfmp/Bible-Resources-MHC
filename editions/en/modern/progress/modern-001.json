@@ -4,14 +4,14 @@
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "cohort": "modern-001",
-  "status": "revised style samples awaiting owner approval; not counted as first production cohort",
+  "status": "reader layout revised; awaiting owner approval; OSIS structural integration pending",
   "chapters": [
     {
       "chapter": "Ps.133",
       "source_blob": "a3afa82b8b735f5e532cbd28c74f1f3acec1e27b",
-      "target_blob": "a149ec294a8765368f5fd6a3236bfba8dece5a4d",
+      "target_blob": "6a528bdc1cd87e70ec1dda062c6b148808f80c7e",
       "source_words": 1276,
-      "target_words": 1289,
+      "target_words": 1258,
       "slots": 81,
       "references": 9,
       "translation": "revised",
@@ -19,14 +19,16 @@
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "osis_reinjection": "not_run",
-      "owner_style_approval": "pending"
+      "owner_style_approval": "pending",
+      "review_blob": "d2c87653466c39a57e0d45a978e30f327e50cacc",
+      "layout_review": "pending owner approval; headings and paragraph boundaries require OSIS integration"
     },
     {
       "chapter": "Ps.134",
       "source_blob": "c74e43c9cc3dfe1d085a5c1874bf8a6fcbeed8d9",
-      "target_blob": "142d9a1ef71a847b8978f12a3323c9fcc89db48a",
+      "target_blob": "c8fd19e51cf11c92e8053491390018ad00a02fc5",
       "source_words": 1022,
-      "target_words": 1006,
+      "target_words": 985,
       "slots": 86,
       "references": 8,
       "translation": "revised",
@@ -34,7 +36,9 @@
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "osis_reinjection": "not_run",
-      "owner_style_approval": "pending"
+      "owner_style_approval": "pending",
+      "review_blob": "a6cae3f6d08ade87a152d975543543471f20efea",
+      "layout_review": "pending owner approval; headings and paragraph boundaries require OSIS integration"
     }
   ],
   "notes": [
@@ -42,7 +46,8 @@
     "Modernize quoted biblical wording directly from the source rather than substituting another Bible translation. Preserve reference destinations (including Num.3.6-Num.3.10).",
     "Same-editor review only; timing not reliably measured.",
     "Owner requested freer contemporary English at section level; reviewed against entire classic paragraphs, preserving theological claims, numbered units, references, and original markup. No 60,000-word production cohort started; owner approval pending.",
-    "Rendered-text review corrected whitespace at inline slot boundaries, retained the dew/moistening metaphor, restored the source's attention marker in Ps.134, and tightened several scope/degree choices."
+    "Rendered-text review corrected whitespace at inline slot boundaries, retained the dew/moistening metaphor, restored the source's attention marker in Ps.134, and tightened several scope/degree choices.",
+    "Owner rejects obsolete enumeration: replace actual sections with meaningful editorial headings, ordinary points with unnumbered paragraphs, and prose outlines with fluid sentences. Temporary generated reader-review Markdown is separate from slot manuscripts; structural OSIS headings/paragraphs must be implemented and validated before production release. No 60,000-word cohort started."
   ],
   "next": "Upon owner approval, first 60,000-source-word cohort; choose consecutive canonical units and exclude previously approved samples from duplicate counts.",
   "outside_chapter_text_and_header_reviewed": false,

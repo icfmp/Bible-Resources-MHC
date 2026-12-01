@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "scope": "review samples; non-authorial editorial headings, paragraph reflow; no change in reference ownership",
+  "source_commit": "ba46cdd1233c9274e3e1745075c43ef067cec789",
+  "chapters": {
+    "Ps.133": {
+      "headings": [
+        {
+          "slot": 26,
+          "level": 3,
+          "title": "Living together in unity"
+        },
+        {
+          "slot": 35,
+          "level": 3,
+          "title": "The goodness of brotherly love"
+        },
+        {
+          "slot": 40,
+          "level": 3,
+          "title": "Two images of brotherly love"
+        },
+        {
+          "slot": 41,
+          "level": 4,
+          "title": "The holy anointing oil"
+        },
+        {
+          "slot": 57,
+          "level": 4,
+          "title": "The refreshing dew"
+        },
+        {
+          "slot": 71,
+          "level": 3,
+          "title": "God's blessing on those who love"
+        }
+      ],
+      "paragraph_breaks": "double newline in text slots, explicitly convert to OSIS paragraph boundaries; do not treat as literal whitespace"
+    },
+    "Ps.134": {
+      "headings": [
+        {
+          "slot": 28,
+          "level": 3,
+          "title": "Blessing God"
+        },
+        {
+          "slot": 57,
+          "before": "This call also applies to us",
+          "level": 4,
+          "title": "The call to Christians"
+        },
+        {
+          "slot": 70,
+          "level": 3,
+          "title": "Receiving God's blessing"
+        }
+      ],
+      "paragraph_breaks": "double newline in text slots, explicitly convert to OSIS paragraph boundaries; do not treat as literal whitespace"
+    }
+  },
+  "osis_integration": "not implemented or tested"
+}
