@@ -9,9 +9,9 @@
     {
       "chapter": "Ps.133",
       "source_blob": "a3afa82b8b735f5e532cbd28c74f1f3acec1e27b",
-      "target_blob": "4c75e646cdf33c6ac61aa9c9e6d579798ef84f62",
+      "target_blob": "a149ec294a8765368f5fd6a3236bfba8dece5a4d",
       "source_words": 1276,
-      "target_words": 1292,
+      "target_words": 1289,
       "slots": 81,
       "references": 9,
       "translation": "revised",
@@ -24,9 +24,9 @@
     {
       "chapter": "Ps.134",
       "source_blob": "c74e43c9cc3dfe1d085a5c1874bf8a6fcbeed8d9",
-      "target_blob": "d6674d66f322aae74e6db086703124f6742fddac",
+      "target_blob": "142d9a1ef71a847b8978f12a3323c9fcc89db48a",
       "source_words": 1022,
-      "target_words": 1007,
+      "target_words": 1006,
       "slots": 86,
       "references": 8,
       "translation": "revised",
@@ -41,7 +41,8 @@
     "Initial atomic commit attempt failed before branch update; both chapters recovered in two commits.",
     "Modernize quoted biblical wording directly from the source rather than substituting another Bible translation. Preserve reference destinations (including Num.3.6-Num.3.10).",
     "Same-editor review only; timing not reliably measured.",
-    "Owner requested freer contemporary English at section level; reviewed against entire classic paragraphs, preserving theological claims, numbered units, references, and original markup. No 60,000-word production cohort started; owner approval pending."
+    "Owner requested freer contemporary English at section level; reviewed against entire classic paragraphs, preserving theological claims, numbered units, references, and original markup. No 60,000-word production cohort started; owner approval pending.",
+    "Rendered-text review corrected whitespace at inline slot boundaries, retained the dew/moistening metaphor, restored the source's attention marker in Ps.134, and tightened several scope/degree choices."
   ],
   "next": "Upon owner approval, first 60,000-source-word cohort; choose consecutive canonical units and exclude previously approved samples from duplicate counts.",
   "outside_chapter_text_and_header_reviewed": false,
