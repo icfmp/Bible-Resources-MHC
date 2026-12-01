@@ -1,0 +1,38 @@
+name: Rehearse central catalogue intake of dedicated builds
+on:
+  push:
+    paths:
+      - '.github/workflows/catalogue-handoff.yml'
+      - 'scripts/rehearse_catalogue_handoff.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: icfmp/Bible-Resources
+          ref: 3740be892e52bd285768d3f7ea9c885701e6853e
+          path: .central-rehearsal
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r .central-rehearsal/requirements.txt
+      - name: Recover actual dedicated build artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 46746841226 --name standalone-candidates --dir "$RUNNER_TEMP/candidates"
+      - name: Execute existing central release preflight on dedicated outputs
+        run: python scripts/rehearse_catalogue_handoff.py --central .central-rehearsal --artifact "$RUNNER_TEMP/candidates" --receipt "$RUNNER_TEMP/HANDOFF_RECEIPT.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: central-handoff-receipt
+          path: |
+            ${{ runner.temp }}/HANDOFF_RECEIPT.json
+            ${{ runner.temp }}/CENTRAL_PREFLIGHT.json
+          if-no-files-found: error
