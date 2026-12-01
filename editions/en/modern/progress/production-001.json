@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "cohort": "production-001",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "partial checkpoint; not a completed cohort",
+  "target_source_words": 60000,
+  "source_words_translated": 3315,
+  "source_words_final_reviewed": 0,
+  "completed_chapters": 0,
+  "partial_chapters": [
+    {
+      "chapter": "Gen.1",
+      "source_blob": "63a87e79f0aa385c8fb898f08a045f96274511c0",
+      "first_slot": 1,
+      "last_slot": 148,
+      "next_slot": 149,
+      "total_slots": 999,
+      "source_words": 3315,
+      "target_words": 3044,
+      "references": 26,
+      "translation": "complete for selected slots",
+      "same_editor_comparative_review": "initial pass complete; rendered-text review pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": false,
+      "headings": [
+        {
+          "slot": 6,
+          "level": 3,
+          "title": "The necessity of religion"
+        },
+        {
+          "slot": 23,
+          "level": 3,
+          "title": "The necessity of divine revelation"
+        },
+        {
+          "slot": 31,
+          "level": 3,
+          "title": "Scripture as the source of divine revelation"
+        },
+        {
+          "slot": 61,
+          "level": 3,
+          "title": "Scripture was written for our instruction"
+        },
+        {
+          "slot": 95,
+          "level": 3,
+          "title": "Scripture as the rule of faith and practice"
+        },
+        {
+          "slot": 111,
+          "level": 3,
+          "title": "The duty to study and teach Scripture"
+        }
+      ],
+      "issues": [
+        {
+          "slot": 105,
+          "source_label": "Isa. 16. 16",
+          "source_destination": "Isa.8.16",
+          "disposition": "Retained the source label and target; mismatch requires editorial review before release."
+        },
+        {
+          "slot": 60,
+          "source_text": "there are not the words of him that hath a devil.",
+          "disposition": "Read as 'these are not the words' in context (John 10:21); potential source typo retained in classic; translation interpretation recorded."
+        }
+      ],
+      "reference_policy": "Existing destinations preserved. Additional explicit/unlinked reference review pending.",
+      "target_blob": "16c63271886862623e4b7481738f5e032af616be",
+      "review_blob": "3ec6aabd7a051342f575e0979428b3167e767dbb"
+    }
+  ],
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 149,
+    "after": "Complete rendered-text comparative review of slots 1–148, then continue with the author's account of his undertaking."
+  },
+  "publication": false
+}
