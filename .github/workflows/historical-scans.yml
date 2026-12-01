@@ -1,0 +1,28 @@
+name: Inspect six historical scan volumes
+on:
+  push:
+    paths:
+      - '.github/workflows/historical-scans.yml'
+      - 'scripts/inspect_historical_scans.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    strategy:
+      fail-fast: false
+      matrix:
+        volume: [1, 2, 3, 4, 5, 6]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update -qq && sudo apt-get install -y djvulibre-bin
+      - name: Fetch and authenticate scan; inspect existing embedded text
+        run: python scripts/inspect_historical_scans.py --volume ${{ matrix.volume }} --work "$RUNNER_TEMP/scans" --receipt "$RUNNER_TEMP/volume-${{ matrix.volume }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-volume-${{ matrix.volume }}
+          path: ${{ runner.temp }}/volume-${{ matrix.volume }}.json
