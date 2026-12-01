@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "scope": "isolated long-chapter pilot; complete introductory exposition and complete first commentary unit Ps.119.1-3; not a complete chapter",
+  "chapter": "Ps.119",
+  "source_path": "editions/en/classic/Ps.119.md",
+  "source_git_blob": "a999c84efeb9d52c95d07d8d0cdcff1f52424e04",
+  "source_markdown_sha256": "68faf65e85d75b552ef380431f612175d93bc06bcd38c6bc8f8f56df71fc2b07",
+  "chapter_complete": false,
+  "unit_ranges": [
+    {
+      "first_slot": 1,
+      "last_slot": 12,
+      "unit": "chapter introduction"
+    },
+    {
+      "first_slot": 13,
+      "last_slot": 74,
+      "unit": "heading and exposition of verses 1–3"
+    }
+  ],
+  "source_words": 2018,
+  "target_words": 2071,
+  "slots": 74,
+  "translation_pass": "complete for selected units only",
+  "same_editor_review": "complete",
+  "independent_editorial_review": false,
+  "review_notes": [
+    "The entire selected introduction and Ps.119:1–3 exposition were compared clause by clause with the English. Preserve the tentative Davidic authorship, historical Tillotson quotation, acrostic pedagogy, ten terms for revelation (the unnumbered tenth remains unnumbered), doctrine of the whole heart, covenant/deposit, and distinction between indwelling sin and practiced sin. The apparent source slips 'Christ censurers', 'what God expects ... that which tells us that we may expect' and 'if this to be vile' were rendered according to the immediate meaning, without changing or silently correcting the English source. The unmatched parenthesis in the reference sequence remains an original source feature. Embedded Bible quotations are directly translated from the English, not replaced with another version."
+  ],
+  "publication": false,
+  "segments": [
+    {
+      "slot": 1,
+      "source": "\nThis is a psalm by itself, like none of the rest; it excels them all, and shines brightest in this constellation. It is much longer than any of them more than twice as long as any of them. It is not making long prayers that Christ censurers, but making them for a pretence, which intimates that they are in themselves good and commendable. It seems to me to be a collection of David's pious and devout ejaculations, the short and sudden breathings and elevations of his soul to God, which he wrote down as they occurred, and, towards the latter end of his time, gathered out of his day-book where they lay scattered, added to them many like words, and digested them into this psalm, in which there is seldom any coherence between the verses, but, like Solomon's proverbs, it is a chest of gold rings, not a chain of gold links. And we may not only learn, by the psalmist's example, to accustom ourselves to such pious ejaculations, which are an excellent means of maintaining constant communion with God, and keeping the heart in frame for the more solemn exercises of religion, but we must make use of the psalmist's words, both for the exciting and for the expressing of our devout affections; what some have said of this psalm is true, \"He that shall read it considerately, it will either warm him or shame him.\" The composition of it is singular and very exact. It is divided into twenty-two parts, according to the number of the letters of the Hebrew alphabet, and each part consists of eight verses, all the verses of the first part beginning with Aleph, all the verses of the second with Beth, and so on, without any flaw throughout the whole psalm. Archbishop Tillotson says, It seems to have more of poetical skill and number in it than we at this distance can easily understand. Some have called it the saints' alphabet; and it were to be wished we had it as ready in our memories as the very letters of our alphabet, as ready as our A B C. Perhaps the penman found it of use to himself to observe this method, as it obliged him to seek for thoughts, and search for them, that he might fill up the quota of every part; and the letter he was to begin with might lead him to a word which might suggest a good sentence; and all little enough to raise any thing that is good in the barren soil of our hearts. However, it would be of use to the learners, a help to them both in committing it to memory and in calling it to mind upon occasion; by the letter the first word would be got, and that would bring in the whole verse; thus young people would the more easily learn it by heart and retain it the better even in old age. If any censure it as childish and trifling, because acrostics are now quite out of fashion, let them know that the royal psalmist despises their censure; he is a teacher of babes, and, if this method may be beneficial to them, he can easily stoop to it; if this to be vile, he will be yet more vile.\n",
+      "target": "\nCe psaume est à part, différent de tous les autres ; il les surpasse tous et brille avec le plus d’éclat dans cette constellation. Il est beaucoup plus long que chacun d’eux, plus de deux fois plus long que n’importe lequel d’entre eux. Ce n’est pas le fait de faire de longues prières que Christ condamne, mais le fait de les faire pour l’apparence, ce qui laisse entendre qu’elles sont en elles-mêmes bonnes et louables. Il me semble que c’est un recueil des élans de prière pieux et fervents de David, de ces soupirs brefs et soudains et de ces élévations de son âme vers Dieu, qu’il écrivait à mesure qu’ils lui venaient. Vers la fin de sa vie, il les aurait rassemblés à partir de son journal, où ils étaient dispersés, y aurait ajouté beaucoup de paroles semblables, et les aurait ordonnés dans ce psaume où il y a rarement un lien suivi entre les versets. Comme les proverbes de Salomon, c’est un coffret d’anneaux d’or, non une chaîne de maillons d’or. Nous pouvons non seulement apprendre, par l’exemple du psalmiste, à nous habituer à de tels élans de prière, qui sont un excellent moyen d’entretenir une communion constante avec Dieu et de garder le cœur disposé aux exercices plus solennels de la religion, mais nous devons aussi nous servir des paroles du psalmiste, tant pour éveiller que pour exprimer nos sentiments de piété. Ce que certains ont dit de ce psaume est vrai : « Celui qui le lira avec réflexion en sera soit réchauffé, soit couvert de honte. » Sa composition est singulière et fort exacte. Il est divisé en vingt-deux parties, selon le nombre des lettres de l’alphabet hébreu, et chaque partie se compose de huit versets ; tous les versets de la première commencent par Aleph, tous ceux de la deuxième par Beth, et ainsi de suite, sans aucune défaillance dans tout le psaume. L’archevêque Tillotson dit qu’il semble renfermer plus d’art poétique et de rythme que nous ne pouvons aisément en saisir à cette distance. Certains l’ont appelé l’alphabet des saints ; il serait souhaitable qu’il fût aussi présent dans nos mémoires que les lettres mêmes de notre alphabet, aussi familier que notre A B C. Peut-être l’auteur trouvait-il lui-même avantage à suivre cette méthode, puisqu’elle l’obligeait à chercher et à rechercher des pensées pour remplir la part assignée à chaque section ; et la lettre par laquelle il devait commencer pouvait le conduire à un mot qui lui suggérerait une bonne sentence. Tout cela est encore bien peu pour faire pousser quelque chose de bon dans le sol stérile de nos cœurs. Quoi qu’il en soit, cette méthode devait être utile aux élèves, les aidant à apprendre le psaume par cœur et à se le rappeler à l’occasion : la lettre permettait de retrouver le premier mot, et celui-ci ramenait à la mémoire le verset entier. Ainsi les jeunes gens l’apprendraient plus facilement par cœur et le retiendraient mieux jusque dans leur vieillesse. Si quelqu’un condamne ce procédé comme puéril et futile, parce que les acrostiches sont aujourd’hui tout à fait passés de mode, qu’il sache que le psalmiste royal méprise sa critique : il est un maître pour les petits enfants, et si cette méthode peut leur être profitable, il peut sans peine s’abaisser jusque-là ; si c’est là s’avilir, il s’avilira davantage encore.\n"
+    },
+    {
+      "slot": 2,
+      "source": "\nII. The general scope and design of it is to magnify the law, and make it honourable; to set forth the excellency and usefulness of divine revelation, and to recommend it to us, not only for the entertainment, but for the government, of ourselves, by the psalmist's own example, who speaks by experience of the benefit of it, and of the good impressions made upon him by it, for which he praises God, and earnestly prays, from first to last, for the continuance of God's grace with him, to direct and quicken him in the way of his duty. There are ten different words by which divine revelation is called in this psalm, and they are synonymous, each of them expressive of the whole compass of it (both that which tells us what God expects from us and that which tells us that we may expect from him) and of the system of religion which is founded upon it and guided by it. The things contained in the scripture, and drawn from it, are here called, 1. God's law, because they are enacted by him as our Sovereign. 2. His way, because they are the rule both of his providence and of our obedience. 3. His testimonies, because they are solemnly declared to the world and attested beyond contradiction. 4. His commandments, because given with authority, and (as the word signifies) lodged with us as a trust. 5. His precepts, because prescribed to us and not left indifferent. 6. His word, or saying, because it is the declaration of his mind, and Christ, the essential eternal Word, is all in all in it. 7. His judgments, because framed in infinite wisdom, and because by them we must both judge and be judged. 8. His righteousness, because it is all holy, just, and good, and the rule and standard of righteousness. 9. His statutes, because they are fixed and determined, and of perpetual obligation. His truth, or faithfulness, because the principles upon which the divine law is built are eternal truths. And I think there is but one verse (it is ",
+      "target": "\nII. Sa portée et son dessein généraux sont de magnifier la loi et de la rendre honorable, de mettre en évidence l’excellence et l’utilité de la révélation divine, et de nous la recommander, non seulement pour notre plaisir, mais pour la direction de notre conduite, par l’exemple du psalmiste lui-même. Il parle par expérience du bien qu’il en a retiré et des bonnes impressions qu’elle a produites en lui, pour lesquelles il loue Dieu ; du début à la fin, il prie instamment pour que la grâce de Dieu demeure avec lui, le dirige et le vivifie dans la voie de son devoir. La révélation divine est désignée dans ce psaume par dix mots différents, synonymes, dont chacun exprime toute son étendue (tant ce qui nous dit ce que Dieu attend de nous que ce qui nous dit ce que nous pouvons attendre de lui), ainsi que le système de religion fondé sur elle et dirigé par elle. Les choses contenues dans l’Écriture et qui en sont tirées sont appelées ici : 1. La loi de Dieu, parce qu’elles sont établies par lui en tant que notre souverain. 2. Sa voie, parce qu’elles sont la règle à la fois de sa providence et de notre obéissance. 3. Ses témoignages, parce qu’elles sont solennellement déclarées au monde et attestées au-delà de toute contestation. 4. Ses commandements, parce qu’ils sont donnés avec autorité et (comme le signifie le mot) confiés à notre garde comme un dépôt. 5. Ses préceptes, parce qu’ils nous sont prescrits et ne sont pas laissés à notre convenance. 6. Sa parole, ou son dire, parce qu’elle est la déclaration de sa pensée, et que Christ, la Parole éternelle par essence, y est tout en tous. 7. Ses jugements, parce qu’ils sont formés dans une sagesse infinie, et que c’est par eux que nous devons à la fois juger et être jugés. 8. Sa justice, parce que tout y est saint, juste et bon, et qu’elle est la règle et la norme de la justice. 9. Ses statuts, parce qu’ils sont fixés et déterminés, et qu’ils nous obligent à perpétuité. Sa vérité, ou sa fidélité, parce que les principes sur lesquels repose la loi divine sont des vérités éternelles. Et je crois qu’il n’y a qu’un seul verset (c’est le "
+    },
+    {
+      "slot": 3,
+      "source": "ver. 122",
+      "target": "v. 122"
+    },
+    {
+      "slot": 4,
+      "source": ") in all this long psalm in which there is not one or other of these ten words; only in three or four they are used concerning God's providence or David's practice (as ",
+      "target": ") dans tout ce long psaume où ne figure pas l’un ou l’autre de ces dix mots ; seulement, dans trois ou quatre versets, ils sont employés au sujet de la providence de Dieu ou de la conduite de David (comme aux "
+    },
+    {
+      "slot": 5,
+      "source": "ver. 75",
+      "target": "v. 75"
+    },
+    {
+      "slot": 6,
+      "source": ", ",
+      "target": ", "
+    },
+    {
+      "slot": 7,
+      "source": "84",
+      "target": "84"
+    },
+    {
+      "slot": 8,
+      "source": ", ",
+      "target": ", "
+    },
+    {
+      "slot": 9,
+      "source": "121",
+      "target": "121"
+    },
+    {
+      "slot": 10,
+      "source": "), and ",
+      "target": "), et au "
+    },
+    {
+      "slot": 11,
+      "source": "ver. 132",
+      "target": "v. 132"
+    },
+    {
+      "slot": 12,
+      "source": " they are called God's name. The great esteem and affection David had for the word of God is the more admirable considering how little he had of it, in comparison with what we have, no more perhaps in writing than the first books of Moses, which were but the dawning of this day, which may shame us who enjoy the full discoveries of divine revelation and yet are so cold towards it. In singing this psalm there is work for all the devout affections of a sanctified soul, so copious, so various, is the matter of it. We here find that in which we must give glory to God both as our ruler and great benefactor, that in which we are to teach and admonish ourselves and one another (so many are the instructions which we here find about a religious life), and that in which we are to comfort and encourage ourselves and one another, so many are the sweet experiences of one that lived such a life. Here is something or other to suit the case of every Christian. Is any afflicted? Is any merry? Each will find that here which is proper for him. And it is so far from being a tedious repetition of the same thing, as may seem to those who look over it cursorily, that, if we duly meditate upon it, we shall find almost every verse has a new thought and something in it very lively. And this, as many other of David's psalms, teaches us to be sententious in our devotions, both alone and when others join with us; for, ordinarily, the affections, especially of weaker Christians, are more likely to be raised and kept by short expressions, the sense of which lies in a little compass, than by long and laboured periods.\n",
+      "target": " ils sont désignés comme le nom de Dieu. La grande estime et l’affection que David avait pour la parole de Dieu sont d’autant plus admirables si l’on considère combien peu il en possédait, en comparaison de ce que nous avons : peut-être n’avait-il par écrit que les premiers livres de Moïse, qui n’étaient que l’aurore de ce jour. Cela peut nous faire honte, à nous qui jouissons du plein dévoilement de la révélation divine et qui sommes pourtant si froids envers elle. En chantant ce psaume, tous les sentiments de piété d’une âme sanctifiée trouvent à s’exercer, tant sa matière est abondante et variée. Nous y trouvons de quoi glorifier Dieu, à la fois comme notre souverain et notre grand bienfaiteur, de quoi nous instruire et nous avertir nous-mêmes et les uns les autres (tant sont nombreuses les instructions que nous y trouvons sur la vie religieuse), et de quoi nous consoler et nous encourager nous-mêmes et les uns les autres, tant sont nombreuses les douces expériences de quelqu’un qui a vécu une telle vie. Il y a ici quelque chose qui convient à la situation de tout chrétien. Quelqu’un est-il affligé ? Quelqu’un est-il joyeux ? Chacun y trouvera ce qui lui convient. Et ce psaume est si loin d’être une répétition fastidieuse de la même chose, comme il peut le sembler à ceux qui le parcourent superficiellement, que, si nous le méditons comme il convient, nous constaterons que presque chaque verset renferme une pensée nouvelle et quelque chose de très vivant. Et celui-ci, comme beaucoup d’autres psaumes de David, nous enseigne à être concis et riches de sens dans nos exercices de piété, seuls aussi bien que lorsque d’autres se joignent à nous. Car, d’ordinaire, les sentiments, surtout ceux des chrétiens les plus faibles, sont plus susceptibles d’être éveillés et entretenus par des expressions brèves, dont le sens tient en peu de mots, que par de longues périodes laborieusement construites.\n"
+    },
+    {
+      "slot": 13,
+      "source": "1. ALEPH.",
+      "target": "1. ALEPH."
+    },
+    {
+      "slot": 14,
+      "source": "1",
+      "target": "1"
+    },
+    {
+      "slot": 15,
+      "source": " Blessed ",
+      "target": " Heureux "
+    },
+    {
+      "slot": 16,
+      "source": "are",
+      "target": "sont"
+    },
+    {
+      "slot": 17,
+      "source": " the undefiled in the way, who walk in the law of the ",
+      "target": " ceux dont la voie est sans tache, qui marchent selon la loi de "
+    },
+    {
+      "slot": 18,
+      "source": "Lord",
+      "target": "l’Éternel"
+    },
+    {
+      "slot": 19,
+      "source": " . 2 Blessed ",
+      "target": " . 2 Heureux "
+    },
+    {
+      "slot": 20,
+      "source": "are",
+      "target": "sont"
+    },
+    {
+      "slot": 21,
+      "source": " they that keep his testimonies, ",
+      "target": " ceux qui gardent ses témoignages "
+    },
+    {
+      "slot": 22,
+      "source": "and that",
+      "target": "et qui"
+    },
+    {
+      "slot": 23,
+      "source": " seek him with the whole heart. ",
+      "target": " le cherchent de tout leur cœur. "
+    },
+    {
+      "slot": 24,
+      "source": "3",
+      "target": "3"
+    },
+    {
+      "slot": 25,
+      "source": " They also do no iniquity: they walk in his ways.\n",
+      "target": " Eux aussi ne commettent pas d’iniquité : ils marchent dans ses voies.\n"
+    },
+    {
+      "slot": 26,
+      "source": "\nThe psalmist here shows that godly people are happy people; they are, and shall be, blessed indeed. Felicity is the thing we all pretend to aim at and pursue. He does not say here wherein it consists; it is enough for us to know what we must do and be that we may attain to it, and that we are here told. All men would be happy, but few take the right way; God has here laid before us the right way, which we may be sure will end in happiness, though it be strait and narrow. Blessednesses are to the righteous; all manner of blessedness. Now observe the characters of the happy people. Those are happy, 1. Who make the will of God the rule of all their actions, and govern themselves, in their whole conversation, by that rule: They ",
+      "target": "\nLe psalmiste montre ici que les personnes pieuses sont des personnes heureuses ; elles sont et seront véritablement bénies. Le bonheur est ce à quoi nous prétendons tous tendre et que nous poursuivons. Il ne dit pas ici en quoi il consiste ; il nous suffit de savoir ce que nous devons faire et être pour y parvenir, et c’est ce qui nous est dit ici. Tous voudraient être heureux, mais peu empruntent la bonne voie ; Dieu nous a ici montré la bonne voie, qui, nous pouvons en être certains, aboutira au bonheur, quoique resserrée et étroite. Toutes sortes de bénédictions appartiennent aux justes. Observons maintenant les caractères de ces personnes heureuses. Sont heureux, 1. Ceux qui font de la volonté de Dieu la règle de toutes leurs actions, et qui se gouvernent dans toute leur conduite par cette règle : ils "
+    },
+    {
+      "slot": 27,
+      "source": "walk in the law of the Lord,",
+      "target": "marchent selon la loi de l’Éternel,"
+    },
+    {
+      "slot": 28,
+      "source": "v. 1",
+      "target": "v. 1"
+    },
+    {
+      "slot": 29,
+      "source": ". God's word is a law to them, not only in this or that instance, but in the whole course of their conversation; they walk within the hedges of that law, which they dare not break through by doing any thing it forbids; and they walk in the paths of that law, which they will not trifle in, but ",
+      "target": ". La parole de Dieu est pour eux une loi, non seulement dans telle ou telle circonstance, mais dans tout le cours de leur conduite ; ils marchent entre les haies de cette loi, qu’ils n’osent franchir en faisant quoi que ce soit qu’elle interdise ; et ils marchent dans les sentiers de cette loi, où ils ne s’amuseront pas, mais "
+    },
+    {
+      "slot": 30,
+      "source": "press forward",
+      "target": "avanceront"
+    },
+    {
+      "slot": 31,
+      "source": " in them ",
+      "target": " sur ces sentiers "
+    },
+    {
+      "slot": 32,
+      "source": "towards the mark,",
+      "target": "vers le but,"
+    },
+    {
+      "slot": 33,
+      "source": " taking every step by rule and never walking at all adventures. This is ",
+      "target": " réglant chacun de leurs pas et ne marchant jamais au hasard. C’est cela, "
+    },
+    {
+      "slot": 34,
+      "source": "walking in God's ways",
+      "target": "marcher dans les voies de Dieu"
+    },
+    {
+      "slot": 35,
+      "source": " (",
+      "target": " ("
+    },
+    {
+      "slot": 36,
+      "source": "v. 3",
+      "target": "v. 3"
+    },
+    {
+      "slot": 37,
+      "source": "), the ways which he has marked out to us and has appointed us to walk in. It will not serve us to make religion the subject of our discourse, but we must make it the rule of our walk; we must walk ",
+      "target": "), les voies qu’il nous a tracées et dans lesquelles il nous a prescrit de marcher. Il ne suffira pas de faire de la religion le sujet de nos discours ; il faut en faire la règle de notre marche. Nous devons marcher "
+    },
+    {
+      "slot": 38,
+      "source": "in his ways,",
+      "target": "dans ses voies,"
+    },
+    {
+      "slot": 39,
+      "source": " not in the way of the world, or of our own hearts, ",
+      "target": " non dans celle du monde ou de notre propre cœur, "
+    },
+    {
+      "slot": 40,
+      "source": "Job xxiii. 10, 11",
+      "target": "Job 23.10, 11"
+    },
+    {
+      "slot": 41,
+      "source": "; ",
+      "target": "; "
+    },
+    {
+      "slot": 42,
+      "source": "xxxi. 7",
+      "target": "31.7"
+    },
+    {
+      "slot": 43,
+      "source": ". 2. Who are upright and honest in their religion—",
+      "target": ". 2. Ceux qui sont droits et honnêtes dans leur religion —"
+    },
+    {
+      "slot": 44,
+      "source": "undefiled in the way,",
+      "target": "sans tache dans leur voie,"
+    },
+    {
+      "slot": 45,
+      "source": " not only who keep themselves pure from the pollutions of actual sin, ",
+      "target": " non seulement ceux qui se gardent purs des souillures du péché effectivement commis, "
+    },
+    {
+      "slot": 46,
+      "source": "unspotted from the world,",
+      "target": "sans se laisser souiller par le monde,"
+    },
+    {
+      "slot": 47,
+      "source": " but who are habitually sincere in their intentions, ",
+      "target": " mais ceux qui sont habituellement sincères dans leurs intentions, "
+    },
+    {
+      "slot": 48,
+      "source": "in whose spirit there is no guile,",
+      "target": "dans l’esprit desquels il n’y a pas de fraude,"
+    },
+    {
+      "slot": 49,
+      "source": " who are really as good as they seem to be and row the same way as they look. 3. Who are true to the trust reposed in them as God's professing people. It was the honour of the Jews that ",
+      "target": " qui sont réellement aussi bons qu’ils paraissent et rament dans le sens où ils regardent. 3. Ceux qui restent fidèles au dépôt qui leur est confié en tant que peuple professant appartenir à Dieu. L’honneur des Juifs était que "
+    },
+    {
+      "slot": 50,
+      "source": "to them were committed the oracles of God;",
+      "target": "les oracles de Dieu leur avaient été confiés ;"
+    },
+    {
+      "slot": 51,
+      "source": " and blessed are those who preserve pure and entire that sacred deposit, ",
+      "target": " et heureux ceux qui préservent pur et entier ce dépôt sacré, "
+    },
+    {
+      "slot": 52,
+      "source": "who keep his testimonies",
+      "target": "qui gardent ses témoignages"
+    },
+    {
+      "slot": 53,
+      "source": " as a treasure of inestimable value, keep them as the apple of their eye, so keep them as to carry the comfort of them themselves to another world and leave the knowledge and profession of them to those who shall come after them in this world. Those who would ",
+      "target": " comme un trésor d’une valeur inestimable, les gardent comme la prunelle de leurs yeux, de façon à en emporter eux-mêmes la consolation dans un autre monde et à en laisser la connaissance et la profession à ceux qui viendront après eux dans ce monde. Ceux qui veulent "
+    },
+    {
+      "slot": 54,
+      "source": "walk in the law of the Lord",
+      "target": "marcher selon la loi de l’Éternel"
+    },
+    {
+      "slot": 55,
+      "source": " must ",
+      "target": " doivent "
+    },
+    {
+      "slot": 56,
+      "source": "keep his testimonies,",
+      "target": "garder ses témoignages,"
+    },
+    {
+      "slot": 57,
+      "source": " that is, his truths. Those will not long make conscience of good practices who do not adhere to good principles. Or ",
+      "target": " c’est-à-dire ses vérités. Ceux qui ne s’attachent pas à de bons principes ne feront pas longtemps une affaire de conscience des bonnes pratiques. Ou bien "
+    },
+    {
+      "slot": 58,
+      "source": "his testimonies",
+      "target": "ses témoignages"
+    },
+    {
+      "slot": 59,
+      "source": " may denote his covenant; the ark of the covenant is called ",
+      "target": " peuvent désigner son alliance ; l’arche de l’alliance est appelée "
+    },
+    {
+      "slot": 60,
+      "source": "the ark of the testimony.",
+      "target": "l’arche du témoignage."
+    },
+    {
+      "slot": 61,
+      "source": " Those do not keep covenant with God who do not keep the commandments of God. 4. Who have a single eye to God as their chief good and highest end in all they do in religion (",
+      "target": " Ceux qui ne gardent pas les commandements de Dieu ne gardent pas l’alliance avec Dieu. 4. Ceux qui n’ont en vue que Dieu, comme leur bien suprême et leur fin la plus élevée dans tout ce qu’ils font dans la religion ("
+    },
+    {
+      "slot": 62,
+      "source": "v. 2",
+      "target": "v. 2"
+    },
+    {
+      "slot": 63,
+      "source": "): They ",
+      "target": ") : ils "
+    },
+    {
+      "slot": 64,
+      "source": "seek him with their whole heart.",
+      "target": "le cherchent de tout leur cœur."
+    },
+    {
+      "slot": 65,
+      "source": " They do not seek themselves and their own things, but God only; this is that which they aim at, that God may be glorified in their obedience and that they may be happy in God's acceptance. He is, and will be, the rewarder, the reward, of all those who thus ",
+      "target": " Ils ne se recherchent pas eux-mêmes ni leurs propres intérêts, mais Dieu seul ; voici ce qu’ils visent : que Dieu soit glorifié dans leur obéissance et qu’ils soient heureux d’être agréés de Dieu. Il est et sera celui qui récompense, et la récompense, de tous ceux qui ainsi "
+    },
+    {
+      "slot": 66,
+      "source": "seek him diligently, seek him with the heart,",
+      "target": "le cherchent avec diligence, le cherchent avec le cœur,"
+    },
+    {
+      "slot": 67,
+      "source": " for that is it that God looks at and requires; and ",
+      "target": " car c’est à cela que Dieu regarde et c’est ce qu’il exige ; et "
+    },
+    {
+      "slot": 68,
+      "source": "with the whole heart,",
+      "target": "de tout leur cœur,"
+    },
+    {
+      "slot": 69,
+      "source": " for if the heart be divided between him and the world it is faulty. 5. Who carefully avoid all sin (",
+      "target": " car si le cœur est partagé entre lui et le monde, il est en faute. 5. Ceux qui évitent soigneusement tout péché ("
+    },
+    {
+      "slot": 70,
+      "source": "v. 3",
+      "target": "v. 3"
+    },
+    {
+      "slot": 71,
+      "source": "): ",
+      "target": ") : "
+    },
+    {
+      "slot": 72,
+      "source": "They do no iniquity;",
+      "target": "Ils ne commettent pas d’iniquité ;"
+    },
+    {
+      "slot": 73,
+      "source": " they do not allow themselves in any sin; they do not commit it as those do who are the servants of sin; they do not make a practice of it, do not make a trade of it. They are conscious to themselves of much iniquity that clogs them in the ways of God, but not of that iniquity which draws them out of those ways. Blessed and holy are those who thus exercise themselves ",
+      "target": " ils ne se permettent aucun péché ; ils ne le commettent pas comme le font les serviteurs du péché ; ils n’en font pas une pratique, ils n’en font pas leur métier. Ils ont conscience de beaucoup d’iniquité qui les entrave dans les voies de Dieu, mais non de cette iniquité qui les en fait sortir. Heureux et saints ceux qui s’exercent ainsi "
+    },
+    {
+      "slot": 74,
+      "source": "to have always consciences void of offence.",
+      "target": "à avoir toujours une conscience sans reproche."
+    }
+  ]
+}
