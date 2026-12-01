@@ -4,8 +4,22 @@
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "cohort": "modern-001",
-  "status": "partial checkpoint",
+  "status": "complete for translation and Markdown checks; XML reinjection pending",
   "chapters": [
+    {
+      "chapter": "Ps.133",
+      "source_blob": "a3afa82b8b735f5e532cbd28c74f1f3acec1e27b",
+      "target_blob": "0921df0471bc6281bad704e5e4e44785440b6dbd",
+      "source_words": 1276,
+      "target_words": 1282,
+      "slots": 81,
+      "references": 9,
+      "translation": "complete",
+      "same_editor_comparative_review": "complete",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "osis_reinjection": "not_run"
+    },
     {
       "chapter": "Ps.134",
       "source_blob": "c74e43c9cc3dfe1d085a5c1874bf8a6fcbeed8d9",
@@ -22,11 +36,11 @@
     }
   ],
   "notes": [
-    "Initial two-chapter commit attempt failed before branch update; Ps.134 recovered first. Ps.133 remains to be committed.",
+    "Initial atomic commit attempt failed before branch update; both chapters recovered in two commits.",
     "Modernize quoted biblical wording directly from the source rather than substituting another Bible translation. Preserve reference destinations (including Num.3.6-Num.3.10).",
     "Same-editor review only; timing not reliably measured."
   ],
-  "next": "Ps.133, then Ps.135; remaining earlier chapters are not translated",
+  "next": "Ps.135; earlier chapters remain untranslated",
   "outside_chapter_text_and_header_reviewed": false,
   "publication": false
 }
