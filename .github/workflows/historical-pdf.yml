@@ -20,7 +20,7 @@ jobs:
           timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 install -y djvulibre-bin
           python -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
       - name: Extract Genesis 1 and 2, including shared boundary page
-        run: python scripts/extract_historical_pdf.py --volume 1 --chapter Gen.1 --chapter Gen.2 --work "$RUNNER_TEMP/extract" --receipt "$RUNNER_TEMP/pdf-receipt.json"
+        run: python scripts/extract_historical_pdf.py --volume 1 --allow-provisional --chapter Gen.1 --chapter Gen.2 --work "$RUNNER_TEMP/extract" --receipt "$RUNNER_TEMP/pdf-receipt.json"
       - uses: actions/upload-artifact@v4
         with:
           name: historical-pdf-pilot-receipt

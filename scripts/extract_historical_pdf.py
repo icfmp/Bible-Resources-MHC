@@ -61,28 +61,32 @@ def main():
     parser.add_argument("--volume",type=int,required=True)
     parser.add_argument("--work",type=Path,required=True)
     parser.add_argument("--receipt",type=Path,required=True)
-    parser.add_argument("--chapter",action="append",required=True)
+    selection=parser.add_mutually_exclusive_group(required=True)
+    selection.add_argument("--chapter",action="append")
+    selection.add_argument("--all",action="store_true")
+    parser.add_argument("--allow-provisional",action="store_true",help="Required: these are research ranges, not visually certified boundaries.")
     a=parser.parse_args()
     a.work.mkdir(parents=True,exist_ok=True)
     pins=json.loads((ROOT/"witnesses/SCAN_RECEIPT.json").read_text())["volumes"]
     pin=next(v for v in pins if v["volume"]==a.volume)
-    index=json.loads((ROOT/"witnesses/chapter-candidates"/f"volume-{a.volume}.json").read_text())
-    assert index["source_sha256"]==pin["source_sha256"]
-    records={r["chapter"]:r for r in index["chapters"]}
+    index=json.loads((ROOT/"witnesses/chapter-index/INDEX.json").read_text())
+    if not a.allow_provisional:
+        parser.error("Use --allow-provisional to acknowledge unverified chapter boundaries.")
+    records={r["chapter"]:r for r in index["chapters"] if r["volume"]==a.volume}
+    selection=list(records) if a.all else a.chapter
     scan=a.work/f"volume-{a.volume}.djvu"
-    with scans.request(pin["source_url"]) as resp,scan.open("xb") as f:
-        while chunk:=resp.read(1<<20):f.write(chunk)
+    if not scan.exists():
+        with scans.request(pin["source_url"]) as resp,scan.open("xb") as f:
+            while chunk:=resp.read(1<<20):f.write(chunk)
     assert sha(scan)==pin["source_sha256"]
     results=[]
-    for key in a.chapter:
+    for key in selection:
         r=records[key]
-        if r["status"]!="provisional_interval":
-            raise ValueError(f"{key}: unresolved range; no PDF generated")
-        first,last=r["first_candidate_page"],r["last_candidate_page"]
+        first,last=r["first_page"],r["last_page"]
         assert 1<=first<=last<=pin["pages"]
         out=a.work/(key+".pdf")
         hashes=make_pdf(scan,range(first,last+1),out)
-        results.append({"chapter":key,"first_candidate_page":first,"last_candidate_page":last,"pages":len(hashes),"page_images":hashes,"pdf_sha256":sha(out),"pdf_bytes":out.stat().st_size,"source_raster_exact":True,"boundary_verified":False})
+        results.append({"chapter":key,"first_candidate_page":first,"last_candidate_page":last,"pages":len(hashes),"page_images":hashes,"pdf_sha256":sha(out),"pdf_bytes":out.stat().st_size,"source_raster_exact":True,"boundary_verified":False,"range_status":r["status"]})
     shared={}
     for result in results:
         for page in result["page_images"]:
