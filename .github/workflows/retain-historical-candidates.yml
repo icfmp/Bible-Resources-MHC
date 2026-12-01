@@ -1,0 +1,85 @@
+name: Retain historical chapter navigation candidates
+on:
+  push:
+    paths:
+      - '.github/workflows/retain-historical-candidates.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+jobs:
+  retain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46717116740
+          pattern: chapter-candidates-volume-*
+          merge-multiple: true
+          path: candidate-input
+      - name: Validate source pins and retain chapter navigation candidates
+        run: |
+          python - <<'PY'
+          import json
+          from collections import Counter
+          from pathlib import Path
+          scan=json.loads(Path("witnesses/SCAN_RECEIPT.json").read_text())
+          master=json.loads(Path("migration/MARKDOWN_RECEIPT.json").read_text())["editions"]["en/classic"]
+          expected=[r["chapter"] for r in master["chapters"]]
+          pins={v["volume"]:v for v in scan["volumes"]}
+          records={}
+          volumes=[]
+          out=Path("witnesses/chapter-candidates")
+          out.mkdir(exist_ok=True)
+          for p in sorted(Path("candidate-input").glob("volume-*.json")):
+              v=json.loads(p.read_text())
+              pin=pins[v["volume"]]
+              assert v["source_sha256"]==pin["source_sha256"] and v["pages"]==pin["pages"]
+              assert v["comparison_osis_sha256"]==master["template_sha256"]
+              assert v["chapter_count"]==len(v["chapters"])
+              assert not v["chapter_intervals_verified"]
+              for r in v["chapters"]:
+                  k=r["chapter"]
+                  assert k in expected and k not in records
+                  if "first_candidate_page" in r:
+                      assert 1<=r["first_candidate_page"]<=r["last_candidate_page"]<=v["pages"]
+                  assert not r["verified_boundary"]
+                  records[k]={"volume":v["volume"],**r}
+              (out/p.name).write_text(json.dumps(v,indent=2)+"\n")
+              volumes.append(v["volume"])
+          assert records and len(volumes)==len(set(volumes))
+          ordered=[records[k] for k in expected if k in records]
+          result={"schema":1,"locator_run":46717116740,"volumes":volumes,"chapter_count":len(ordered),"expected":len(expected),"status_counts":dict(Counter(r["status"] for r in ordered)),"missing_chapters":[k for k in expected if k not in records],"chapter_intervals_verified":False,"chapters":ordered}
+          (out/"INDEX.json").write_text(json.dumps(result,indent=2)+"\n")
+          lines=["# Provisional historical chapter navigation","","These are source-text-based page candidates, not certified chapter boundaries. Adjacent pages are included conservatively where the text edge does not match exactly. Inspect the facsimile before relying on an interval; unresolved chapters are listed in INDEX.json.",""]
+          import urllib.parse
+          prev=None
+          for r in ordered:
+              book=r["chapter"].split(".")[0]
+              if book!=prev:
+                  lines+=["","## "+book,""]
+                  prev=book
+              if "first_candidate_page" in r:
+                  title="Page:An Exposition of the Old and New Testament (1828) vol "+str(r["volume"])+".djvu/"
+                  f,l=r["first_candidate_page"],r["last_candidate_page"]
+                  base="https://en.wikisource.org/wiki/"+urllib.parse.quote(title.replace(" ","_"),safe="/:()")
+                  lines.append("- "+r["chapter"]+": ["+str(f)+"]("+base+str(f)+")–["+str(l)+"]("+base+str(l)+") — "+r["status"])
+              else:
+                  lines.append("- "+r["chapter"]+": manual locator needed")
+          (out/"README.md").write_text("\n".join(lines)+"\n")
+          print(json.dumps({k:v for k,v in result.items() if k not in ("chapters","missing_chapters")}))
+          PY
+      - name: Retain only metadata, no scan bytes
+        run: |
+          git add witnesses/chapter-candidates
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Retain pinned historical chapter navigation candidates"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
