@@ -1,0 +1,31 @@
+name: Review uncertain chapter edges against pinned scans
+on:
+  push:
+    paths:
+      - '.github/workflows/review-historical-edges.yml'
+      - 'scripts/review_historical_edges.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    strategy:
+      fail-fast: false
+      matrix:
+        volume: [2, 4, 5, 6]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq
+          timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 install -y djvulibre-bin
+          python -m pip install lxml==5.4.0
+      - name: Review all flagged edges
+        run: python scripts/review_historical_edges.py --volume ${{ matrix.volume }} --work "$RUNNER_TEMP/scans" --receipt "$RUNNER_TEMP/review-${{ matrix.volume }}.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: edge-review-volume-${{ matrix.volume }}
+          path: ${{ runner.temp }}/review-${{ matrix.volume }}.json
