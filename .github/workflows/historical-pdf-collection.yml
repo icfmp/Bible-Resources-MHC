@@ -1,0 +1,154 @@
+name: Build and retain complete historical MHC chapter PDF collection
+on:
+  push:
+    paths:
+      - '.github/workflows/historical-pdf-collection.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mhc-historical-pdf-collection
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      release-id: ${{ steps.stage.outputs.release-id }}
+      tag: ${{ steps.stage.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Plan 24 complete non-overlapping cohorts
+        id: plan
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          rows=json.loads(Path("witnesses/chapter-index/INDEX.json").read_text())["chapters"]
+          assert len(rows)==len({r["chapter"] for r in rows})==1189
+          matrix=[]
+          for v in range(1,7):
+              records=[r for r in rows if r["volume"]==v]
+              weight=lambda r:r["last_page"]-r["first_page"]+1
+              remaining=sum(map(weight,records))
+              start=used=0
+              part=1
+              for i,r in enumerate(records):
+                  used+=weight(r)
+                  left=4-part
+                  if left>0 and used>=remaining/(left+1) and len(records)-i-1>=left:
+                      matrix.append(dict(volume=v,part=part,start=start,end=i+1,chapters=i+1-start,pages=used))
+                      remaining-=used
+                      start=i+1
+                      used=0
+                      part+=1
+              matrix.append(dict(volume=v,part=part,start=start,end=len(records),chapters=len(records)-start,pages=used))
+          assert len(matrix)==24 and sum(x["chapters"] for x in matrix)==1189 and sum(x["pages"] for x in matrix)==7589
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:f.write("matrix="+json.dumps({"include":matrix})+"\n")
+          print(json.dumps(matrix,indent=2))
+          PY
+      - name: Create non-public persistent staging release
+        id: stage
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="historical-witness-${GITHUB_RUN_ID}"
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --paginate --slurp | jq -r --arg tag "$tag" '[.[][]|select(.tag_name==$tag and .draft)]|first|.id // empty')
+          if [ -z "$id" ]; then
+            id=$(gh api -X POST "repos/$GITHUB_REPOSITORY/releases" -f tag_name="$tag" -f target_commitish="$GITHUB_SHA" -F draft=true -F prerelease=false -f name="Historical MHC chapter PDFs — provisional research archive" -f body="Unpublished staging archive. Pinned public-domain six-volume witness. One full-page image PDF per chapter; conservative page ranges are not visually certified. No commentary edition or SWORD publication." --jq '.id')
+          fi
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/$id" --jq .draft)" = true
+          echo "release-id=$id" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "Persistent draft release ID: $id"
+  build:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    name: Volume ${{ matrix.volume }} part ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install bounded dependencies
+        run: |
+          timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq
+          timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 install -y djvulibre-bin
+          python -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
+      - name: Build, raster-check and archive complete cohort
+        run: python scripts/build_historical_pdf_batch.py --volume ${{ matrix.volume }} --part ${{ matrix.part }} --start ${{ matrix.start }} --end ${{ matrix.end }} --work "$RUNNER_TEMP/extract" --out "$RUNNER_TEMP/archives"
+      - name: Retain every archive in persistent unpublished staging
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ID: ${{ needs.prepare.outputs.release-id }}
+          TAG: ${{ needs.prepare.outputs.tag }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID" --jq .draft)" = true
+          gh release upload "$TAG" "$RUNNER_TEMP"/archives/*.zip --repo "$GITHUB_REPOSITORY" --clobber
+      - name: Retain cohort verification receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: receipt-v${{ matrix.volume }}-p${{ matrix.part }}
+          path: ${{ runner.temp }}/archives/*-receipt.json
+          retention-days: 90
+      - name: Preserve archives if staging upload failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: recovery-v${{ matrix.volume }}-p${{ matrix.part }}
+          path: ${{ runner.temp }}/archives/
+          if-no-files-found: ignore
+          compression-level: 0
+          retention-days: 90
+  verify:
+    needs: [prepare, build]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: receipt-v*-p*
+          merge-multiple: true
+          path: cohort-receipts
+      - name: Verify all 1189 chapter PDFs, exact shared page images and remote asset hashes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ID: ${{ needs.prepare.outputs.release-id }}
+        run: python scripts/verify_historical_pdf_collection.py --receipts cohort-receipts --release-id "$RELEASE_ID" --repository "$GITHUB_REPOSITORY" --run-id "$GITHUB_RUN_ID" --out witnesses/pdf-collection/COLLECTION_RECEIPT.json
+      - name: Attach verified collection manifest to unpublished archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.prepare.outputs.tag }}
+          RELEASE_ID: ${{ needs.prepare.outputs.release-id }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID" --jq .draft)" = true
+          gh release upload "$TAG" witnesses/pdf-collection/COLLECTION_RECEIPT.json --repo "$GITHUB_REPOSITORY" --clobber
+      - name: Commit verified collection manifest and individual cohort evidence
+        run: |
+          set -euo pipefail
+          mkdir -p witnesses/pdf-collection/cohorts
+          cp cohort-receipts/*.json witnesses/pdf-collection/cohorts/
+          git add witnesses/pdf-collection
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then
+            git commit -m "Retain complete historical chapter PDF collection verification"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
