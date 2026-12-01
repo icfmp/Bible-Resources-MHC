@@ -4,7 +4,7 @@
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "cohort": "modern-001",
-  "status": "reader layout revised; awaiting owner approval; OSIS structural integration pending",
+  "status": "owner-approved editorial samples; production OSIS structural integration pending",
   "chapters": [
     {
       "chapter": "Ps.133",
@@ -19,9 +19,9 @@
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "osis_reinjection": "not_run",
-      "owner_style_approval": "pending",
+      "owner_style_approval": "approved",
       "review_blob": "d2c87653466c39a57e0d45a978e30f327e50cacc",
-      "layout_review": "pending owner approval; headings and paragraph boundaries require OSIS integration"
+      "layout_review": "owner approved reader layout; OSIS integration pending"
     },
     {
       "chapter": "Ps.134",
@@ -36,9 +36,9 @@
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "osis_reinjection": "not_run",
-      "owner_style_approval": "pending",
+      "owner_style_approval": "approved",
       "review_blob": "a6cae3f6d08ade87a152d975543543471f20efea",
-      "layout_review": "pending owner approval; headings and paragraph boundaries require OSIS integration"
+      "layout_review": "owner approved reader layout; OSIS integration pending"
     }
   ],
   "notes": [
@@ -47,9 +47,10 @@
     "Same-editor review only; timing not reliably measured.",
     "Owner requested freer contemporary English at section level; reviewed against entire classic paragraphs, preserving theological claims, numbered units, references, and original markup. No 60,000-word production cohort started; owner approval pending.",
     "Rendered-text review corrected whitespace at inline slot boundaries, retained the dew/moistening metaphor, restored the source's attention marker in Ps.134, and tightened several scope/degree choices.",
-    "Owner rejects obsolete enumeration: replace actual sections with meaningful editorial headings, ordinary points with unnumbered paragraphs, and prose outlines with fluid sentences. Temporary generated reader-review Markdown is separate from slot manuscripts; structural OSIS headings/paragraphs must be implemented and validated before production release. No 60,000-word cohort started."
+    "Owner rejects obsolete enumeration: replace actual sections with meaningful editorial headings, ordinary points with unnumbered paragraphs, and prose outlines with fluid sentences. Temporary generated reader-review Markdown is separate from slot manuscripts; structural OSIS headings/paragraphs must be implemented and validated before production release. No 60,000-word cohort started.",
+    "Owner approved the reader-facing versions of Ps.133 and Ps.134 at e249afa491307e23e178f948b87d8457682217ed. Adopt their clear contemporary English, meaningful headings, unnumbered prose paragraphs and clickable explicit biblical references as the production standard. First production cohort target: 60,000 source words, excluding these 2,298 sample words. Do not mark the cohort complete before both editorial passes and required checks."
   ],
-  "next": "Upon owner approval, first 60,000-source-word cohort; choose consecutive canonical units and exclude previously approved samples from duplicate counts.",
+  "next": "First 60,000-source-word modern English cohort; choose consecutive canonical units; preserve exact source coverage and record partial progress if interrupted.",
   "outside_chapter_text_and_header_reviewed": false,
   "publication": false
 }
