@@ -1,0 +1,28 @@
+name: Validate translation pilot and measure MHC corpus
+on:
+  push:
+    paths:
+      - '.github/workflows/translation-pilot.yml'
+      - 'scripts/check_translation_pilot.py'
+      - 'pilots/translation-fr/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install lxml==5.4.0
+      - run: sudo apt-get update -qq && sudo apt-get install -y libsword-dev libsword-utils
+      - run: python scripts/check_translation_pilot.py --receipt "$RUNNER_TEMP/translation-pilot.json" --cache "$RUNNER_TEMP/chapter-packets"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mhc-translation-pilot
+          path: |
+            ${{ runner.temp }}/translation-pilot.json
+            ${{ runner.temp }}/chapter-packets/
+          if-no-files-found: error
