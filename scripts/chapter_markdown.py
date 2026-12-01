@@ -11,6 +11,8 @@ import json
 from pathlib import Path
 import re
 from lxml import etree
+from copy import deepcopy
+from dataclasses import dataclass
 
 ROOT = Path(__file__).resolve().parents[1]
 OSIS = "{http://www.bibletechnologies.net/2003/OSIS/namespace}"
@@ -31,21 +33,60 @@ def load(path, sha):
         raise ValueError("Unexpected DTD/entity")
     return tree
 
+@dataclass(frozen=True)
+class MilestoneChapter:
+    nodes: tuple
+
+    def itertext(self):
+        for i, node in enumerate(self.nodes):
+            yield from node.itertext()
+            if i != len(self.nodes)-1 and node.tail:
+                yield node.tail
+
+def canonical_unit(unit):
+    if not isinstance(unit, MilestoneChapter):
+        return etree.tostring(unit, method="c14n", with_comments=True)
+    wrapper = etree.Element("chapter-view")
+    for i, original in enumerate(unit.nodes):
+        node = deepcopy(original)
+        if i == len(unit.nodes)-1:
+            node.tail = None
+        wrapper.append(node)
+    return etree.tostring(wrapper, method="c14n", with_comments=True)
+
 def chapters(root):
     result = {}
-    chapter_nodes = set()
+    containers = set()
+    active = None
     for n in root.iter():
         if n.tag != OSIS + "chapter" and not (n.tag == OSIS + "div" and n.get("type") == "chapter"):
             continue
-        if n.get("sID") or n.get("eID"):
+        sid, eid = n.get("sID"), n.get("eID")
+        if sid or eid:
+            if sid and not eid:
+                if active is not None or not KEY.fullmatch(sid) or sid in result or n.get("osisID", sid) != sid:
+                    raise ValueError(f"Invalid or nested chapter start {sid}")
+                active = (sid, n)
+            elif eid and not sid:
+                if active is None or active[0] != eid or active[1].getparent() is not n.getparent():
+                    raise ValueError(f"Unpaired or cross-parent chapter milestone {eid}")
+                first = active[1]
+                siblings = list(first.getparent())
+                a, b = siblings.index(first), siblings.index(n)
+                if a >= b:
+                    raise ValueError(f"Invalid milestone order {eid}")
+                result[eid] = MilestoneChapter(tuple(siblings[a:b+1]))
+                active = None
+            else:
+                raise ValueError("Both chapter milestone attributes present")
             continue
         key = n.get("osisID", "")
-        if not KEY.fullmatch(key) or key in result or any(a in chapter_nodes for a in n.iterancestors()):
+        if active is not None or not KEY.fullmatch(key) or key in result or any(a in containers for a in n.iterancestors()):
             raise ValueError(f"Invalid chapter {key}")
         result[key] = n
-        chapter_nodes.add(n)
-    if len(result) != 1189:
-        raise ValueError(f"Unexpected chapter count {len(result)}")
+        containers.add(n)
+    if active is not None or len(result) != 1189:
+        raise ValueError(f"Unexpected chapter count or unclosed milestone: {len(result)}")
     return result
 
 def project(key, root):
@@ -98,7 +139,13 @@ def project(key, root):
             visit(child)
             add(child, "tail")
         parts.append(suffix)
-    visit(root, True)
+    if isinstance(root, MilestoneChapter):
+        for i, n in enumerate(root.nodes):
+            visit(n, True)
+            if i != len(root.nodes)-1:
+                add(n, "tail")
+    else:
+        visit(root, True)
     return "".join(parts) + "\n", slots
 
 def skeleton(text):
@@ -121,7 +168,15 @@ def apply(key, node, text, require_identity=False):
     return len(slots)
 
 def outside_inventory(root, chapter_nodes):
-    ids = set(chapter_nodes)
+    ids, internal_tails, outside_tails = set(), set(), []
+    for unit in chapter_nodes:
+        if isinstance(unit, MilestoneChapter):
+            ids.update(unit.nodes)
+            internal_tails.update(unit.nodes[:-1])
+            outside_tails.append(unit.nodes[-1])
+        else:
+            ids.add(unit)
+            outside_tails.append(unit)
     result = []
     for node in root.iter():
         if node in ids or any(parent in ids for parent in node.iterancestors()):
@@ -134,7 +189,7 @@ def outside_inventory(root, chapter_nodes):
                 result.append({"xpath": root.getroottree().getpath(node), "slot": attr,
                                "sha256": digest(value.encode("utf-8")), "characters": len(value)})
     # Chapter-container tails are outside the chapter itself.
-    for node in chapter_nodes:
+    for node in outside_tails:
         if node.tail and node.tail.strip():
             result.append({"xpath": root.getroottree().getpath(node), "slot": "tail",
                            "sha256": digest(node.tail.encode()), "characters": len(node.tail)})
