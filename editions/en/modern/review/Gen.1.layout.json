@@ -1,0 +1,287 @@
+{
+  "chapter": "Gen.1",
+  "headings": [
+    {
+      "slot": 6,
+      "level": 3,
+      "title": "The necessity of religion"
+    },
+    {
+      "slot": 23,
+      "level": 3,
+      "title": "The necessity of divine revelation"
+    },
+    {
+      "slot": 31,
+      "level": 3,
+      "title": "Scripture as the source of divine revelation"
+    },
+    {
+      "slot": 61,
+      "level": 3,
+      "title": "Scripture was written for our instruction"
+    },
+    {
+      "slot": 95,
+      "level": 3,
+      "title": "Scripture as the rule of faith and practice"
+    },
+    {
+      "slot": 111,
+      "level": 3,
+      "title": "The duty to study and teach Scripture"
+    },
+    {
+      "slot": 149,
+      "level": 3,
+      "title": "Why I undertook this work"
+    },
+    {
+      "slot": 182,
+      "level": 3,
+      "title": "The purpose of this exposition"
+    },
+    {
+      "slot": 212,
+      "level": 3,
+      "title": "The approach to interpretation and application"
+    },
+    {
+      "slot": 240,
+      "level": 3,
+      "title": "To glorify God's word"
+    },
+    {
+      "slot": 256,
+      "level": 2,
+      "title": "Introduction to the Bible"
+    },
+    {
+      "slot": 272,
+      "level": 3,
+      "title": "The Old Testament"
+    },
+    {
+      "slot": 293,
+      "level": 3,
+      "title": "The Pentateuch"
+    },
+    {
+      "slot": 310,
+      "level": 3,
+      "title": "The book of Genesis"
+    },
+    {
+      "slot": 329,
+      "level": 2,
+      "title": "The creation of the world"
+    },
+    {
+      "slot": 369,
+      "level": 3,
+      "title": "Creation summarized"
+    },
+    {
+      "slot": 375,
+      "level": 4,
+      "title": "What God created"
+    },
+    {
+      "slot": 383,
+      "level": 4,
+      "title": "God the Creator"
+    },
+    {
+      "slot": 400,
+      "level": 4,
+      "title": "Creation out of nothing"
+    },
+    {
+      "slot": 403,
+      "level": 4,
+      "title": "The beginning of time"
+    },
+    {
+      "slot": 409,
+      "level": 4,
+      "title": "What creation teaches us"
+    },
+    {
+      "slot": 420,
+      "level": 3,
+      "title": "The earth in its unformed state"
+    },
+    {
+      "slot": 423,
+      "level": 4,
+      "title": "Formless and empty"
+    },
+    {
+      "slot": 453,
+      "level": 4,
+      "title": "The Spirit of God at work"
+    },
+    {
+      "slot": 643,
+      "level": 4,
+      "title": "A home for humanity"
+    },
+    {
+      "slot": 671,
+      "level": 4,
+      "title": "Provision for human life"
+    },
+    {
+      "slot": 720,
+      "level": 4,
+      "title": "The purpose of the lights"
+    },
+    {
+      "slot": 760,
+      "level": 4,
+      "title": "The sun, moon, and stars"
+    },
+    {
+      "slot": 786,
+      "level": 4,
+      "title": "Worship the Creator, not the creation"
+    },
+    {
+      "slot": 849,
+      "level": 4,
+      "title": "Why humanity was created last"
+    },
+    {
+      "slot": 855,
+      "level": 4,
+      "title": "The special act of creation"
+    },
+    {
+      "slot": 866,
+      "level": 4,
+      "title": "Made in God's image"
+    },
+    {
+      "slot": 887,
+      "level": 4,
+      "title": "Male and female"
+    },
+    {
+      "slot": 915,
+      "level": 4,
+      "title": "Dominion over creation"
+    },
+    {
+      "slot": 942,
+      "level": 4,
+      "title": "Provision for humanity"
+    },
+    {
+      "slot": 955,
+      "level": 4,
+      "title": "Provision for animals"
+    },
+    {
+      "slot": 970,
+      "level": 4,
+      "title": "God reviews his work"
+    },
+    {
+      "slot": 982,
+      "level": 4,
+      "title": "Everything was very good"
+    },
+    {
+      "slot": 986,
+      "level": 4,
+      "title": "The completion of creation"
+    }
+  ],
+  "source_title_revisions": [
+    {
+      "slot": 359,
+      "title": "The beginning of creation",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 474,
+      "title": "The first day: light",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 549,
+      "title": "The second day: the expanse",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 613,
+      "title": "The third day: land, sea, and vegetation",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 696,
+      "title": "The fourth day: the heavenly lights",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 789,
+      "title": "The fifth day: fish and birds",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 825,
+      "title": "The sixth day: land animals",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 839,
+      "title": "The creation of humanity",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 922,
+      "title": "Food for all creatures",
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 962,
+      "title": "God's approval of creation",
+      "date": "4004 BC retained from source"
+    }
+  ],
+  "paragraph_breaks": "double newline in text slots; materialize at final OSIS stage",
+  "source_anchors": "preserved",
+  "source_anomalies": [
+    {
+      "slot": 105,
+      "label": "Isa.16:16",
+      "destination": "Isa.8.16",
+      "status": "unresolved source label/destination mismatch"
+    },
+    {
+      "slot": 742,
+      "label": "Eccl.3:1",
+      "destination": "Eccl.3.11",
+      "status": "unresolved source label/destination mismatch"
+    },
+    {
+      "slot": 60,
+      "source": "there are not the words",
+      "modern": "these are not the words",
+      "note": "probable source typo, contextual interpretation, compare John 10:21"
+    },
+    {
+      "slot": 513,
+      "source": "The world of God",
+      "modern": "God's word",
+      "note": "probable source typo, contextual interpretation"
+    },
+    {
+      "slot": 540,
+      "source": "In that world between these two there is a great gulf fixed",
+      "modern": "In the next world, a great gulf is fixed between the two",
+      "note": "contextual interpretation, verify witness if needed"
+    }
+  ],
+  "additional_reference_review": "pending; source link labels and multi-target anchors require final reference audit"
+}

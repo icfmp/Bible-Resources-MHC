@@ -1,0 +1,123 @@
+{
+  "chapter": "Gen.5",
+  "headings": [
+    {
+      "slot": 50,
+      "level": 3,
+      "title": "Adam's creation"
+    },
+    {
+      "slot": 66,
+      "level": 3,
+      "title": "The birth of Seth"
+    },
+    {
+      "slot": 79,
+      "level": 3,
+      "title": "Adam's age and death"
+    },
+    {
+      "slot": 109,
+      "level": 3,
+      "title": "The detailed record"
+    },
+    {
+      "slot": 113,
+      "level": 3,
+      "title": "Life counted in days"
+    },
+    {
+      "slot": 121,
+      "level": 3,
+      "title": "The certainty of death"
+    },
+    {
+      "slot": 126,
+      "level": 3,
+      "title": "The patriarchs' long lives"
+    },
+    {
+      "slot": 143,
+      "level": 3,
+      "title": "Enoch's life of godliness"
+    },
+    {
+      "slot": 151,
+      "level": 4,
+      "title": "What walking with God means"
+    },
+    {
+      "slot": 178,
+      "level": 4,
+      "title": "The beginning of his eminent piety"
+    },
+    {
+      "slot": 187,
+      "level": 4,
+      "title": "His perseverance"
+    },
+    {
+      "slot": 192,
+      "level": 3,
+      "title": "Enoch taken to heaven"
+    },
+    {
+      "slot": 201,
+      "level": 4,
+      "title": "When God took him"
+    },
+    {
+      "slot": 202,
+      "level": 4,
+      "title": "How God took him"
+    },
+    {
+      "slot": 219,
+      "level": 3,
+      "title": "Methuselah's name and long life"
+    },
+    {
+      "slot": 248,
+      "level": 3,
+      "title": "Noah's name"
+    },
+    {
+      "slot": 259,
+      "level": 3,
+      "title": "Noah's children"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        32,
+        36,
+        38,
+        83,
+        85,
+        87,
+        89,
+        91,
+        93,
+        95,
+        97,
+        99,
+        101,
+        103,
+        105,
+        107,
+        133,
+        135,
+        214,
+        216,
+        218,
+        234,
+        242,
+        244,
+        246
+      ],
+      "reason": "Numbers in Scripture quotations remain spelled out to preserve Henry's explicit observation in slot 111."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

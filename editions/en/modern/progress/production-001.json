@@ -4,86 +4,16 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "defined cohort, incomplete; existing partial checkpoint is not a cohort",
+  "status": "complete modernization of the five planned articles; same-editor comparative and manuscript checks performed; independent review and comprehensive explicit-reference audit remain pending",
   "target_source_words": 60000,
-  "source_words_translated": 3315,
-  "source_words_final_reviewed": 3315,
-  "completed_chapters": 0,
-  "partial_chapters": [
-    {
-      "chapter": "Gen.1",
-      "source_blob": "63a87e79f0aa385c8fb898f08a045f96274511c0",
-      "first_slot": 1,
-      "last_slot": 148,
-      "next_slot": 149,
-      "total_slots": 999,
-      "source_words": 3315,
-      "target_words": 3057,
-      "references": 26,
-      "translation": "complete for selected slots",
-      "same_editor_comparative_review": "complete for selected slots; recorded source anomalies and link-review gate remain open",
-      "independent_review": false,
-      "markdown_skeleton_check": "passed",
-      "osis_reinjection": "deferred until complete corpus",
-      "chapter_complete": false,
-      "headings": [
-        {
-          "slot": 6,
-          "level": 3,
-          "title": "The necessity of religion"
-        },
-        {
-          "slot": 23,
-          "level": 3,
-          "title": "The necessity of divine revelation"
-        },
-        {
-          "slot": 31,
-          "level": 3,
-          "title": "Scripture as the source of divine revelation"
-        },
-        {
-          "slot": 61,
-          "level": 3,
-          "title": "Scripture was written for our instruction"
-        },
-        {
-          "slot": 95,
-          "level": 3,
-          "title": "Scripture as the rule of faith and practice"
-        },
-        {
-          "slot": 111,
-          "level": 3,
-          "title": "The duty to study and teach Scripture"
-        }
-      ],
-      "issues": [
-        {
-          "slot": 105,
-          "source_label": "Isa. 16. 16",
-          "source_destination": "Isa.8.16",
-          "disposition": "Retained the source label and target; mismatch requires editorial review before release."
-        },
-        {
-          "slot": 60,
-          "source_text": "there are not the words of him that hath a devil.",
-          "disposition": "Read as 'these are not the words' in context (John 10:21); potential source typo retained in classic; translation interpretation recorded."
-        }
-      ],
-      "reference_policy": "Existing destinations preserved. Additional explicit/unlinked reference review pending.",
-      "target_blob": "6d32a306ea9946daf99ef5c2e04fb3a997689422",
-      "review_blob": "151914256551246f619cbf007e51fc913e284d9e",
-      "review_notes": [
-        "Second pass checked the six original principles as whole sections, not as isolated phrases; tightened the original idle-word/idle-line distinction, human purpose, recovery from the fallen state, and Satan's cunning; translated Latin terminology into English; added logical paragraph breaks. Existing anchor destinations unchanged.",
-        "Repeated Genesis to Deuteronomy headings are present in the source; retained in the slot manuscript and preview pending structural editorial treatment."
-      ]
-    }
-  ],
+  "source_words_translated": 58856,
+  "source_words_final_reviewed": 58856,
+  "completed_chapters": 5,
+  "partial_chapters": [],
   "next": {
-    "chapter": "Gen.1",
-    "slot": 149,
-    "after": "Resume existing partial work as part of fixed Gen.1–5 scope; no new cohort until all five articles complete."
+    "chapter": "Gen.6",
+    "slot": 1,
+    "after": "Select next cohort of whole articles by the same strict source-word threshold."
   },
   "publication": false,
   "planned_scope": {
@@ -145,5 +75,120 @@
     },
     "next_cohort_start": "Gen.6"
   },
-  "completion_rule": "Translate all selected articles, then complete comparative review and manuscript/reference/structure checks for all selected articles, then commit the complete cohort. Existing interrupted work remains reusable but is not a complete article or cohort."
+  "completion_rule": "Translate all selected articles, then complete comparative review and manuscript/reference/structure checks for all selected articles, then commit the complete cohort. Existing interrupted work remains reusable but is not a complete article or cohort.",
+  "target_words": 55316,
+  "historical_partial_checkpoint": {
+    "commit": "433d1b",
+    "source_words": 3315,
+    "disposition": "superseded by complete Gen.1; removed from active tree; recoverable from Git history"
+  },
+  "articles": [
+    {
+      "chapter": "Gen.1",
+      "source_blob": "63a87e79f0aa385c8fb898f08a045f96274511c0",
+      "target_blob": "6771ae50d7b4792b3febd8cec122560fcd44f989",
+      "review_blob": "a5b45dd8c10afeeea234af70aa073d55ebb5040b",
+      "layout_blob": "58be04c544341e799f469f01704a865572ad1d36",
+      "source_words": 18223,
+      "target_words": 17083,
+      "slots": 999,
+      "references": 186,
+      "translation": "complete",
+      "same_editor_review": "performed during section translation and assembly, with structural and reference preservation checks",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.2",
+      "source_blob": "ae331ff991f92a192b5c5b8eda39023d78044e26",
+      "target_blob": "df26e116b6d6ab3ade60758081de32dfaf624d69",
+      "review_blob": "c31d58c3518a2ae321e4376b03824de1c482c718",
+      "layout_blob": "a4e654f54f27588a7b354cf83b65e670669e40e4",
+      "source_words": 8954,
+      "target_words": 8540,
+      "slots": 483,
+      "references": 86,
+      "translation": "complete",
+      "same_editor_review": "performed during section translation and assembly, with structural and reference preservation checks",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.3",
+      "source_blob": "377bb28713e41e10476020975ff55d5dcdc89743",
+      "target_blob": "fc7168ac500f602e1a0b7e2ceb6e158932253ccc",
+      "review_blob": "45205b19acb23f09c617d112d72ce065f2371d78",
+      "layout_blob": "2a520a90a133ceb265384a122dfae4d98894bcf2",
+      "source_words": 16017,
+      "target_words": 14937,
+      "slots": 726,
+      "references": 124,
+      "translation": "complete",
+      "same_editor_review": "performed during section translation and assembly, with structural and reference preservation checks",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.4",
+      "source_blob": "9e91028209beff154949110bdb46fc426283e2a1",
+      "target_blob": "f9087cbb708dc264d31a84a8d314a2f6921649ce",
+      "review_blob": "05c3419c7e7384edf577aee3adae7c28e919adcb",
+      "layout_blob": "b079441839b6a5648f029c7bbb9bee084e1e535c",
+      "source_words": 11125,
+      "target_words": 10437,
+      "slots": 635,
+      "references": 100,
+      "translation": "complete",
+      "same_editor_review": "performed during section translation and assembly, with structural and reference preservation checks",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.5",
+      "source_blob": "5bb6efc5662907f76bf414dc7678a3df24e53a7e",
+      "target_blob": "3f758340501822b8d64be30d28cba07fed3eca4c",
+      "review_blob": "b6ff64821128537462b964aa9ac19eea2232e0a5",
+      "layout_blob": "e1fea718032fa6acd7deeabfaa69e0253c6387f8",
+      "source_words": 4537,
+      "target_words": 4319,
+      "slots": 269,
+      "references": 40,
+      "translation": "complete",
+      "same_editor_review": "performed during section translation and assembly, with structural and reference preservation checks",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    }
+  ],
+  "validation": {
+    "complete_articles": 5,
+    "source_words": 58856,
+    "target_words": 55316,
+    "slots_preserved": 3112,
+    "existing_references_preserved": 536,
+    "source_skeleton": "unchanged in all five aligned manuscripts",
+    "review_rendering": "five readable Markdown previews with headings and paragraphs",
+    "semantic_review_limit": "same editor; no independent adjudication or claim that all source errors or unlinked explicit references are resolved",
+    "source_anomalies": "Recorded in per-chapter layout metadata. Source text remains unchanged.",
+    "publication": false
+  }
 }

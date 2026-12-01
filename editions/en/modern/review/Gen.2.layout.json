@@ -1,0 +1,194 @@
+{
+  "chapter": "Gen.2",
+  "headings": [
+    {
+      "slot": 19,
+      "level": 3,
+      "title": "The completion of creation"
+    },
+    {
+      "slot": 32,
+      "level": 3,
+      "title": "The Sabbath made holy"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "The name of the Creator"
+    },
+    {
+      "slot": 71,
+      "level": 3,
+      "title": "God's provision for the earth"
+    },
+    {
+      "slot": 85,
+      "level": 3,
+      "title": "The creation of body and soul"
+    },
+    {
+      "slot": 103,
+      "level": 4,
+      "title": "The human body"
+    },
+    {
+      "slot": 146,
+      "level": 4,
+      "title": "The human soul"
+    },
+    {
+      "slot": 199,
+      "level": 3,
+      "title": "The garden prepared for Adam"
+    },
+    {
+      "slot": 204,
+      "level": 4,
+      "title": "A home furnished by nature"
+    },
+    {
+      "slot": 205,
+      "level": 4,
+      "title": "A garden planted by God"
+    },
+    {
+      "slot": 210,
+      "level": 4,
+      "title": "The location of Eden"
+    },
+    {
+      "slot": 217,
+      "level": 4,
+      "title": "The trees of the garden"
+    },
+    {
+      "slot": 246,
+      "level": 4,
+      "title": "The rivers of Eden"
+    },
+    {
+      "slot": 269,
+      "level": 3,
+      "title": "Adam's life in paradise"
+    },
+    {
+      "slot": 272,
+      "level": 4,
+      "title": "A gift of free grace"
+    },
+    {
+      "slot": 283,
+      "level": 4,
+      "title": "Work in paradise"
+    },
+    {
+      "slot": 288,
+      "level": 3,
+      "title": "God's covenant with Adam"
+    },
+    {
+      "slot": 298,
+      "level": 3,
+      "title": "God's authority"
+    },
+    {
+      "slot": 303,
+      "level": 3,
+      "title": "The terms of the covenant"
+    },
+    {
+      "slot": 304,
+      "level": 4,
+      "title": "The promise of life"
+    },
+    {
+      "slot": 319,
+      "level": 4,
+      "title": "The test of obedience"
+    },
+    {
+      "slot": 326,
+      "level": 4,
+      "title": "The penalty of disobedience"
+    },
+    {
+      "slot": 339,
+      "level": 4,
+      "title": "The wisdom of the command"
+    },
+    {
+      "slot": 363,
+      "level": 3,
+      "title": "God's care for Adam"
+    },
+    {
+      "slot": 368,
+      "level": 4,
+      "title": "The problem of solitude"
+    },
+    {
+      "slot": 379,
+      "level": 4,
+      "title": "A suitable helper"
+    },
+    {
+      "slot": 397,
+      "level": 3,
+      "title": "Adam names the animals"
+    },
+    {
+      "slot": 409,
+      "level": 3,
+      "title": "The insufficiency of the creatures"
+    },
+    {
+      "slot": 431,
+      "level": 3,
+      "title": "The creation of woman"
+    },
+    {
+      "slot": 449,
+      "level": 3,
+      "title": "The first marriage"
+    },
+    {
+      "slot": 466,
+      "level": 3,
+      "title": "The institution of marriage"
+    },
+    {
+      "slot": 479,
+      "level": 3,
+      "title": "Innocence without shame"
+    }
+  ],
+  "source_title_revisions": [
+    {
+      "slot": 10,
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 37,
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 155,
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 289,
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 344,
+      "date": "4004 BC retained from source"
+    },
+    {
+      "slot": 414,
+      "date": "4004 BC retained from source"
+    }
+  ],
+  "paragraph_breaks": "double newline in text slots; materialize at final OSIS stage",
+  "source_anchors": "preserved",
+  "additional_reference_review": "pending; source link labels and multi-target anchors require final reference audit"
+}
