@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "tag": "mhc-1.0.0",
+      "sword_id": "MHC",
+      "version": "1.0.0",
+      "url": "https://github.com/icfmp/Bible-Resources/releases/download/mhc-1.0.0/MHC-1.0.0.zip",
+      "package_sha256": "f501403e520b8e35b8fc14438950561ec2e7f266b165e4b151a0606cf38dda7e",
+      "package_size_bytes": 16409097,
+      "member_sha256": {
+        "mods.d/mhc.conf": "31359473a5fd5d3b2ffeca51c0fe35eb06019cb324e148360f847c7189cc7b75",
+        "modules/comments/zcom4/mhc/nt.czs": "3f69c4972eae45f5c2cdcef49f1bb7b1cded651b04e05065125769aac1edf3d1",
+        "modules/comments/zcom4/mhc/nt.czv": "e19c2d84028df8be4708357ffa6082e0b47aa57ebea83b8430ab1e0e0137d0b8",
+        "modules/comments/zcom4/mhc/nt.czz": "981ce11f8ebb0cb9d4e1c23ee3cce9227908a633e87b107a02b837ce70927054",
+        "modules/comments/zcom4/mhc/ot.czs": "9283e2ef61467157c3c708b290956b51093ed0225610d073f52e567a626aa945",
+        "modules/comments/zcom4/mhc/ot.czv": "09c6af8ac0bf4abc0598e68a24506120c8e9b71a9885d54945735903591a018c",
+        "modules/comments/zcom4/mhc/ot.czz": "2c763597e336ea3738585b24b51c67bba6fbcb4d620c3729994c9907e52818c1"
+      },
+      "release_plan": "config/release-plans/mhc-1.0.0.json",
+      "local_payload": "modules/mhc/payload",
+      "local_members_equal": true
+    }
+  ],
+  "publication": false,
+  "verification_run": 46741984531,
+  "verified_against_commit": "7088ac0c17096a4f68c9ea7bd98ed005dc17f867"
+}
