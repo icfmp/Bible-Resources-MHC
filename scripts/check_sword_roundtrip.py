@@ -17,7 +17,7 @@ HELPERS = ROOT / "archive/shared-toolchain/scripts"
 SOURCE, PIN, VERSION = cm.PINS["en/classic"]
 SOURCE = ROOT / SOURCE
 MANUSCRIPTS = ROOT / "editions/en/classic"
-PUBLISHED = ROOT / "modules/mhc-crosswire/payload"
+PUBLISHED = ROOT / "modules/mhc/payload"
 
 def sha(path):
     with open(path, "rb") as f:
@@ -55,7 +55,7 @@ def main():
     expected = {r["chapter"]:r["sha256"] for r in history["chapters"]}
     actual = {p.stem:sha(p) for p in MANUSCRIPTS.glob("*.md")}
     assert history["template_sha256"] == PIN and expected == actual
-    proof = json.loads((ROOT / "modules/mhc-crosswire/RELEASE_ARTIFACT_PROOF.json").read_text())
+    proof = json.loads((ROOT / "modules/mhc/RELEASE_ARTIFACT_PROOF.json").read_text())
     assert {str(p.relative_to(PUBLISHED)):sha(p) for p in sorted(PUBLISHED.rglob("*")) if p.is_file()} == proof["member_sha256"]
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)

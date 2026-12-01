@@ -19,3 +19,7 @@ The complete Markdown → OSIS → SWORD baseline regression passed: all seven p
 ## Source layout
 
 The exact upstream OSIS and provenance are in `sources/original/`; the maintained OSIS, cleanup manifest and editorial evidence are in `sources/cleaned/`. CrossWire is a provenance identifier, not a directory level. The original and cleaned XML blobs are unchanged. Historical import receipts and dated editorial evidence retain their recorded former paths; see `migration/SOURCE_LAYOUT.json` for the relocation mapping.
+
+## Compiled module
+
+`modules/mhc/` contains the exact currently published MHC 1.0.0 SWORD payload and its release evidence. Local module directory names follow lowercase SWORD IDs; upstream and central catalogue resource identifiers remain unchanged. The retained payload is a regression baseline, not an original source. Remove it from Git only after independent release-based retrieval and regression verification are available and distribution integration is approved.

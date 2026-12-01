@@ -5,8 +5,8 @@
     "reviewed_by": "Bible Resources project owner",
     "source_rights": "CrossWire 2.2 Public Domain \u2014 Copy Freely, prior owner acceptance 2026-11-19. No relicensing or CCEL substitution."
   },
-  "editorial_path": "modules/mhc-crosswire/EDITORIAL.md",
-  "evidence_path": "modules/mhc-crosswire/SOURCE_VALIDATION.json",
+  "editorial_path": "modules/mhc/EDITORIAL.md",
+  "evidence_path": "modules/mhc/SOURCE_VALIDATION.json",
   "module_id": "mhc-crosswire",
   "notes_path": "sources/cleaned/editorial/releases/MHC-1.0.0.md",
   "package_sha256": "f501403e520b8e35b8fc14438950561ec2e7f266b165e4b151a0606cf38dda7e",

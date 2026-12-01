@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "prior_commit": "23858d5edb224495f6eda9fb5228e662077dc76d",
+  "directory_mapping": {
+    "modules/mhc-crosswire/": "modules/mhc/"
+  },
+  "unchanged_module_tree": "375ab43e876153dcb67dc70d0ca2066c4c83e82f",
+  "unchanged_payload_tree": "0bb25eaa2162b0d785d13ddaaf7352ddfb973ad4",
+  "sword_id": "MHC",
+  "version": "1.0.0",
+  "central_resource_id": "mhc-crosswire",
+  "historical_receipts": "Historical paths refer to their recorded snapshots. Published package and metadata unchanged.",
+  "publication": false
+}

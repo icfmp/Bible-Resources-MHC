@@ -1,6 +1,6 @@
 # MHC — which evidence is still useful?
 
-**Start with [the editorial decisions](../README.md), not with these historical files.** The accepted `MHC` 0.1.0 edition is documented in [the release](../releases/MHC-0.1.0.md), [source manifest](../../CLEANUP_MANIFEST.json) and [module validation](../../../../../../../modules/mhc-crosswire/SOURCE_VALIDATION.json).
+**Start with [the editorial decisions](../README.md), not with these historical files.** The accepted `MHC` 0.1.0 edition is documented in [the release](../releases/MHC-0.1.0.md), [source manifest](../../CLEANUP_MANIFEST.json) and [module validation](../../../../modules/mhc/SOURCE_VALIDATION.json).
 
 | When you need to… | Read |
 | --- | --- |
