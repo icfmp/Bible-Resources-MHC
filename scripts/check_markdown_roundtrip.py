@@ -61,8 +61,7 @@ def main():
         new_c14n = etree.tostring(rebuilt, method="c14n", with_comments=True)
         old_units, new_units = cm.chapters(original), cm.chapters(rebuilt)
         differing = [k for k in old_units if k not in new_units or
-                     etree.tostring(old_units[k], method="c14n", with_comments=True) !=
-                     etree.tostring(new_units[k], method="c14n", with_comments=True)]
+                     cm.canonical_unit(old_units[k]) != cm.canonical_unit(new_units[k])]
         if list(old_units) != list(new_units) or differing or old_c14n != new_c14n:
             raise ValueError(f"Round-trip XML mismatch: {differing[:20]}")
         # Prove the Markdown, not merely the template, controls the output.
