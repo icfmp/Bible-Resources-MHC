@@ -1,0 +1,94 @@
+{
+  "version": "1.0.0",
+  "chapters": 1189,
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "reconstructed_sha256": "cc90aab40ee8e5872b437aec22b3f92b308e208777e379aabbe5075a1e7444ca",
+  "canonical_xml_identical": true,
+  "compiler_flags": [
+    "-C",
+    "-z",
+    "z",
+    "-s",
+    "4",
+    "-b",
+    "3",
+    "-v",
+    "KJV",
+    "-N"
+  ],
+  "checks": {
+    "raw": {
+      "markdown_vs_original": true,
+      "markdown_vs_published": true
+    },
+    "index": {
+      "markdown_vs_original": true,
+      "markdown_vs_published": true
+    },
+    "links": {
+      "markdown_vs_original": true,
+      "markdown_vs_published": true
+    },
+    "member": {
+      "markdown_vs_original": true,
+      "markdown_vs_published": true
+    }
+  },
+  "reports": {
+    "published": {
+      "raw_sha256": "4b1d68a70d079d2e4c4468592c6990eb473defb32b93bb896775c81552fae2a2",
+      "index_sha256": "75b34fa2e154622070d21f45470e05163053832e9818cfa74f7c8259c213b663",
+      "index_summary": "S\t32360\t31101\t1255\t2",
+      "engine": "M\tMHC\tKJV\t1.9.0\tzCom4",
+      "links_sha256": "8fd9f909b196f276a89922d296d0cca0009cc75db98e61059d9b60ac8ad82621",
+      "links_summary": "S\t29911\t26846\t3065",
+      "member_sha256": {
+        "mods.d/mhc.conf": "31359473a5fd5d3b2ffeca51c0fe35eb06019cb324e148360f847c7189cc7b75",
+        "modules/comments/zcom4/mhc/nt.czs": "3f69c4972eae45f5c2cdcef49f1bb7b1cded651b04e05065125769aac1edf3d1",
+        "modules/comments/zcom4/mhc/nt.czv": "e19c2d84028df8be4708357ffa6082e0b47aa57ebea83b8430ab1e0e0137d0b8",
+        "modules/comments/zcom4/mhc/nt.czz": "981ce11f8ebb0cb9d4e1c23ee3cce9227908a633e87b107a02b837ce70927054",
+        "modules/comments/zcom4/mhc/ot.czs": "9283e2ef61467157c3c708b290956b51093ed0225610d073f52e567a626aa945",
+        "modules/comments/zcom4/mhc/ot.czv": "09c6af8ac0bf4abc0598e68a24506120c8e9b71a9885d54945735903591a018c",
+        "modules/comments/zcom4/mhc/ot.czz": "2c763597e336ea3738585b24b51c67bba6fbcb4d620c3729994c9907e52818c1"
+      }
+    },
+    "compiled_original": {
+      "raw_sha256": "4b1d68a70d079d2e4c4468592c6990eb473defb32b93bb896775c81552fae2a2",
+      "index_sha256": "75b34fa2e154622070d21f45470e05163053832e9818cfa74f7c8259c213b663",
+      "index_summary": "S\t32360\t31101\t1255\t2",
+      "engine": "M\tMHC\tKJV\t1.9.0\tzCom4",
+      "links_sha256": "8fd9f909b196f276a89922d296d0cca0009cc75db98e61059d9b60ac8ad82621",
+      "links_summary": "S\t29911\t26846\t3065",
+      "member_sha256": {
+        "mods.d/mhc.conf": "31359473a5fd5d3b2ffeca51c0fe35eb06019cb324e148360f847c7189cc7b75",
+        "modules/comments/zcom4/mhc/nt.czs": "3f69c4972eae45f5c2cdcef49f1bb7b1cded651b04e05065125769aac1edf3d1",
+        "modules/comments/zcom4/mhc/nt.czv": "e19c2d84028df8be4708357ffa6082e0b47aa57ebea83b8430ab1e0e0137d0b8",
+        "modules/comments/zcom4/mhc/nt.czz": "981ce11f8ebb0cb9d4e1c23ee3cce9227908a633e87b107a02b837ce70927054",
+        "modules/comments/zcom4/mhc/ot.czs": "9283e2ef61467157c3c708b290956b51093ed0225610d073f52e567a626aa945",
+        "modules/comments/zcom4/mhc/ot.czv": "09c6af8ac0bf4abc0598e68a24506120c8e9b71a9885d54945735903591a018c",
+        "modules/comments/zcom4/mhc/ot.czz": "2c763597e336ea3738585b24b51c67bba6fbcb4d620c3729994c9907e52818c1"
+      }
+    },
+    "compiled_markdown": {
+      "raw_sha256": "4b1d68a70d079d2e4c4468592c6990eb473defb32b93bb896775c81552fae2a2",
+      "index_sha256": "75b34fa2e154622070d21f45470e05163053832e9818cfa74f7c8259c213b663",
+      "index_summary": "S\t32360\t31101\t1255\t2",
+      "engine": "M\tMHC\tKJV\t1.9.0\tzCom4",
+      "links_sha256": "8fd9f909b196f276a89922d296d0cca0009cc75db98e61059d9b60ac8ad82621",
+      "links_summary": "S\t29911\t26846\t3065",
+      "member_sha256": {
+        "mods.d/mhc.conf": "31359473a5fd5d3b2ffeca51c0fe35eb06019cb324e148360f847c7189cc7b75",
+        "modules/comments/zcom4/mhc/nt.czs": "3f69c4972eae45f5c2cdcef49f1bb7b1cded651b04e05065125769aac1edf3d1",
+        "modules/comments/zcom4/mhc/nt.czv": "e19c2d84028df8be4708357ffa6082e0b47aa57ebea83b8430ab1e0e0137d0b8",
+        "modules/comments/zcom4/mhc/nt.czz": "981ce11f8ebb0cb9d4e1c23ee3cce9227908a633e87b107a02b837ce70927054",
+        "modules/comments/zcom4/mhc/ot.czs": "9283e2ef61467157c3c708b290956b51093ed0225610d073f52e567a626aa945",
+        "modules/comments/zcom4/mhc/ot.czv": "09c6af8ac0bf4abc0598e68a24506120c8e9b71a9885d54945735903591a018c",
+        "modules/comments/zcom4/mhc/ot.czz": "2c763597e336ea3738585b24b51c67bba6fbcb4d620c3729994c9907e52818c1"
+      }
+    }
+  },
+  "publication": false,
+  "reader_gui_tested": false,
+  "workflow_run": "https://github.com/icfmp/Bible-Resources-MHC/actions/runs/46716198330",
+  "tested_commit": "6a0c6026180e032b811b38ecd03a6b11f791c2c5"
+}
