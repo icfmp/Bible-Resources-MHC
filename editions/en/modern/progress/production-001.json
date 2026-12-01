@@ -4,7 +4,7 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial checkpoint; not a completed cohort",
+  "status": "defined cohort, incomplete; existing partial checkpoint is not a cohort",
   "target_source_words": 60000,
   "source_words_translated": 3315,
   "source_words_final_reviewed": 3315,
@@ -83,7 +83,67 @@
   "next": {
     "chapter": "Gen.1",
     "slot": 149,
-    "after": "Six prefatory principles translated and comparatively reviewed; continue the author's account of his undertaking."
+    "after": "Resume existing partial work as part of fixed Gen.1–5 scope; no new cohort until all five articles complete."
   },
-  "publication": false
+  "publication": false,
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Gen.1",
+        "words": 18223,
+        "slots": 999,
+        "paragraphs": 65,
+        "references": 186,
+        "markdown_sha256": "5e7c20190229a2363cdae4816ceabc44233ecea78e1b68ab1cd35634f5135c98"
+      },
+      {
+        "chapter": "Gen.2",
+        "words": 8954,
+        "slots": 483,
+        "paragraphs": 41,
+        "references": 86,
+        "markdown_sha256": "0ac259c08be0d7b154e013bb0cd124f67821c57fbfaed2c3ddf138412a7233d2"
+      },
+      {
+        "chapter": "Gen.3",
+        "words": 16017,
+        "slots": 726,
+        "paragraphs": 67,
+        "references": 124,
+        "markdown_sha256": "b0aa338fc04afbf5282fb68e226d4b1576ab9ea8141d5a00a8fafd6f3ead9904"
+      },
+      {
+        "chapter": "Gen.4",
+        "words": 11125,
+        "slots": 635,
+        "paragraphs": 55,
+        "references": 100,
+        "markdown_sha256": "e1b0b08b60b673a83ae04857b000583b59b3da30951b497ce6c85995b3f71cbf"
+      },
+      {
+        "chapter": "Gen.5",
+        "words": 4537,
+        "slots": 269,
+        "paragraphs": 27,
+        "references": 40,
+        "markdown_sha256": "e7fb4fc4918234ab41b855bf90ad56ed83afd9b57074b67d8a725ed947fd654c"
+      }
+    ],
+    "source_words": 58856,
+    "slots": 3112,
+    "paragraphs": 255,
+    "references": 536,
+    "first_excluded_article": {
+      "chapter": "Gen.6",
+      "words": 7006,
+      "slots": 458,
+      "paragraphs": 31,
+      "references": 73,
+      "markdown_sha256": "57d55f5d346950308bb2dc52555a572835ccce0ddeec98e41623b3bd9c7eb770"
+    },
+    "next_cohort_start": "Gen.6"
+  },
+  "completion_rule": "Translate all selected articles, then complete comparative review and manuscript/reference/structure checks for all selected articles, then commit the complete cohort. Existing interrupted work remains reusable but is not a complete article or cohort."
 }
