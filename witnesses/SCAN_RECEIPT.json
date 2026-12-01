@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "workflow_run": "https://github.com/icfmp/Bible-Resources-MHC/actions/runs/46716488345",
+  "source_description": "Undated Barrington & Haswell reprint in the Towar & Hogan 1828 lineage; publisher/printing not equated to CrossWire digital source.",
+  "volumes": [
+    {
+      "volume": 1,
+      "source_title": "An Exposition of the Old and New Testament (1828) vol 1.djvu",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_1.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "a9a25ed797ec18579afef17339827c28078b765f",
+      "source_sha256": "aa34e06b07fe15fb7157cccd775120104866f0aa739ba835d4f954c1c538f165",
+      "source_bytes": 61653982,
+      "pages": 756,
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "pages_with_embedded_text": 740,
+      "chapter_intervals_verified": false,
+      "pdf_excerpts_generated": false,
+      "candidate_heading_count": 160
+    },
+    {
+      "volume": 2,
+      "source_title": "An Exposition of the Old and New Testament (1828) vol 2.djvu",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_2.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "e4d7b51f35eaec284a78f4a0523c170990c4cc73",
+      "source_sha256": "8f429109b67a3870b95cd7d96305ed4dfe341381008fc4e827e71e2bfab0a0c1",
+      "source_bytes": 70438088,
+      "pages": 930,
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "pages_with_embedded_text": 919,
+      "chapter_intervals_verified": false,
+      "pdf_excerpts_generated": false,
+      "candidate_heading_count": 212
+    },
+    {
+      "volume": 3,
+      "source_title": "An Exposition of the Old and New Testament (1828) vol 3.djvu",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_3.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "3faa7a3b690e86826fc13720fb3bc58b72e5a256",
+      "source_sha256": "70396aabfeb977ab22b07e6a1f2e116f67af77f71da223f0bbb0ace0e8d7f252",
+      "source_bytes": 69338766,
+      "pages": 896,
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "pages_with_embedded_text": 882,
+      "chapter_intervals_verified": false,
+      "pdf_excerpts_generated": false,
+      "candidate_heading_count": 217
+    },
+    {
+      "volume": 4,
+      "source_title": "An Exposition of the Old and New Testament (1828) vol 4.djvu",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_4.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "4824b9ae5694eda1fef9cc65d0886140752b45d4",
+      "source_sha256": "902755059ea4f029af4418a71258c9c342faca9e4899613afe793cb566061bc6",
+      "source_bytes": 71899518,
+      "pages": 1194,
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "pages_with_embedded_text": 1182,
+      "chapter_intervals_verified": false,
+      "pdf_excerpts_generated": false,
+      "candidate_heading_count": 224
+    },
+    {
+      "volume": 5,
+      "source_title": "An Exposition of the Old and New Testament (1828) vol 5.djvu",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_5.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "5ca29eae83672121ce671e6472b1ae53bdde5fc8",
+      "source_sha256": "04c0322902b1c95fd89f61007831b20e7e8c30d47e90cd64057cf6c65ea3c531",
+      "source_bytes": 60953313,
+      "pages": 974,
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "pages_with_embedded_text": 963,
+      "chapter_intervals_verified": false,
+      "pdf_excerpts_generated": false,
+      "candidate_heading_count": 74
+    },
+    {
+      "volume": 6,
+      "source_title": "An Exposition of the Old and New Testament (1828) vol 6.djvu",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/An_Exposition_of_the_Old_and_New_Testament_%281828%29_vol_6.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_sha1": "1f24ec0abf96f0c98e50e7a183db4477b667659d",
+      "source_sha256": "3fdcb2777b5b71395200669ce39b710e9e5f3fd5299648c3bce75b6c75468dcb",
+      "source_bytes": 72139935,
+      "pages": 946,
+      "license_metadata": {
+        "LicenseShortName": "Public domain",
+        "UsageTerms": "Public domain"
+      },
+      "pages_with_embedded_text": 936,
+      "chapter_intervals_verified": false,
+      "pdf_excerpts_generated": false,
+      "candidate_heading_count": 146
+    }
+  ],
+  "total_pages": 5696,
+  "total_pages_with_embedded_text": 5622,
+  "candidate_heading_count": 1033,
+  "all_source_sha1_verified_against_commons": true,
+  "chapter_intervals_verified": false,
+  "pdf_excerpts_generated": false
+}
