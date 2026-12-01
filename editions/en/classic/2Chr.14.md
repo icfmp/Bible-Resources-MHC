@@ -1,0 +1,94 @@
+# 2Chr.14
+
+
+
+
+
+
+
+
+
+
+<!--s:0001-->
+In this and the two following chapters we have the history of the reign of Asa, a good reign and a long one. In this chapter we have, I. His piety, <!--/s:0001-->[<!--s:0002-->ver. 1-5<!--/s:0002-->](osis:2Chr.13.1-2Chr.13.5)<!--s:0003-->. II. His policy, <!--/s:0003-->[<!--s:0004-->ver. 6-8<!--/s:0004-->](osis:2Chr.13.6-2Chr.13.8)<!--s:0005-->. III. His prosperity, and particularly a glorious victory he obtained over a great army of Ethiopians that came out against him, <!--/s:0005-->[<!--s:0006-->ver. 9-15<!--/s:0006-->](osis:2Chr.13.9-2Chr.13.15)<!--s:0007-->.
+<!--/s:0007-->
+
+
+
+
+
+
+
+
+### <!--s:0008-->Asa King of Judah. (<!--/s:0008-->*<!--s:0009-->b. c.<!--/s:0009-->*<!--s:0010--> 955.)<!--/s:0010-->
+
+
+
+
+
+*<!--s:0011-->1<!--/s:0011-->*<!--s:0012--> So Abijah slept with his fathers, and they buried him in the city of David: and Asa his son reigned in his stead. In his days the land was quiet ten years. <!--/s:0012-->*<!--s:0013-->2<!--/s:0013-->*<!--s:0014--> And Asa did <!--/s:0014-->*<!--s:0015-->that which was<!--/s:0015-->*<!--s:0016--> good and right in the eyes of the <!--/s:0016-->*<!--s:0017-->Lord<!--/s:0017-->*<!--s:0018--> his God: <!--/s:0018-->*<!--s:0019-->3<!--/s:0019-->*<!--s:0020--> For he took away the altars of the strange <!--/s:0020-->*<!--s:0021-->gods,<!--/s:0021-->*<!--s:0022--> and the high places, and brake down the images, and cut down the groves: <!--/s:0022-->*<!--s:0023-->4<!--/s:0023-->*<!--s:0024--> And commanded Judah to seek the <!--/s:0024-->*<!--s:0025-->Lord<!--/s:0025-->*<!--s:0026--> God of their fathers, and to do the law and the commandment. <!--/s:0026-->*<!--s:0027-->5<!--/s:0027-->*<!--s:0028--> Also he took away out of all the cities of Judah the high places and the images: and the kingdom was quiet before him. <!--/s:0028-->*<!--s:0029-->6<!--/s:0029-->*<!--s:0030--> And he built fenced cities in Judah: for the land had rest, and he had no war in those years; because the <!--/s:0030-->*<!--s:0031-->Lord<!--/s:0031-->*<!--s:0032--> had given him rest. <!--/s:0032-->*<!--s:0033-->7<!--/s:0033-->*<!--s:0034--> Therefore he said unto Judah, Let us build these cities, and make about <!--/s:0034-->*<!--s:0035-->them<!--/s:0035-->*<!--s:0036--> walls, and towers, gates, and bars, <!--/s:0036-->*<!--s:0037-->while<!--/s:0037-->*<!--s:0038--> the land <!--/s:0038-->*<!--s:0039-->is<!--/s:0039-->*<!--s:0040--> yet before us; because we have sought the <!--/s:0040-->*<!--s:0041-->Lord<!--/s:0041-->*<!--s:0042--> our God, we have sought <!--/s:0042-->*<!--s:0043-->him,<!--/s:0043-->*<!--s:0044--> and he hath given us rest on every side. So they built and prospered. <!--/s:0044-->*<!--s:0045-->8<!--/s:0045-->*<!--s:0046--> And Asa had an army <!--/s:0046-->*<!--s:0047-->of men<!--/s:0047-->*<!--s:0048--> that bare targets and spears, out of Judah three hundred thousand; and out of Benjamin, that bare shields and drew bows, two hundred and fourscore thousand: all these <!--/s:0048-->*<!--s:0049-->were<!--/s:0049-->*<!--s:0050--> mighty men of valour.
+<!--/s:0050-->
+
+
+
+
+<!--s:0051-->
+Here is, I. Asa's general character (<!--/s:0051-->[<!--s:0052-->v. 2<!--/s:0052-->](osis:2Chr.14.2)<!--s:0053-->): He did <!--/s:0053-->*<!--s:0054-->that which was good and right in the eyes of the Lord his God.<!--/s:0054-->*<!--s:0055--> 1. He aimed at pleasing God, studied to approve himself to him. Happy are those that walk by this rule, to do that which is right, not in their own eyes, or in the eye of the world, but in the eyes of God. 2. He saw God's eye always upon him, and that helped much to keep him to what was good and right. 3. God graciously accepted him in what he did, and approved his conduct as good and right.
+<!--/s:0055-->
+
+
+
+
+<!--s:0056-->
+II. A blessed work of reformation which he set on foot immediately upon his accession to the crown. 1. He removed and abolished idolatry. Since Solomon admitted idolatry, in the latter end of his reign, nothing had been done to suppress it, and so, we presume, it had got ground. Strange gods were worshipped and had their altars, images, and groves; and the temple service, though kept up by the priests (<!--/s:0056-->[<!--s:0057-->ch. xiii. 10<!--/s:0057-->](osis:2Chr.13.10)<!--s:0058-->), was neglected by many of the people. Asa, as soon as he had power in his hands, made it his business to destroy all those idolatrous altars and images (<!--/s:0058-->[<!--s:0059-->v. 3<!--/s:0059-->](osis:2Chr.14.3)<!--s:0060-->, <!--/s:0060-->[<!--s:0061-->5<!--/s:0061-->](osis:2Chr.14.5)<!--s:0062-->), they being a great provocation to a jealous God and a great temptation to a careless unthinking people. He hoped by destroying the idols to reform the idolaters, which he aimed at, rather than to ruin them. 2. He revived and established the pure worship of God; and, since the priests did their part in attending God's altars, he obliged the people to do theirs (<!--/s:0062-->[<!--s:0063-->v. 4<!--/s:0063-->](osis:2Chr.14.4)<!--s:0064-->): <!--/s:0064-->*<!--s:0065-->He commanded Judah to seek the Lord God of their fathers,<!--/s:0065-->*<!--s:0066--> and not the gods of the heathen, and <!--/s:0066-->*<!--s:0067-->to do the law and the commandments,<!--/s:0067-->*<!--s:0068--> that is, to observe all divine institutions, which many had utterly neglected. In doing this, <!--/s:0068-->*<!--s:0069-->the land was quiet before him,<!--/s:0069-->* [<!--s:0070-->v. 5<!--/s:0070-->](osis:2Chr.14.5)<!--s:0071-->. Though they were much in love with their idols, and very loth to leave them, yet the convictions of their consciences sided with the commands of Asa, and they could not, for shame, refuse to comply with them. Note, Those that have power in their hands, and will use it vigorously for the suppression of profaneness and the reformation of manners, will not meet with so much difficulty and opposition therein as perhaps they feared. Vice is a sneaking thing, and virtue has reason enough on its side to make <!--/s:0071-->*<!--s:0072-->all iniquity stop her mouth,<!--/s:0072-->* [<!--s:0073-->Ps. cvii. 42<!--/s:0073-->](osis:Ps.107.42)<!--s:0074-->.
+<!--/s:0074-->
+
+
+
+
+<!--s:0075-->
+III. The tranquillity of his kingdom, after constant alarms of war during the last two reigns: <!--/s:0075-->*<!--s:0076-->In his days the land was quiet ten years<!--/s:0076-->*<!--s:0077--> (<!--/s:0077-->[<!--s:0078-->v. 1<!--/s:0078-->](osis:2Chr.14.1)<!--s:0079-->), no war with the kingdom of Israel, who did not recover the blow given them in the last reign for a great while. Abijah's victory, which was owing, under God, to his courage and bravery, laid a foundation for Asa's peace, which was the reward of his piety and reformation. Though Abijah had little religion himself, he was instrumental to prepare the way for one that had much. If Abijah had not done what he did to quiet the land, Asa could not have done what he did to reform it; for <!--/s:0079-->*<!--s:0080-->inter arma silent leges<!--/s:0080-->*<!--s:0081-->—<!--/s:0081-->*<!--s:0082-->amidst the din of arms the voice of law is unheard.<!--/s:0082-->*
+
+
+
+
+
+<!--s:0083-->
+IV. The prudent improvement he made of that tranquillity: <!--/s:0083-->*<!--s:0084-->The land had rest, for the Lord had given him rest.<!--/s:0084-->*<!--s:0085--> Note, <!--/s:0085-->*<!--s:0086-->If God give quietness, who then can make trouble?<!--/s:0086-->* [<!--s:0087-->Job xxxiv. 29<!--/s:0087-->](osis:Job.34.29)<!--s:0088-->. Those have rest indeed to whom God gives rest, peace indeed to whom Christ gives peace, <!--/s:0088-->*<!--s:0089-->not as the world giveth,<!--/s:0089-->* [<!--s:0090-->John xiv. 27<!--/s:0090-->](osis:John.14.27)<!--s:0091-->. Now, 1. Asa takes notice of the rest they had as the gift of God (<!--/s:0091-->*<!--s:0092-->He hath given us rest on every side.<!--/s:0092-->*<!--s:0093--> Note, God must be acknowledged with thankfulness in the rest we are blessed with, of body and mind, family and country), and as the reward of the reformation begun: <!--/s:0093-->*<!--s:0094-->Because we have sought the Lord our God, he has given us rest.<!--/s:0094-->*<!--s:0095--> Note, As the frowns and rebukes of Providence should be observed for a check to us in an evil way, so the smiles of Providence should be taken notice of for our encouragement in that which is good. See <!--/s:0095-->[<!--s:0096-->Hag. ii. 18, 19<!--/s:0096-->](osis:Hag.2.18-Hag.2.19)<!--s:0097-->; <!--/s:0097-->[<!--s:0098-->Mal. iii. 10<!--/s:0098-->](osis:Mal.3.10)<!--s:0099-->. We find by experience that it is good to <!--/s:0099-->*<!--s:0100-->seek the Lord;<!--/s:0100-->*<!--s:0101--> it <!--/s:0101-->*<!--s:0102-->gives us rest.<!--/s:0102-->*<!--s:0103--> While we pursue the world we meet with nothing but vexation. 2. He consults with his people, by their representatives, how to make a good use of the present gleams of peace they enjoyed, and concludes with them, (1.) That they must not be idle, but busy. Times of rest from war should be employed in work, for we must always find ourselves something to do. In the years when he had no war he said, "Let us build; still let us be doing." When the <!--/s:0103-->*<!--s:0104-->churches had rest<!--/s:0104-->*<!--s:0105--> they were <!--/s:0105-->*<!--s:0106-->built up,<!--/s:0106-->* [<!--s:0107-->Acts ix. 31<!--/s:0107-->](osis:Acts.9.31)<!--s:0108-->. When the sword is sheathed take up the trowel. (2.) That they must not be secure, but prepare for wars. In times of peace we must be getting ready for trouble, expect it and lay up in store for it. [1.] He fortified his principle cities with <!--/s:0108-->*<!--s:0109-->walls, towers, gates, and bars,<!--/s:0109-->* [<!--s:0110-->v. 7<!--/s:0110-->](osis:2Chr.14.7)<!--s:0111-->. "This let us do," says he, "<!--/s:0111-->*<!--s:0112-->while the land is yet before us,<!--/s:0112-->*<!--s:0113-->" that is, "while we have opportunity and advantage for it and have nothing to hinder us." He speaks as if he expected that, some way or other, trouble would arise, when it would be too late to fortify, and when they would wish they had done it. <!--/s:0113-->*<!--s:0114-->So they built and prospered.<!--/s:0114-->*<!--s:0115--> [2.] He had a good army ready to bring into the field (<!--/s:0115-->[<!--s:0116-->v. 8<!--/s:0116-->](osis:2Chr.14.8)<!--s:0117-->), not a standing army, but the militia or trained-bands of the country. Judah and Benjamin were mustered severally; and Benjamin (which not long ago was called <!--/s:0117-->*<!--s:0118-->little Benjamin,<!--/s:0118-->* [<!--s:0119-->Ps. lxviii. 27<!--/s:0119-->](osis:Ps.68.27)<!--s:0120-->) had almost as many soldiers as Judah, came as near as 28 to 30, so strangely had that tribe increased of late. The blessing of God can make a <!--/s:0120-->*<!--s:0121-->little one to become a thousand.<!--/s:0121-->*<!--s:0122--> It should seem, these two tribes were differently armed, both offensively and defensively. The men of Judah guarded themselves with targets, the men of Benjamin with shields, the former of which were much larger than the latter, <!--/s:0122-->[<!--s:0123-->1 Kings x. 16, 17<!--/s:0123-->](osis:1Kgs.10.16-1Kgs.10.17)<!--s:0124-->. The men of Judah fought with spears when they closed in with the enemy; the men of Benjamin drew bows, to reach the enemy at a distance. Both did good service, and neither could say to the other, I have <!--/s:0124-->*<!--s:0125-->no need of thee.<!--/s:0125-->*<!--s:0126--> Different gifts and employments are for the common good.
+<!--/s:0126-->
+
+
+
+
+
+
+### <!--s:0127-->Asa Defeats the Ethiopians. (<!--/s:0127-->*<!--s:0128-->b. c.<!--/s:0128-->*<!--s:0129--> 945.)<!--/s:0129-->
+
+
+
+
+
+*<!--s:0130-->9<!--/s:0130-->*<!--s:0131--> And there came out against them Zerah the Ethiopian with an host of a thousand thousand, and three hundred chariots; and came unto Mareshah. <!--/s:0131-->*<!--s:0132-->10<!--/s:0132-->*<!--s:0133--> Then Asa went out against him, and they set the battle in array in the valley of Zephathah at Mareshah. <!--/s:0133-->*<!--s:0134-->11<!--/s:0134-->*<!--s:0135--> And Asa cried unto the <!--/s:0135-->*<!--s:0136-->Lord<!--/s:0136-->*<!--s:0137--> his God, and said, <!--/s:0137-->*<!--s:0138-->Lord<!--/s:0138-->*<!--s:0139--> , <!--/s:0139-->*<!--s:0140-->it is<!--/s:0140-->*<!--s:0141--> nothing with thee to help, whether with many, or with them that have no power: help us, <!--/s:0141-->*<!--s:0142-->O Lord<!--/s:0142-->*<!--s:0143--> our God; for we rest on thee, and in thy name we go against this multitude<!--/s:0143-->*<!--s:0144-->. O Lord<!--/s:0144-->*<!--s:0145--> , thou <!--/s:0145-->*<!--s:0146-->art<!--/s:0146-->*<!--s:0147--> our God; let not man prevail against thee. <!--/s:0147-->*<!--s:0148-->12<!--/s:0148-->*<!--s:0149--> So the <!--/s:0149-->*<!--s:0150-->Lord<!--/s:0150-->*<!--s:0151--> smote the Ethiopians before Asa, and before Judah; and the Ethiopians fled. <!--/s:0151-->*<!--s:0152-->13<!--/s:0152-->*<!--s:0153--> And Asa and the people that <!--/s:0153-->*<!--s:0154-->were<!--/s:0154-->*<!--s:0155--> with him pursued them unto Gerar: and the Ethiopians were overthrown, that they could not recover themselves; for they were destroyed before the <!--/s:0155-->*<!--s:0156-->Lord<!--/s:0156-->*<!--s:0157--> , and before his host; and they carried away very much spoil. <!--/s:0157-->*<!--s:0158-->14<!--/s:0158-->*<!--s:0159--> And they smote all the cities round about Gerar; for the fear of the <!--/s:0159-->*<!--s:0160-->Lord<!--/s:0160-->*<!--s:0161--> came upon them: and they spoiled all the cities; for there was exceeding much spoil in them. <!--/s:0161-->*<!--s:0162-->15<!--/s:0162-->*<!--s:0163--> They smote also the tents of cattle, and carried away sheep and camels in abundance, and returned to Jerusalem.
+<!--/s:0163-->
+
+
+
+
+<!--s:0164-->
+Here is, I. Disturbance given to the peace of Asa's kingdom by a formidable army of Ethiopians that invaded them, <!--/s:0164-->[<!--s:0165-->v. 9, 10<!--/s:0165-->](osis:2Chr.14.9-2Chr.14.10)<!--s:0166-->. Though still they sought God, yet this fear came upon them, that their faith in God might be tried, and that God might have an opportunity of doing great things for them. It was a vast number that the Ethiopians brought against him: 1,000 000 <!--/s:0166-->*<!--s:0167-->men;<!--/s:0167-->*<!--s:0168--> and now he found the benefit of having an army ready raised against such a time of need. That provision which we thought needless may soon appear to be of great advantage.
+<!--/s:0168-->
+
+
+
+
+<!--s:0169-->
+II. The application Asa made to God on occasion of the threatening cloud which now hung over his head, <!--/s:0169-->[<!--s:0170-->v. 11<!--/s:0170-->](osis:2Chr.14.11)<!--s:0171-->. He that sought God in the day of his peace and prosperity could with holy boldness cry to God in the day of his trouble, and call him <!--/s:0171-->*<!--s:0172-->his God.<!--/s:0172-->*<!--s:0173--> His prayer is short, but has much in it. 1. He gives to God the glory of his infinite power and sovereignty: <!--/s:0173-->*<!--s:0174-->It is nothing with thee to help<!--/s:0174-->*<!--s:0175--> and save by many or few, by those that are mighty or by <!--/s:0175-->*<!--s:0176-->those that have no power.<!--/s:0176-->*<!--s:0177--> See <!--/s:0177-->[<!--s:0178-->1 Sam. xiv. 6<!--/s:0178-->](osis:1Sam.14.6)<!--s:0179-->. God works in his own strength, not in the strength of instruments (<!--/s:0179-->[<!--s:0180-->Ps. xxi. 13<!--/s:0180-->](osis:Ps.21.13)<!--s:0181-->), nay, it is his glory to <!--/s:0181-->*<!--s:0182-->help the weakest<!--/s:0182-->*<!--s:0183--> and to <!--/s:0183-->*<!--s:0184-->perfect strength out of the mouth of babes and sucklings.<!--/s:0184-->*<!--s:0185--> "We do not say, Lord, take our part, for we have a good army for thee to work by; but, take our part, for without thee we have no power." 2. He takes hold of their covenant-relation to God as theirs. <!--/s:0185-->*<!--s:0186-->O Lord, our God!<!--/s:0186-->*<!--s:0187--> and again, "<!--/s:0187-->*<!--s:0188-->Thou art our God,<!--/s:0188-->*<!--s:0189--> whom we have chosen and cleave to as ours, and who hast promised to be ours." 3. He pleads their dependence upon God, and the eye they had to him in this expedition. He was well prepared for it, yet trusted not to his preparations; but, "Lord, <!--/s:0189-->*<!--s:0190-->we rest on thee, and in thy name we go against this multitude,<!--/s:0190-->*<!--s:0191--> by warrant from thee, aiming at thy glory, and trusting to thy strength." 4. He interests God in their cause: "<!--/s:0191-->*<!--s:0192-->Let not man" (mortal man,<!--/s:0192-->*<!--s:0193--> so the word is) "<!--/s:0193-->*<!--s:0194-->prevail against thee.<!--/s:0194-->*<!--s:0195--> If he prevail against us, it will be said that he prevails against thee, because thou art our God, and we rest on thee and go forth in thy name, which thou hast encouraged us to do. The enemy is a mortal man; make it to appear what an unequal match he is for an immortal God. Lord, maintain thy own honour; <!--/s:0195-->*<!--s:0196-->hallowed by thy name.<!--/s:0196-->*<!--s:0197-->"
+<!--/s:0197-->
+
+
+
+
+<!--s:0198-->
+III. The glorious victory God gave him over his enemies. 1. God defeated the enemy, and put their forces into disorder (<!--/s:0198-->[<!--s:0199-->v. 12<!--/s:0199-->](osis:2Chr.14.12)<!--s:0200-->): <!--/s:0200-->*<!--s:0201-->The Lord smote the Ethiopians,<!--/s:0201-->*<!--s:0202--> smote them with terror, and an unaccountable consternation, so that they fled, and knew neither why nor whither. 2. Asa and his soldiers took the advantage God gave them against the enemy. (1.) They destroyed them. They fell <!--/s:0202-->*<!--s:0203-->before the Lord<!--/s:0203-->*<!--s:0204--> (for who can stand before him?) and before his host, either an invisible host of angels that were employed to destroy them or the host of Israel, called <!--/s:0204-->*<!--s:0205-->God's host<!--/s:0205-->*<!--s:0206--> because owned by him. (2.) They took the plunder of their camp, <!--/s:0206-->*<!--s:0207-->carried away very much spoil<!--/s:0207-->*<!--s:0208--> from the slain and from the baggage. (3.) They <!--/s:0208-->*<!--s:0209-->smote the cities<!--/s:0209-->*<!--s:0210--> that were in league with them, to which they fled for shelter, and carried off the spoil of them (<!--/s:0210-->[<!--s:0211-->v. 14<!--/s:0211-->](osis:2Chr.14.14)<!--s:0212-->); and they were not able to make any resistance, <!--/s:0212-->*<!--s:0213-->for the fear of the Lord came upon them,<!--/s:0213-->*<!--s:0214--> that is, a fear which God struck them with to such a degree that they had no heart to withstand the conquerors. (4.) They fetched away the cattle out of the enemy's country, in vast numbers, <!--/s:0214-->[<!--s:0215-->v. 15<!--/s:0215-->](osis:2Chr.14.15)<!--s:0216-->. Thus the wealth of the sinner is laid up for the just.
+<!--/s:0216-->
+

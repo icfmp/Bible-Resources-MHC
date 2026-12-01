@@ -1,0 +1,961 @@
+{
+  "pins": {
+    "published": "3740be892e52bd285768d3f7ea9c885701e6853e",
+    "historical": "7164e5ceb3bb43d10f449de76bde63866669b7ef"
+  },
+  "files": [
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "COPYING",
+      "destination": "COPYING",
+      "blob": "f6cdd22a6c1fbc887e08a215cb4beb3c47048041",
+      "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0",
+      "bytes": 34674
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "config/commentary-intake/mhc-crosswire.json",
+      "destination": "config/commentary-intake/mhc-crosswire.json",
+      "blob": "84824def2a009c6c2208fe98decba4f7e9c7d698",
+      "sha256": "ead4bbc223088545912e988a3943eadbb1cc1695822023f80cf8f62bdd36f485",
+      "bytes": 7766
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "config/commentary-rebuilds/mhc-crosswire.json",
+      "destination": "config/commentary-rebuilds/mhc-crosswire.json",
+      "blob": "9028f9139129edfdd66696a6601377eb8577bed2",
+      "sha256": "fdb13b1fc67382a9978ecb624ca58f582fff624eab1370c46ba7c8a563c42553",
+      "bytes": 2372
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "config/release-plans/mhc-1.0.0.json",
+      "destination": "config/release-plans/mhc-1.0.0.json",
+      "blob": "35280b013524e27f444e286bd97fbf244c9a30fd",
+      "sha256": "6d6cb9902cb5da3792e3b2fd8d9dfb2bfdf569b9a74cc3bf8fd918efb92a3a84",
+      "bytes": 1012
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "docs/policies/COMMENTARY_POLICY.md",
+      "destination": "archive/shared-toolchain/docs/policies/COMMENTARY_POLICY.md",
+      "blob": "63226b1bf97103c5ffea95afa0b1f936338b8744",
+      "sha256": "27c58f788475d877e986488603a90a6b46af56f1cb832b7911ab2232f70e4111",
+      "bytes": 4146
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "docs/workflows/COMMENTARY_7_STAGE_WORKFLOW.md",
+      "destination": "archive/shared-toolchain/docs/workflows/COMMENTARY_7_STAGE_WORKFLOW.md",
+      "blob": "17c84de0d97a310ac9d5415d291b8f2414ba0fde",
+      "sha256": "ca5e641f430311ca1ee9760c56c3aa29e87cf3e5d3a73c740c6f71a6014a9cec",
+      "bytes": 4387
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "docs/workflows/COMMENTARY_PIPELINE.md",
+      "destination": "archive/shared-toolchain/docs/workflows/COMMENTARY_PIPELINE.md",
+      "blob": "e4623461929b53ee03b49840f059ebf86bdcb719",
+      "sha256": "05cdad19fb561f5e771e4192a69917d900c352550f618eae410cdaf71981bc33",
+      "bytes": 4477
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "docs/workflows/COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md",
+      "destination": "archive/shared-toolchain/docs/workflows/COMMENTARY_TRANSLATION_FROM_CLEAN_SOURCE.md",
+      "blob": "f6919cfac565b5ff8500a321c53ccfd186e259e4",
+      "sha256": "cee911d39f95fe96fa4bbff38dc120533d4da98913a67846d7be1643ffc5218e",
+      "bytes": 27836
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/EDITORIAL.md",
+      "destination": "modules/mhc-crosswire/EDITORIAL.md",
+      "blob": "4d86678df9091dcdc0698ac3b09f3207022ac8a5",
+      "sha256": "8c57e1f7b9c32d6bd2bc31745be58ee5b38ca3739b3206e61c1f733ec1f927da",
+      "bytes": 1237
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/RELEASE_ARTIFACT_PROOF.json",
+      "destination": "modules/mhc-crosswire/RELEASE_ARTIFACT_PROOF.json",
+      "blob": "0e0cbb684b541b84edf26f016e0548589c1a0687",
+      "sha256": "aa769cfc2a45b4ed35fe6a66a77f0a0e122b2181cb93761886f877ffc06df961",
+      "bytes": 2026
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/SOURCE_VALIDATION.json",
+      "destination": "modules/mhc-crosswire/SOURCE_VALIDATION.json",
+      "blob": "c5a12e9b3db4465030f7d469753c7c18cd247601",
+      "sha256": "aa5cab059f54e77270900addaf684ff86aa497af25ed5d33768729ccf37c2f75",
+      "bytes": 1878
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/metadata.json",
+      "destination": "modules/mhc-crosswire/metadata.json",
+      "blob": "d8959b9b2a61cf21ba757734117a63ad81f7757c",
+      "sha256": "40a7431a96ab198929181f1e20403090fe3dc830bfa9b5ed902ef026600b0552",
+      "bytes": 1818
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/payload/mods.d/mhc.conf",
+      "destination": "modules/mhc-crosswire/payload/mods.d/mhc.conf",
+      "blob": "efa23720b1060df1f7567f4ca4b0f4d0f74c14fe",
+      "sha256": "31359473a5fd5d3b2ffeca51c0fe35eb06019cb324e148360f847c7189cc7b75",
+      "bytes": 426
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/nt.czs",
+      "destination": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/nt.czs",
+      "blob": "316de71e9d9ea0cb787f57585e757632d82ecbb3",
+      "sha256": "3f69c4972eae45f5c2cdcef49f1bb7b1cded651b04e05065125769aac1edf3d1",
+      "bytes": 3456
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/nt.czv",
+      "destination": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/nt.czv",
+      "blob": "301a0ec5b0e3f6a7d3ae3e508a10b287e8b4a188",
+      "sha256": "e19c2d84028df8be4708357ffa6082e0b47aa57ebea83b8430ab1e0e0137d0b8",
+      "bytes": 98952
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/nt.czz",
+      "destination": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/nt.czz",
+      "blob": "3e8e42ebdd68348a7a4f3906726806c6a8a2a105",
+      "sha256": "981ce11f8ebb0cb9d4e1c23ee3cce9227908a633e87b107a02b837ce70927054",
+      "bytes": 5769312
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/ot.czs",
+      "destination": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/ot.czs",
+      "blob": "5174de114818212772011e79fa24fd908f475b19",
+      "sha256": "9283e2ef61467157c3c708b290956b51093ed0225610d073f52e567a626aa945",
+      "bytes": 11628
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/ot.czv",
+      "destination": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/ot.czv",
+      "blob": "d0ad531c9624853b043047fac3fcadeceea3ee88",
+      "sha256": "09c6af8ac0bf4abc0598e68a24506120c8e9b71a9885d54945735903591a018c",
+      "bytes": 289380
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/ot.czz",
+      "destination": "modules/mhc-crosswire/payload/modules/comments/zcom4/mhc/ot.czz",
+      "blob": "97550c9eb3a36727e882ca962f85326bc034b733",
+      "sha256": "2c763597e336ea3738585b24b51c67bba6fbcb4d620c3729994c9907e52818c1",
+      "bytes": 11827871
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/commentary_intake.py",
+      "destination": "archive/shared-toolchain/scripts/commentary_intake.py",
+      "blob": "7212fdc68b7613d588184eedf7f3de9ad1499301",
+      "sha256": "218daa1d9ea892d0164066e10a67dbb24b15671bc0f3bbbba090d51a3cf8b98f",
+      "bytes": 14270
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/commentary_native_inventory.py",
+      "destination": "archive/shared-toolchain/scripts/commentary_native_inventory.py",
+      "blob": "f268381e02c59bb336ade7f73eae42fcb587e0fb",
+      "sha256": "a530e58c2c9a296b20be5a62a2ce40e074e51a036c9613fc4f0b7a2e77aee17d",
+      "bytes": 8479
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/commentary_native_raw_inventory.py",
+      "destination": "archive/shared-toolchain/scripts/commentary_native_raw_inventory.py",
+      "blob": "5af011dd2acb07b72f82071d4acfad7f19ac0ce9",
+      "sha256": "60e1246840fe86fd951a581b2beb3816046674384c0b195af4b03976c2c8546e",
+      "bytes": 20010
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/commentary_translation_packets.py",
+      "destination": "archive/shared-toolchain/scripts/commentary_translation_packets.py",
+      "blob": "17d330166945552bf436762f44e8d2be3095f6ef",
+      "sha256": "0d485358636d37ee9930a821064f63cd25077e3815a0acbc641ed946e70ee94d",
+      "bytes": 23273
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/compiled_stock_commentary_proof.py",
+      "destination": "archive/shared-toolchain/scripts/compiled_stock_commentary_proof.py",
+      "blob": "b3dfca2fd1681b65e0b131880841442b8dce7f89",
+      "sha256": "5ffc53bc38bc2900478e040b0a60f15a181b256536cd912435ce300d13234ab9",
+      "bytes": 7578
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/guard_commentary.py",
+      "destination": "archive/shared-toolchain/scripts/guard_commentary.py",
+      "blob": "769b4062758df38b41074f2c28379d4c84f1a1f2",
+      "sha256": "957a0c7c8795e3d7bb93edef1ccba7f5c53befce122571bd854966b382423144",
+      "bytes": 8549
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/reviewed_compiled_commentary_rebuild.py",
+      "destination": "archive/shared-toolchain/scripts/reviewed_compiled_commentary_rebuild.py",
+      "blob": "b23fa70fa696592d5f28c271cd2e4b629e44b3d5",
+      "sha256": "df3685345d52d1ebf78e2948e6e119359c374e98a0e4cedff3c3ce3c59d3a797",
+      "bytes": 35427
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/reviewed_modern_commentary_rebuild.py",
+      "destination": "archive/shared-toolchain/scripts/reviewed_modern_commentary_rebuild.py",
+      "blob": "736ab18ae613bb5deccb5743539d695cbafd0eda",
+      "sha256": "27ecca0df1dc4232bc719af938d8ff2b75330628ca755453d1bef591c9c601a0",
+      "bytes": 40277
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/reviewed_osis_commentary_rebuild.py",
+      "destination": "archive/shared-toolchain/scripts/reviewed_osis_commentary_rebuild.py",
+      "blob": "191a070cc3ae72e577584b14bdc56917d1c445f2",
+      "sha256": "d5fd44e03656f22b055b5f3a4656856a77276719320580f2efa7135b54793a4d",
+      "bytes": 17546
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/sword_native_commentary_index.cpp",
+      "destination": "archive/shared-toolchain/scripts/sword_native_commentary_index.cpp",
+      "blob": "0e8b52c7bf91d5b76f4b7f84768897b6d12b6af7",
+      "sha256": "1044c985e8c2f13db86093ff6fdb237a1cb069478f6a58ae06ad0fd8df81fc04",
+      "bytes": 7748
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/sword_native_commentary_raw_corpus.cpp",
+      "destination": "archive/shared-toolchain/scripts/sword_native_commentary_raw_corpus.cpp",
+      "blob": "5757b697a0a89060b4025cec44c11b968203e65b",
+      "sha256": "e1aebab3e903071eae1ba4dc0260eef37d51eb6c5c53471f9db784b9f26f5d7f",
+      "bytes": 4788
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/sword_native_index.cpp",
+      "destination": "archive/shared-toolchain/scripts/sword_native_index.cpp",
+      "blob": "0d576afcc7e7225c0396deefcc6eb8597c16a409",
+      "sha256": "0d382dd7a26bee7ecb201cb0821002315434250d637ef8d5da22a8febee62617",
+      "bytes": 6349
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/sword_native_inventory.py",
+      "destination": "archive/shared-toolchain/scripts/sword_native_inventory.py",
+      "blob": "8c336a7d291df69908ec734ea67e1b813c8c0044",
+      "sha256": "2221ad931db1642481a8e513aea5b909e996e5e278fc44e06af2753b9e93a67b",
+      "bytes": 13332
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/sword_native_raw_corpus.cpp",
+      "destination": "archive/shared-toolchain/scripts/sword_native_raw_corpus.cpp",
+      "blob": "0d45a2f63f05624508e46ef1a7aaa78f50a5538d",
+      "sha256": "6b6409aed7af865d1b4aece3d14a51c35db46bb1cb1e177a4a4b6b271f4bb0bf",
+      "bytes": 4360
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/sword_native_raw_corpus_inventory.py",
+      "destination": "archive/shared-toolchain/scripts/sword_native_raw_corpus_inventory.py",
+      "blob": "8cd9a666813d96e1671102100bf81ce779c23285",
+      "sha256": "52f4fff324f7f084fa0fca6348bcfffb02f711684404f5cd525acaf5e4a7b3ba",
+      "bytes": 15932
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/sword_native_raw_entry.cpp",
+      "destination": "archive/shared-toolchain/scripts/sword_native_raw_entry.cpp",
+      "blob": "d1c365a44a9fe8a95bb9bf68bef1c5ba2e53e98e",
+      "sha256": "ac467af93d3de2d03928e5bec4ab9651f67153d2d61123190eb95b597aead3aa",
+      "bytes": 1885
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "scripts/sword_native_render.cpp",
+      "destination": "archive/shared-toolchain/scripts/sword_native_render.cpp",
+      "blob": "a5e025b055b58afd5e6e543d71bbeb8afe19898c",
+      "sha256": "fb05bfcc8bc8f0948ee058820a0ed4c637530fc2668fc659a712c9b61b773478",
+      "bytes": 7892
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/CLEANUP_MANIFEST.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/CLEANUP_MANIFEST.json",
+      "blob": "b1d13bbb012ec151c529773382eabbbe178b19ab",
+      "sha256": "18c9561a7adf6dad25c03ac1c5622a89f044af69b8d2dbabfd07d0b2ca404e21",
+      "bytes": 2231
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/README.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/README.md",
+      "blob": "dac00139b3388419f0c15c3e06840524a5ede48c",
+      "sha256": "53d60ac94c51ecbbddb8656428cd98bbc962c575dcc7abb69c1d756cd0e2aa47",
+      "bytes": 2541
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-boundary-and-link-audit.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-boundary-and-link-audit.json",
+      "blob": "8b85f41a5a8a9d72af8b85283082f2b75735978b",
+      "sha256": "dd0ee92f0cb4769e50fc1532377a3c45e8ed42d575f658ddaff031b6fc59b331",
+      "bytes": 13353
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-brnp-v03-regression.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-brnp-v03-regression.json",
+      "blob": "007b99c599f898d073ac2a5ea8eef923b709513f",
+      "sha256": "20cf7cb8255a8f9db77bdd03abccc1050093b8abf9925e95a334675e9d005162",
+      "bytes": 1863
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-first-verse-alignment.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-first-verse-alignment.json",
+      "blob": "47c9e655088e1e9aa8e0ce3a2e1b6d2f4af31add",
+      "sha256": "7ad24e516fd8ca789372d5fa30743b9f0cb526a2cbe7b69280349ae7a08d601a",
+      "bytes": 18450
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-first-verse-repair.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-first-verse-repair.json",
+      "blob": "c7e53b6c4b7a53359562ddad266bd4915c8223fa",
+      "sha256": "67489978e5a68485360d53b80960f177d571019303d0b1d6d932f42e0a78418b",
+      "bytes": 7670
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-maintenance-audit.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-maintenance-audit.json",
+      "blob": "0890c86592a8942a6bdf5d4e6b6580b66eef7995",
+      "sha256": "ee177b3524125767154c0a0734a38e7f37736543c0842091fbfcdf0c4c39a583",
+      "bytes": 22171
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-reader-receipt.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/2026-11-24-reader-receipt.json",
+      "blob": "5fe5615dd11b0342a169f6e0d0e9b9d110a327fc",
+      "sha256": "3f90c7056796d1339c68698c02adb70ed6f1b7feb9f6e5e9b7024c4bd890c60b",
+      "bytes": 7706
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/README.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/README.md",
+      "blob": "2a325f5288d3cd5dcbb2bf92c5d8cb99ec1c2afc",
+      "sha256": "e6f6f7c5a5eb38ac8dc1073df735b8179b7cf9f49736b8efdde9f59f28397c9a",
+      "bytes": 2680
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/acts17-printed-page-target-and-electronic-witness-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/acts17-printed-page-target-and-electronic-witness-2026-11-17.md",
+      "blob": "626ebc772ed339b229778e50ebad6ebed69d8cef",
+      "sha256": "354539eaad3435b64a549c5750872761b0e009fa5f507e320cb5a2d705219620",
+      "bytes": 5953
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-long-expository-gaps-partial-native-word-runs-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-long-expository-gaps-partial-native-word-runs-2026-11-17.md",
+      "blob": "9fe7002886f76dad150f3e965bdc5b97d624bbd3",
+      "sha256": "f2d90ae4cef920d69c9e2d7fd3252d5084a72bf0c5faf2b5db73f24d37996bbd",
+      "bytes": 7059
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-long-expository-gaps-same-book-native-location-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-long-expository-gaps-same-book-native-location-2026-11-17.md",
+      "blob": "697288a5a33a06ffb68694419a6d8e340615ac17",
+      "sha256": "5e0c84bba34bb888fe7c1419674ccde9f590712e107d79e6e9761283a5a9a3fd",
+      "bytes": 5020
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-six-volume-lexical-subtypes-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-six-volume-lexical-subtypes-2026-11-17.md",
+      "blob": "bb6093b0cb58be63202f3f3b34763a6ad8d56b08",
+      "sha256": "79ae00f02763734ae9eb79a7b595ee6a5bda22da7ff08bc37babc3c5a2154325",
+      "bytes": 2871
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-six-volume-original-text-census-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-six-volume-original-text-census-2026-11-17.md",
+      "blob": "34e2a1c75240f13d64f2352d9950dff43012f15b",
+      "sha256": "29a51d5e8104f9abc855ea5ff471871dcc0f7dabd84454831f08101f205b04e8",
+      "bytes": 6899
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-six-volumes-xml-2026-11-16.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/ccel-six-volumes-xml-2026-11-16.md",
+      "blob": "5010812a9e0b4b47b54b98b1f90082619e772abe",
+      "sha256": "9d5780e6791c9619f050c9bbf3d005cace30a72560e9351be449fc268741dcde",
+      "bytes": 4212
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/crosswire-mhc-stock-native-audit-2026-11-16.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/crosswire-mhc-stock-native-audit-2026-11-16.md",
+      "blob": "5231798138bfa07eed1df6fa03ca7d79bae1247f",
+      "sha256": "557a2a8a9d8b413913f037938fb96b12638c4912f7dfd7514ce5c73fb1e5ab9b",
+      "bytes": 2621
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/mhc-shared-verse-navigation-2026-11-18.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/mhc-shared-verse-navigation-2026-11-18.md",
+      "blob": "d1a035523d3e22a57e98fdc0461da5441ac243b6",
+      "sha256": "a72f826a77eb5af0f767b85acf2e556f0609b6c4fc09521e82488334b62586c6",
+      "bytes": 2218
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/posthumous-completion-attribution-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/posthumous-completion-attribution-2026-11-17.md",
+      "blob": "91c29e6085d56314897e45e55da133c51f90148d",
+      "sha256": "2f34b79cccf84e8b371971965416a065fc449700a5d61d21d73fe54adfb20b3a",
+      "bytes": 4375
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/psalm7-1828-independent-expository-witness-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/psalm7-1828-independent-expository-witness-2026-11-17.md",
+      "blob": "b1fc45dd5fe30ec92e1284b9992e89fd785777d9",
+      "sha256": "be328e3e4ce3e4bda50ba6636e1bb056e829ac785ac073eebc0557c03482ee62",
+      "bytes": 5347
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/psalm7-printed-facsimile-visual-collation-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/psalm7-printed-facsimile-visual-collation-2026-11-17.md",
+      "blob": "0b69c10e1b0c6dc7f5208bd2f6626d58caaab2bb",
+      "sha256": "6f907986536c149a0863716cd6d91da28949925f638cfda0b290126f139fabb4",
+      "bytes": 6899
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/psalm8-public-edition-wording-collation-2026-11-17.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/psalm8-public-edition-wording-collation-2026-11-17.md",
+      "blob": "2cfa11e4ac5b43026e22f4598d61d5942e6bceed",
+      "sha256": "c125b36d0a66e68ba4e33e45f4dd78e9d9a0aded7b54c664352ef5dc6674668c",
+      "bytes": 4098
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/reader-acceptance-scope-2026-11-19.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/reader-acceptance-scope-2026-11-19.md",
+      "blob": "65800a9b7e8a5943624673a7e19c0023798c5153",
+      "sha256": "d5d20922037c24b03dff19f4adc476cbbfc5571e680d00f02b6778370a0a6ceb",
+      "bytes": 3725
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/CLEANUP_MANIFEST.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/CLEANUP_MANIFEST.json",
+      "blob": "507caaeb7dc1b0ff0b6931240bb3558567a2ffc3",
+      "sha256": "326bd0b180a7b2ee837be0e66dec03a25d5f5839db65e3048520eabc7f230960",
+      "bytes": 1777
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/EDITORIAL.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/EDITORIAL.md",
+      "blob": "8d4ae4d658332d09679ab156b9c10841ec1c2bd0",
+      "sha256": "64a6115d7e13609d352f672ed02063d1d2ac5f853a2fc06731ef386c485b8f4a",
+      "bytes": 3933
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/RELEASE_ARTIFACT_PROOF.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/RELEASE_ARTIFACT_PROOF.json",
+      "blob": "cb95fd4e17e132813464b29c745c4e0ce9a17d2b",
+      "sha256": "15658db6963ca4c851aed70467324391ca053d3177a8cf9f6fc28411e8c1eb44",
+      "bytes": 1632
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/SOURCE_VALIDATION.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/SOURCE_VALIDATION.json",
+      "blob": "5ea330daad9b7c17558561d993bf79d14ff27e80",
+      "sha256": "50dd4bd115627c7a5616fcfdeea6b2e0259941c142fed51438e86d1a683d01c5",
+      "bytes": 907
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/metadata.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/metadata.json",
+      "blob": "ae6a4008ea2bac67ac9864319c9b4c12198a5df8",
+      "sha256": "76670ce4d597c44fb57fc0559dedc9a2b3243b3397f4cffbe89ebbff86dbcb4e",
+      "bytes": 1654
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/release-plan.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/release-plan.json",
+      "blob": "f478014768f0b18005382c85b489d681e8436728",
+      "sha256": "7ae13fc4173242a477b06c7359bc2eccbc196cab314c1fa77d944bc61fae7664",
+      "bytes": 1144
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/review-manifest.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-0.1.0/review-manifest.json",
+      "blob": "2182cec39b97786a1b08dfa18c98bd41990b9ac3",
+      "sha256": "0af925318b300b07b866e2a9a015a644f55c46b2a745ae3a4cb8c98cd4cea929",
+      "bytes": 1593
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-1.0.0/incremental-native-reader.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/release-1.0.0/incremental-native-reader.json",
+      "blob": "7e03cb4c8c3c69795f2cb66e09db4c6c16166278",
+      "sha256": "dfa6fc3df84bddbbad3e6a0392e95fc28a143e2ab67a4ff80853d893b461a4a9",
+      "bytes": 7040
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/remaining-cross-reference-triage-2026-11-18.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/remaining-cross-reference-triage-2026-11-18.md",
+      "blob": "b8d31563a47976e8bc7c72f5077151def6b93e4e",
+      "sha256": "718be6d5a73daeb34aea466d0461914c2d330d1f211df29f2a098c3e79bc36fc",
+      "bytes": 2040
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/rights-review-2026-11-19.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/rights-review-2026-11-19.md",
+      "blob": "93e30b72e5df6ca8c2d1a0eb2cdff6f34fde8a64",
+      "sha256": "7693129912d5b3764ed9f1e53f36efab3f8bebcd29f8e8ec2388c90d3a8239de",
+      "bytes": 2343
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/CHANGES.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/CHANGES.md",
+      "blob": "9e6dc22e83384c6af20e690efb4aaf8cc4d8e4cd",
+      "sha256": "53c3bd17cc2d41d22e506d00b211c1b600825a16b4307abdfcbb7c80a858b9a5",
+      "bytes": 2051
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/CLEANUP_STATUS.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/CLEANUP_STATUS.md",
+      "blob": "10b78a28cb5db0a617cf8cf759ba668c48a089cd",
+      "sha256": "7f2583a4aaa3738db6df106e8c3a9f54cfa0831eaaed689c4c2423352a387acf",
+      "bytes": 2200
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/README.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/README.md",
+      "blob": "72917a356c1285b3f1e968463731d8a03203f475",
+      "sha256": "c4dc82708d4363781128c09ace53f6b1329b845eca4444547051d60c31ce2e49",
+      "bytes": 802
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/mhc-chapter-introduction-private.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/mhc-chapter-introduction-private.json",
+      "blob": "aa4b0f6fdc54678b2d3176930304e54367b75a29",
+      "sha256": "06b890f6a60b23b0944f7c1ec05d7fb4253fb8a855a0512d8341fba56d255bcc",
+      "bytes": 1458
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/mhc-crossreferences-private-preview.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/mhc-crossreferences-private-preview.json",
+      "blob": "61ed97db170f3307335747478016d84d0fea9fa7",
+      "sha256": "c8a1da4519a932ef1b4671f903b939fd5a5e906b0566e79fbd9178a4f07cc80f",
+      "bytes": 8609
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/mhc-endpoints-private-preview.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/mhc-endpoints-private-preview.json",
+      "blob": "64e7010045d7338511298658e0c70e1a826a0c04",
+      "sha256": "630e985621661688105749a6e584d68c70d956aea44965ec2c30ae9a624bf839",
+      "bytes": 1176
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/mhc-shared-scope-review-private.json",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/source-cleanup/historical-plans/mhc-shared-scope-review-private.json",
+      "blob": "f1a1149d3c1ebfef0715eaaea58e767a4b43d86b",
+      "sha256": "09c33a87bfc17a025e2361778bc5203549cd12a3443a352c506aa57a2f41bc21",
+      "bytes": 958
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/technical-closeout-2026-11-19.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/technical-closeout-2026-11-19.md",
+      "blob": "66df81409e62bd1b9d00ebada960c85ace8a7232",
+      "sha256": "abb4a1244833845a5ba7c3024403c5098dbea3ad90a5ac197ac0c020e8bd549f",
+      "bytes": 2535
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/xiphos-corrected-reader-qa-2026-11-18.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/evidence/xiphos-corrected-reader-qa-2026-11-18.md",
+      "blob": "fe40958ecfaa5d5e775510f5165ba7f599562033",
+      "sha256": "88b822735344f50bfec68d9974ea8fdabb029691a430509d84b15455463b0921",
+      "bytes": 3892
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/releases/MHC-0.1.0.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/releases/MHC-0.1.0.md",
+      "blob": "4b6e81b6f55c04c46c4f83c3602adfaa774df5f5",
+      "sha256": "328cb531faf903f08c48476eb17938f5a3559b72f9490e7cb465f50e4cc25845",
+      "bytes": 2988
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/releases/MHC-1.0.0.md",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/editorial/releases/MHC-1.0.0.md",
+      "blob": "8321ee7b410c19336724e242e836f01aebeeb9d3",
+      "sha256": "a66dcf8c02e9d47b16af8b4a1dddf5dd4007284ee7371131f5ac4de81722a55b",
+      "bytes": 1037
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/cleaned/commentaries/en/mhc-crosswire/mhc.osis.xml",
+      "destination": "sources/cleaned/commentaries/en/mhc-crosswire/mhc.osis.xml",
+      "blob": "89f56896b78a00b7598df20dc4d320c69e1f7a70",
+      "sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+      "bytes": 48020800
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/original/commentaries/en/mhc-crosswire/PROVENANCE.json",
+      "destination": "sources/original/commentaries/en/mhc-crosswire/PROVENANCE.json",
+      "blob": "69b3fa2308291f625dcaa1f471e971952fb0af89",
+      "sha256": "d3a8767f1de3f699d841ad7746b30c365875f6a18284528fe9c27bdeb46ef264",
+      "bytes": 1030
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "sources/original/commentaries/en/mhc-crosswire/mhc.osis.xml",
+      "destination": "sources/original/commentaries/en/mhc-crosswire/mhc.osis.xml",
+      "blob": "bb97ee8ff099e0db1c55a4ea914de76da8eacead",
+      "sha256": "3cf367f00c498a3124b339c00896aaef4ef1196a2d5c310ecb20ea42abd130f6",
+      "bytes": 48020985
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_commentary_ci_source_scoping.py",
+      "destination": "archive/shared-toolchain/tests/test_commentary_ci_source_scoping.py",
+      "blob": "03bc493901560cd44bdebaf40f462aede600ab84",
+      "sha256": "daee6c1a17d72eb7ae160b43760b693e208ffce9bddcc5d616972b2cfa62932d",
+      "bytes": 2605
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_commentary_gate.py",
+      "destination": "archive/shared-toolchain/tests/test_commentary_gate.py",
+      "blob": "e5b22cb9d9c10765e1bf4ec507ecf848a0410ffe",
+      "sha256": "788b63536b69df85c529efb191b196d919a4e6f536ed4e7ba4b08b2b898398c7",
+      "bytes": 9629
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_commentary_intake.py",
+      "destination": "archive/shared-toolchain/tests/test_commentary_intake.py",
+      "blob": "52205fa50c42b388554942bce1c6b6d7ddc34fcd",
+      "sha256": "8aad87a1701451d9605eaf2c53182e9255f4413fabca8fc1ca70c28938804bbc",
+      "bytes": 10295
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_commentary_native_raw_inventory.py",
+      "destination": "archive/shared-toolchain/tests/test_commentary_native_raw_inventory.py",
+      "blob": "511aa8ef500706f2a29aad6b4f6f9dc5ff819a17",
+      "sha256": "9f9bec6aaa39ae034e6d9e9707e3aae3388fce8eb3ddcd2e568deb0ed200a15e",
+      "bytes": 11641
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_commentary_translation_packets.py",
+      "destination": "archive/shared-toolchain/tests/test_commentary_translation_packets.py",
+      "blob": "4a8701e7fa7f7c07aa6136157ef37a68d28e77cf",
+      "sha256": "6795621d16bfd1ccd64d2a801e7750a35ada5005cd2df004d876483c31d99b40",
+      "bytes": 13285
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_compiled_stock_commentary_proof.py",
+      "destination": "archive/shared-toolchain/tests/test_compiled_stock_commentary_proof.py",
+      "blob": "98bd68bfa6f485197f70b6e82a5405e53a1f6246",
+      "sha256": "5f7a7e327893bdc34d3302762c185d439bed808d5f58bfce371ac09aff5f3c62",
+      "bytes": 7761
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_reviewed_compiled_commentary_rebuild.py",
+      "destination": "archive/shared-toolchain/tests/test_reviewed_compiled_commentary_rebuild.py",
+      "blob": "34b3191871cfab04bd1fcb14efb117ef71717c60",
+      "sha256": "1adc45b28e7f75b8db4d60833fd7dfe946db57fd6941c1ff64e3be3f5028c8bb",
+      "bytes": 23495
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_reviewed_modern_commentary_rebuild.py",
+      "destination": "archive/shared-toolchain/tests/test_reviewed_modern_commentary_rebuild.py",
+      "blob": "d964248c3b0de953621d4965686b8981b6711346",
+      "sha256": "a50cc72738b42de614f569e9becffcbbfae107811fbaf8972fe147335ea6f6be",
+      "bytes": 21855
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_sword_native_inventory.py",
+      "destination": "archive/shared-toolchain/tests/test_sword_native_inventory.py",
+      "blob": "e6acf71686994322391d9437c1caf134a0d892d3",
+      "sha256": "f0d993c2b5af77815a1fc77d85c4bb2bf201e80153934ccf3517767c3e2aa8c4",
+      "bytes": 8301
+    },
+    {
+      "commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+      "source": "tests/test_sword_native_raw_corpus_inventory.py",
+      "destination": "archive/shared-toolchain/tests/test_sword_native_raw_corpus_inventory.py",
+      "blob": "d66cc9056408d0b5b5aedaaa9de6570b56960e74",
+      "sha256": "28a8780209c9f7f69e20c07af045f7de05651ed181dc198aae0a6f35824fdf41",
+      "bytes": 8566
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/PILOT_SEGOND_MHC.md",
+      "destination": "archive/historical/docs/PILOT_SEGOND_MHC.md",
+      "blob": "f118ff7bfb2f35ecc8ec5da31d892d74fe82a899",
+      "sha256": "bd8d666c8d69b75997bdc64c17098103a66ba317f2c66f863a8b2dbc4dc17946",
+      "bytes": 15009
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/acts17-printed-page-target-and-electronic-witness-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/acts17-printed-page-target-and-electronic-witness-2026-11-17.md",
+      "blob": "626ebc772ed339b229778e50ebad6ebed69d8cef",
+      "sha256": "354539eaad3435b64a549c5750872761b0e009fa5f507e320cb5a2d705219620",
+      "bytes": 5953
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/ccel-long-expository-gaps-partial-native-word-runs-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/ccel-long-expository-gaps-partial-native-word-runs-2026-11-17.md",
+      "blob": "9fe7002886f76dad150f3e965bdc5b97d624bbd3",
+      "sha256": "f2d90ae4cef920d69c9e2d7fd3252d5084a72bf0c5faf2b5db73f24d37996bbd",
+      "bytes": 7059
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/ccel-long-expository-gaps-same-book-native-location-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/ccel-long-expository-gaps-same-book-native-location-2026-11-17.md",
+      "blob": "697288a5a33a06ffb68694419a6d8e340615ac17",
+      "sha256": "5e0c84bba34bb888fe7c1419674ccde9f590712e107d79e6e9761283a5a9a3fd",
+      "bytes": 5020
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/ccel-six-volume-lexical-subtypes-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/ccel-six-volume-lexical-subtypes-2026-11-17.md",
+      "blob": "9ef680a5ec972f0fc80d7661504d0fea6fa31624",
+      "sha256": "edb9507093a1d232ea319951bf959c85ceee044c4834405b3a6926299d9dc34d",
+      "bytes": 56853
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/ccel-six-volume-original-text-census-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/ccel-six-volume-original-text-census-2026-11-17.md",
+      "blob": "34e2a1c75240f13d64f2352d9950dff43012f15b",
+      "sha256": "29a51d5e8104f9abc855ea5ff471871dcc0f7dabd84454831f08101f205b04e8",
+      "bytes": 6899
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/ccel-six-volumes-xml-2026-11-16.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/ccel-six-volumes-xml-2026-11-16.md",
+      "blob": "5010812a9e0b4b47b54b98b1f90082619e772abe",
+      "sha256": "9d5780e6791c9619f050c9bbf3d005cace30a72560e9351be449fc268741dcde",
+      "bytes": 4212
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/crosswire-mhc-stock-native-audit-2026-11-16.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/crosswire-mhc-stock-native-audit-2026-11-16.md",
+      "blob": "f7d18373918ff32b1e212ddbe14a883a8a0a1803",
+      "sha256": "f8390e97fe8a456f8a28897431bc4adec1d08f9b287597149c62976413c56b91",
+      "bytes": 52144
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/mhc-0.1.0-final-release-package-checkpoint.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/mhc-0.1.0-final-release-package-checkpoint.md",
+      "blob": "031601545b92244e166ab702abcbe365abefc5cd",
+      "sha256": "782b919546fa4f05875fe1043b305f296e47caf6a2095abfb9af75c86201f291",
+      "bytes": 2618
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/mhc-first-candidate-decisions-2026-11-18.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/mhc-first-candidate-decisions-2026-11-18.md",
+      "blob": "bac64e45ce9a1c79d31a57e4f21c26408cc98dd3",
+      "sha256": "c940776138dcb09ada43f2e21f0cd3dd85a1e39f754a315092ce4484106dcc69",
+      "bytes": 12301
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/mhc-shared-verse-navigation-2026-11-18.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/mhc-shared-verse-navigation-2026-11-18.md",
+      "blob": "7c1d7a82c05474d60a4f6f2520d745b0378480d1",
+      "sha256": "31eb50bda7c6f3c1e302449233537a90cfc11750d43eea8c5bbcc638c3d8080d",
+      "bytes": 8070
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/posthumous-completion-attribution-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/posthumous-completion-attribution-2026-11-17.md",
+      "blob": "91c29e6085d56314897e45e55da133c51f90148d",
+      "sha256": "2f34b79cccf84e8b371971965416a065fc449700a5d61d21d73fe54adfb20b3a",
+      "bytes": 4375
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/private-release-readiness-2026-11-19.json",
+      "destination": "archive/historical/docs/evidence/mhc-285/private-release-readiness-2026-11-19.json",
+      "blob": "dfaf0e6b9827711c47e0668a91dc39b23a286b3c",
+      "sha256": "5ae3659de39873e9608914fc21d64fa49d055eb8117fa010f852863284ae7479",
+      "bytes": 6939
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/psalm7-1828-independent-expository-witness-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/psalm7-1828-independent-expository-witness-2026-11-17.md",
+      "blob": "b1fc45dd5fe30ec92e1284b9992e89fd785777d9",
+      "sha256": "be328e3e4ce3e4bda50ba6636e1bb056e829ac785ac073eebc0557c03482ee62",
+      "bytes": 5347
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/psalm7-printed-facsimile-visual-collation-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/psalm7-printed-facsimile-visual-collation-2026-11-17.md",
+      "blob": "0b69c10e1b0c6dc7f5208bd2f6626d58caaab2bb",
+      "sha256": "6f907986536c149a0863716cd6d91da28949925f638cfda0b290126f139fabb4",
+      "bytes": 6899
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/psalm8-public-edition-wording-collation-2026-11-17.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/psalm8-public-edition-wording-collation-2026-11-17.md",
+      "blob": "2cfa11e4ac5b43026e22f4598d61d5942e6bceed",
+      "sha256": "c125b36d0a66e68ba4e33e45f4dd78e9d9a0aded7b54c664352ef5dc6674668c",
+      "bytes": 4098
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/reader-acceptance-scope-2026-11-19.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/reader-acceptance-scope-2026-11-19.md",
+      "blob": "65800a9b7e8a5943624673a7e19c0023798c5153",
+      "sha256": "d5d20922037c24b03dff19f4adc476cbbfc5571e680d00f02b6778370a0a6ceb",
+      "bytes": 3725
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/remaining-cross-reference-triage-2026-11-18.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/remaining-cross-reference-triage-2026-11-18.md",
+      "blob": "072b949b386ee73fb7328b6a5af9495aa21b9637",
+      "sha256": "bb7730b4494a066e25ea0869d290127e7f5cb73040638b9bdb2b7c4fb087400e",
+      "bytes": 19974
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/rights-clarification-letters-UNSENT.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/rights-clarification-letters-UNSENT.md",
+      "blob": "fb13f9c6d5b295c608410e6b7958789a1a97f6ef",
+      "sha256": "7c64f4b6b4ce8bb000f1d20911fbe555743856e1a75c7fd1e0c96fa1bb885697",
+      "bytes": 6182
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/rights-review-2026-11-19.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/rights-review-2026-11-19.md",
+      "blob": "a8cfcf08201acc7b25fa72694c9677251fa92446",
+      "sha256": "c69ccbe77e2985b4dcb7132650ea088e430c09653a0c62704ac80f15813fd0e7",
+      "bytes": 7245
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/technical-closeout-2026-11-19.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/technical-closeout-2026-11-19.md",
+      "blob": "963e62cc14655143f87f7be5de23ba35a8cd6f19",
+      "sha256": "09fd16286467ff8f697612919b9f9b3967548b1f8fe5453d208730f082a9935b",
+      "bytes": 11227
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/evidence/mhc-285/xiphos-corrected-reader-qa-2026-11-18.md",
+      "destination": "archive/historical/docs/evidence/mhc-285/xiphos-corrected-reader-qa-2026-11-18.md",
+      "blob": "fe40958ecfaa5d5e775510f5165ba7f599562033",
+      "sha256": "88b822735344f50bfec68d9974ea8fdabb029691a430509d84b15455463b0921",
+      "bytes": 3892
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/releases/MHC-0.1.0-DRAFT.md",
+      "destination": "archive/historical/docs/releases/MHC-0.1.0-DRAFT.md",
+      "blob": "4df43ac00cfeae49f8818d12d5442eb6b680a087",
+      "sha256": "e98f4787155f79928806a6b52515b1362d8c72d21589f3096660ef601babcdfc",
+      "bytes": 4530
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "docs/releases/MHC-0.1.0.md",
+      "destination": "archive/historical/docs/releases/MHC-0.1.0.md",
+      "blob": "4b6e81b6f55c04c46c4f83c3602adfaa774df5f5",
+      "sha256": "328cb531faf903f08c48476eb17938f5a3559b72f9490e7cb465f50e4cc25845",
+      "bytes": 2988
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "work/commentaries/mhc-crosswire/experiments/ccel-imp/README.md",
+      "destination": "archive/historical/work/commentaries/mhc-crosswire/experiments/ccel-imp/README.md",
+      "blob": "0d3a86a47a701a9e5711ae4d505efc060f91d40c",
+      "sha256": "d7de0f5b3dd9f128ba2ebc79a8c8f28a4b86796f73d958f83b22ef0b898e3911",
+      "bytes": 969
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "work/commentaries/mhc-crosswire/experiments/ccel-imp/ccel_imp_candidate.py",
+      "destination": "archive/historical/work/commentaries/mhc-crosswire/experiments/ccel-imp/ccel_imp_candidate.py",
+      "blob": "48bbc45727cb3640511ccd6ee77f39e992a2c037",
+      "sha256": "fe3151800d1536a02c9336c9a5dd88c0f7d990abeba0b8204a678e2fd832361a",
+      "bytes": 13912
+    },
+    {
+      "commit": "7164e5ceb3bb43d10f449de76bde63866669b7ef",
+      "source": "work/commentaries/mhc-crosswire/experiments/ccel-imp/test_ccel_imp_candidate.py",
+      "destination": "archive/historical/work/commentaries/mhc-crosswire/experiments/ccel-imp/test_ccel_imp_candidate.py",
+      "blob": "965b076fc1a30d9971496c934a8c0ded8ae43655",
+      "sha256": "5070554870606a97d395f137a2d6873e1985b72cb42f9fcea7e46e9dc86860f1",
+      "bytes": 4708
+    }
+  ],
+  "publication": false
+}

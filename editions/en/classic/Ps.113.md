@@ -1,0 +1,94 @@
+# Ps.113
+
+
+
+
+
+
+
+
+
+
+<!--s:0001-->
+This psalm begins and ends with "Hallelujah;" for, as many others, it is designed to promote the great and good work of praising God. I. We are here called upon and urged to praise God, <!--/s:0001-->[<!--s:0002-->ver. 1-3<!--/s:0002-->](osis:Ps.113.1-Ps.113.3)<!--s:0003-->. II. We are here furnished with matter for praise, and words are put into our mouths, in singing which we must with holy fear and love give to God the glory of, 1. The elevations of his glory and greatness, <!--/s:0003-->[<!--s:0004-->ver. 4, 5<!--/s:0004-->](osis:Ps.113.4-Ps.113.5)<!--s:0005-->. 2. The condescensions of his grace and goodness (<!--/s:0005-->[<!--s:0006-->ver. 6-9<!--/s:0006-->](osis:Ps.113.6-Ps.113.9)<!--s:0007-->), which very much illustrate one another, that we may be duly affected with both.
+<!--/s:0007-->
+
+
+
+
+
+
+
+
+### <!--s:0008-->A Call to Praise God; God's Greatness and Condescension.<!--/s:0008-->
+
+
+
+
+
+*<!--s:0009-->1<!--/s:0009-->*<!--s:0010--> Praise ye the <!--/s:0010-->*<!--s:0011-->Lord<!--/s:0011-->*<!--s:0012--> . Praise, O ye servants of the <!--/s:0012-->*<!--s:0013-->Lord<!--/s:0013-->*<!--s:0014--> , praise the name of the <!--/s:0014-->*<!--s:0015-->Lord<!--/s:0015-->*<!--s:0016--> . <!--/s:0016-->*<!--s:0017-->2<!--/s:0017-->*<!--s:0018--> Blessed be the name of the <!--/s:0018-->*<!--s:0019-->Lord<!--/s:0019-->*<!--s:0020--> from this time forth and for evermore. <!--/s:0020-->*<!--s:0021-->3<!--/s:0021-->*<!--s:0022--> From the rising of the sun unto the going down of the same the <!--/s:0022-->*<!--s:0023-->Lord<!--/s:0023-->*<!--s:0024--> 's name <!--/s:0024-->*<!--s:0025-->is<!--/s:0025-->*<!--s:0026--> to be praised. <!--/s:0026-->*<!--s:0027-->4<!--/s:0027-->*<!--s:0028--> The <!--/s:0028-->*<!--s:0029-->Lord<!--/s:0029-->* *<!--s:0030-->is<!--/s:0030-->*<!--s:0031--> high above all nations, <!--/s:0031-->*<!--s:0032-->and<!--/s:0032-->*<!--s:0033--> his glory above the heavens. <!--/s:0033-->*<!--s:0034-->5<!--/s:0034-->*<!--s:0035--> Who <!--/s:0035-->*<!--s:0036-->is<!--/s:0036-->*<!--s:0037--> like unto the <!--/s:0037-->*<!--s:0038-->Lord<!--/s:0038-->*<!--s:0039--> our God, who dwelleth on high, <!--/s:0039-->*<!--s:0040-->6<!--/s:0040-->*<!--s:0041--> Who humbleth <!--/s:0041-->*<!--s:0042-->himself<!--/s:0042-->*<!--s:0043--> to behold <!--/s:0043-->*<!--s:0044-->the things that are<!--/s:0044-->*<!--s:0045--> in heaven, and in the earth! <!--/s:0045-->*<!--s:0046-->7<!--/s:0046-->*<!--s:0047--> He raiseth up the poor out of the dust, <!--/s:0047-->*<!--s:0048-->and<!--/s:0048-->*<!--s:0049--> lifteth the needy out of the dunghill; <!--/s:0049-->*<!--s:0050-->8<!--/s:0050-->*<!--s:0051--> That he may set <!--/s:0051-->*<!--s:0052-->him<!--/s:0052-->*<!--s:0053--> with princes, <!--/s:0053-->*<!--s:0054-->even<!--/s:0054-->*<!--s:0055--> with the princes of his people. <!--/s:0055-->*<!--s:0056-->9<!--/s:0056-->*<!--s:0057--> He maketh the barren woman to keep house, <!--/s:0057-->*<!--s:0058-->and to be<!--/s:0058-->*<!--s:0059--> a joyful mother of children. Praise ye the <!--/s:0059-->*<!--s:0060-->Lord<!--/s:0060-->*<!--s:0061--> .
+<!--/s:0061-->
+
+
+
+
+<!--s:0062-->
+In this psalm,
+<!--/s:0062-->
+
+
+
+
+<!--s:0063-->
+I. We are extorted to give glory to God, to give him the glory due to his name.
+<!--/s:0063-->
+
+
+
+
+<!--s:0064-->
+1. The invitation is very pressing: <!--/s:0064-->*<!--s:0065-->praise you the Lord,<!--/s:0065-->*<!--s:0066--> and again and again, <!--/s:0066-->*<!--s:0067-->Praise him, praise him; blessed be his name,<!--/s:0067-->*<!--s:0068--> for it is to be praised, <!--/s:0068-->[<!--s:0069-->v. 1-3<!--/s:0069-->](osis:Ps.113.1-Ps.113.3)<!--s:0070-->. This intimates, (1.) That it is a necessary and most excellent duty, greatly pleasing to God, and has a large room in religion. (2.) That it is a duty we should much abound in, in which we should be frequently employed and greatly enlarged. (3.) That it is work which we are very backward to, and which we need to be engaged and excited to by precept upon precept and line upon line. (4.) That those who are much in praising God themselves will court others to it, both because they find the weight of the work, and that there is need of all the help they can fetch in (there is employment for all hearts, all hands, and all little enough), and because they find the pleasure of it, which they wish all their friends may share in.
+<!--/s:0070-->
+
+
+
+
+<!--s:0071-->
+2. The invitation is very extensive. Observe, (1.) From whom God has praise—from his own people; they are here called upon to praise God, as those that will answer the call: <!--/s:0071-->*<!--s:0072-->Praise, O you servants of the Lord!<!--/s:0072-->*<!--s:0073--> They have most reason to praise him; for those that attend him as his servants know him best and receive most of his favours. And it is their business to praise him; that is the work required of them as his servants: it is easy pleasant work to speak well of their Master, and do him what honour they can; if they do not, who should? Some understand it of the Levites; but, if so, all Christians are a royal priesthood, <!--/s:0073-->*<!--s:0074-->to show forth the praises of him that has called them,<!--/s:0074-->* [<!--s:0075-->1 Pet. ii. 9<!--/s:0075-->](osis:1Pet.2.9)<!--s:0076-->. The angels are the servants of the Lord; they need not be called upon by us to praise God, yet it is a comfort to us that they do praise him, and that they praise him better than we can. (2.) From whom he ought to have praise. [1.] From all ages (<!--/s:0076-->[<!--s:0077-->v. 2<!--/s:0077-->](osis:Ps.113.2)<!--s:0078-->)—<!--/s:0078-->*<!--s:0079-->from this time forth for evermore.<!--/s:0079-->*<!--s:0080--> Let not this work die with us, but let us be doing it in a better world, and let those that come after us be doing it in this. Let not our seed degenerate, but let God be praised through all the generations of time, and not in this only. We must bless the Lord in our day, by saying, with the psalmist, <!--/s:0080-->*<!--s:0081-->Blessed be his name now and always.<!--/s:0081-->*<!--s:0082--> [2.] From all places—<!--/s:0082-->*<!--s:0083-->from the rising of the sun to the going down of the same,<!--/s:0083-->*<!--s:0084--> that is, throughout the habitable world. Let all that enjoy the benefit of the sun rising (and those that do so must count upon it that the sun will set) give thanks for that light to the Father of lights. God's <!--/s:0084-->*<!--s:0085-->name is to be praised;<!--/s:0085-->*<!--s:0086--> it ought to be praised by all nations; for in every place, from east to west, there appear the manifest proofs and products of his wisdom, power, and goodness; and it is to be lamented that so great a part of mankind are ignorant of him, and give that praise to others which is due to him alone. But perhaps there is more in it; as the <!--/s:0086-->[<!--s:0087-->former verse<!--/s:0087-->](osis:Ps.113.2)<!--s:0088--> gave us a glimpse of the kingdom of glory, intimating that God's name shall be <!--/s:0088-->*<!--s:0089-->blessed for ever<!--/s:0089-->*<!--s:0090--> (when time shall be no more that praise shall be the work of heaven), so this verse gives us a glimpse of the kingdom of grace in the gospel-dispensation of it. When the church shall no longer be confined to the Jewish nation, but shall spread itself all the world over, when in <!--/s:0090-->*<!--s:0091-->every place<!--/s:0091-->*<!--s:0092--> spiritual <!--/s:0092-->*<!--s:0093-->incense shall be offered to our God<!--/s:0093-->*<!--s:0094--> (<!--/s:0094-->[<!--s:0095-->Mal. i. 11<!--/s:0095-->](osis:Mal.1.11)<!--s:0096-->), then from <!--/s:0096-->*<!--s:0097-->the rising to the setting of the sun the Lord's name shall be praised<!--/s:0097-->*<!--s:0098--> by some in all countries.
+<!--/s:0098-->
+
+
+
+
+<!--s:0099-->
+II. We are here directed what to give him the glory of.
+<!--/s:0099-->
+
+
+
+
+<!--s:0100-->
+1. Let us look up with an eye of faith, and see how high his glory is in the upper world, and mention that to his praise, <!--/s:0100-->[<!--s:0101-->v. 4, 5<!--/s:0101-->](osis:Ps.113.4-Ps.113.5)<!--s:0102-->. We are, in our praises, to exalt his name, for he is high, his glory is high. (1.) <!--/s:0102-->*<!--s:0103-->High above all nations,<!--/s:0103-->*<!--s:0104--> their kings though ever so pompous, their people though ever so numerous. Whether it be true of an earthly king or no that though he is <!--/s:0104-->*<!--s:0105-->major singulis—greater than individuals,<!--/s:0105-->*<!--s:0106--> he is <!--/s:0106-->*<!--s:0107-->minor universis—less than the whole,<!--/s:0107-->*<!--s:0108--> we will not dispute; but we are sure it is not true of the King of kings. Put all the nations together, and he is above them all; they are before him as the <!--/s:0108-->*<!--s:0109-->drop of the bucket and the small dust of the balance,<!--/s:0109-->* [<!--s:0110-->Isa. lx. 15<!--/s:0110-->](osis:Isa.60.15)<!--s:0111-->, <!--/s:0111-->[<!--s:0112-->17<!--/s:0112-->](osis:Isa.60.17)<!--s:0113-->. Let all nations think and speak highly of God, for he is high above them all. (2.) High <!--/s:0113-->*<!--s:0114-->above the heavens;<!--/s:0114-->*<!--s:0115--> the throne of his glory is in the highest heavens, which should raise our hearts in praising him, <!--/s:0115-->[<!--s:0116-->Lam. iii. 41<!--/s:0116-->](osis:Lam.3.41)<!--s:0117-->. <!--/s:0117-->*<!--s:0118-->His glory is above the heavens,<!--/s:0118-->*<!--s:0119--> that is, above the angels; he is above what they are, for their brightness is nothing to his,—above what they do, for they are under his command and do his pleasure,—and above what even they can speak him to be. He is exalted above <!--/s:0119-->*<!--s:0120-->all blessing and praise,<!--/s:0120-->*<!--s:0121--> not only all ours, but all theirs. We must therefore say, with holy admiration, <!--/s:0121-->*<!--s:0122-->Who is like unto the Lord our God?<!--/s:0122-->*<!--s:0123--> who of all the princes and potentates of the earth? who of all the bright and blessed spirits above? None can equal him, none dare compare with him. God is to be praised as transcendently, incomparably, and infinitely great; for he <!--/s:0123-->*<!--s:0124-->dwells on high,<!--/s:0124-->*<!--s:0125--> and from on high sees all, and rules all, and justly attracts all praise to himself.
+<!--/s:0125-->
+
+
+
+
+<!--s:0126-->
+2. Let us look around with an eye of observation, and see how extensive his goodness is in the lower world, and mention that to his praise. He is a God <!--/s:0126-->*<!--s:0127-->who exalts himself to dwell, who humbles himself in heaven, and in earth.<!--/s:0127-->*<!--s:0128--> Some think there is a transposition, <!--/s:0128-->*<!--s:0129-->He exalts himself to dwell in heaven,<!--/s:0129-->*<!--s:0130--> he <!--/s:0130-->*<!--s:0131-->humbles himself to behold on earth;<!--/s:0131-->*<!--s:0132--> but the sense is plain enough as we take it, only observe, God is said to <!--/s:0132-->*<!--s:0133-->exalt himself<!--/s:0133-->*<!--s:0134--> and to <!--/s:0134-->*<!--s:0135-->humble himself,<!--/s:0135-->*<!--s:0136--> both are his own act and deed; as he is self-existent, so he is both the fountain of his own honour and the spring of his own grace; God's condescending goodness appears,
+<!--/s:0136-->
+
+
+
+
+<!--s:0137-->
+(1.) In the cognizance he takes of the world below him. His glory is <!--/s:0137-->*<!--s:0138-->above the nations<!--/s:0138-->*<!--s:0139--> and <!--/s:0139-->*<!--s:0140-->above the heavens,<!--/s:0140-->*<!--s:0141--> and yet neither is neglected by him. <!--/s:0141-->*<!--s:0142-->God is great,<!--/s:0142-->*<!--s:0143--> yet <!--/s:0143-->*<!--s:0144-->he despises not any,<!--/s:0144-->* [<!--s:0145-->Job xxxvi. 5<!--/s:0145-->](osis:Job.36.5)<!--s:0146-->. <!--/s:0146-->*<!--s:0147-->He humbles himself to behold<!--/s:0147-->*<!--s:0148--> all his creatures, all his subjects, though he is infinitely above them. Considering the infinite perfection, sufficiency, and felicity of the divine nature, it must be acknowledged as an act of wonderful condescension that God is pleased to take into the thoughts of his eternal counsel, and into the hand of his universal Providence, both the armies of heaven and the inhabitants of the earth (<!--/s:0148-->[<!--s:0149-->Dan. iv. 35<!--/s:0149-->](osis:Dan.4.35)<!--s:0150-->); even in this dominion he humbles himself. [1.] It is condescension in him to behold the things in heaven, to support the beings, direct the motions, and accept the praises and services, of the angels themselves; for he needs them not, nor is benefited by them. [2.] Much more is it condescension in him to <!--/s:0150-->*<!--s:0151-->behold the things that are in the earth,<!--/s:0151-->*<!--s:0152--> to visit the sons of men, and regard them, to order and overrule their affairs, and to take notice of what they say and do, that he may fill the earth with his goodness, and so set us an example of stooping to do good, of taking notice of, and concerning ourselves about, our inferiors. If it be such condescension for God to behold things in heaven and earth, what an amazing condescension was it for the Son of God to come from heaven to earth and take our nature upon him, that he might <!--/s:0152-->*<!--s:0153-->seek and save those that were lost!<!--/s:0153-->*<!--s:0154--> Herein indeed he humbled himself.
+<!--/s:0154-->
+
+
+
+
+<!--s:0155-->
+(2.) In the particular favour he sometimes shows to the least and lowest of the inhabitants of this meaner lower world. He not only beholds the great things in the earth, but the meanest, and those things which great men commonly overlook. Not does he merely behold them, but does wonders for them, and things that are very surprising, out of the common road of providence and chain of causes, which shows that the world is governed, not by a course of nature, for that would always run in the same channel, but by a God of nature, who delights in doing things we looked not for. [1.] Those that have been long despicable are sometimes, on a sudden, made honourable (<!--/s:0155-->[<!--s:0156-->v. 7, 8<!--/s:0156-->](osis:Ps.113.78)<!--s:0157-->): <!--/s:0157-->*<!--s:0158-->He raises up the poor out of the dust, that he may set him with princes. First,<!--/s:0158-->*<!--s:0159--> Thus God does sometimes magnify himself, and his own wisdom, power, and sovereignty. When he has some great work to do he chooses to employ those in it that were least likely, and least thought of for it by themselves or others, to the highest post of honour: Gideon is fetched from threshing, Saul from seeking the asses, and David from keeping the sheep; the apostles are sent from fishing to be <!--/s:0159-->*<!--s:0160-->fishers of men.<!--/s:0160-->*<!--s:0161--> The treasure of the gospel is put into earthen vessels, and the weak and foolish ones of the world are pitched upon to be preachers of it, to confound the <!--/s:0161-->*<!--s:0162-->wise and mighty<!--/s:0162-->*<!--s:0163--> (<!--/s:0163-->[<!--s:0164-->1 Cor. i. 27, 28<!--/s:0164-->](osis:1Cor.1.27-1Cor.1.28)<!--s:0165-->), that the excellency of the power may be of God, and all may see that promotion comes from him. <!--/s:0165-->*<!--s:0166-->Secondly,<!--/s:0166-->*<!--s:0167--> Thus God does sometimes reward the eminent piety and patience of his people who have long groaned under the burden of poverty and disgrace. When Joseph's virtue was tried and manifested he was raised from the prison-dust and <!--/s:0167-->*<!--s:0168-->set with princes.<!--/s:0168-->*<!--s:0169--> Those that are wise will observe such returns of Providence, and will understand by them <!--/s:0169-->*<!--s:0170-->the loving-kindness of the Lord.<!--/s:0170-->*<!--s:0171--> Some have applied this to the work of redemption by Jesus Christ, and not unfitly; for through him poor fallen men are raised out of the dust (one of the Jewish rabbies applies it to the resurrection of the dead), nay, out of the dunghill of sin, and <!--/s:0171-->*<!--s:0172-->set among princes,<!--/s:0172-->*<!--s:0173--> among angels, those princes of his people. Hannah had sung to this purport, <!--/s:0173-->[<!--s:0174-->1 Sam. ii. 6-8<!--/s:0174-->](osis:1Sam.2.6-1Sam.2.8)<!--s:0175-->. [2.] Those that have been long barren are sometimes, on a sudden, made fruitful, <!--/s:0175-->[<!--s:0176-->v. 9<!--/s:0176-->](osis:Ps.113.9)<!--s:0177-->. This may look back to Sarah and Rebecca, Rachel, Hannah, and Samson's mother, or forward to Elizabeth; and many such instances there have been, in which God has looked on the affliction of his handmaids and taken away their reproach. <!--/s:0177-->*<!--s:0178-->He makes the barren woman to keep house,<!--/s:0178-->*<!--s:0179--> not only builds up the family, but thereby finds the heads of the family something to do. Note, Those that have the comfort of a family must take the care of it; <!--/s:0179-->*<!--s:0180-->bearing children<!--/s:0180-->*<!--s:0181--> and <!--/s:0181-->*<!--s:0182-->guiding the house<!--/s:0182-->*<!--s:0183--> are put together, <!--/s:0183-->[<!--s:0184-->1 Tim. v. 14<!--/s:0184-->](osis:1Tim.5.14)<!--s:0185-->. When God <!--/s:0185-->*<!--s:0186-->sets the barren in a family<!--/s:0186-->*<!--s:0187--> he expects that she should <!--/s:0187-->*<!--s:0188-->look well to the ways of her household,<!--/s:0188-->* [<!--s:0189-->Prov. xxxi. 27<!--/s:0189-->](osis:Prov.31.27)<!--s:0190-->. She is said to <!--/s:0190-->*<!--s:0191-->be a joyful mother of children,<!--/s:0191-->*<!--s:0192--> not only because, even in common cases, the pain is forgotten, <!--/s:0192-->*<!--s:0193-->for joy that a man-child is born into the world,<!--/s:0193-->*<!--s:0194--> but there is particular joy when a child is born to those that have been long childless (as <!--/s:0194-->[<!--s:0195-->Luke i. 14<!--/s:0195-->](osis:Luke.1.14)<!--s:0196-->) and therefore there ought to be particular thanksgiving. <!--/s:0196-->*<!--s:0197-->Praise you the Lord.<!--/s:0197-->*<!--s:0198--> Yet, in this case, <!--/s:0198-->*<!--s:0199-->rejoice with trembling;<!--/s:0199-->*<!--s:0200--> for, though the sorrowful mother be made joyful, the joyful mother may be made sorrowful again, if the children be either removed from her or embittered to her. This, therefore, may be applied to the gospel-church among the Gentiles (the building of which is illustrated by this similitude, <!--/s:0200-->[<!--s:0201-->Isa. liv. 1<!--/s:0201-->](osis:Isa.54.1)<!--s:0202-->, <!--/s:0202-->*<!--s:0203-->Sing, O barren! thou that didst not bear,<!--/s:0203-->*<!--s:0204--> and <!--/s:0204-->[<!--s:0205-->Gal. iv. 27<!--/s:0205-->](osis:Gal.4.27)<!--s:0206-->), for which we, who, being sinners of the Gentiles, are children of the desolate, have reason to say, <!--/s:0206-->*<!--s:0207-->Praise you the Lord.<!--/s:0207-->*
+
+

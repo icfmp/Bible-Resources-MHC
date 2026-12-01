@@ -1,0 +1,43 @@
+{
+  "canonical_edition_id": "matthew-henry-complete-crosswire-2.2",
+  "category": "commentary",
+  "id": "mhc-crosswire",
+  "index_audit": {
+    "manifest": "config/commentary-rebuilds/mhc-crosswire.json",
+    "mode": "reviewed_osis_commentary_rebuild"
+  },
+  "language": "en",
+  "origin": {
+    "publisher": "CrossWire / SWORD Project",
+    "source_revision": "Official MHC 2.2 (2022-08-29); authoring OSIS Git commit 537591a94c991941877b47a06666b6a7812e05d8",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC"
+  },
+  "quality": {
+    "edition": "faithful",
+    "reviewed_by": "Bible Resources project owner — 2026-11-19 final complete MHC publication requested; Romans 4 whole-verse indexing and 2 Chronicles introduction editorially reviewed; 25 source-attested cross-reference target corrections; 2026-11-24 maintenance audit: 10 reference whitespace repairs, 3 independently source-attested index aliases, BRNP v0.3 zero findings, 9 real reader passages; owner selected MHC 1.0",
+    "smoke_key": "Gen 1:1",
+    "status": "approved"
+  },
+  "rights": {
+    "derivatives_allowed": true,
+    "evidence_url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=MHC",
+    "license": "Public Domain",
+    "redistribution_allowed": true,
+    "reviewed_by": "Bible Resources project owner — 2026-11-19; accepts CrossWire MHC 2.2 Public Domain / Copy Freely declaration and preserves CrossWire, CCEL, Logos attribution"
+  },
+  "schema_version": 1,
+  "sword_id": "MHC",
+  "title": {
+    "en": "Matthew Henry's Complete Commentary",
+    "fr": "Commentaire complet de Matthew Henry sur toute la Bible"
+  },
+  "upstreams": [
+    {
+      "last_integrated_version": "2.2",
+      "module_id": "MHC",
+      "provider": "crosswire"
+    }
+  ],
+  "versification": "KJV",
+  "version": "1.0.0"
+}

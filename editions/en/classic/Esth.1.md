@@ -1,0 +1,144 @@
+# Esth.1
+
+
+
+
+### <!--s:0001-->Esther<!--/s:0001-->
+
+
+
+
+
+
+
+
+
+
+<!--s:0002-->
+How the providence of God watched over the Jews that had returned out of captivity to their own land, and what great and kind things were done for them, we read in the two foregoing books; but there were many who staid behind, having not zeal enough for God's house, and the holy land and city, to carry them through the difficulties of a removal thither. These, one would think, should have been excluded the special protection of Providence, as unworthy the name of Israelites; but our God deals not with us according to our folly and weakness. We find in this book that even those Jews who were scattered in the provinces of the heathen were taken care of, as well as those who were gathered in the land of Judea, and were wonderfully preserved, when doomed to destruction and appointed as sheep for the slaughter. Who drew up this story is uncertain. Mordecai was as able as any man to relate, on his own knowledge, the several passages of it; <!--/s:0002-->*<!--s:0003-->quorum pars magna fuit—for he bore a conspicuous part in it;<!--/s:0003-->*<!--s:0004--> and that he wrote such an account of them as was necessary to inform his people of the grounds of their observing the feast of Purim we are told (<!--/s:0004-->[<!--s:0005-->ch. ix. 20<!--/s:0005-->](osis:Esth.9.20)<!--s:0006-->, <!--/s:0006-->*<!--s:0007-->Mordecai wrote these things,<!--/s:0007-->*<!--s:0008--> and sent them enclosed in letters to all the Jews), and therefore we have reason to think he was the penman of the whole book. It is the narrative of a plot laid against the Jews to cut them all off, and which was wonderfully disappointed by a concurrence of providences. The most compendious exposition of it will be to read it deliberately all together at one time, for the latter events expound the former and show what providence intended in them. The name of God is not found in this book; but the apocryphal addition to it (which is not in the Hebrew, nor was ever received by the Jews into the canon), containing six chapters, begins thus, <!--/s:0008-->*<!--s:0009-->Then Mordecai said, God has done these things.<!--/s:0009-->*<!--s:0010--> But, though the name of God be not in it, the finger of God is, directing many minute events for the bringing about of his people's deliverance. The particulars are not only surprising and very entertaining, but edifying and very encouraging to the faith and hope of God's people in the most difficult and dangerous times. We cannot now expect such miracles to be wrought for us as were for Israel when they were brought out of Egypt, but we may expect that in such ways as God here took to defeat Haman's plot he will still protect his people. We are told, I. How Esther came to be queen and Mordecai to be great at court, who were to be the instruments of the intended deliverance, <!--/s:0010-->[<!--s:0011-->ch. i., ii.<!--/s:0011-->](osis:Esth.1.1-Esth.2.23)<!--s:0012--> II. Upon what provocation, and by what arts, Haman the Amalekite obtained an order for the destruction of all the Jews, <!--/s:0012-->[<!--s:0013-->ch. iii.<!--/s:0013-->](osis:Esth.3.1-Esth.3.15)<!--s:0014--> III. The great distress the Jews, and their patriots especially, were in thereupon, <!--/s:0014-->[<!--s:0015-->ch. iv.<!--/s:0015-->](osis:Esth.4.1-Esth.4.17)<!--s:0016--> IV. The defeating of Haman's particular plot against Mordecai's life, <!--/s:0016-->[<!--s:0017-->ch. v.-vii.<!--/s:0017-->](osis:Esth.5.1-Esth.7.10)<!--s:0018--> V. The defeating of his general plot against the Jews, <!--/s:0018-->[<!--s:0019-->ch. viii.<!--/s:0019-->](osis:Esth.8.1-Esth.8.17)<!--s:0020--> VI. The care that was taken to perpetuate the remembrance of this, <!--/s:0020-->[<!--s:0021-->ch. ix., x.<!--/s:0021-->](osis:Esth.9.1-Esth.10.3)<!--s:0022--> The whole story confirms the Psalmist's observation (<!--/s:0022-->[<!--s:0023-->Ps. xxxvii. 12, 13<!--/s:0023-->](osis:Ps.37.12-Ps.37.13)<!--s:0024-->), <!--/s:0024-->*<!--s:0025-->The wicked plotteth against the just, and gnasheth upon him with his teeth. The Lord shall laugh at him; he sees that his day is coming.<!--/s:0025-->*
+
+
+
+
+
+
+
+
+<!--s:0026-->
+Several things in this chapter itself are very instructive and of great use; but the design of recording the story of it is to show how way was made for Esther to the crown, in order to her being instrumental to defeat Haman's plot, and this long before the plot was laid, that we may observe and admire the foresight and vast reaches of Providence. "Known unto God are all his works" before-hand. Ahasuerus the king, I. In his height feasts all his great men, <!--/s:0026-->[<!--s:0027-->ver. 1-9<!--/s:0027-->](osis:Esth.1.1-Esth.1.9)<!--s:0028-->. II. In his heat he divorces his queen, because she would not come to him when he sent for her, <!--/s:0028-->[<!--s:0029-->ver. 10-22<!--/s:0029-->](osis:Esth.1.10-Esth.1.22)<!--s:0030-->. This shows how God serves his own purposes even by the sins and follies of men, which he would not permit if he know not how to bring good out of them.
+<!--/s:0030-->
+
+
+
+
+
+
+
+
+### <!--s:0031-->The Feast of Ahasuerus. (<!--/s:0031-->*<!--s:0032-->b. c.<!--/s:0032-->*<!--s:0033--> 519.)<!--/s:0033-->
+
+
+
+
+
+*<!--s:0034-->1<!--/s:0034-->*<!--s:0035--> Now it came to pass in the days of Ahasuerus, (this <!--/s:0035-->*<!--s:0036-->is<!--/s:0036-->*<!--s:0037--> Ahasuerus which reigned, from India even unto Ethiopia, <!--/s:0037-->*<!--s:0038-->over<!--/s:0038-->*<!--s:0039--> an hundred and seven and twenty provinces:) <!--/s:0039-->*<!--s:0040-->2<!--/s:0040-->* *<!--s:0041-->That<!--/s:0041-->*<!--s:0042--> in those days, when the king Ahasuerus sat on the throne of his kingdom, which <!--/s:0042-->*<!--s:0043-->was<!--/s:0043-->*<!--s:0044--> in Shushan the palace, <!--/s:0044-->*<!--s:0045-->3<!--/s:0045-->*<!--s:0046--> In the third year of his reign, he made a feast unto all his princes and his servants; the power of Persia and Media, the nobles and princes of the provinces, <!--/s:0046-->*<!--s:0047-->being<!--/s:0047-->*<!--s:0048--> before him: <!--/s:0048-->*<!--s:0049-->4<!--/s:0049-->*<!--s:0050--> When he showed the riches of his glorious kingdom and the honour of his excellent majesty many days, <!--/s:0050-->*<!--s:0051-->even<!--/s:0051-->*<!--s:0052--> a hundred and fourscore days. <!--/s:0052-->*<!--s:0053-->5<!--/s:0053-->*<!--s:0054--> And when these days were expired, the king made a feast unto all the people that were present in Shushan the palace, both unto great and small, seven days, in the court of the garden of the king's palace; <!--/s:0054-->*<!--s:0055-->6<!--/s:0055-->* *<!--s:0056-->Where were<!--/s:0056-->*<!--s:0057--> white, green, and blue, <!--/s:0057-->*<!--s:0058-->hangings,<!--/s:0058-->*<!--s:0059--> fastened with cords of fine linen and purple to silver rings and pillars of marble: the beds <!--/s:0059-->*<!--s:0060-->were of<!--/s:0060-->*<!--s:0061--> gold and silver, upon a pavement of red, and blue, and white, and black, marble. <!--/s:0061-->*<!--s:0062-->7<!--/s:0062-->*<!--s:0063--> And they gave <!--/s:0063-->*<!--s:0064-->them<!--/s:0064-->*<!--s:0065--> drink in vessels of gold, (the vessels being diverse one from another,) and royal wine in abundance, according to the state of the king. <!--/s:0065-->*<!--s:0066-->8<!--/s:0066-->*<!--s:0067--> And the drinking <!--/s:0067-->*<!--s:0068-->was<!--/s:0068-->*<!--s:0069--> according to the law; none did compel: for so the king had appointed to all the officers of his house, that they should do according to every man's pleasure. <!--/s:0069-->*<!--s:0070-->9<!--/s:0070-->*<!--s:0071--> Also Vashti the queen made a feast for the women <!--/s:0071-->*<!--s:0072-->in<!--/s:0072-->*<!--s:0073--> the royal house which <!--/s:0073-->*<!--s:0074-->belonged<!--/s:0074-->*<!--s:0075--> to king Ahasuerus.
+<!--/s:0075-->
+
+
+
+
+<!--s:0076-->
+Which of the kings of Persia this Ahasuerus was the learned are not agreed. Mordecai is said to have been one of those that were <!--/s:0076-->*<!--s:0077-->carried<!--/s:0077-->*<!--s:0078--> captive from <!--/s:0078-->*<!--s:0079-->Jerusalem<!--/s:0079-->*<!--s:0080--> (<!--/s:0080-->[<!--s:0081-->ch. ii. 5, 6<!--/s:0081-->](osis:Esth.2.5-Esth.2.6)<!--s:0082-->), whence it should seem that this Ahasuerus was one of the first kings of that empire. Dr. Lightfoot thinks that he was that Artaxerxes who hindered the building of the temple, who is called also <!--/s:0082-->*<!--s:0083-->Ahasuerus<!--/s:0083-->*<!--s:0084--> (<!--/s:0084-->[<!--s:0085-->Ezra iv. 6, 7<!--/s:0085-->](osis:Ezra.4.6-Ezra.4.7)<!--s:0086-->), after his great-grandfather of the Medes, <!--/s:0086-->[<!--s:0087-->Dan. ix. 1<!--/s:0087-->](osis:Dan.9.1)<!--s:0088-->. We have here an account,
+<!--/s:0088-->
+
+
+
+
+<!--s:0089-->
+I. Of the vast extent of his dominion. In the time of Darius and Cyrus there were but 120 princes ( <!--/s:0089-->[<!--s:0090-->Dan. vi. 1<!--/s:0090-->](osis:Dan.6.1)<!--s:0091-->); now there were 127, <!--/s:0091-->*<!--s:0092-->from India to Ethiopia,<!--/s:0092-->* [<!--s:0093-->v. 1<!--/s:0093-->](osis:Esth.1.1)<!--s:0094-->. It had become an over-grown kingdom, which in time would sink with its own weight, and, as usual, would lose its provinces as fast as it got them. If such vast power be put into a bad hand, it is able to do so much the more mischief; but, if into a good hand, it is able to do so much the more good. Christ's kingdom is, or shall be, far larger than this, when the kingdoms of the world shall all become his; and it shall be everlasting.
+<!--/s:0094-->
+
+
+
+
+<!--s:0095-->
+II. Of the great pomp and magnificence of his court. When he found himself fixed in his throne, the pride of his heart rising with the grandeur of his kingdom, he made a most extravagant feast, wherein he put himself to vast expense and trouble only <!--/s:0095-->*<!--s:0096-->to show the riches of his glorious kingdom and the honour of his excellent majesty,<!--/s:0096-->* [<!--s:0097-->v. 4<!--/s:0097-->](osis:Esth.1.4)<!--s:0098-->. This was vain glory, an affection of pomp to no purpose at all; for none questioned the riches of his kingdom, nor offered to vie with him for honour. If he had shown the riches of his kingdom and the honour of his majesty, as some of his successors did, in contributing largely towards the building of the temple and the maintaining of the temple service (<!--/s:0098-->[<!--s:0099-->Ezra vi. 8<!--/s:0099-->](osis:Ezra.6.8)<!--s:0100-->, <!--/s:0100-->[<!--s:0101-->vii. 22<!--/s:0101-->](osis:Ezra.7.22)<!--s:0102-->), it would have turned to a much better account. Two feasts Ahasuerus made:— 1. One for his nobles and princes, which lasted <!--/s:0102-->*<!--s:0103-->a hundred and eighty days,<!--/s:0103-->* [<!--s:0104-->v. 3, 4<!--/s:0104-->](osis:Esth.1.3-Esth.1.4)<!--s:0105-->. Not that he feasted the same persons every day for all that time, but perhaps the nobles and princes of one province one day, of another province another day, while thus he and his constant attendants fared sumptuously every day. The Chaldee paraphrast (who is very bold in his additions to the story of this book) says that there had been a rebellion among his subjects and that this feast was kept for joy of the quashing of it. 2. Another was made for <!--/s:0105-->*<!--s:0106-->all the people, both great and small,<!--/s:0106-->*<!--s:0107--> which lasted <!--/s:0107-->*<!--s:0108-->seven days,<!--/s:0108-->*<!--s:0109--> some one day and some another; and, because no house would hold them, they were entertained <!--/s:0109-->*<!--s:0110-->in the court of the garden,<!--/s:0110-->* [<!--s:0111-->v. 5<!--/s:0111-->](osis:Esth.1.5)<!--s:0112-->. The hangings with which the several apartments were divided or the tents which were there pitched for the company, were very fine and rich; so were the beds or benches on which they sat, and the pavement under their feet, <!--/s:0112-->[<!--s:0113-->v. 6<!--/s:0113-->](osis:Esth.1.6)<!--s:0114-->. Better is a dinner of herbs with quietness, and the enjoyment of one's self and a friend, than this banquet of wine with all the noise and tumult that must needs attend it.
+<!--/s:0114-->
+
+
+
+
+<!--s:0115-->
+III. Of the good order which in some respects was kept there notwithstanding. We do not find this like Belshazzar's feast, in which dunghill-gods were praised and the vessels of the sanctuary profaned, <!--/s:0115-->[<!--s:0116-->Dan. v. 3, 4<!--/s:0116-->](osis:Dan.5.3-Dan.5.4)<!--s:0117-->. Yet the Chaldee paraphrase says that the vessels of the sanctuary were used in this feast, to the great grief of the pious Jews. It was not like Herod's feast, which reserved a prophet's head for the last dish. Two things which are laudable we may gather from the account here given of this feast:— 1. That there was no forcing of healths, nor urging of them: <!--/s:0117-->*<!--s:0118-->The drinking was according to the law,<!--/s:0118-->*<!--s:0119--> probably some law lately made; <!--/s:0119-->*<!--s:0120-->none did compel,<!--/s:0120-->*<!--s:0121--> no, not by continual proposing of it (as Josephus explains it); they did not send the glass about, but every man drank as he pleased (<!--/s:0121-->[<!--s:0122-->v. 8<!--/s:0122-->](osis:Esth.1.8)<!--s:0123-->), so that if there were any that drank to excess it was their own fault, a fault which few would commit when the king's order put an honour upon sobriety. This caution of a heathen prince, even when he would show his generosity, may shame many who are called Christians, who think they do not sufficiently show their good housekeeping, nor bid their friends welcome, unless they make them drunk, and, under pretence of sending the health round, send the sin round, and death with it. There is a woe to those that do so; let them read it and tremble, <!--/s:0123-->[<!--s:0124-->Hab. ii. 15, 16<!--/s:0124-->](osis:Hab.2.15-Hab.2.16)<!--s:0125-->. It is robbing men of their reason, their richest jewel, and making them fools, the greatest wrong that can be. 2. That there was no mixed dancing; for the gentlemen and ladies were entertained asunder, not as in the feast of Belshazzar, whose wives and concubines drank with him (<!--/s:0125-->[<!--s:0126-->Dan. v. 2<!--/s:0126-->](osis:Dan.5.2)<!--s:0127-->), or that of Herod, whose daughter <!--/s:0127-->*<!--s:0128-->danced before him.<!--/s:0128-->*<!--s:0129--> Vashti feasted the women in her own apartment; not openly in the court of the garden, but <!--/s:0129-->*<!--s:0130-->in the royal house,<!--/s:0130-->* [<!--s:0131-->v. 9<!--/s:0131-->](osis:Esth.1.9)<!--s:0132-->. Thus, while the king showed the honour of his majesty, she and her ladies showed the honour of their modesty, which is truly the majesty of the fair sex.
+<!--/s:0132-->
+
+
+
+
+
+
+### <!--s:0133-->Vashti's Refusal to Appear; Vashti Divorced. (<!--/s:0133-->*<!--s:0134-->b. c.<!--/s:0134-->*<!--s:0135--> 519.)<!--/s:0135-->
+
+
+
+
+
+*<!--s:0136-->10<!--/s:0136-->*<!--s:0137--> On the seventh day, when the heart of the king was merry with wine, he commanded Mehuman, Biztha, Harbona, Bigtha, and Abagtha, Zethar, and Carcas, the seven chamberlains that served in the presence of Ahasuerus the king, <!--/s:0137-->*<!--s:0138-->11<!--/s:0138-->*<!--s:0139--> To bring Vashti the queen before the king with the crown royal, to show the people and the princes her beauty: for she <!--/s:0139-->*<!--s:0140-->was<!--/s:0140-->*<!--s:0141--> fair to look on. <!--/s:0141-->*<!--s:0142-->12<!--/s:0142-->*<!--s:0143--> But the queen Vashti refused to come at the king's commandment by <!--/s:0143-->*<!--s:0144-->his<!--/s:0144-->*<!--s:0145--> chamberlains: therefore was the king very wroth, and his anger burned in him. <!--/s:0145-->*<!--s:0146-->13<!--/s:0146-->*<!--s:0147--> Then the king said to the wise men, which knew the times, (for so <!--/s:0147-->*<!--s:0148-->was<!--/s:0148-->*<!--s:0149--> the king's manner toward all that knew law and judgment: <!--/s:0149-->*<!--s:0150-->14<!--/s:0150-->*<!--s:0151--> And the next unto him <!--/s:0151-->*<!--s:0152-->was<!--/s:0152-->*<!--s:0153--> Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, <!--/s:0153-->*<!--s:0154-->and<!--/s:0154-->*<!--s:0155--> Memucan, the seven princes of Persia and Media, which saw the king's face, <!--/s:0155-->*<!--s:0156-->and<!--/s:0156-->*<!--s:0157--> which sat the first in the kingdom;) <!--/s:0157-->*<!--s:0158-->15<!--/s:0158-->*<!--s:0159--> What shall we do unto the queen Vashti according to law, because she hath not performed the commandment of the king Ahasuerus by the chamberlains? <!--/s:0159-->*<!--s:0160-->16<!--/s:0160-->*<!--s:0161--> And Memucan answered before the king and the princes, Vashti the queen hath not done wrong to the king only, but also to all the princes, and to all the people that <!--/s:0161-->*<!--s:0162-->are<!--/s:0162-->*<!--s:0163--> in all the provinces of the king Ahasuerus. <!--/s:0163-->*<!--s:0164-->17<!--/s:0164-->*<!--s:0165--> For <!--/s:0165-->*<!--s:0166-->this<!--/s:0166-->*<!--s:0167--> deed of the queen shall come abroad unto all women, so that they shall despise their husbands in their eyes, when it shall be reported, The king Ahasuerus commanded Vashti the queen to be brought in before him, but she came not. <!--/s:0167-->*<!--s:0168-->18<!--/s:0168-->* *<!--s:0169-->Likewise<!--/s:0169-->*<!--s:0170--> shall the ladies of Persia and Media say this day unto all the king's princes, which have heard of the deed of the queen. Thus <!--/s:0170-->*<!--s:0171-->shall there arise<!--/s:0171-->*<!--s:0172--> too much contempt and wrath. <!--/s:0172-->*<!--s:0173-->19<!--/s:0173-->*<!--s:0174--> If it please the king, let there go a royal commandment from him, and let it be written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she. <!--/s:0174-->*<!--s:0175-->20<!--/s:0175-->*<!--s:0176--> And when the king's decree which he shall make shall be published throughout all his empire, (for it is great,) all the wives shall give to their husbands honour, both to great and small. <!--/s:0176-->*<!--s:0177-->21<!--/s:0177-->*<!--s:0178--> And the saying pleased the king and the princes; and the king did according to the word of Memucan: <!--/s:0178-->*<!--s:0179-->22<!--/s:0179-->*<!--s:0180--> For he sent letters into all the king's provinces, into every province according to the writing thereof, and to every people after their language, that every man should bear rule in his own house, and that <!--/s:0180-->*<!--s:0181-->it<!--/s:0181-->*<!--s:0182--> should be published according to the language of every people.
+<!--/s:0182-->
+
+
+
+
+<!--s:0183-->
+We have here a damp to all the mirth of Ahasuerus's feast; it ended in heaviness, not as Job's children's feast by a wind from the wilderness, not as Belshazzar's by a hand-writing on the wall, but by his own folly. An unhappy falling out there was, at the end of the feast, between the king and queen, which broke off the feast abruptly, and sent the guests away silent and ashamed.
+<!--/s:0183-->
+
+
+
+
+<!--s:0184-->
+I. It was certainly the king's weakness to send for Vashti into his presence when he was drunk, and in company with abundance of gentlemen, many of whom, it is likely, were in the same condition. <!--/s:0184-->*<!--s:0185-->When his heart was merry with wine<!--/s:0185-->*<!--s:0186--> nothing would serve him but Vashti must come, well dressed as she was, with <!--/s:0186-->*<!--s:0187-->the crown on her head,<!--/s:0187-->*<!--s:0188--> that the princes and people might see what a handsome woman she was, <!--/s:0188-->[<!--s:0189-->v. 10, 11<!--/s:0189-->](osis:Esth.1.10-Esth.1.11)<!--s:0190-->. Hereby, 1. He dishonoured himself as a husband, who ought to protect, but by no means expose, the modesty of his wife, who ought to be to her <!--/s:0190-->*<!--s:0191-->a covering of the eyes<!--/s:0191-->*<!--s:0192--> (<!--/s:0192-->[<!--s:0193-->Gen. xx. 16<!--/s:0193-->](osis:Gen.20.16)<!--s:0194-->), not to uncover them. 2. He diminished himself as a king, in commanding that from his wife which she might refuse, much to the honour of her virtue. It was against the custom of the Persians for the women to appear in public, and he put a great hardship upon her when he did not court, but command her to do so uncouth a thing, and make her a show. If he had not been put out of the possession of himself by drinking to excess, he would not have done such a thing, but would have been angry at any one that should have mentioned it. When the wine is in the wit is out, and men's reason departs from them.
+<!--/s:0194-->
+
+
+
+
+<!--s:0195-->
+II. However, perhaps it was not her wisdom to deny him. <!--/s:0195-->*<!--s:0196-->She refused to come<!--/s:0196-->*<!--s:0197--> (<!--/s:0197-->[<!--s:0198-->v. 12<!--/s:0198-->](osis:Esth.1.12)<!--s:0199-->); though he sent his command by seven honourable messengers, and publicly, and Josephus says sent again and again, yet she persisted in her denial. Had she come, while it was evident that she did it in pure obedience, it would have been no reflection upon her modesty, nor a bad example. The thing was not in itself sinful, and therefore to obey would have been more her honour than to be so precise. Perhaps she refused in a haughty manner, and then it was certainly evil; she <!--/s:0199-->*<!--s:0200-->scorned to come at the king's commandment.<!--/s:0200-->*<!--s:0201--> What a mortification was this to him! While he was showing the glory of his kingdom he showed the reproach of his family, that he had a wife that would do as she pleased. Strifes between yoke-fellows are bad enough at any time, but before company they are very scandalous, and occasion blushing and uneasiness.
+<!--/s:0201-->
+
+
+
+
+<!--s:0202-->
+III. The king thereupon grew outrageous. He that had rule over 127 provinces had no rule over his own spirit, but his <!--/s:0202-->*<!--s:0203-->anger burned in him,<!--/s:0203-->* [<!--s:0204-->v. 12<!--/s:0204-->](osis:Esth.1.12)<!--s:0205-->. He would have consulted his own comfort and credit more if he had stifled his resentment, had passed by the affront his wife gave him, and turned it off with a jest.
+<!--/s:0205-->
+
+
+
+
+<!--s:0206-->
+IV. Though he was very angry, he would not do any thing in this matter till he advised with his privy-counsellors; as he had seven chamberlains to execute his orders, who are named (<!--/s:0206-->[<!--s:0207-->v. 10<!--/s:0207-->](osis:Esth.1.10)<!--s:0208-->), so he had seven counsellors to direct his orders. The greater power a man has the greater need he has of advice, that he may not abuse his power. Of these counsellors it is said that they were learned men, for they <!--/s:0208-->*<!--s:0209-->knew law<!--/s:0209-->*<!--s:0210--> and <!--/s:0210-->*<!--s:0211-->judgment,<!--/s:0211-->*<!--s:0212-->that they were wise men, for they <!--/s:0212-->*<!--s:0213-->knew the times,<!--/s:0213-->*<!--s:0214-->and that the king put great confidence in them and honour upon them, for they <!--/s:0214-->*<!--s:0215-->saw the king's face and sat first in the kingdom,<!--/s:0215-->* [<!--s:0216-->v. 13, 14<!--/s:0216-->](osis:Esth.1.13-Esth.1.14)<!--s:0217-->. In the multitude of such counsellors there is safety. Now here is,
+<!--/s:0217-->
+
+
+
+
+<!--s:0218-->
+1. The question proposed to this cabinet-council (<!--/s:0218-->[<!--s:0219-->v. 15<!--/s:0219-->](osis:Esth.1.15)<!--s:0220-->): <!--/s:0220-->*<!--s:0221-->What shall we do to the queen Vashti according to the law?<!--/s:0221-->*<!--s:0222--> Observe, (1.) Though it was the queen that was guilty, the law must have its course. (2.) Though the king was very angry, yet he would do nothing but what he was advised was according to law.
+<!--/s:0222-->
+
+
+
+
+<!--s:0223-->
+2. The proposal which Memucan made, that Vashti should be divorced for her disobedience. Some suggest that he gave this severe advice, and the rest agreed to it, because they knew it would please the king, would gratify both his passion now and his appetite afterwards. But Josephus says that, on the contrary, he had a strong affection for Vashti, and would not have put her away for this offence if he could legally have passed it by; and then we must suppose Memucan, in his advice, to have had a sincere regard to justice and the public good. (1.) He shows what would be the bad consequences of the queen's disobedience to her husband, if it were passed by and not animadverted upon, that it would embolden other wives both to disobey their husbands and to domineer over them. Had this unhappy falling out between the king and his wife, wherein she was conqueror, been private, the error would have remained with themselves and the quarrel might have been settled privately between themselves; but it happening to be public, and perhaps the ladies that were now feasting with the queen having shown themselves pleased with her refusal, her bad example would be likely to have a bad influence upon all the families of the kingdom. If the queen must have her humour, and the king must submit to it (since the houses of private persons commonly take their measures from the courts of princes), the wives would be haughty and imperious and would scorn to obey their husbands, and the poor despised husbands might fret at it, but could not help themselves; for the <!--/s:0223-->*<!--s:0224-->contentions of a wife are a continual dropping,<!--/s:0224-->* [<!--s:0225-->Prov. xix. 13<!--/s:0225-->](osis:Prov.19.13)<!--s:0226-->; <!--/s:0226-->[<!--s:0227-->xxvii. 15<!--/s:0227-->](osis:Prov.27.15)<!--s:0228-->; and see <!--/s:0228-->[<!--s:0229-->Prov. xxi. 9<!--/s:0229-->](osis:Prov.21.9)<!--s:0230-->; <!--/s:0230-->[<!--s:0231-->xxv. 24<!--/s:0231-->](osis:Prov.25.24)<!--s:0232-->. When wives <!--/s:0232-->*<!--s:0233-->despise their husbands,<!--/s:0233-->*<!--s:0234--> whom they ought to <!--/s:0234-->*<!--s:0235-->reverence<!--/s:0235-->*<!--s:0236--> (<!--/s:0236-->[<!--s:0237-->Eph. v. 33<!--/s:0237-->](osis:Eph.5.33)<!--s:0238-->), and contend for <!--/s:0238-->*<!--s:0239-->dominion<!--/s:0239-->*<!--s:0240--> over those to whom they ought to be in <!--/s:0240-->*<!--s:0241-->subjection<!--/s:0241-->*<!--s:0242--> (<!--/s:0242-->[<!--s:0243-->1 Pet. iii. 1<!--/s:0243-->](osis:1Pet.3.1)<!--s:0244-->), there cannot but be continual guilt and grief, confusion and every evil work. And great ones must take heed of setting copies of this kind, <!--/s:0244-->[<!--s:0245-->v. 16-18<!--/s:0245-->](osis:Esth.1.16-Esth.1.18)<!--s:0246-->. (2.) He shows what would be the good consequence of a decree against Vashti that she should be divorced. We may suppose that before they proceeded to this extremity they sent to Vashti to know if she would yet submit, cry <!--/s:0246-->*<!--s:0247-->Peccavi—I have done wrong,<!--/s:0247-->*<!--s:0248--> and ask the king's pardon, and that, if she had done so, the mischief of her example would have been effectually prevented, and process would have been stayed; but it is likely she continued obstinate, and insisted upon it as her prerogative to do as she pleased, whether it pleased the king or no, and therefore they gave this judgment against her, that she <!--/s:0248-->*<!--s:0249-->come no more before the king,<!--/s:0249-->*<!--s:0250--> and this judgment so ratified as never to be reversed, <!--/s:0250-->[<!--s:0251-->v. 19<!--/s:0251-->](osis:Esth.1.19)<!--s:0252-->. The consequence of this, it was hoped, would be that <!--/s:0252-->*<!--s:0253-->the wives would give to their husbands honour,<!--/s:0253-->*<!--s:0254--> even the wives of the <!--/s:0254-->*<!--s:0255-->great,<!--/s:0255-->*<!--s:0256--> notwithstanding their own greatness, and the wives of the <!--/s:0256-->*<!--s:0257-->small,<!--/s:0257-->*<!--s:0258--> notwithstanding the husband's meanness (<!--/s:0258-->[<!--s:0259-->v. 20<!--/s:0259-->](osis:Esth.1.20)<!--s:0260-->); and thus every man would bear rule in his own house, as he ought to do, and, the wives being subject, the children and servants would be so too. It is the interest of states and kingdoms to provide that good order be kept in private families.
+<!--/s:0260-->
+
+
+
+
+<!--s:0261-->
+3. The edict that passed according to this proposal, signifying that the queen was divorced for contumacy, according to the law, and that, if other wives were in like manner undutiful to their husbands, they must expect to be in like manner disgraced (<!--/s:0261-->[<!--s:0262-->v. 21, 22<!--/s:0262-->](osis:Esth.1.21-Esth.1.22)<!--s:0263-->): were they better than the queen? Whether it was the passion or the policy of the king that was served by this edict, God's providence served its own purpose by it, which was to make way for Esther to the crown.
+<!--/s:0263-->
+

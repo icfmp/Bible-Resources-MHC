@@ -1,0 +1,122 @@
+# 2Chr.21
+
+
+
+
+
+
+
+
+
+
+<!--s:0001-->
+Never surely did any kingdom change its king so much for the worse as Judah did, when Jehoram, one of the vilest, succeeded Jehoshaphat, one of the best. Thus were they punished for not making a better use of Jehoshaphat's good government, and their disaffectedness (or coldness at least) to his reformation, <!--/s:0001-->[<!--s:0002-->ch. xx. 33<!--/s:0002-->](osis:2Chr.20.33)<!--s:0003-->. Those that knew not now to value a good king are justly plagued with a bad one. Here is, I. Jehoram's elevation to the throne, <!--/s:0003-->[<!--s:0004-->ver. 1-3<!--/s:0004-->](osis:2Chr.21.1-2Chr.21.3)<!--s:0005-->. II. The wicked course he took to establish himself in it, by the murder of his brethren, <!--/s:0005-->[<!--s:0006-->ver. 4<!--/s:0006-->](osis:2Chr.21.4)<!--s:0007-->. III. The idolatries and other wickedness he was guilty of, <!--/s:0007-->[<!--s:0008-->ver. 5, 6<!--/s:0008-->](osis:2Chr.21.5-2Chr.21.6)<!--s:0009-->, <!--/s:0009-->[<!--s:0010-->11<!--/s:0010-->](osis:2Chr.21.11)<!--s:0011-->. IV. The prophecy of Elijah against him, <!--/s:0011-->[<!--s:0012-->ver. 12-15<!--/s:0012-->](osis:2Chr.21.12-2Chr.21.15)<!--s:0013-->. V. The judgments of God upon him, in the revolt of his subjects from him (<!--/s:0013-->[<!--s:0014-->ver. 8-10<!--/s:0014-->](osis:2Chr.21.8-2Chr.21.10)<!--s:0015-->) and the success of his enemies against him, <!--/s:0015-->[<!--s:0016-->ver. 16, 17<!--/s:0016-->](osis:2Chr.21.16-2Chr.21.17)<!--s:0017-->. VI. His miserable sickness and inglorious exit, <!--/s:0017-->[<!--s:0018-->ver. 18-20<!--/s:0018-->](osis:2Chr.21.18-2Chr.21.20)<!--s:0019-->. VII. The preservation of the house of David notwithstanding, <!--/s:0019-->[<!--s:0020-->ver. 7<!--/s:0020-->](osis:2Chr.21.7)<!--s:0021-->.
+<!--/s:0021-->
+
+
+
+
+
+
+
+
+### <!--s:0022-->Jehoram's Wicked Reign. (<!--/s:0022-->*<!--s:0023-->b. c.<!--/s:0023-->*<!--s:0024--> 889.)<!--/s:0024-->
+
+
+
+
+
+*<!--s:0025-->1<!--/s:0025-->*<!--s:0026--> Now Jehoshaphat slept with his fathers, and was buried with his fathers in the city of David. And Jehoram his son reigned in his stead. <!--/s:0026-->*<!--s:0027-->2<!--/s:0027-->*<!--s:0028--> And he had brethren the sons of Jehoshaphat, Azariah, and Jehiel, and Zechariah, and Azariah, and Michael, and Shephatiah: all these <!--/s:0028-->*<!--s:0029-->were<!--/s:0029-->*<!--s:0030--> the sons of Jehoshaphat king of Israel. <!--/s:0030-->*<!--s:0031-->3<!--/s:0031-->*<!--s:0032--> And their father gave them great gifts of silver, and of gold, and of precious things, with fenced cities in Judah: but the kingdom gave he to Jehoram; because he <!--/s:0032-->*<!--s:0033-->was<!--/s:0033-->*<!--s:0034--> the firstborn. <!--/s:0034-->*<!--s:0035-->4<!--/s:0035-->*<!--s:0036--> Now when Jehoram was risen up to the kingdom of his father, he strengthened himself, and slew all his brethren with the sword, and <!--/s:0036-->*<!--s:0037-->divers<!--/s:0037-->*<!--s:0038--> also of the princes of Israel. <!--/s:0038-->*<!--s:0039-->5<!--/s:0039-->*<!--s:0040--> Jehoram <!--/s:0040-->*<!--s:0041-->was<!--/s:0041-->*<!--s:0042--> thirty and two years old when he began to reign, and he reigned eight years in Jerusalem. <!--/s:0042-->*<!--s:0043-->6<!--/s:0043-->*<!--s:0044--> And he walked in the way of the kings of Israel, like as did the house of Ahab: for he had the daughter of Ahab to wife: and he wrought <!--/s:0044-->*<!--s:0045-->that which was<!--/s:0045-->*<!--s:0046--> evil in the eyes of the <!--/s:0046-->*<!--s:0047-->Lord<!--/s:0047-->*<!--s:0048--> . <!--/s:0048-->*<!--s:0049-->7<!--/s:0049-->*<!--s:0050--> Howbeit the <!--/s:0050-->*<!--s:0051-->Lord<!--/s:0051-->*<!--s:0052--> would not destroy the house of David, because of the covenant that he had made with David, and as he promised to give a light to him and to his sons for ever. <!--/s:0052-->*<!--s:0053-->8<!--/s:0053-->*<!--s:0054--> In his days the Edomites revolted from under the dominion of Judah, and made themselves a king. <!--/s:0054-->*<!--s:0055-->9<!--/s:0055-->*<!--s:0056--> Then Jehoram went forth with his princes, and all his chariots with him: and he rose up by night, and smote the Edomites which compassed him in, and the captains of the chariots. <!--/s:0056-->*<!--s:0057-->10<!--/s:0057-->*<!--s:0058--> So the Edomites revolted from under the hand of Judah unto this day. The same time <!--/s:0058-->*<!--s:0059-->also<!--/s:0059-->*<!--s:0060--> did Libnah revolt from under his hand; because he had forsaken the <!--/s:0060-->*<!--s:0061-->Lord<!--/s:0061-->*<!--s:0062--> God of his fathers. <!--/s:0062-->*<!--s:0063-->11<!--/s:0063-->*<!--s:0064--> Moreover he made high places in the mountains of Judah, and caused the inhabitants of Jerusalem to commit fornication, and compelled Judah <!--/s:0064-->*<!--s:0065-->thereto.<!--/s:0065-->*
+
+
+
+
+
+<!--s:0066-->
+We find here,
+<!--/s:0066-->
+
+
+
+
+<!--s:0067-->
+I. That Jehoshaphat was a very careful indulgent father to Jehoram. He had many sons, who are here named (<!--/s:0067-->[<!--s:0068-->v. 2<!--/s:0068-->](osis:2Chr.21.2)<!--s:0069-->), and it is said (<!--/s:0069-->[<!--s:0070-->v. 13<!--/s:0070-->](osis:2Chr.21.13)<!--s:0071-->) that they were better than Jehoram, had a great deal more wisdom and virtue, and lived up to their education, which he went counter to. They were very hopeful, and any of them more fit for the crown than he; and yet, because he was the first-born (<!--/s:0071-->[<!--s:0072-->v. 3<!--/s:0072-->](osis:2Chr.21.3)<!--s:0073-->), his father secured the kingdom to him, and portioned his brethren and disposed of them so as that they would be easy and give him no disturbance; as Abraham, when he made Isaac his heir, dismissed his other children with gifts. Herein Jehoshaphat was very kind and fair to his son, which might have obliged him to be respectful to him, and tread in the steps of so good a father. But it is no new thing for the children that have been most indulged by their parents to be least dutiful to them. Whether in doing this he acted wisely and well for his people, and was just to them, I cannot say. His birthright entitled him to a double portion of his father's estate, <!--/s:0073-->[<!--s:0074-->Deut. xxi. 17<!--/s:0074-->](osis:Deut.21.171)<!--s:0075-->. But if he appeared utterly unfit for government (the end of which is the good of the people), and likely to undo all that his father had done, it would have been better perhaps to have set him aside, and taken the next that was hopeful, and not inclined as he was to idolatry. Power is a sacred thing, with which men may either do much good or much hurt; and therefore <!--/s:0075-->*<!--s:0076-->Detur digniori<!--/s:0076-->*<!--s:0077-->—<!--/s:0077-->*<!--s:0078-->Let him that deserves it have it. Salus populi suprema lex<!--/s:0078-->*<!--s:0079-->—<!--/s:0079-->*<!--s:0080-->The security of the people is the first consideration.<!--/s:0080-->*
+
+
+
+
+
+<!--s:0081-->
+II. That Jehoram was a most barbarous brother to his father's sons. As soon as he had settled himself in the throne he slew all his brethren with the sword, either by false accusation, under colour of law, or rather by assassination. By some wicked hand or other he got them all murdered, pretending (it is likely) that he could not think himself safe in the government till they were taken out of the way. Those that mean ill themselves are commonly, without cause, jealous of those about them. The wicked fear where no fear is, or pretend to do so, in order to conceal their malice. Jehoram, it is likely, hated his brethren and slew them for the same reason that Cain hated Abel and slew him, because their piety condemned his impiety and won them that esteem with the people which he had lost. With them he slew divers of the princes of Israel, who adhered to them, or were likely to avenge their death. The princes of Judah, those who had taught the good knowledge of the Lord (<!--/s:0081-->[<!--s:0082-->ch. xvii. 7<!--/s:0082-->](osis:2Chr.17.7)<!--s:0083-->), are here called princes of Israel, as before <!--/s:0083-->*<!--s:0084-->fathers of Israel<!--/s:0084-->*<!--s:0085--> (<!--/s:0085-->[<!--s:0086-->ch. xix. 8<!--/s:0086-->](osis:2Chr.19.8)<!--s:0087-->), because they were Israelites indeed, men of integrity. The sword which the good father had put into their hands this wicked son sheathed in their bowels. Woe unto him that thus <!--/s:0087-->*<!--s:0088-->foundeth a kingdom in blood<!--/s:0088-->*<!--s:0089--> (<!--/s:0089-->[<!--s:0090-->Hab. ii. 12<!--/s:0090-->](osis:Hab.2.12)<!--s:0091-->); it will prove a foundation that will sink the superstructure.
+<!--/s:0091-->
+
+
+
+
+<!--s:0092-->
+III. That Jehoram was a most wicked king, who corrupted and debauched his kingdom, and ruined the reformation that his good father and grandfather had carried on: He <!--/s:0092-->*<!--s:0093-->walked in the way of the house of Ahab<!--/s:0093-->*<!--s:0094--> (<!--/s:0094-->[<!--s:0095-->v. 6<!--/s:0095-->](osis:2Chr.21.6)<!--s:0096-->), made high places, which the people were of themselves too forward to make, and did his utmost to set up idolatry again, <!--/s:0096-->[<!--s:0097-->v. 11<!--/s:0097-->](osis:2Chr.21.11)<!--s:0098-->. 1. As for the inhabitants of Jerusalem, where he kept his court, he easily drew them into his spiritual whoredom: He <!--/s:0098-->*<!--s:0099-->caused them to commit fornication,<!--/s:0099-->*<!--s:0100--> seducing them <!--/s:0100-->*<!--s:0101-->to eat things sacrificed to idols,<!--/s:0101-->* [<!--s:0102-->Rev. ii. 20<!--/s:0102-->](osis:Rev.2.20)<!--s:0103-->. 2. The country people seem to have been brought to it with more difficulty; but those that would not be corrupted by flatteries were driven by force to partake in his abominable idolatries: He <!--/s:0103-->*<!--s:0104-->compelled Judah thereto.<!--/s:0104-->*<!--s:0105--> He used that power for the destruction of the church which was given him for the edification of it.
+<!--/s:0105-->
+
+
+
+
+<!--s:0106-->
+IV. That when he forsook God and his worship his subjects withdrew from their allegiance to him. 1. Some of the provinces abroad that were tributaries to him did so. The Edomites revolted (<!--/s:0106-->[<!--s:0107-->v. 8<!--/s:0107-->](osis:2Chr.21.8)<!--s:0108-->), and, though he chastised them (<!--/s:0108-->[<!--s:0109-->v. 9<!--/s:0109-->](osis:2Chr.21.9)<!--s:0110-->), yet he could not reduce them, <!--/s:0110-->[<!--s:0111-->v. 10<!--/s:0111-->](osis:2Chr.21.10)<!--s:0112-->. 2. One of the cities of his own kingdom did so. Libnah revolted (<!--/s:0112-->[<!--s:0113-->v. 10<!--/s:0113-->](osis:2Chr.21.10)<!--s:0114-->) and set up for a free state, as of old it had a king of its own, <!--/s:0114-->[<!--s:0115-->Josh. xii. 15<!--/s:0115-->](osis:Josh.12.15)<!--s:0116-->. And the reason is here given, not only why God permitted it, but why they did it; they shook off his government because he had forsaken the Lord God of his fathers, had become an idolater and a worshipper of false gods, and they could not continue subject to him without some danger of being themselves also drawn away from God and their duty. While he adhered to God they adhered to him; but, when he cast God off, they cast him off. Whether this reason will justify them in their revolt of no, it will justify God's providence which ordered it so.
+<!--/s:0116-->
+
+
+
+
+<!--s:0117-->
+V. That yet God was tender of his covenant with the house of David, and therefore would not destroy the royal family, though it was so wretchedly corrupted and degenerated, <!--/s:0117-->[<!--s:0118-->v. 7<!--/s:0118-->](osis:2Chr.21.7)<!--s:0119-->. These things we had before, <!--/s:0119-->[<!--s:0120-->2 Kings viii. 19-22<!--/s:0120-->](osis:2Kgs.8.19-2Kgs.8.22)<!--s:0121-->. The tenour of the covenant was that David's seed should be visited for their transgressions, but the covenant should never be broken, <!--/s:0121-->[<!--s:0122-->Ps. lxxxix. 30<!--/s:0122-->](osis:Ps.89.30-Ps.89.37)<!--s:0123-->, &amp;c.
+<!--/s:0123-->
+
+
+
+
+
+
+### <!--s:0124-->Jehoram's Miserable End. (<!--/s:0124-->*<!--s:0125-->b. c.<!--/s:0125-->*<!--s:0126--> 884.)<!--/s:0126-->
+
+
+
+
+
+*<!--s:0127-->12<!--/s:0127-->*<!--s:0128--> And there came a writing to him from Elijah the prophet, saying, Thus saith the <!--/s:0128-->*<!--s:0129-->Lord<!--/s:0129-->*<!--s:0130--> God of David thy father, Because thou hast not walked in the ways of Jehoshaphat thy father, nor in the ways of Asa king of Judah, <!--/s:0130-->*<!--s:0131-->13<!--/s:0131-->*<!--s:0132--> But hast walked in the way of the kings of Israel, and hast made Judah and the inhabitants of Jerusalem to go a whoring, like to the whoredoms of the house of Ahab, and also hast slain thy brethren of thy father's house, <!--/s:0132-->*<!--s:0133-->which were<!--/s:0133-->*<!--s:0134--> better than thyself: <!--/s:0134-->*<!--s:0135-->14<!--/s:0135-->*<!--s:0136--> Behold, with a great plague will the <!--/s:0136-->*<!--s:0137-->Lord<!--/s:0137-->*<!--s:0138--> smite thy people, and thy children, and thy wives, and all thy goods: <!--/s:0138-->*<!--s:0139-->15<!--/s:0139-->*<!--s:0140--> And thou <!--/s:0140-->*<!--s:0141-->shalt have<!--/s:0141-->*<!--s:0142--> great sickness by disease of thy bowels, until thy bowels fall out by reason of the sickness day by day. <!--/s:0142-->*<!--s:0143-->16<!--/s:0143-->*<!--s:0144--> Moreover the <!--/s:0144-->*<!--s:0145-->Lord<!--/s:0145-->*<!--s:0146--> stirred up against Jehoram the spirit of the Philistines, and of the Arabians, that <!--/s:0146-->*<!--s:0147-->were<!--/s:0147-->*<!--s:0148--> near the Ethiopians: <!--/s:0148-->*<!--s:0149-->17<!--/s:0149-->*<!--s:0150--> And they came up into Judah, and brake into it, and carried away all the substance that was found in the king's house, and his sons also, and his wives; so that there was never a son left him, save Jehoahaz, the youngest of his sons. <!--/s:0150-->*<!--s:0151-->18<!--/s:0151-->*<!--s:0152--> And after all this the <!--/s:0152-->*<!--s:0153-->Lord<!--/s:0153-->*<!--s:0154--> smote him in his bowels with an incurable disease. <!--/s:0154-->*<!--s:0155-->19<!--/s:0155-->*<!--s:0156--> And it came to pass, that in process of time, after the end of two years, his bowels fell out by reason of his sickness: so he died of sore diseases. And his people made no burning for him, like the burning of his fathers. <!--/s:0156-->*<!--s:0157-->20<!--/s:0157-->*<!--s:0158--> Thirty and two years old was he when he began to reign, and he reigned in Jerusalem eight years, and departed without being desired. Howbeit they buried him in the city of David, but not in the sepulchres of the kings.
+<!--/s:0158-->
+
+
+
+
+<!--s:0159-->
+Here we have, I. A warning from God sent to Jehoram by a writing from Elijah the prophet. By this it appears that Jehoram came to the throne, and showed himself what he was before Elijah's translation. It is true we find Elisha attending Jehoshaphat, and described as pouring water on the hands of Elijah, after the story of Elijah's translation (<!--/s:0159-->[<!--s:0160-->2 Kings iii. 11<!--/s:0160-->](osis:2Kgs.3.11)<!--s:0161-->); but that might be, and that description might be given of him, while Elijah was yet on earth: and it is certain that that history is put out of its proper place, for we read of Jehoshaphat's death, and Jehoram's coming to the crown, before we read of Elijah's translation, <!--/s:0161-->[<!--s:0162-->1 Kings xxii. 50<!--/s:0162-->](osis:1Kgs.22.50)<!--s:0163-->. We will suppose that the time of his departure was at hand, so that he could not go in person to Jehoram; but that, hearing of his great wickedness in murdering his brethren, he left this writing it is probable with Elisha, to be sent him by the first opportunity, that it might either be a means to reclaim him or a witness against him that he was fairly told what would be in the end hereof. The message is sent him in the name of <!--/s:0163-->*<!--s:0164-->the Lord God of David his father<!--/s:0164-->*<!--s:0165--> (<!--/s:0165-->[<!--s:0166-->v. 12<!--/s:0166-->](osis:2Chr.21.12)<!--s:0167-->), upbraiding him with his relation to David as that which, though it was his honour, was an aggravation of his degeneracy. 1. His crimes are plainly charged upon him—his departure from the good ways of God, in which he had been educated, and which he had been directed and encouraged to walk in by the example of his good father and grandfather, who lived and died in peace and honour (<!--/s:0167-->[<!--s:0168-->v. 12<!--/s:0168-->](osis:2Chr.21.12)<!--s:0169-->)—his conformity to the ways of the house of Ahab, that impious scandalous family—his setting up and enforcing idolatry in his kingdom—and his murdering his brethren because they were better than himself, <!--/s:0169-->[<!--s:0170-->v. 13<!--/s:0170-->](osis:2Chr.21.13)<!--s:0171-->. These are the heads of the indictment against him. 2. Judgment is given against him for these crimes; he is plainly told that his sin should certainly be the ruin, (1.) Of his kingdom and family (<!--/s:0171-->[<!--s:0172-->v. 14<!--/s:0172-->](osis:2Chr.21.14)<!--s:0173-->): "With a heavy stroke, even that of war and captivity, <!--/s:0173-->*<!--s:0174-->will the Lord smite thy people and thy children,<!--/s:0174-->*<!--s:0175-->" &amp;c. Bad men bring God's judgments upon all about them. His people justly suffer because they had complied with his idolatry, and his wives because they had drawn him to it. (2.) Of his health and life: "Thou shalt have great sickness, very painful and tedious, and at last mortal," <!--/s:0175-->[<!--s:0176-->v. 15<!--/s:0176-->](osis:2Chr.21.15)<!--s:0177-->. This he is warned of before, that his blood might be upon his own head, the watchman having delivered his soul; and that when these things so particularly foretold, came to pass, it might appear that they did not come by chance, but as the punishment of his sins, and were so intended. And now if, as he had learned of Ahab to do wickedly, he had but learned even of Ahab to humble himself upon the receipt of this threatening message from Elijah—if, like (<!--/s:0177-->[<!--s:0178-->1 Kings xxi. 27<!--/s:0178-->](osis:1Kgs.21.27)<!--s:0179-->), he had <!--/s:0179-->*<!--s:0180-->rent his clothes, put on sackcloth, and fasted<!--/s:0180-->*<!--s:0181-->—who knows but, like him, he might have obtained at least a reprieve? But it does not appear that he took any notice of it; he threw it by as waste-paper; Elijah seemed to him <!--/s:0181-->*<!--s:0182-->as one that mocked.<!--/s:0182-->*<!--s:0183--> But those that will not believe shall feel.
+<!--/s:0183-->
+
+
+
+
+<!--s:0184-->
+II. The threatened judgments brought upon him because he slighted the warning. No marvel that hardened sinners are not frightened from sin and to repentance by the threatenings of misery in another world, which is future and out of sight, when the certain prospect of misery in this world, the sinking of their estates and the ruin of their healths, will not restrain them from vicious courses.
+<!--/s:0184-->
+
+
+
+
+<!--s:0185-->
+1. See Jehoram here stripped of all his comforts. God <!--/s:0185-->*<!--s:0186-->stirred up the spirit of his neighbours<!--/s:0186-->*<!--s:0187--> against him, who had loved and feared Jehoshaphat, but hated and despised him, looking upon it as a scandalous thing for a nation to change their gods. Some occasion or other they took to quarrel with him, invaded his country, but, as it should seem, fought neither against small nor great, but the king's house only; they made directly to that, and <!--/s:0187-->*<!--s:0188-->carried away all the substance that was found in it.<!--/s:0188-->*<!--s:0189--> No mention is made of their carrying any away captive but the <!--/s:0189-->*<!--s:0190-->king's wives<!--/s:0190-->*<!--s:0191--> and <!--/s:0191-->*<!--s:0192-->his sons,<!--/s:0192-->* [<!--s:0193-->v. 17<!--/s:0193-->](osis:2Chr.21.17)<!--s:0194-->. Thus God made it evident that the controversy was with him and his house. Here it is only said, They <!--/s:0194-->*<!--s:0195-->carried away<!--/s:0195-->*<!--s:0196--> his sons; but we find (<!--/s:0196-->[<!--s:0197-->ch. xxii. 1<!--/s:0197-->](osis:2Chr.22.1)<!--s:0198-->) that they <!--/s:0198-->*<!--s:0199-->slew them all.<!--/s:0199-->*<!--s:0200--> Blood for blood. He had slain all his brethren, to strengthen himself; and now all his sons are slain but one, and so he is weakened. If he had not been of the house of David, that one would not have escaped. When Jeroboam's house, and Baasha's, and Ahab's, were destroyed, there was none left; but David's house must not be wholly extirpated, though sometimes wretchedly degenerated, because a blessing was in it, no less a blessing than that of the Messiah.
+<!--/s:0200-->
+
+
+
+
+<!--s:0201-->
+2. See him tormented with <!--/s:0201-->*<!--s:0202-->sore diseases and of long continuance,<!--/s:0202-->*<!--s:0203--> such as were threatened in the law against those that would not <!--/s:0203-->*<!--s:0204-->fear the Lord their God,<!--/s:0204-->* [<!--s:0205-->Deut. xxviii. 58, 59<!--/s:0205-->](osis:Deut.28.58-Deut.28.59)<!--s:0206-->. His disease was very grievous. It lay in his bowels, producing a continual griping, and with this there was a complication of other sore diseases. The affliction was moreover very tedious. Two years he continued ill, and could get no relief; for the disease was incurable, though he was in the prime of life, not forty years old. Asa, whose heart was perfect with God though in some instances he stepped aside, was diseased only in his feet; but Jehoram, whose heart was wicked, was struck in his inwards, and he that had no bowels of compassion towards his brethren was so plagued in his bowels that they fell out. Even good men, and those who are very dear to God, may be afflicted with diseases of this kind; but to them they are fatherly chastisements, and by the support of divine consolations the soul may dwell at ease even then when the body lies in pain. These sore diseases seized him just after his house was plundered and his wives and children were carried away. (1.) Perhaps his grief and anguish of mind for that calamity might occasion his sickness, or at least contribute to the heightening of it. (2.) By this sickness he was disabled to do any thing for the recovery of them or the revenge of the injury done him. (3.) It added, no doubt, very much to his grief, in his sickness, that he was deprived of the society of his wives and children and that all the substance of his house was carried away. To be sick and poor, sick and solitary, but especially to be sick and in sin, sick and under the curse of God, sick and destitute of grace to bear the affliction, and of comfort to counter-balance it—is a most deplorable case.
+<!--/s:0206-->
+
+
+
+
+<!--s:0207-->
+3. See him buried in disgrace. He reigned but eight years, and then <!--/s:0207-->*<!--s:0208-->departed without being desired,<!--/s:0208-->* [<!--s:0209-->v. 20<!--/s:0209-->](osis:2Chr.21.20)<!--s:0210-->. Nobody valued him while he lived, none lamented him when he died, but all wished that no greater loss might ever come to Jerusalem. To show what little affection or respect they had for him, they would not <!--/s:0210-->*<!--s:0211-->bury him in the sepulchres of the kings,<!--/s:0211-->*<!--s:0212--> as thinking him unworthy to be numbered among them who had governed so ill. The excluding of his body from the sepulchres of his fathers might be ordered by Providence as an intimation of the everlasting separation of the souls of the wicked after death, from the spirits of just men. This further disgrace they put upon him, that they <!--/s:0212-->*<!--s:0213-->made no burning for him, like the burning of his fathers,<!--/s:0213-->* [<!--s:0214-->v. 19<!--/s:0214-->](osis:2Chr.21.19)<!--s:0215-->. His memory was far from being sweet and precious to them, and therefore they did not honour it with any sweet odours or precious spices, though we may suppose that his dead body, after so long and loathsome a disease, needed something to perfume it. The generality of the people, though prone to idolatry, yet had no true kindness for their idolatrous kings. Wickedness and profaneness make men despicable even in the eyes of those who have but little religion themselves, while natural conscience itself often gives honour to those who are truly pious. Those that <!--/s:0215-->*<!--s:0216-->despise God shall be lightly esteemed,<!--/s:0216-->*<!--s:0217--> as Jehoram was.
+<!--/s:0217-->
+
