@@ -1,0 +1,26 @@
+name: Verify repository layout and published catalogue
+on:
+  push:
+    paths:
+      - '.github/workflows/repository-layout.yml'
+      - 'scripts/check_repository_layout.py'
+      - 'scripts/chapter_markdown.py'
+      - 'config/**'
+      - 'sources/**'
+      - 'modules/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/check_repository_layout.py --receipt "$RUNNER_TEMP/layout-receipt.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: layout-receipt
+          path: ${{ runner.temp }}/layout-receipt.json

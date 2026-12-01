@@ -23,3 +23,9 @@ The exact upstream OSIS and provenance are in `sources/original/`; the maintaine
 ## Compiled module
 
 `modules/mhc/` retains the metadata and verification records of published MHC 1.0.0. Compiled binaries are retrieved from the pinned public release on the central repository, verified against the exact ZIP and member hashes in [release payload receipt](migration/RELEASE_PAYLOAD_RECEIPT.json). The prior committed payload remains available in Git history. The native regression uses the verified downloaded baseline; no release was changed or republished. Standalone publication integration is still pending.
+
+Future reviewed translation masters belong in `sources/derived/`, named `mhc-<language>.osis.xml` (for French: `mhc-fr.osis.xml`). No derived edition has yet been created. Chapter manuscripts belong in `editions/`; release evidence in `modules/`. See [derived source policy](sources/derived/README.md).
+
+## Repository integrity
+
+`python scripts/check_repository_layout.py --receipt /tmp/layout-receipt.json` checks the frozen published source and manuscript hashes, active configuration paths, source/module layout and actual live central catalogue downloads. It is read-only and does not authorize publication. The original source status and historical witness rights remain separate concerns. Update the baseline pins only as part of an approved edition transition.
