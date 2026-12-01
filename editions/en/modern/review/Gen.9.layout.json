@@ -1,0 +1,149 @@
+{
+  "chapter": "Gen.9",
+  "headings": [
+    {
+      "slot": 47,
+      "level": 3,
+      "title": "God blesses Noah"
+    },
+    {
+      "slot": 66,
+      "level": 3,
+      "title": "The charter of the new world"
+    },
+    {
+      "slot": 69,
+      "level": 4,
+      "title": "The grants of the charter"
+    },
+    {
+      "slot": 70,
+      "level": 5,
+      "title": "The earth and its inhabitants"
+    },
+    {
+      "slot": 83,
+      "level": 5,
+      "title": "Dominion over the creatures"
+    },
+    {
+      "slot": 96,
+      "level": 5,
+      "title": "Food for humanity"
+    },
+    {
+      "slot": 106,
+      "level": 4,
+      "title": "The commands of the charter"
+    },
+    {
+      "slot": 109,
+      "level": 5,
+      "title": "The prohibition of blood"
+    },
+    {
+      "slot": 127,
+      "level": 5,
+      "title": "The sanctity of one's own life"
+    },
+    {
+      "slot": 131,
+      "level": 5,
+      "title": "The protection of human life"
+    },
+    {
+      "slot": 138,
+      "level": 5,
+      "title": "The punishment of murder"
+    },
+    {
+      "slot": 175,
+      "level": 3,
+      "title": "The establishment of the covenant"
+    },
+    {
+      "slot": 181,
+      "level": 3,
+      "title": "The purpose of the covenant"
+    },
+    {
+      "slot": 213,
+      "level": 3,
+      "title": "The rainbow as a seal of the covenant"
+    },
+    {
+      "slot": 277,
+      "level": 3,
+      "title": "Noah's family and occupation"
+    },
+    {
+      "slot": 291,
+      "level": 3,
+      "title": "Noah's sin and shame"
+    },
+    {
+      "slot": 320,
+      "level": 3,
+      "title": "Ham's disrespect"
+    },
+    {
+      "slot": 338,
+      "level": 3,
+      "title": "Shem and Japheth's reverence"
+    },
+    {
+      "slot": 362,
+      "level": 3,
+      "title": "Noah recovers"
+    },
+    {
+      "slot": 368,
+      "level": 3,
+      "title": "Noah prophesies"
+    },
+    {
+      "slot": 371,
+      "level": 4,
+      "title": "The curse of Canaan"
+    },
+    {
+      "slot": 391,
+      "level": 4,
+      "title": "The blessing of Shem and Japheth"
+    },
+    {
+      "slot": 392,
+      "level": 5,
+      "title": "Shem"
+    },
+    {
+      "slot": 418,
+      "level": 5,
+      "title": "Japheth"
+    },
+    {
+      "slot": 466,
+      "level": 3,
+      "title": "Noah's age and death"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 106,
+      "source": "this character",
+      "modern": "this charter",
+      "reason": "Probable transcription error in context; original unchanged."
+    },
+    {
+      "slots": [
+        371,
+        379,
+        389,
+        445,
+        455
+      ],
+      "note": "Preserved the author's historical and genealogical interpretations, including his discussion of Canaan and Japheth; no modern extrapolations or corrections."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

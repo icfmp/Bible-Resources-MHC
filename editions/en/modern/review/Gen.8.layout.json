@@ -1,0 +1,101 @@
+{
+  "chapter": "Gen.8",
+  "headings": [
+    {
+      "slot": 31,
+      "level": 3,
+      "title": "God remembers Noah"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "God's power over wind and water"
+    },
+    {
+      "slot": 59,
+      "level": 4,
+      "title": "The wind"
+    },
+    {
+      "slot": 72,
+      "level": 4,
+      "title": "The waters recede"
+    },
+    {
+      "slot": 103,
+      "level": 3,
+      "title": "The ark comes to rest"
+    },
+    {
+      "slot": 128,
+      "level": 3,
+      "title": "The raven and the dove"
+    },
+    {
+      "slot": 129,
+      "level": 4,
+      "title": "Revelation and ordinary means"
+    },
+    {
+      "slot": 134,
+      "level": 4,
+      "title": "Faith and patience"
+    },
+    {
+      "slot": 161,
+      "level": 3,
+      "title": "The dry ground"
+    },
+    {
+      "slot": 188,
+      "level": 3,
+      "title": "God releases Noah"
+    },
+    {
+      "slot": 211,
+      "level": 3,
+      "title": "Noah leaves the ark"
+    },
+    {
+      "slot": 229,
+      "level": 3,
+      "title": "Noah's thankfulness"
+    },
+    {
+      "slot": 242,
+      "level": 3,
+      "title": "God accepts Noah's sacrifice"
+    },
+    {
+      "slot": 245,
+      "level": 4,
+      "title": "A pleasing aroma"
+    },
+    {
+      "slot": 252,
+      "level": 4,
+      "title": "God's promise"
+    },
+    {
+      "slot": 256,
+      "level": 5,
+      "title": "The judgment will not be repeated"
+    },
+    {
+      "slot": 293,
+      "level": 5,
+      "title": "The regular course of nature"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 237,
+      "note": "Preserved Henry's interpretation of the additional seventh animal."
+    },
+    {
+      "slot": 212,
+      "note": "Preserved the Latin phrase with its source gloss."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

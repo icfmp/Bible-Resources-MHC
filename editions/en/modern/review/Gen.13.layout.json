@@ -1,0 +1,113 @@
+{
+  "chapter": "Gen.13",
+  "headings": [
+    {
+      "slot": 39,
+      "level": 3,
+      "title": "Abram's return"
+    },
+    {
+      "slot": 44,
+      "level": 3,
+      "title": "His wealth"
+    },
+    {
+      "slot": 65,
+      "level": 3,
+      "title": "His return to Bethel"
+    },
+    {
+      "slot": 74,
+      "level": 3,
+      "title": "His devotion"
+    },
+    {
+      "slot": 108,
+      "level": 3,
+      "title": "The occasion of the quarrel"
+    },
+    {
+      "slot": 130,
+      "level": 3,
+      "title": "The herdsmen"
+    },
+    {
+      "slot": 134,
+      "level": 3,
+      "title": "What aggravated the quarrel"
+    },
+    {
+      "slot": 137,
+      "level": 3,
+      "title": "The reconciliation"
+    },
+    {
+      "slot": 140,
+      "level": 4,
+      "title": "Abram's request for peace"
+    },
+    {
+      "slot": 143,
+      "level": 4,
+      "title": "His argument for peace"
+    },
+    {
+      "slot": 158,
+      "level": 4,
+      "title": "His proposal for peace"
+    },
+    {
+      "slot": 201,
+      "level": 3,
+      "title": "The attractiveness of the land"
+    },
+    {
+      "slot": 209,
+      "level": 3,
+      "title": "The wickedness of its inhabitants"
+    },
+    {
+      "slot": 254,
+      "level": 3,
+      "title": "When God renewed his promise"
+    },
+    {
+      "slot": 265,
+      "level": 3,
+      "title": "The promises themselves"
+    },
+    {
+      "slot": 266,
+      "level": 4,
+      "title": "The grant of the land"
+    },
+    {
+      "slot": 301,
+      "level": 4,
+      "title": "The promise of descendants"
+    },
+    {
+      "slot": 310,
+      "level": 3,
+      "title": "Abram's response"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        6,
+        7
+      ],
+      "note": "Redundant source comma removed from reference label, with destination retained."
+    },
+    {
+      "slot": 133,
+      "note": "Apparent grammatical error 'the pride and passion' rendered contextually."
+    },
+    {
+      "slot": 319,
+      "note": "Source reads 'confirming himself to the condition'; contextual reading 'conforming himself to' used."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

@@ -1,0 +1,129 @@
+{
+  "chapter": "Gen.6",
+  "headings": [
+    {
+      "slot": 29,
+      "level": 3,
+      "title": "The causes of corruption"
+    },
+    {
+      "slot": 71,
+      "level": 3,
+      "title": "God's Spirit will not always strive"
+    },
+    {
+      "slot": 72,
+      "level": 4,
+      "title": "God's resolution"
+    },
+    {
+      "slot": 79,
+      "level": 4,
+      "title": "The reason for his resolution"
+    },
+    {
+      "slot": 84,
+      "level": 4,
+      "title": "A reprieve"
+    },
+    {
+      "slot": 107,
+      "level": 3,
+      "title": "The corruption of the old world"
+    },
+    {
+      "slot": 112,
+      "level": 4,
+      "title": "The temptation to violence"
+    },
+    {
+      "slot": 123,
+      "level": 4,
+      "title": "The evidence of wickedness"
+    },
+    {
+      "slot": 153,
+      "level": 3,
+      "title": "God's displeasure"
+    },
+    {
+      "slot": 181,
+      "level": 3,
+      "title": "God's resolution to destroy the world"
+    },
+    {
+      "slot": 214,
+      "level": 3,
+      "title": "Noah finds favor"
+    },
+    {
+      "slot": 256,
+      "level": 3,
+      "title": "The universal spread of corruption"
+    },
+    {
+      "slot": 318,
+      "level": 3,
+      "title": "God's instructions to Noah"
+    },
+    {
+      "slot": 323,
+      "level": 4,
+      "title": "God discloses his purpose"
+    },
+    {
+      "slot": 342,
+      "level": 5,
+      "title": "The decree of destruction"
+    },
+    {
+      "slot": 356,
+      "level": 5,
+      "title": "The flood"
+    },
+    {
+      "slot": 377,
+      "level": 4,
+      "title": "God's covenant with Noah"
+    },
+    {
+      "slot": 386,
+      "level": 4,
+      "title": "God's sparing mercy"
+    },
+    {
+      "slot": 394,
+      "level": 5,
+      "title": "The construction of the ark"
+    },
+    {
+      "slot": 404,
+      "level": 5,
+      "title": "The promise of preservation"
+    },
+    {
+      "slot": 413,
+      "level": 4,
+      "title": "Noah as a type of Christ"
+    },
+    {
+      "slot": 438,
+      "level": 3,
+      "title": "Noah's faithful obedience"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 164,
+      "source_label": "Ps. cxv. 10",
+      "disposition": "Preserved the source label as Ps. 115:10; possible erroneous citation, needs source collation."
+    },
+    {
+      "slot": 403,
+      "source": "habi/tations",
+      "modern": "dwellings",
+      "reason": "Probable transcription error; classic remains unchanged."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

@@ -1,0 +1,117 @@
+{
+  "chapter": "Gen.14",
+  "headings": [
+    {
+      "slot": 51,
+      "level": 3,
+      "title": "The parties to the war"
+    },
+    {
+      "slot": 52,
+      "level": 3,
+      "title": "The occasion of the war"
+    },
+    {
+      "slot": 53,
+      "level": 3,
+      "title": "Its progress and outcome"
+    },
+    {
+      "slot": 95,
+      "level": 3,
+      "title": "News of Lot's distress"
+    },
+    {
+      "slot": 100,
+      "level": 3,
+      "title": "Abram's preparations"
+    },
+    {
+      "slot": 111,
+      "level": 3,
+      "title": "His allies"
+    },
+    {
+      "slot": 114,
+      "level": 3,
+      "title": "His courage and prudence"
+    },
+    {
+      "slot": 121,
+      "level": 3,
+      "title": "His success"
+    },
+    {
+      "slot": 127,
+      "level": 4,
+      "title": "The rescue of Lot"
+    },
+    {
+      "slot": 136,
+      "level": 4,
+      "title": "The rescue of the other captives"
+    },
+    {
+      "slot": 165,
+      "level": 3,
+      "title": "Who Melchizedek was"
+    },
+    {
+      "slot": 185,
+      "level": 3,
+      "title": "What he did"
+    },
+    {
+      "slot": 190,
+      "level": 3,
+      "title": "What he said"
+    },
+    {
+      "slot": 212,
+      "level": 3,
+      "title": "What Abram did for him"
+    },
+    {
+      "slot": 237,
+      "level": 3,
+      "title": "The king of Sodom's offer"
+    },
+    {
+      "slot": 245,
+      "level": 3,
+      "title": "Abram's refusal"
+    },
+    {
+      "slot": 250,
+      "level": 4,
+      "title": "His solemn oath"
+    },
+    {
+      "slot": 273,
+      "level": 4,
+      "title": "His reason"
+    },
+    {
+      "slot": 276,
+      "level": 4,
+      "title": "His exceptions"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 56,
+      "note": "Latin maxim retained in the source spelling; English gloss modernized."
+    },
+    {
+      "slots": [
+        51,
+        52,
+        171,
+        182,
+        184
+      ],
+      "note": "Author's historical, genealogical, and interpretive claims retained without harmonization."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

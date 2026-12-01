@@ -1,0 +1,178 @@
+{
+  "chapter": "Gen.15",
+  "headings": [
+    {
+      "slot": 19,
+      "level": 3,
+      "title": "The time of the covenant"
+    },
+    {
+      "slot": 24,
+      "level": 3,
+      "title": "The manner of revelation"
+    },
+    {
+      "slot": 29,
+      "level": 3,
+      "title": "God's assurance of favor"
+    },
+    {
+      "slot": 30,
+      "level": 4,
+      "title": "Called by name"
+    },
+    {
+      "slot": 38,
+      "level": 4,
+      "title": "Do not fear"
+    },
+    {
+      "slot": 48,
+      "level": 4,
+      "title": "Shield and reward"
+    },
+    {
+      "slot": 80,
+      "level": 3,
+      "title": "Abram's complaint"
+    },
+    {
+      "slot": 124,
+      "level": 3,
+      "title": "God's gracious answer"
+    },
+    {
+      "slot": 143,
+      "level": 3,
+      "title": "Faith counted for righteousness"
+    },
+    {
+      "slot": 189,
+      "level": 3,
+      "title": "God's purpose concerning the land"
+    },
+    {
+      "slot": 194,
+      "level": 4,
+      "title": "Who God is"
+    },
+    {
+      "slot": 198,
+      "level": 4,
+      "title": "What God had done"
+    },
+    {
+      "slot": 214,
+      "level": 4,
+      "title": "What God intended to do"
+    },
+    {
+      "slot": 237,
+      "level": 3,
+      "title": "Abram asks for a sign"
+    },
+    {
+      "slot": 255,
+      "level": 3,
+      "title": "Preparation of the sacrifice"
+    },
+    {
+      "slot": 286,
+      "level": 3,
+      "title": "The time of the revelation"
+    },
+    {
+      "slot": 299,
+      "level": 3,
+      "title": "Preparation for the revelation"
+    },
+    {
+      "slot": 316,
+      "level": 3,
+      "title": "The prediction"
+    },
+    {
+      "slot": 317,
+      "level": 4,
+      "title": "The sufferings of Abram's descendants"
+    },
+    {
+      "slot": 344,
+      "level": 4,
+      "title": "The judgment of their enemies"
+    },
+    {
+      "slot": 357,
+      "level": 4,
+      "title": "Deliverance from Egypt"
+    },
+    {
+      "slot": 366,
+      "level": 4,
+      "title": "Settlement in Canaan"
+    },
+    {
+      "slot": 380,
+      "level": 4,
+      "title": "Abram's peaceful death"
+    },
+    {
+      "slot": 430,
+      "level": 3,
+      "title": "The covenant ratified"
+    },
+    {
+      "slot": 433,
+      "level": 4,
+      "title": "The smoking furnace"
+    },
+    {
+      "slot": 444,
+      "level": 4,
+      "title": "The burning lamp"
+    },
+    {
+      "slot": 457,
+      "level": 4,
+      "title": "Confirmation by sacrifice"
+    },
+    {
+      "slot": 468,
+      "level": 3,
+      "title": "The covenant repeated and explained"
+    },
+    {
+      "slot": 476,
+      "level": 4,
+      "title": "The grant repeated"
+    },
+    {
+      "slot": 488,
+      "level": 4,
+      "title": "The extent of the grant"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        123,
+        259,
+        322,
+        400
+      ],
+      "note": "Apparent source typos ('a eye', 'thought', 'suffers', 'is his days') rendered according to context."
+    },
+    {
+      "slots": [
+        134,
+        198,
+        295,
+        336,
+        343,
+        498
+      ],
+      "note": "The author's chronological and historical interpretations retained without harmonization."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

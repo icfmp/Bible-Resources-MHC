@@ -1,0 +1,132 @@
+{
+  "chapter": "Gen.12",
+  "headings": [
+    {
+      "slot": 21,
+      "level": 3,
+      "title": "The circumstances of Abram's call"
+    },
+    {
+      "slot": 34,
+      "level": 3,
+      "title": "A command that tested him"
+    },
+    {
+      "slot": 38,
+      "level": 4,
+      "title": "Leaving his country and family"
+    },
+    {
+      "slot": 59,
+      "level": 4,
+      "title": "Trusting God's direction"
+    },
+    {
+      "slot": 68,
+      "level": 3,
+      "title": "God's promises"
+    },
+    {
+      "slot": 135,
+      "level": 3,
+      "title": "Abram's obedience"
+    },
+    {
+      "slot": 147,
+      "level": 4,
+      "title": "His age"
+    },
+    {
+      "slot": 150,
+      "level": 4,
+      "title": "His companions and possessions"
+    },
+    {
+      "slot": 169,
+      "level": 4,
+      "title": "Arrival in Canaan"
+    },
+    {
+      "slot": 200,
+      "level": 3,
+      "title": "Little comfort in the land"
+    },
+    {
+      "slot": 220,
+      "level": 3,
+      "title": "Abundant comfort in God"
+    },
+    {
+      "slot": 221,
+      "level": 4,
+      "title": "God's gracious appearance"
+    },
+    {
+      "slot": 234,
+      "level": 4,
+      "title": "Abram's worship"
+    },
+    {
+      "slot": 257,
+      "level": 3,
+      "title": "The famine"
+    },
+    {
+      "slot": 270,
+      "level": 3,
+      "title": "The journey to Egypt"
+    },
+    {
+      "slot": 279,
+      "level": 3,
+      "title": "Abram's fault"
+    },
+    {
+      "slot": 323,
+      "level": 3,
+      "title": "Sarai's danger"
+    },
+    {
+      "slot": 334,
+      "level": 3,
+      "title": "Sarai's deliverance"
+    },
+    {
+      "slot": 335,
+      "level": 4,
+      "title": "God chastises Pharaoh"
+    },
+    {
+      "slot": 336,
+      "level": 4,
+      "title": "Pharaoh's rebuke and dismissal"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        68,
+        85
+      ],
+      "note": "Apparent source grammatical omission and typo ('they progenitors') rendered according to context; source unchanged."
+    },
+    {
+      "slots": [
+        124,
+        126,
+        176,
+        178,
+        240,
+        242,
+        290,
+        292
+      ],
+      "note": "Source chronological dates preserved, including the differing dates 1920 and 1921."
+    },
+    {
+      "slot": 369,
+      "note": "The author's chronological statement of 430 years is retained without harmonization."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

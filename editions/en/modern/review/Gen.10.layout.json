@@ -1,0 +1,73 @@
+{
+  "chapter": "Gen.10",
+  "headings": [
+    {
+      "slot": 31,
+      "level": 3,
+      "title": "The descendants of Japheth"
+    },
+    {
+      "slot": 64,
+      "level": 3,
+      "title": "Nimrod"
+    },
+    {
+      "slot": 74,
+      "level": 4,
+      "title": "A great hunter"
+    },
+    {
+      "slot": 95,
+      "level": 4,
+      "title": "A great ruler"
+    },
+    {
+      "slot": 100,
+      "level": 4,
+      "title": "A great builder"
+    },
+    {
+      "slot": 126,
+      "level": 3,
+      "title": "The descendants of Canaan"
+    },
+    {
+      "slot": 171,
+      "level": 3,
+      "title": "The descendants of Shem"
+    },
+    {
+      "slot": 172,
+      "level": 4,
+      "title": "Shem's titles"
+    },
+    {
+      "slot": 177,
+      "level": 5,
+      "title": "The father of Eber"
+    },
+    {
+      "slot": 206,
+      "level": 5,
+      "title": "The brother of Japheth"
+    },
+    {
+      "slot": 216,
+      "level": 4,
+      "title": "The meaning of Peleg's name"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 7,
+      "source": "Is is",
+      "modern": "It is",
+      "reason": "Probable transcription error; original unchanged."
+    },
+    {
+      "slot": 31,
+      "note": "The reference to 'this island of ours' is Henry's historical reference to Britain; retained without interpolating the author's meaning."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}
