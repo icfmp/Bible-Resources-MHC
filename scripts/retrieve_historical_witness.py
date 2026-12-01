@@ -33,12 +33,37 @@ def download(repo,release_id,name,expected,out):
             subprocess.run(["gh","api","-H","Accept: application/octet-stream",f"repos/{repo}/releases/assets/{a['id']}"],stdout=f,check=True)
         if p.stat().st_size!=a["size"] or sha(p)!=expected:raise ValueError("Downloaded archival asset hash mismatch")
         p.replace(out)
+def direct_asset(repo,r,out):
+    expected=r["sha256"]
+    out.parent.mkdir(parents=True,exist_ok=True)
+    if out.exists():
+        if sha(out)!=expected:raise ValueError("Existing output has wrong hash")
+        return
+    with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
+        f=Path(tmp)/"chapter.pdf"
+        with f.open("wb") as stream:
+            subprocess.run(["gh","api","-H","Accept: application/octet-stream",f"repos/{repo}/releases/assets/{r['asset_id']}"],stdout=stream,check=True)
+        if sha(f)!=expected or f.stat().st_size!=r["bytes"]:raise ValueError("Direct asset digest mismatch")
+        f.replace(out)
+
+def copy_verified(src,out,expected):
+    if sha(src)!=expected:raise ValueError("Local chapter digest mismatch")
+    out.parent.mkdir(parents=True,exist_ok=True)
+    if out.exists():
+        if sha(out)!=expected:raise ValueError("Existing output has wrong hash")
+        return
+    with tempfile.TemporaryDirectory(dir=out.parent) as tmp:
+        f=Path(tmp)/"chapter.pdf"
+        shutil.copyfile(src,f)
+        f.replace(out)
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     selection=p.add_mutually_exclusive_group(required=True)
     selection.add_argument("--chapter")
     selection.add_argument("--original",action="store_true")
     p.add_argument("--volume",type=int)
+    p.add_argument("--exact",action="store_true",help="Use exact native-resolution MHC PDF rather than the smaller reading derivative.")
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--cache",type=Path,default=Path.home()/".cache"/"bible-resources-witness")
     a=p.parse_args()
@@ -66,6 +91,20 @@ def main():
         k=a.chapter
         if k not in m["chapters"]:p.error("Unknown OSIS chapter ID")
         r=m["chapters"][k]
+        local=ROOT/"witnesses/pdf/chapters"/(k+".pdf")
+        if concise and local.is_file():
+            copy_verified(local,a.out,r["sha256"])
+            print(f"Verified local chapter: {a.out} ({sha(a.out)})")
+            return
+        reading=ROOT/"witnesses/reading-pdfs/DIRECT_RECEIPT.json"
+        if not concise and not a.exact and reading.is_file():
+            direct=json.loads(reading.read_text())
+            if not direct["all_direct_assets_verified"] or direct["chapter_count"]!=1189:raise ValueError("Unverified reading collection")
+            d=direct["chapters"][k]
+            if d["native_pdf_sha256"]!=r["pdf_sha256"]:raise ValueError("Reading derivative has wrong native source")
+            direct_asset(repo,d,a.out)
+            print(f"Verified reading derivative (220 dpi): {a.out} ({sha(a.out)})")
+            return
         found=[(name,x) for name,x in m["archives"].items() if k in x["chapters"]]
         if len(found)!=1:raise ValueError("Missing or duplicate chapter archive")
         name,archive=found[0]
