@@ -1,0 +1,23 @@
+name: Verify public release payloads against local baselines
+on:
+  push:
+    paths:
+      - '.github/workflows/release-payload-verification.yml'
+      - 'scripts/retrieve_release_payload.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download exact releases and compare all files
+        run: python scripts/retrieve_release_payload.py --receipt "$RUNNER_TEMP/release-payload-receipt.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-payload-receipt
+          path: ${{ runner.temp }}/release-payload-receipt.json
