@@ -22,4 +22,4 @@ The exact upstream OSIS and provenance are in `sources/original/`; the maintaine
 
 ## Compiled module
 
-`modules/mhc/` contains the exact currently published MHC 1.0.0 SWORD payload and its release evidence. Local module directory names follow lowercase SWORD IDs; upstream and central catalogue resource identifiers remain unchanged. The retained payload is a regression baseline, not an original source. Remove it from Git only after independent release-based retrieval and regression verification are available and distribution integration is approved.
+`modules/mhc/` retains the metadata and verification records of published MHC 1.0.0. Compiled binaries are retrieved from the pinned public release on the central repository, verified against the exact ZIP and member hashes in [release payload receipt](migration/RELEASE_PAYLOAD_RECEIPT.json). The prior committed payload remains available in Git history. The native regression uses the verified downloaded baseline; no release was changed or republished. Standalone publication integration is still pending.

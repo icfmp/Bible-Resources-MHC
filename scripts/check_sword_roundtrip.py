@@ -11,13 +11,14 @@ import tempfile
 from lxml import etree
 
 import chapter_markdown as cm
+from retrieve_release_payload import retrieve
 
 ROOT = cm.ROOT
 HELPERS = ROOT / "archive/shared-toolchain/scripts"
 SOURCE, PIN, VERSION = cm.PINS["en/classic"]
 SOURCE = ROOT / SOURCE
 MANUSCRIPTS = ROOT / "editions/en/classic"
-PUBLISHED = ROOT / "modules/mhc/payload"
+RELEASE_PLAN = ROOT / "config/release-plans/mhc-1.0.0.json"
 
 def sha(path):
     with open(path, "rb") as f:
@@ -27,11 +28,11 @@ def execute(args, output, env=None, timeout=300):
     with open(output, "wb") as f:
         subprocess.run(args, stdout=f, stderr=subprocess.PIPE, env=env, check=True, timeout=timeout)
 
-def compile_module(src, root, work):
+def compile_module(src, root, work, published):
     data = root / "modules/comments/zcom4/mhc"
     data.mkdir(parents=True)
     (root / "mods.d").mkdir()
-    shutil.copyfile(PUBLISHED / "mods.d/mhc.conf", root / "mods.d/mhc.conf")
+    shutil.copyfile(published / "mods.d/mhc.conf", root / "mods.d/mhc.conf")
     execute(["osis2mod", str(data), str(src), "-C", "-z", "z", "-s", "4", "-b", "3", "-v", "KJV", "-N"], work / (root.name + ".compiler.log"))
 
 def inspect(root, work, raw, index):
@@ -56,9 +57,10 @@ def main():
     actual = {p.stem:sha(p) for p in MANUSCRIPTS.glob("*.md")}
     assert history["template_sha256"] == PIN and expected == actual
     proof = json.loads((ROOT / "modules/mhc/RELEASE_ARTIFACT_PROOF.json").read_text())
-    assert {str(p.relative_to(PUBLISHED)):sha(p) for p in sorted(PUBLISHED.rglob("*")) if p.is_file()} == proof["member_sha256"]
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
+        published = tmp / "published"
+        retrieve(RELEASE_PLAN, published, proof["member_sha256"])
         (tmp / "isolated-home").mkdir()
         ledger = tmp / "ledger.json"
         ledger.write_text(json.dumps({"template_sha256":PIN,"reviewed_manuscript_sha256":expected,"outside_chapter_text_and_header_reviewed":True,"scope":"test-only replay of published edition"}))
@@ -73,9 +75,9 @@ def main():
             subprocess.run(["g++","-std=c++17","-O2","-I/usr/include/sword",str(HELPERS/name),"-o",str(out),"-lsword"],check=True)
         regenerated = tmp / "regenerated"
         baseline = tmp / "baseline"
-        compile_module(rebuilt,regenerated,tmp)
-        compile_module(SOURCE,baseline,tmp)
-        reports = {k:inspect(p,tmp,raw,index) for k,p in [("published",PUBLISHED),("compiled_original",baseline),("compiled_markdown",regenerated)]}
+        compile_module(rebuilt,regenerated,tmp,published)
+        compile_module(SOURCE,baseline,tmp,published)
+        reports = {k:inspect(p,tmp,raw,index) for k,p in [("published",published),("compiled_original",baseline),("compiled_markdown",regenerated)]}
         checks = {}
         for kind in ("raw","index","links","member"):
             key = kind+"_sha256"

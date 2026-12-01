@@ -57,24 +57,29 @@ def retrieve(plan_path, dest, expected_members=None):
             "member_sha256": members}
 
 def check_all(receipt):
+    baseline = json.loads((ROOT / "migration/RELEASE_PAYLOAD_RECEIPT.json").read_text())
+    pinned = {r["tag"]: r for r in baseline["records"]}
     records = []
     with tempfile.TemporaryDirectory() as tmp:
         for path in sorted((ROOT / "config/release-plans").glob("*.json")):
             plan = json.loads(path.read_text())
+            pin = pinned[plan["tag"]]
+            if (not pin["local_members_equal"] or
+                    plan["package_sha256"] != pin["package_sha256"] or
+                    plan["package_size_bytes"] != pin["package_size_bytes"]):
+                raise ValueError(f"Release plan differs from verified baseline: {plan['tag']}")
             local = (ROOT / plan["editorial_path"]).parent / "payload"
-            if not local.is_dir():
-                raise ValueError(f"Missing comparison payload: {local}")
-            expected = {p.relative_to(local).as_posix(): sha(p.read_bytes())
-                        for p in sorted(local.rglob("*")) if p.is_file()}
-            if not expected:
-                raise ValueError(f"Empty comparison payload: {local}")
-            r = retrieve(path, Path(tmp) / plan["tag"], expected)
+            if local.exists():
+                expected = {p.relative_to(local).as_posix(): sha(p.read_bytes())
+                            for p in sorted(local.rglob("*")) if p.is_file()}
+                if expected != pin["member_sha256"]:
+                    raise ValueError(f"Local payload differs: {local}")
+            r = retrieve(path, Path(tmp) / plan["tag"], pin["member_sha256"])
             r["release_plan"] = path.relative_to(ROOT).as_posix()
-            r["local_payload"] = local.relative_to(ROOT).as_posix()
-            r["local_members_equal"] = True
+            r["verified_baseline_members_equal"] = True
             records.append(r)
-    if not records:
-        raise ValueError("No release plans found")
+    if not records or {r["tag"] for r in records} != set(pinned):
+        raise ValueError("Release plan inventory differs from verified baseline")
     result = {"schema": 1, "records": records, "publication": False}
     Path(receipt).write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2))
