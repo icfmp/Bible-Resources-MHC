@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "scope": "isolated translation pilot, not production edition",
+  "chapter": "Ps.117",
+  "source_path": "editions/en/classic/Ps.117.md",
+  "source_git_blob": "16c964e3c3fbc6dfd054af227dfaba3928bafa0a",
+  "source_words": 955,
+  "target_words": 948,
+  "slots": 84,
+  "source_reference_occurrences": 15,
+  "translation_pass": "complete",
+  "same_editor_review": "pending",
+  "independent_editorial_review": false,
+  "publication": false
+}
