@@ -11,7 +11,6 @@ import json
 from pathlib import Path
 import re
 from lxml import etree
-from copy import deepcopy
 from dataclasses import dataclass
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,56 +34,69 @@ def load(path, sha):
 
 @dataclass(frozen=True)
 class MilestoneChapter:
-    nodes: tuple
+    events: tuple
 
     def itertext(self):
-        for i, node in enumerate(self.nodes):
-            yield from node.itertext()
-            if i != len(self.nodes)-1 and node.tail:
-                yield node.tail
+        for node, kind in self.events:
+            if kind in ("text", "tail"):
+                value = getattr(node, kind)
+                if value:
+                    yield value
+
+def events(root):
+    """Document-order events, including tails and non-element nodes."""
+    yield root, "open"
+    if isinstance(root.tag, str):
+        yield root, "text"
+        for child in root:
+            yield from events(child)
+            yield child, "tail"
+    yield root, "close"
 
 def canonical_unit(unit):
     if not isinstance(unit, MilestoneChapter):
         return etree.tostring(unit, method="c14n", with_comments=True)
-    wrapper = etree.Element("chapter-view")
-    for i, original in enumerate(unit.nodes):
-        node = deepcopy(original)
-        if i == len(unit.nodes)-1:
-            node.tail = None
-        wrapper.append(node)
-    return etree.tostring(wrapper, method="c14n", with_comments=True)
+    values = []
+    for node, kind in unit.events:
+        if kind in ("text", "tail"):
+            values.append((kind, getattr(node, kind)))
+        elif isinstance(node.tag, str):
+            values.append((kind, node.tag, sorted(node.attrib.items()), sorted((str(k),v) for k,v in node.nsmap.items())))
+        else:
+            values.append((kind, etree.tostring(node, encoding="unicode", with_tail=False)))
+    return json.dumps(values, ensure_ascii=False).encode("utf-8")
 
 def chapters(root):
     result = {}
     containers = set()
     active = None
-    for n in root.iter():
-        if n.tag != OSIS + "chapter" and not (n.tag == OSIS + "div" and n.get("type") == "chapter"):
-            continue
-        sid, eid = n.get("sID"), n.get("eID")
-        if sid or eid:
+    active_events = []
+    for n, kind in events(root):
+        is_chapter = n.tag == OSIS + "chapter" or (n.tag == OSIS + "div" and n.get("type") == "chapter")
+        if kind == "open" and is_chapter:
+            sid, eid = n.get("sID"), n.get("eID")
             if sid and not eid:
-                if active is not None or not KEY.fullmatch(sid) or sid in result or n.get("osisID", sid) != sid:
+                if active is not None or not KEY.fullmatch(sid) or sid in result or n.get("osisID", sid) != sid or any(a in containers for a in n.iterancestors()):
                     raise ValueError(f"Invalid or nested chapter start {sid}")
-                active = (sid, n)
+                active = sid
+                active_events = []
             elif eid and not sid:
-                if active is None or active[0] != eid or active[1].getparent() is not n.getparent():
-                    raise ValueError(f"Unpaired or cross-parent chapter milestone {eid}")
-                first = active[1]
-                siblings = list(first.getparent())
-                a, b = siblings.index(first), siblings.index(n)
-                if a >= b:
-                    raise ValueError(f"Invalid milestone order {eid}")
-                result[eid] = MilestoneChapter(tuple(siblings[a:b+1]))
-                active = None
-            else:
+                if active != eid:
+                    raise ValueError(f"Unpaired chapter milestone {eid}")
+            elif sid or eid:
                 raise ValueError("Both chapter milestone attributes present")
-            continue
-        key = n.get("osisID", "")
-        if active is not None or not KEY.fullmatch(key) or key in result or any(a in containers for a in n.iterancestors()):
-            raise ValueError(f"Invalid chapter {key}")
-        result[key] = n
-        containers.add(n)
+            else:
+                key = n.get("osisID", "")
+                if active is not None or not KEY.fullmatch(key) or key in result or any(a in containers for a in n.iterancestors()):
+                    raise ValueError(f"Invalid chapter {key}")
+                result[key] = n
+                containers.add(n)
+        if active is not None:
+            active_events.append((n, kind))
+            if kind == "close" and is_chapter and n.get("eID"):
+                result[active] = MilestoneChapter(tuple(active_events))
+                active = None
+                active_events = []
     if active is not None or len(result) != 1189:
         raise ValueError(f"Unexpected chapter count or unclosed milestone: {len(result)}")
     return result
@@ -105,9 +117,9 @@ def project(key, root):
         slots.append((owner, attr, value))
         # HTML-escape text, not the structural markers.
         parts.append(f"<!--s:{i:04d}-->{html.escape(value, quote=False)}<!--/s:{i:04d}-->")
-    def visit(n, top=False):
+    def decorate(n, top=False):
         if not isinstance(n.tag, str):
-            return
+            return "", ""
         tag = etree.QName(n).localname
         ref = n.get("annotateRef") or n.get("osisID") or ""
         prefix = suffix = ""
@@ -133,6 +145,11 @@ def project(key, root):
             prefix = suffix = marker
         elif tag in ("lb", "milestone"):
             suffix = "\n" if tag == "lb" or n.get("type") == "line" else ""
+        return prefix, suffix
+    def visit(n, top=False):
+        if not isinstance(n.tag, str):
+            return
+        prefix, suffix = decorate(n, top)
         parts.append(prefix)
         add(n, "text")
         for child in n:
@@ -140,10 +157,13 @@ def project(key, root):
             add(child, "tail")
         parts.append(suffix)
     if isinstance(root, MilestoneChapter):
-        for i, n in enumerate(root.nodes):
-            visit(n, True)
-            if i != len(root.nodes)-1:
-                add(n, "tail")
+        for n, kind in root.events:
+            if kind in ("text", "tail"):
+                add(n, kind)
+            elif kind == "open":
+                parts.append(decorate(n)[0])
+            elif kind == "close":
+                parts.append(decorate(n)[1])
     else:
         visit(root, True)
     return "".join(parts) + "\n", slots
@@ -168,31 +188,20 @@ def apply(key, node, text, require_identity=False):
     return len(slots)
 
 def outside_inventory(root, chapter_nodes):
-    ids, internal_tails, outside_tails = set(), set(), []
+    covered = set()
     for unit in chapter_nodes:
-        if isinstance(unit, MilestoneChapter):
-            ids.update(unit.nodes)
-            internal_tails.update(unit.nodes[:-1])
-            outside_tails.append(unit.nodes[-1])
-        else:
-            ids.add(unit)
-            outside_tails.append(unit)
+        ev = unit.events if isinstance(unit, MilestoneChapter) else events(unit)
+        for node, kind in ev:
+            if kind in ("text", "tail"):
+                covered.add((node, kind))
     result = []
-    for node in root.iter():
-        if node in ids or any(parent in ids for parent in node.iterancestors()):
+    for node, kind in events(root):
+        if kind not in ("text", "tail") or (node, kind) in covered:
             continue
-        if not isinstance(node.tag, str):
-            continue
-        for attr in ("text", "tail"):
-            value = getattr(node, attr)
-            if value and value.strip():
-                result.append({"xpath": root.getroottree().getpath(node), "slot": attr,
-                               "sha256": digest(value.encode("utf-8")), "characters": len(value)})
-    # Chapter-container tails are outside the chapter itself.
-    for node in outside_tails:
-        if node.tail and node.tail.strip():
-            result.append({"xpath": root.getroottree().getpath(node), "slot": "tail",
-                           "sha256": digest(node.tail.encode()), "characters": len(node.tail)})
+        value = getattr(node, kind)
+        if value and value.strip():
+            result.append({"xpath": root.getroottree().getpath(node), "slot": kind,
+                           "sha256": digest(value.encode("utf-8")), "characters": len(value)})
     return result
 
 def export_all():
