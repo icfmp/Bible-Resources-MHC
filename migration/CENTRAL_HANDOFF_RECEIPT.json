@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "central_commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+  "dedicated_build_run": 46746841226,
+  "modules": [
+    {
+      "category": "commentary",
+      "driver": "zCom4",
+      "frozen_historical_evidence_verified": false,
+      "historical_github_asset_sha256": null,
+      "historical_github_asset_verified_online": false,
+      "native_payload_member_identity_verified": true,
+      "package_sha256": "f501403e520b8e35b8fc14438950561ec2e7f266b165e4b151a0606cf38dda7e",
+      "package_size_bytes": 16409097,
+      "public_download_checked": false,
+      "release_authorization_verified_in_current_plan": true,
+      "release_route": "current_reviewed_plan",
+      "release_tag": "mhc-1.0.0",
+      "resource_id": "mhc-crosswire",
+      "source_rights_approved_in_pinned_module": true,
+      "source_validation_sha256": "aa5cab059f54e77270900addaf684ff86aa497af25ed5d33768729ccf37c2f75",
+      "sword_id": "MHC",
+      "versification": "KJV",
+      "version": "1.0.0"
+    }
+  ],
+  "central_preflight_sha256": "9905cda8f5bdd15d48b7f07ef82e79b39f80a4d06d11a33ae1cde39d1732a016",
+  "source_and_payload_exact": true,
+  "publication": false,
+  "catalogue_cutover": false,
+  "verification_run": 46747896189,
+  "verified_commit": "bcbed5a38a6313ff2c3d1349af994e7bfdca835d"
+}
