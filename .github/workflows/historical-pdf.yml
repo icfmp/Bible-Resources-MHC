@@ -1,0 +1,27 @@
+name: Verify historical chapter PDF extraction
+on:
+  push:
+    paths:
+      - '.github/workflows/historical-pdf.yml'
+      - 'scripts/extract_historical_pdf.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq
+          timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 install -y djvulibre-bin
+          python -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
+      - name: Extract Genesis 1 and 2, including shared boundary page
+        run: python scripts/extract_historical_pdf.py --volume 1 --chapter Gen.1 --chapter Gen.2 --work "$RUNNER_TEMP/extract" --receipt "$RUNNER_TEMP/pdf-receipt.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-pdf-pilot-receipt
+          path: ${{ runner.temp }}/pdf-receipt.json
