@@ -1,0 +1,272 @@
+{
+  "schema": 2,
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "corpus": {
+    "chapters": 1189,
+    "words": 7304504,
+    "word_count_definition": "Unicode alphanumeric lexical tokens with internal apostrophes/hyphens, across editable slots",
+    "slots": 549017,
+    "paragraphs": 31495,
+    "references": 69172,
+    "notes": 32,
+    "titles": 3439,
+    "min_words": 955,
+    "median_words": 5217,
+    "p90_words": 10526,
+    "p95_words": 14851,
+    "max_words": 40080,
+    "longest_chapters": [
+      {
+        "chapter": "Ps.119",
+        "words": 40080,
+        "slots": 2644,
+        "paragraphs": 288,
+        "references": 198,
+        "notes": 0,
+        "titles": 22,
+        "longest_slot_words": 551,
+        "markdown_sha256": "68faf65e85d75b552ef380431f612175d93bc06bcd38c6bc8f8f56df71fc2b07"
+      },
+      {
+        "chapter": "John.8",
+        "words": 30854,
+        "slots": 3320,
+        "paragraphs": 175,
+        "references": 299,
+        "notes": 0,
+        "titles": 7,
+        "longest_slot_words": 167,
+        "markdown_sha256": "176700e3217945e25c994a2b913ce279def9d62867d90042c55c09373b4a1361"
+      },
+      {
+        "chapter": "Matt.26",
+        "words": 28015,
+        "slots": 2151,
+        "paragraphs": 212,
+        "references": 297,
+        "notes": 0,
+        "titles": 10,
+        "longest_slot_words": 196,
+        "markdown_sha256": "019fd08d546de0373b22359210bc1f269dfd961043596df5fd5b533015487b81"
+      },
+      {
+        "chapter": "Matt.27",
+        "words": 27618,
+        "slots": 2693,
+        "paragraphs": 184,
+        "references": 231,
+        "notes": 0,
+        "titles": 6,
+        "longest_slot_words": 216,
+        "markdown_sha256": "71d21e582f6baf12c1cdfa1babe85c50e8793eef8f35b156c5e221ae5d3e1b07"
+      },
+      {
+        "chapter": "John.11",
+        "words": 24914,
+        "slots": 2129,
+        "paragraphs": 137,
+        "references": 174,
+        "notes": 0,
+        "titles": 4,
+        "longest_slot_words": 220,
+        "markdown_sha256": "4988095e20099412032398d049358913680bf21358c52857749bbce806d90d2e"
+      },
+      {
+        "chapter": "John.6",
+        "words": 24484,
+        "slots": 2920,
+        "paragraphs": 119,
+        "references": 238,
+        "notes": 0,
+        "titles": 5,
+        "longest_slot_words": 200,
+        "markdown_sha256": "033201492c1e514a345a8de826937d1efca8aba96f0cee974b58f9bd6580ae71"
+      },
+      {
+        "chapter": "John.1",
+        "words": 24261,
+        "slots": 2881,
+        "paragraphs": 125,
+        "references": 264,
+        "notes": 0,
+        "titles": 8,
+        "longest_slot_words": 241,
+        "markdown_sha256": "9037cfd25587b3bb3083f2c5a15318616a4bdf3fce2082861193a3f91ea02fa1"
+      },
+      {
+        "chapter": "Matt.24",
+        "words": 23591,
+        "slots": 2008,
+        "paragraphs": 162,
+        "references": 339,
+        "notes": 0,
+        "titles": 3,
+        "longest_slot_words": 329,
+        "markdown_sha256": "87cd3a990d81340dcc5afca71bff68e268f6c2fa1ace5ae1294fab0996bf326e"
+      },
+      {
+        "chapter": "Luke.1",
+        "words": 23204,
+        "slots": 2907,
+        "paragraphs": 137,
+        "references": 215,
+        "notes": 0,
+        "titles": 7,
+        "longest_slot_words": 139,
+        "markdown_sha256": "a12638580a89f3f49a7984571758da21581d8cbc50cd97fe14320495c8d81753"
+      },
+      {
+        "chapter": "Matt.5",
+        "words": 23024,
+        "slots": 2190,
+        "paragraphs": 124,
+        "references": 244,
+        "notes": 0,
+        "titles": 9,
+        "longest_slot_words": 201,
+        "markdown_sha256": "32b29085b28b9f1656da4cb5f82b0535aa3e89c4422ac9ea4af144dcb0996f21"
+      }
+    ],
+    "chapters_over_10000_words": 132,
+    "packet_files": 155
+  },
+  "pilot": {
+    "units": [
+      {
+        "chapter": "Ps.117",
+        "chapter_complete": true,
+        "slots_reviewed": 84,
+        "source_words": 955,
+        "target_words": 948,
+        "full_chapter_reference_occurrences": 15,
+        "reference_destinations_unchanged": true,
+        "source_markdown_sha256": "a22c8b2b57cc8b033fb5bc315672ce5875f07259835459016d01bf4d26e59236",
+        "target_projection_sha256": "6986be28d4a8541eec4ee4949b6e2c534487c8052b2b8d31b32f04fb76c9304e",
+        "same_editor_review": true,
+        "independent_review": false
+      },
+      {
+        "chapter": "Esth.10",
+        "chapter_complete": true,
+        "slots_reviewed": 64,
+        "source_words": 1005,
+        "target_words": 1040,
+        "full_chapter_reference_occurrences": 9,
+        "reference_destinations_unchanged": true,
+        "source_markdown_sha256": "82d7b80e6cbe3f64232c84a712f2d556b1d10240fefd0a7229836426100108c8",
+        "target_projection_sha256": "7b9f6e042ccaff0e97d73d572632c13fc957bf7348489214fc2ae82111ddc3e9",
+        "same_editor_review": true,
+        "independent_review": false
+      },
+      {
+        "chapter": "Ps.119",
+        "chapter_complete": false,
+        "slots_reviewed": 74,
+        "source_words": 2018,
+        "target_words": 2071,
+        "full_chapter_reference_occurrences": 198,
+        "reference_destinations_unchanged": true,
+        "source_markdown_sha256": "68faf65e85d75b552ef380431f612175d93bc06bcd38c6bc8f8f56df71fc2b07",
+        "target_projection_sha256": "b9d7c847000729d7cd10b011217359c3b7f35b19a65b3e6b9e59e00b66e37973",
+        "same_editor_review": true,
+        "independent_review": false
+      }
+    ],
+    "complete_chapters": 2,
+    "partial_chapters": 1,
+    "source_words": 3978,
+    "target_words": 4059,
+    "reviewed_slots": 222,
+    "full_xml_restoration_identical": true,
+    "native": {
+      "keys": 32358,
+      "changed_keys": [
+        [
+          "I",
+          "Esth.10"
+        ],
+        [
+          "K",
+          "Esth.10.1"
+        ],
+        [
+          "K",
+          "Esth.10.2"
+        ],
+        [
+          "K",
+          "Esth.10.3"
+        ],
+        [
+          "I",
+          "Ps.117"
+        ],
+        [
+          "K",
+          "Ps.117.1"
+        ],
+        [
+          "K",
+          "Ps.117.2"
+        ],
+        [
+          "I",
+          "Ps.119"
+        ],
+        [
+          "K",
+          "Ps.119.1"
+        ],
+        [
+          "K",
+          "Ps.119.2"
+        ],
+        [
+          "K",
+          "Ps.119.3"
+        ]
+      ],
+      "unchanged_keys": 32347,
+      "index_and_adjacent_links_equal": true,
+      "all_pilot_markers_reach_native_module": true,
+      "publication": false
+    }
+  },
+  "negative_controls": [
+    "changed_reference",
+    "duplicate",
+    "empty",
+    "invalid_xml_character",
+    "late_failure_is_atomic",
+    "missing",
+    "nested_marker",
+    "noncanonical_entity",
+    "raw_markup",
+    "reordered",
+    "unknown_entity",
+    "valid_xml_escape_roundtrip",
+    "source_hash_drift"
+  ],
+  "long_chapter_controls": {
+    "chapter": "Ps.119",
+    "checks": [
+      "changed_reference",
+      "duplicate",
+      "empty",
+      "invalid_xml_character",
+      "late_failure_is_atomic",
+      "missing",
+      "nested_marker",
+      "noncanonical_entity",
+      "raw_markup",
+      "reordered",
+      "unknown_entity",
+      "valid_xml_escape_roundtrip"
+    ]
+  },
+  "production_translation": false,
+  "publication": false,
+  "verification_run": 46748755551,
+  "verified_commit": "dc4a9d06a36d31815cb0f8b2d40fc105ebcd610f",
+  "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd"
+}
