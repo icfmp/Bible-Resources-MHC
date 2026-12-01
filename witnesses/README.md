@@ -49,3 +49,7 @@ Add `--exact` to retrieve the native-resolution research PDF instead. The direct
 The six separate CCEL ThML/XML volumes and their SHA-256 values are recorded in the existing intake contract (config/commentary-intake/mhc-crosswire.json). [CCEL's volume index](https://ccel.org/ccel/henry/mhc.i.html) links the electronic editions and downloads. They are research witnesses, not the source master; equivalence and rights for CCEL-specific digital additions remain unverified. See the archived source audit and existing Psalm 7, Psalm 8 and Acts 17 dossiers.
 
 Track remaining visual boundary review, source rights and distribution decisions in issue #1.
+
+## Owner scope decision (2026-12-01)
+
+Use the provisional chapter PDFs as research aids; inspect and certify specific boundaries progressively when an editorial question requires it. Exhaustive visual certification is no longer a prerequisite to the translation workflow. Preserve the existing review queue, original scans and anomalies; do not claim unperformed visual certification.

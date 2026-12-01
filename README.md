@@ -29,3 +29,7 @@ Future reviewed translation masters belong in `sources/derived/`, named `mhc-<la
 ## Repository integrity
 
 `python scripts/check_repository_layout.py --receipt /tmp/layout-receipt.json` checks the frozen published source and manuscript hashes, active configuration paths, source/module layout and actual live central catalogue downloads. It is read-only and does not authorize publication. The original source status and historical witness rights remain separate concerns. Update the baseline pins only as part of an approved edition transition.
+
+## Current readiness
+
+Owner decision (2026-12-01): visually certify historical witness boundaries progressively when a specific editorial question requires them; no exhaustive visual gate before translation. Current intervals remain provisional. The full verified corpus packet cache is retained outside main at [cache snapshot](https://github.com/icfmp/Bible-Resources-MHC/tree/5d546510fba0234d948633fc52a0510cc403c8fd/chapter-packets). See [translation pilot receipt](migration/TRANSLATION_PILOT_RECEIPT.json) and issue #2.

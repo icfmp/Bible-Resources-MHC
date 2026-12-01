@@ -7,6 +7,16 @@ on:
       - 'config/standalone-builds.json'
       - 'modules/*/module.conf'
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Baseline replay or an unpublished candidate build'
+        type: choice
+        options: [baseline, candidate]
+        default: baseline
+      edition:
+        description: 'Optional configured edition (blank builds all)'
+        type: string
+        required: false
 permissions:
   contents: read
 jobs:
@@ -26,8 +36,15 @@ jobs:
       - run: python -m pip install lxml==5.4.0 'jsonschema>=4.20,<5'
       - run: sudo apt-get update -qq && sudo apt-get install -y libsword-dev libsword-utils
       - run: python .shared-toolchain/scripts/fetch_reviewed_schema.py --directory "$RUNNER_TEMP/osis-schema"
-      - name: Independently compile every maintained source and reproduce its published ZIP
-        run: python scripts/prepare_sword_release.py --toolchain .shared-toolchain --schema "$RUNNER_TEMP/osis-schema/osisCore.2.1.1-cw-latest.xsd" --output "$RUNNER_TEMP/candidates"
+      - name: Independently compile configured sources (no publication)
+        env:
+          MODE: ${{ inputs.mode || 'baseline' }}
+          EDITION: ${{ inputs.edition || '' }}
+        run: |
+          set -euo pipefail
+          args=(--mode "$MODE")
+          if [ -n "$EDITION" ]; then args+=(--edition "$EDITION"); fi
+          python scripts/prepare_sword_release.py --toolchain .shared-toolchain --schema "$RUNNER_TEMP/osis-schema/osisCore.2.1.1-cw-latest.xsd" --output "$RUNNER_TEMP/candidates" "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
