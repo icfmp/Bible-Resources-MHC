@@ -1,0 +1,134 @@
+name: Store directly retrievable MHC reading PDFs
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/reading-pdf-collection.yml'
+permissions:
+  contents: write
+concurrency:
+  group: mhc-reading-collection
+  cancel-in-progress: false
+jobs:
+  volume:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        volume: [1,2,3,4,5,6]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install bounded dependencies
+        run: |
+          set -euo pipefail
+          for i in 1 2 3; do
+            if timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 install -y djvulibre-bin; then break; fi
+            timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq || true
+          done
+          command -v ddjvu
+          python -m pip install PyMuPDF==1.26.5 Pillow==11.3.0
+      - name: Build all chapter reading copies for volume
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/build_reading_pdfs.py --volume ${{ matrix.volume }} --work "$RUNNER_TEMP/work" --out "$RUNNER_TEMP/reading"
+      - name: Retain individual PDF assets and verified volume manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VOLUME: ${{ matrix.volume }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time
+          from pathlib import Path
+          repo=os.environ["GITHUB_REPOSITORY"];v=int(os.environ["VOLUME"]);run=os.environ["GITHUB_RUN_ID"]
+          root=Path(os.environ["RUNNER_TEMP"])/"reading";path=root/"READING_RECEIPT.json"
+          m=json.loads(path.read_text())
+          assert m["volume"]==v and m["full_page_and_decoded_image_checks_passed"]
+          tag=f"reading-mhc-{run}-v{v}"
+          def gh(*args):return subprocess.check_output(["gh",*args])
+          releases=json.loads(gh("api",f"repos/{repo}/releases?per_page=100","--paginate","--slurp"))
+          same=[r for page in releases for r in page if r["tag_name"]==tag]
+          if not same:
+              rel=json.loads(gh("api","-X","POST",f"repos/{repo}/releases","-f",f"tag_name={tag}","-F","draft=true","-f",f"name=MHC reading PDFs – volume {v}","-f","body=Individual editorial reading derivatives at nominal 220 dpi. Exact full-resolution copies and original scans remain separately archived. Provisional chapter ranges. No public release."))
+          else:
+              assert len(same)==1;rel=same[0]
+          assert rel["draft"];rid=rel["id"]
+          def inventory():
+              pages=json.loads(gh("api",f"repos/{repo}/releases/{rid}/assets?per_page=100","--paginate","--slurp"))
+              return {a["name"]:a for page in pages for a in page}
+          def match(a,r):return a and a.get("digest")=="sha256:"+r["sha256"] and a["size"]==r["bytes"] and a["state"]=="uploaded"
+          for attempt in range(5):
+              assets=inventory()
+              missing=[root/r["name"] for r in m["chapters"].values() if not match(assets.get(r["name"]),r)]
+              if not missing:break
+              # Limit each CLI request and recover from transient upload errors.
+              for offset in range(0,len(missing),25):
+                  cmd=["gh","release","upload",tag,"--repo",repo,"--clobber",*[str(p) for p in missing[offset:offset+25]]]
+                  subprocess.run(cmd,check=False)
+              if attempt<4:time.sleep(5*(attempt+1))
+          assets=inventory()
+          for r in m["chapters"].values():
+              a=assets.get(r["name"])
+              assert match(a,r),r["name"]
+              r["asset_id"]=a["id"]
+              r["download_url"]=a["browser_download_url"]
+          m.update(draft_release_id=rid,draft_release_url=rel["html_url"],remote_digests_verified=True,run_id=run)
+          path.write_text(json.dumps(m,indent=2)+"\n")
+          gh("release","upload",tag,str(path),"--repo",repo,"--clobber")
+          print(json.dumps({"volume":v,"chapters":m["chapter_count"],"bytes":m["bytes"],"native_bytes":m["native_bytes"],"release":rid,"verified":True}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reading-v${{ matrix.volume }}
+          path: ${{ runner.temp }}/reading/READING_RECEIPT.json
+  verify:
+    needs: volume
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: reading-v*
+          path: receipts
+      - name: Verify complete chapter inventory and retain directly addressable index
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          idx=Path("witnesses/chapter-index/INDEX.json")
+          index=json.loads(idx.read_text())
+          native=json.loads(Path("witnesses/pdf-collection/COLLECTION_RECEIPT.json").read_text())
+          expected={r["chapter"]:r for r in index["chapters"]}
+          actual={};volumes={};total=0
+          out=Path("witnesses/reading-pdfs");out.mkdir(parents=True,exist_ok=True)
+          for f in Path("receipts").glob("reading-v*/READING_RECEIPT.json"):
+              m=json.loads(f.read_text());v=m["volume"]
+              assert str(v) not in volumes and m["remote_digests_verified"] and m["full_page_and_decoded_image_checks_passed"]
+              assert m["index_sha256"]==hashlib.sha256(idx.read_bytes()).hexdigest()
+              assert m["run_id"]==os.environ["GITHUB_RUN_ID"]
+              volumes[str(v)]={"draft_release_id":m["draft_release_id"],"draft_release_url":m["draft_release_url"],"source_sha256":m["source_sha256"],"chapters":m["chapter_count"],"bytes":m["bytes"]}
+              for k,r in m["chapters"].items():
+                  assert k not in actual and k in expected
+                  e=expected[k]
+                  assert (r["volume"],r["first_page"],r["last_page"])==(e["volume"],e["first_page"],e["last_page"])
+                  assert r["native_pdf_sha256"]==native["chapters"][k]["pdf_sha256"]
+                  actual[k]=dict(r,draft_release_id=m["draft_release_id"])
+              total+=m["bytes"]
+              (out/f"volume-{v}.json").write_bytes(f.read_bytes())
+          assert set(volumes)==set("123456") and set(actual)==set(expected) and len(actual)==1189
+          assert sum(r["pages"] for r in actual.values())==native["total_pdf_pages"]
+          result={"schema":1,"chapter_count":len(actual),"volumes":volumes,"chapters":actual,"bytes":total,"native_bytes":native["archive_bytes"],"all_direct_assets_verified":True,"nominal_dpi":220,"derivative":True,"boundary_visually_certified":False,"publication":False,"run_id":os.environ["GITHUB_RUN_ID"]}
+          (out/"DIRECT_RECEIPT.json").write_text(json.dumps(result,indent=2)+"\n")
+          print(json.dumps({k:v for k,v in result.items() if k not in ("chapters","volumes")}))
+          PY
+          git add witnesses/reading-pdfs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --cached --quiet; then git commit -m "Record verified direct MHC reading PDF collection"; git fetch origin main; git rebase origin/main; git push origin HEAD:main; fi
