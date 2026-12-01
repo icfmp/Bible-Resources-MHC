@@ -5,7 +5,7 @@ on:
       - '.github/workflows/test-witness-retrieval.yml'
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   retrieve:
     runs-on: ubuntu-latest
