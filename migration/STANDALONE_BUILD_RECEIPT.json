@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "mode": "baseline",
+  "shared_toolchain_commit": "3740be892e52bd285768d3f7ea9c885701e6853e",
+  "records": [
+    {
+      "edition": "en/classic",
+      "tag": "mhc-1.0.0",
+      "sword_id": "MHC",
+      "version": "1.0.0",
+      "source": "sources/cleaned/mhc.osis.xml",
+      "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+      "compiler_flags": [
+        "-C",
+        "-z",
+        "z",
+        "-s",
+        "4",
+        "-b",
+        "3",
+        "-v",
+        "KJV",
+        "-N"
+      ],
+      "conf_sha256": "31359473a5fd5d3b2ffeca51c0fe35eb06019cb324e148360f847c7189cc7b75",
+      "brnp_report_sha256": "ee7554a91d05a21d3a46eb5debcc77858fd820452049d0e4dfd32add83bc8bc3",
+      "native": {
+        "raw_sha256": "4b1d68a70d079d2e4c4468592c6990eb473defb32b93bb896775c81552fae2a2",
+        "index_sha256": "75b34fa2e154622070d21f45470e05163053832e9818cfa74f7c8259c213b663",
+        "index_summary": "S\t32360\t31101\t1255\t2",
+        "adjacent_links_sha256": "8fd9f909b196f276a89922d296d0cca0009cc75db98e61059d9b60ac8ad82621",
+        "adjacent_links_summary": "S\t29911\t26846\t3065",
+        "member_sha256": {
+          "mods.d/mhc.conf": "31359473a5fd5d3b2ffeca51c0fe35eb06019cb324e148360f847c7189cc7b75",
+          "modules/comments/zcom4/mhc/nt.czs": "3f69c4972eae45f5c2cdcef49f1bb7b1cded651b04e05065125769aac1edf3d1",
+          "modules/comments/zcom4/mhc/nt.czv": "e19c2d84028df8be4708357ffa6082e0b47aa57ebea83b8430ab1e0e0137d0b8",
+          "modules/comments/zcom4/mhc/nt.czz": "981ce11f8ebb0cb9d4e1c23ee3cce9227908a633e87b107a02b837ce70927054",
+          "modules/comments/zcom4/mhc/ot.czs": "9283e2ef61467157c3c708b290956b51093ed0225610d073f52e567a626aa945",
+          "modules/comments/zcom4/mhc/ot.czv": "09c6af8ac0bf4abc0598e68a24506120c8e9b71a9885d54945735903591a018c",
+          "modules/comments/zcom4/mhc/ot.czz": "2c763597e336ea3738585b24b51c67bba6fbcb4d620c3729994c9907e52818c1"
+        }
+      },
+      "package_name": "MHC-1.0.0.zip",
+      "package_sha256": "f501403e520b8e35b8fc14438950561ec2e7f266b165e4b151a0606cf38dda7e",
+      "package_size_bytes": 16409097,
+      "publication": false,
+      "owner_release_approval_claimed": false,
+      "baseline_comparison": {
+        "raw_sha256": true,
+        "index_sha256": true,
+        "adjacent_links_sha256": true,
+        "member_sha256": true,
+        "package_sha256": true
+      },
+      "all_baseline_checks_passed": true
+    }
+  ],
+  "candidate_only": true,
+  "publication": false,
+  "verification_run": 46746841226,
+  "verified_commit": "8d103ca7ce428fd254a212f8ae271aea13d1f303"
+}
