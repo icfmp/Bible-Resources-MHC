@@ -1,0 +1,1375 @@
+{
+  "schema": 1,
+  "workflow_run": "https://github.com/icfmp/Bible-Resources-MHC/actions/runs/46718849693",
+  "source_pin_file": "witnesses/SCAN_RECEIPT.json",
+  "method": "Full chapter exact unique 7-gram source anchors in adjacent chapter corridor; printed heading labels from existing OCR only. No visual or edition identity certification.",
+  "dossiers": [
+    {
+      "volume": 6,
+      "chapter": "Acts.1",
+      "previous_anchor": null,
+      "next_anchor": "Acts.2",
+      "corridor": [
+        1,
+        21
+      ],
+      "source_words": 17121,
+      "prior_status": "review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        11,
+        21
+      ],
+      "first_matched_source_token": 3744,
+      "last_matched_source_token": 17121,
+      "page_evidence": [
+        {
+          "page": 11,
+          "independent_exact_7grams": 108,
+          "source_first_token": 3744,
+          "source_last_token": 4693,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 12,
+          "independent_exact_7grams": 128,
+          "source_first_token": 4698,
+          "source_last_token": 5919,
+          "printed_heading_ocr": [
+            "CHAP. I."
+          ]
+        },
+        {
+          "page": 13,
+          "independent_exact_7grams": 165,
+          "source_first_token": 5932,
+          "source_last_token": 7344,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 14,
+          "independent_exact_7grams": 149,
+          "source_first_token": 7344,
+          "source_last_token": 8729,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 15,
+          "independent_exact_7grams": 157,
+          "source_first_token": 8738,
+          "source_last_token": 10079,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 16,
+          "independent_exact_7grams": 136,
+          "source_first_token": 10103,
+          "source_last_token": 11479,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 17,
+          "independent_exact_7grams": 139,
+          "source_first_token": 8815,
+          "source_last_token": 12798,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 18,
+          "independent_exact_7grams": 129,
+          "source_first_token": 12814,
+          "source_last_token": 14022,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 19,
+          "independent_exact_7grams": 161,
+          "source_first_token": 13706,
+          "source_last_token": 15402,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 20,
+          "independent_exact_7grams": 155,
+          "source_first_token": 15417,
+          "source_last_token": 16839,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 21,
+          "independent_exact_7grams": 28,
+          "source_first_token": 16841,
+          "source_last_token": 17121,
+          "printed_heading_ocr": []
+        }
+      ]
+    },
+    {
+      "volume": 6,
+      "chapter": "Phil.2",
+      "previous_anchor": "Phil.1",
+      "next_anchor": "Phil.3",
+      "corridor": [
+        580,
+        585
+      ],
+      "source_words": 6404,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        580,
+        585
+      ],
+      "first_matched_source_token": 204,
+      "last_matched_source_token": 6404,
+      "page_evidence": [
+        {
+          "page": 580,
+          "independent_exact_7grams": 20,
+          "source_first_token": 204,
+          "source_last_token": 584,
+          "printed_heading_ocr": [
+            "CHAP. II."
+          ]
+        },
+        {
+          "page": 581,
+          "independent_exact_7grams": 110,
+          "source_first_token": 617,
+          "source_last_token": 1992,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 582,
+          "independent_exact_7grams": 133,
+          "source_first_token": 2017,
+          "source_last_token": 3389,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 583,
+          "independent_exact_7grams": 115,
+          "source_first_token": 3401,
+          "source_last_token": 5026,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 584,
+          "independent_exact_7grams": 128,
+          "source_first_token": 4733,
+          "source_last_token": 6036,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 585,
+          "independent_exact_7grams": 31,
+          "source_first_token": 4854,
+          "source_last_token": 6404,
+          "printed_heading_ocr": [
+            "CHAP. III."
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 6,
+      "chapter": "Titus.2",
+      "previous_anchor": "Titus.1",
+      "next_anchor": "Phlm.1",
+      "corridor": [
+        682,
+        695
+      ],
+      "source_words": 9587,
+      "prior_status": "review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        682,
+        689
+      ],
+      "first_matched_source_token": 0,
+      "last_matched_source_token": 9580,
+      "page_evidence": [
+        {
+          "page": 682,
+          "independent_exact_7grams": 41,
+          "source_first_token": 0,
+          "source_last_token": 9318,
+          "printed_heading_ocr": [
+            "CHAP. II."
+          ]
+        },
+        {
+          "page": 683,
+          "independent_exact_7grams": 145,
+          "source_first_token": 89,
+          "source_last_token": 1804,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 684,
+          "independent_exact_7grams": 151,
+          "source_first_token": 147,
+          "source_last_token": 3555,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 685,
+          "independent_exact_7grams": 142,
+          "source_first_token": 199,
+          "source_last_token": 4345,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 686,
+          "independent_exact_7grams": 144,
+          "source_first_token": 4368,
+          "source_last_token": 5738,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 687,
+          "independent_exact_7grams": 153,
+          "source_first_token": 5744,
+          "source_last_token": 8651,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 688,
+          "independent_exact_7grams": 138,
+          "source_first_token": 7137,
+          "source_last_token": 8585,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 689,
+          "independent_exact_7grams": 102,
+          "source_first_token": 245,
+          "source_last_token": 9580,
+          "printed_heading_ocr": [
+            "CHAP. III."
+          ]
+        },
+        {
+          "page": 690,
+          "independent_exact_7grams": 1,
+          "source_first_token": 3694,
+          "source_last_token": 3702,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 694,
+          "independent_exact_7grams": 1,
+          "source_first_token": 245,
+          "source_last_token": 252,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 695,
+          "independent_exact_7grams": 1,
+          "source_first_token": 6392,
+          "source_last_token": 6399,
+          "printed_heading_ocr": []
+        }
+      ]
+    },
+    {
+      "volume": 6,
+      "chapter": "Titus.3",
+      "previous_anchor": "Titus.1",
+      "next_anchor": "Phlm.1",
+      "corridor": [
+        682,
+        695
+      ],
+      "source_words": 7747,
+      "prior_status": "review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        689,
+        695
+      ],
+      "first_matched_source_token": 5,
+      "last_matched_source_token": 7747,
+      "page_evidence": [
+        {
+          "page": 682,
+          "independent_exact_7grams": 1,
+          "source_first_token": 7305,
+          "source_last_token": 7316,
+          "printed_heading_ocr": [
+            "CHAP. II."
+          ]
+        },
+        {
+          "page": 683,
+          "independent_exact_7grams": 2,
+          "source_first_token": 718,
+          "source_last_token": 735,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 685,
+          "independent_exact_7grams": 1,
+          "source_first_token": 533,
+          "source_last_token": 541,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 687,
+          "independent_exact_7grams": 1,
+          "source_first_token": 7336,
+          "source_last_token": 7343,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 689,
+          "independent_exact_7grams": 20,
+          "source_first_token": 5,
+          "source_last_token": 409,
+          "printed_heading_ocr": [
+            "CHAP. III."
+          ]
+        },
+        {
+          "page": 690,
+          "independent_exact_7grams": 137,
+          "source_first_token": 109,
+          "source_last_token": 1696,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 691,
+          "independent_exact_7grams": 144,
+          "source_first_token": 130,
+          "source_last_token": 2911,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 692,
+          "independent_exact_7grams": 164,
+          "source_first_token": 2915,
+          "source_last_token": 4343,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 693,
+          "independent_exact_7grams": 146,
+          "source_first_token": 214,
+          "source_last_token": 5687,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 694,
+          "independent_exact_7grams": 138,
+          "source_first_token": 5698,
+          "source_last_token": 7016,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 695,
+          "independent_exact_7grams": 87,
+          "source_first_token": 5968,
+          "source_last_token": 7747,
+          "printed_heading_ocr": []
+        }
+      ]
+    },
+    {
+      "volume": 6,
+      "chapter": "Heb.13",
+      "previous_anchor": "Heb.12",
+      "next_anchor": "Jas.1",
+      "corridor": [
+        760,
+        767
+      ],
+      "source_words": 5455,
+      "prior_status": "review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        760,
+        766
+      ],
+      "first_matched_source_token": 3,
+      "last_matched_source_token": 5450,
+      "page_evidence": [
+        {
+          "page": 760,
+          "independent_exact_7grams": 37,
+          "source_first_token": 3,
+          "source_last_token": 303,
+          "printed_heading_ocr": [
+            "CHAP. XIII. ."
+          ]
+        },
+        {
+          "page": 761,
+          "independent_exact_7grams": 167,
+          "source_first_token": 90,
+          "source_last_token": 3086,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 762,
+          "independent_exact_7grams": 113,
+          "source_first_token": 4323,
+          "source_last_token": 5450,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 763,
+          "independent_exact_7grams": 0,
+          "source_first_token": null,
+          "source_last_token": null,
+          "printed_heading_ocr": [
+            "CHAP. I."
+          ]
+        },
+        {
+          "page": 764,
+          "independent_exact_7grams": 142,
+          "source_first_token": 1616,
+          "source_last_token": 2968,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 765,
+          "independent_exact_7grams": 150,
+          "source_first_token": 386,
+          "source_last_token": 4302,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 766,
+          "independent_exact_7grams": 142,
+          "source_first_token": 4316,
+          "source_last_token": 5450,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 767,
+          "independent_exact_7grams": 0,
+          "source_first_token": null,
+          "source_last_token": null,
+          "printed_heading_ocr": [
+            "CHAP. I."
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 2,
+      "chapter": "1Sam.10",
+      "previous_anchor": "1Sam.9",
+      "next_anchor": "1Sam.11",
+      "corridor": [
+        269,
+        274
+      ],
+      "source_words": 5968,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        270,
+        274
+      ],
+      "first_matched_source_token": 158,
+      "last_matched_source_token": 5966,
+      "page_evidence": [
+        {
+          "page": 269,
+          "independent_exact_7grams": 0,
+          "source_first_token": null,
+          "source_last_token": null,
+          "printed_heading_ocr": [
+            "CHAP. X."
+          ]
+        },
+        {
+          "page": 270,
+          "independent_exact_7grams": 132,
+          "source_first_token": 158,
+          "source_last_token": 1412,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 271,
+          "independent_exact_7grams": 148,
+          "source_first_token": 1412,
+          "source_last_token": 2686,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 272,
+          "independent_exact_7grams": 152,
+          "source_first_token": 2688,
+          "source_last_token": 3912,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 273,
+          "independent_exact_7grams": 156,
+          "source_first_token": 3599,
+          "source_last_token": 5322,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 274,
+          "independent_exact_7grams": 81,
+          "source_first_token": 5323,
+          "source_last_token": 5966,
+          "printed_heading_ocr": [
+            "CHAP. XI."
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 2,
+      "chapter": "1Chr.16",
+      "previous_anchor": "1Chr.15",
+      "next_anchor": "1Chr.17",
+      "corridor": [
+        700,
+        703
+      ],
+      "source_words": 3505,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        700,
+        703
+      ],
+      "first_matched_source_token": 86,
+      "last_matched_source_token": 3505,
+      "page_evidence": [
+        {
+          "page": 700,
+          "independent_exact_7grams": 3,
+          "source_first_token": 86,
+          "source_last_token": 2730,
+          "printed_heading_ocr": [
+            "CHAP. XVL"
+          ]
+        },
+        {
+          "page": 701,
+          "independent_exact_7grams": 129,
+          "source_first_token": 102,
+          "source_last_token": 2207,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 702,
+          "independent_exact_7grams": 153,
+          "source_first_token": 835,
+          "source_last_token": 2536,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 703,
+          "independent_exact_7grams": 113,
+          "source_first_token": 2542,
+          "source_last_token": 3505,
+          "printed_heading_ocr": [
+            "CHAP. XVIL"
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 2,
+      "chapter": "Esth.1",
+      "previous_anchor": "Neh.13",
+      "next_anchor": "Esth.2",
+      "corridor": [
+        896,
+        900
+      ],
+      "source_words": 3808,
+      "prior_status": "review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        898,
+        900
+      ],
+      "first_matched_source_token": 593,
+      "last_matched_source_token": 3808,
+      "page_evidence": [
+        {
+          "page": 897,
+          "independent_exact_7grams": 1,
+          "source_first_token": 530,
+          "source_last_token": 537,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 898,
+          "independent_exact_7grams": 143,
+          "source_first_token": 593,
+          "source_last_token": 1861,
+          "printed_heading_ocr": [
+            "CHAP. I."
+          ]
+        },
+        {
+          "page": 899,
+          "independent_exact_7grams": 136,
+          "source_first_token": 1897,
+          "source_last_token": 2989,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 900,
+          "independent_exact_7grams": 98,
+          "source_first_token": 2989,
+          "source_last_token": 3808,
+          "printed_heading_ocr": []
+        }
+      ]
+    },
+    {
+      "volume": 5,
+      "chapter": "Matt.15",
+      "previous_anchor": "Matt.14",
+      "next_anchor": "Matt.17",
+      "corridor": [
+        175,
+        198
+      ],
+      "source_words": 15781,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        175,
+        187
+      ],
+      "first_matched_source_token": 214,
+      "last_matched_source_token": 15752,
+      "page_evidence": [
+        {
+          "page": 175,
+          "independent_exact_7grams": 37,
+          "source_first_token": 214,
+          "source_last_token": 644,
+          "printed_heading_ocr": [
+            "CHAP. XV."
+          ]
+        },
+        {
+          "page": 176,
+          "independent_exact_7grams": 140,
+          "source_first_token": 658,
+          "source_last_token": 2046,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 177,
+          "independent_exact_7grams": 92,
+          "source_first_token": 2059,
+          "source_last_token": 3391,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 178,
+          "independent_exact_7grams": 140,
+          "source_first_token": 3466,
+          "source_last_token": 4704,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 179,
+          "independent_exact_7grams": 99,
+          "source_first_token": 4770,
+          "source_last_token": 6066,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 180,
+          "independent_exact_7grams": 126,
+          "source_first_token": 6069,
+          "source_last_token": 7384,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 181,
+          "independent_exact_7grams": 106,
+          "source_first_token": 7419,
+          "source_last_token": 8712,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 182,
+          "independent_exact_7grams": 154,
+          "source_first_token": 8713,
+          "source_last_token": 10157,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 183,
+          "independent_exact_7grams": 107,
+          "source_first_token": 10178,
+          "source_last_token": 11543,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 184,
+          "independent_exact_7grams": 132,
+          "source_first_token": 11576,
+          "source_last_token": 12835,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 185,
+          "independent_exact_7grams": 138,
+          "source_first_token": 12867,
+          "source_last_token": 14221,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 186,
+          "independent_exact_7grams": 143,
+          "source_first_token": 14226,
+          "source_last_token": 15590,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 187,
+          "independent_exact_7grams": 4,
+          "source_first_token": 15596,
+          "source_last_token": 15752,
+          "printed_heading_ocr": [
+            "CHAP. XVI."
+          ]
+        },
+        {
+          "page": 198,
+          "independent_exact_7grams": 0,
+          "source_first_token": null,
+          "source_last_token": null,
+          "printed_heading_ocr": [
+            "CHAP. XVII."
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 5,
+      "chapter": "Matt.16",
+      "previous_anchor": "Matt.14",
+      "next_anchor": "Matt.17",
+      "corridor": [
+        175,
+        198
+      ],
+      "source_words": 16059,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        187,
+        198
+      ],
+      "first_matched_source_token": 112,
+      "last_matched_source_token": 16059,
+      "page_evidence": [
+        {
+          "page": 175,
+          "independent_exact_7grams": 0,
+          "source_first_token": null,
+          "source_last_token": null,
+          "printed_heading_ocr": [
+            "CHAP. XV."
+          ]
+        },
+        {
+          "page": 187,
+          "independent_exact_7grams": 84,
+          "source_first_token": 112,
+          "source_last_token": 1104,
+          "printed_heading_ocr": [
+            "CHAP. XVI."
+          ]
+        },
+        {
+          "page": 188,
+          "independent_exact_7grams": 141,
+          "source_first_token": 1104,
+          "source_last_token": 2348,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 189,
+          "independent_exact_7grams": 101,
+          "source_first_token": 2371,
+          "source_last_token": 3632,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 190,
+          "independent_exact_7grams": 134,
+          "source_first_token": 3632,
+          "source_last_token": 5018,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 191,
+          "independent_exact_7grams": 142,
+          "source_first_token": 5019,
+          "source_last_token": 6394,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 192,
+          "independent_exact_7grams": 160,
+          "source_first_token": 6395,
+          "source_last_token": 7828,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 193,
+          "independent_exact_7grams": 123,
+          "source_first_token": 7846,
+          "source_last_token": 9281,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 194,
+          "independent_exact_7grams": 151,
+          "source_first_token": 9281,
+          "source_last_token": 10605,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 195,
+          "independent_exact_7grams": 135,
+          "source_first_token": 10605,
+          "source_last_token": 12017,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 196,
+          "independent_exact_7grams": 165,
+          "source_first_token": 12018,
+          "source_last_token": 13411,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 197,
+          "independent_exact_7grams": 154,
+          "source_first_token": 13412,
+          "source_last_token": 14881,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 198,
+          "independent_exact_7grams": 126,
+          "source_first_token": 14881,
+          "source_last_token": 16059,
+          "printed_heading_ocr": [
+            "CHAP. XVII."
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 5,
+      "chapter": "Mark.10",
+      "previous_anchor": "Mark.9",
+      "next_anchor": "Mark.11",
+      "corridor": [
+        411,
+        418
+      ],
+      "source_words": 9609,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        411,
+        418
+      ],
+      "first_matched_source_token": 3,
+      "last_matched_source_token": 9609,
+      "page_evidence": [
+        {
+          "page": 411,
+          "independent_exact_7grams": 40,
+          "source_first_token": 3,
+          "source_last_token": 612,
+          "printed_heading_ocr": [
+            "CHAP. X."
+          ]
+        },
+        {
+          "page": 412,
+          "independent_exact_7grams": 147,
+          "source_first_token": 633,
+          "source_last_token": 1967,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 413,
+          "independent_exact_7grams": 92,
+          "source_first_token": 2054,
+          "source_last_token": 3181,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 414,
+          "independent_exact_7grams": 132,
+          "source_first_token": 3206,
+          "source_last_token": 4585,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 415,
+          "independent_exact_7grams": 104,
+          "source_first_token": 4651,
+          "source_last_token": 6017,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 416,
+          "independent_exact_7grams": 130,
+          "source_first_token": 6043,
+          "source_last_token": 7263,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 417,
+          "independent_exact_7grams": 107,
+          "source_first_token": 7263,
+          "source_last_token": 8679,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 418,
+          "independent_exact_7grams": 110,
+          "source_first_token": 8679,
+          "source_last_token": 9609,
+          "printed_heading_ocr": [
+            "CHAP. XL"
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 5,
+      "chapter": "John.6",
+      "previous_anchor": "John.5",
+      "next_anchor": "John.7",
+      "corridor": [
+        736,
+        754
+      ],
+      "source_words": 24533,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        737,
+        754
+      ],
+      "first_matched_source_token": 186,
+      "last_matched_source_token": 24528,
+      "page_evidence": [
+        {
+          "page": 736,
+          "independent_exact_7grams": 2,
+          "source_first_token": 0,
+          "source_last_token": 12038,
+          "printed_heading_ocr": [
+            "CHAP. VI."
+          ]
+        },
+        {
+          "page": 737,
+          "independent_exact_7grams": 74,
+          "source_first_token": 186,
+          "source_last_token": 1235,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 738,
+          "independent_exact_7grams": 149,
+          "source_first_token": 1248,
+          "source_last_token": 2686,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 739,
+          "independent_exact_7grams": 108,
+          "source_first_token": 2698,
+          "source_last_token": 4023,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 740,
+          "independent_exact_7grams": 144,
+          "source_first_token": 4052,
+          "source_last_token": 5433,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 741,
+          "independent_exact_7grams": 92,
+          "source_first_token": 5462,
+          "source_last_token": 6688,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 742,
+          "independent_exact_7grams": 134,
+          "source_first_token": 6217,
+          "source_last_token": 8095,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 743,
+          "independent_exact_7grams": 80,
+          "source_first_token": 8134,
+          "source_last_token": 9268,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 744,
+          "independent_exact_7grams": 139,
+          "source_first_token": 9271,
+          "source_last_token": 10651,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 745,
+          "independent_exact_7grams": 116,
+          "source_first_token": 10690,
+          "source_last_token": 12068,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 746,
+          "independent_exact_7grams": 164,
+          "source_first_token": 12068,
+          "source_last_token": 13520,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 747,
+          "independent_exact_7grams": 116,
+          "source_first_token": 13526,
+          "source_last_token": 14921,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 748,
+          "independent_exact_7grams": 156,
+          "source_first_token": 14922,
+          "source_last_token": 16410,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 749,
+          "independent_exact_7grams": 133,
+          "source_first_token": 16417,
+          "source_last_token": 17842,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 750,
+          "independent_exact_7grams": 151,
+          "source_first_token": 9143,
+          "source_last_token": 19267,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 751,
+          "independent_exact_7grams": 82,
+          "source_first_token": 19274,
+          "source_last_token": 20378,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 752,
+          "independent_exact_7grams": 148,
+          "source_first_token": 19725,
+          "source_last_token": 21805,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 753,
+          "independent_exact_7grams": 120,
+          "source_first_token": 21828,
+          "source_last_token": 23239,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 754,
+          "independent_exact_7grams": 126,
+          "source_first_token": 12799,
+          "source_last_token": 24528,
+          "printed_heading_ocr": []
+        }
+      ]
+    },
+    {
+      "volume": 5,
+      "chapter": "John.12",
+      "previous_anchor": "John.11",
+      "next_anchor": "John.13",
+      "corridor": [
+        835,
+        852
+      ],
+      "source_words": 22883,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        836,
+        852
+      ],
+      "first_matched_source_token": 185,
+      "last_matched_source_token": 22883,
+      "page_evidence": [
+        {
+          "page": 836,
+          "independent_exact_7grams": 117,
+          "source_first_token": 185,
+          "source_last_token": 1424,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 837,
+          "independent_exact_7grams": 92,
+          "source_first_token": 1486,
+          "source_last_token": 2815,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 838,
+          "independent_exact_7grams": 99,
+          "source_first_token": 2822,
+          "source_last_token": 4231,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 839,
+          "independent_exact_7grams": 64,
+          "source_first_token": 4294,
+          "source_last_token": 5497,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 840,
+          "independent_exact_7grams": 116,
+          "source_first_token": 5497,
+          "source_last_token": 6900,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 841,
+          "independent_exact_7grams": 98,
+          "source_first_token": 6970,
+          "source_last_token": 8224,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 842,
+          "independent_exact_7grams": 140,
+          "source_first_token": 8249,
+          "source_last_token": 11770,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 843,
+          "independent_exact_7grams": 130,
+          "source_first_token": 9551,
+          "source_last_token": 10990,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 844,
+          "independent_exact_7grams": 143,
+          "source_first_token": 10990,
+          "source_last_token": 12281,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 845,
+          "independent_exact_7grams": 122,
+          "source_first_token": 12322,
+          "source_last_token": 13701,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 846,
+          "independent_exact_7grams": 167,
+          "source_first_token": 11618,
+          "source_last_token": 15167,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 847,
+          "independent_exact_7grams": 114,
+          "source_first_token": 15182,
+          "source_last_token": 16574,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 848,
+          "independent_exact_7grams": 146,
+          "source_first_token": 16578,
+          "source_last_token": 17909,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 849,
+          "independent_exact_7grams": 117,
+          "source_first_token": 17988,
+          "source_last_token": 19316,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 850,
+          "independent_exact_7grams": 146,
+          "source_first_token": 19323,
+          "source_last_token": 20606,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 851,
+          "independent_exact_7grams": 121,
+          "source_first_token": 20632,
+          "source_last_token": 22000,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 852,
+          "independent_exact_7grams": 96,
+          "source_first_token": 22008,
+          "source_last_token": 22883,
+          "printed_heading_ocr": [
+            "CHAP. XIII."
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 4,
+      "chapter": "Isa.55",
+      "previous_anchor": "Isa.54",
+      "next_anchor": "Isa.57",
+      "corridor": [
+        261,
+        268
+      ],
+      "source_words": 6395,
+      "prior_status": "weak_edge_review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        261,
+        265
+      ],
+      "first_matched_source_token": 0,
+      "last_matched_source_token": 6218,
+      "page_evidence": [
+        {
+          "page": 261,
+          "independent_exact_7grams": 59,
+          "source_first_token": 0,
+          "source_last_token": 554,
+          "printed_heading_ocr": [
+            "CHAP. LV"
+          ]
+        },
+        {
+          "page": 262,
+          "independent_exact_7grams": 160,
+          "source_first_token": 571,
+          "source_last_token": 1998,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 263,
+          "independent_exact_7grams": 142,
+          "source_first_token": 1998,
+          "source_last_token": 3415,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 264,
+          "independent_exact_7grams": 141,
+          "source_first_token": 3423,
+          "source_last_token": 4763,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 265,
+          "independent_exact_7grams": 172,
+          "source_first_token": 4769,
+          "source_last_token": 6218,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 268,
+          "independent_exact_7grams": 0,
+          "source_first_token": null,
+          "source_last_token": null,
+          "printed_heading_ocr": [
+            "CHAP. LVIl."
+          ]
+        }
+      ]
+    },
+    {
+      "volume": 4,
+      "chapter": "Isa.56",
+      "previous_anchor": "Isa.54",
+      "next_anchor": "Isa.57",
+      "corridor": [
+        261,
+        268
+      ],
+      "source_words": 5569,
+      "prior_status": "review_required",
+      "boundary_verified": false,
+      "matched_pages": [
+        266,
+        268
+      ],
+      "first_matched_source_token": 2534,
+      "last_matched_source_token": 5569,
+      "page_evidence": [
+        {
+          "page": 261,
+          "independent_exact_7grams": 0,
+          "source_first_token": null,
+          "source_last_token": null,
+          "printed_heading_ocr": [
+            "CHAP. LV"
+          ]
+        },
+        {
+          "page": 266,
+          "independent_exact_7grams": 156,
+          "source_first_token": 2534,
+          "source_last_token": 3908,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 267,
+          "independent_exact_7grams": 166,
+          "source_first_token": 3933,
+          "source_last_token": 5270,
+          "printed_heading_ocr": []
+        },
+        {
+          "page": 268,
+          "independent_exact_7grams": 35,
+          "source_first_token": 5273,
+          "source_last_token": 5569,
+          "printed_heading_ocr": [
+            "CHAP. LVIl."
+          ]
+        }
+      ]
+    }
+  ]
+}
