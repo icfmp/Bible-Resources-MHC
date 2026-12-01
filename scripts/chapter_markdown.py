@@ -176,14 +176,24 @@ def apply(key, node, text, require_identity=False):
     matches = list(SLOT.finditer(text))
     if skeleton(text) != skeleton(expected) or len(matches) != len(slots):
         raise ValueError(f"{key}: changed slot order, section context, or protected markup")
+    replacements = []
     for idx, (match, (owner, attr, original)) in enumerate(zip(matches, slots), 1):
         if int(match[1]) != idx:
             raise ValueError(f"{key}: missing/duplicate slot")
-        value = html.unescape(match[2])
-        if not value.strip() or "<!--s:" in value or "<!--/s:" in value:
-            raise ValueError(f"{key}: empty or nested slot {idx}")
+        raw = match[2]
+        value = html.unescape(raw)
+        if (not value.strip() or "<!--s:" in value or "<!--/s:" in value
+                or html.escape(value, quote=False) != raw):
+            raise ValueError(f"{key}: empty, nested, or noncanonical escaped slot {idx}")
+        if any(not (ord(c) in (9,10,13) or 0x20 <= ord(c) <= 0xd7ff
+                    or 0xe000 <= ord(c) <= 0xfffd or 0x10000 <= ord(c) <= 0x10ffff)
+               for c in value):
+            raise ValueError(f"{key}: invalid XML character in slot {idx}")
         if require_identity and value != original:
             raise ValueError(f"{key}: source round-trip differs at slot {idx}")
+        replacements.append((owner, attr, value))
+    # Fail before touching any XML slot if any later slot is invalid.
+    for owner, attr, value in replacements:
         setattr(owner, attr, value)
     return len(slots)
 
