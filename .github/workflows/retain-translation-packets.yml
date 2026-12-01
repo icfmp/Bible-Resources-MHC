@@ -1,0 +1,70 @@
+name: Retain verified chapter packets on a separate cache branch
+on:
+  push:
+    paths:
+      - '.github/workflows/retain-translation-packets.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: mhc-packet-cache
+  cancel-in-progress: false
+jobs:
+  retain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover the verified packet artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 46746238542 --name mhc-translation-pilot --dir "$RUNNER_TEMP/packets"
+      - name: Verify every packet against the exact committed Markdown
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"packets"
+          receipt=json.loads((root/"translation-pilot.json").read_text())
+          pin=json.loads(Path("migration/TRANSLATION_PILOT_RECEIPT.json").read_text())
+          assert all(receipt[k]==pin[k] for k in ("source_sha256","corpus","pilot","negative_controls","long_chapter_controls"))
+          cache=root/"chapter-packets"
+          index=json.loads((cache/"index.json").read_text())
+          expected={r["chapter"]:r for r in receipt["chapter_inventory"]}
+          assert set(index["chapters"])==set(expected) and len(expected)==1189
+          assert index["source_sha256"]==receipt["source_sha256"]
+          seen=set()
+          for f in sorted(cache.glob("*.jsonl")):
+              for line_num,line in enumerate(f.read_text().splitlines(),1):
+                  row=json.loads(line); key=row["chapter"]; assert key not in seen; seen.add(key)
+                  assert index["chapters"][key]=={"file":f.name,"line":line_num}
+                  text=Path("editions/en/classic",key+".md").read_bytes()
+                  assert row["markdown"].encode()==text
+                  assert hashlib.sha256(text).hexdigest()==row["markdown_sha256"]
+                  assert row["source_sha256"]==receipt["source_sha256"]
+                  assert all(row[k]==v for k,v in expected[key].items())
+          assert seen==set(expected)
+          print(json.dumps({"chapters":len(seen),"packet_files":len(list(cache.glob("*.jsonl"))),"source_sha256":receipt["source_sha256"],"all_equal":True}))
+          PY
+      - name: Create immutable cache snapshot without adding packets to main
+        run: |
+          set -euo pipefail
+          branch=cache/mhc-chapter-packets-069d18e5
+          stage="$RUNNER_TEMP/packets"
+          export GIT_INDEX_FILE="$RUNNER_TEMP/cache-index"
+          git --work-tree="$stage" add --all
+          tree=$(git write-tree)
+          existing=$(git ls-remote origin "refs/heads/$branch" | cut -f1)
+          if [ -n "$existing" ]; then
+            git fetch --no-tags origin "refs/heads/$branch"
+            test "$(git rev-parse FETCH_HEAD^{tree})" = "$tree"
+            commit="$existing"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            commit=$(printf 'Verified disposable MHC chapter packet cache\n' | git commit-tree "$tree")
+            git push origin "$commit:refs/heads/$branch"
+          fi
+          test "$(git ls-remote origin "refs/heads/$branch" | cut -f1)" = "$commit"
+          echo "CACHE_COMMIT=$commit"
