@@ -1,0 +1,5117 @@
+{
+  "schema": 1,
+  "volume": 3,
+  "source_sha256": "70396aabfeb977ab22b07e6a1f2e116f67af77f71da223f0bbb0ace0e8d7f252",
+  "comparison_osis_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "pages": 896,
+  "chapter_count": 243,
+  "status_counts": {
+    "provisional_interval": 243
+  },
+  "chapter_intervals_verified": false,
+  "chapters": [
+    {
+      "chapter": "Job.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 13,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 18,
+        "all_exact_positions": 171
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 26,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 124
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 12,
+      "last_candidate_page": 27
+    },
+    {
+      "chapter": "Job.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 26,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 157
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 31,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 157
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 26,
+      "last_candidate_page": 31
+    },
+    {
+      "chapter": "Job.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 31,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 157
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 35,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 194
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 30,
+      "last_candidate_page": 36
+    },
+    {
+      "chapter": "Job.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 35,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 190
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 40,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 170
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 35,
+      "last_candidate_page": 41
+    },
+    {
+      "chapter": "Job.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 40,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 138
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 45,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 167
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 39,
+      "last_candidate_page": 46
+    },
+    {
+      "chapter": "Job.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 45,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 183
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 50,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 9,
+        "all_exact_positions": 173
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 45,
+      "last_candidate_page": 51
+    },
+    {
+      "chapter": "Job.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 50,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 146
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 54,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 145
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 50,
+      "last_candidate_page": 55
+    },
+    {
+      "chapter": "Job.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 54,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 39,
+        "all_exact_positions": 103
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 57,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 167
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 53,
+      "last_candidate_page": 58
+    },
+    {
+      "chapter": "Job.9",
+      "start_anchor": {
+        "status": "located",
+        "page": 57,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 87
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 63,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 159
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 57,
+      "last_candidate_page": 64
+    },
+    {
+      "chapter": "Job.10",
+      "start_anchor": {
+        "status": "located",
+        "page": 63,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 172
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 67,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 150
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 63,
+      "last_candidate_page": 68
+    },
+    {
+      "chapter": "Job.11",
+      "start_anchor": {
+        "status": "located",
+        "page": 67,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 171
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 70,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 182
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 67,
+      "last_candidate_page": 71
+    },
+    {
+      "chapter": "Job.12",
+      "start_anchor": {
+        "status": "located",
+        "page": 71,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 37,
+        "all_exact_positions": 152
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 75,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 177
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 70,
+      "last_candidate_page": 76
+    },
+    {
+      "chapter": "Job.13",
+      "start_anchor": {
+        "status": "located",
+        "page": 75,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 147
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 79,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 75,
+      "last_candidate_page": 79
+    },
+    {
+      "chapter": "Job.14",
+      "start_anchor": {
+        "status": "located",
+        "page": 79,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 152
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 83,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 145
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 79,
+      "last_candidate_page": 83
+    },
+    {
+      "chapter": "Job.15",
+      "start_anchor": {
+        "status": "located",
+        "page": 83,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 117
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 89,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 192
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 83,
+      "last_candidate_page": 89
+    },
+    {
+      "chapter": "Job.16",
+      "start_anchor": {
+        "status": "located",
+        "page": 89,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 161
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 92,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 144
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 88,
+      "last_candidate_page": 92
+    },
+    {
+      "chapter": "Job.17",
+      "start_anchor": {
+        "status": "located",
+        "page": 92,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 178
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 95,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 204
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 92,
+      "last_candidate_page": 95
+    },
+    {
+      "chapter": "Job.18",
+      "start_anchor": {
+        "status": "located",
+        "page": 95,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 134
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 98,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 213
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 95,
+      "last_candidate_page": 98
+    },
+    {
+      "chapter": "Job.19",
+      "start_anchor": {
+        "status": "located",
+        "page": 98,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 186
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 104,
+        "independent_exact_7grams": 8,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 42
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 98,
+      "last_candidate_page": 104
+    },
+    {
+      "chapter": "Job.20",
+      "start_anchor": {
+        "status": "located",
+        "page": 104,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 179
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 108,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 82
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 104,
+      "last_candidate_page": 108
+    },
+    {
+      "chapter": "Job.21",
+      "start_anchor": {
+        "status": "located",
+        "page": 108,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 174
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 112,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 186
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 107,
+      "last_candidate_page": 112
+    },
+    {
+      "chapter": "Job.22",
+      "start_anchor": {
+        "status": "located",
+        "page": 112,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 126
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 118,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 10,
+        "all_exact_positions": 111
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 112,
+      "last_candidate_page": 119
+    },
+    {
+      "chapter": "Job.23",
+      "start_anchor": {
+        "status": "located",
+        "page": 118,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 141
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 121,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 164
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 118,
+      "last_candidate_page": 122
+    },
+    {
+      "chapter": "Job.24",
+      "start_anchor": {
+        "status": "located",
+        "page": 121,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 146
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 125,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 172
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 121,
+      "last_candidate_page": 125
+    },
+    {
+      "chapter": "Job.25",
+      "start_anchor": {
+        "status": "located",
+        "page": 125,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 162
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 126,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 205
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 125,
+      "last_candidate_page": 126
+    },
+    {
+      "chapter": "Job.26",
+      "start_anchor": {
+        "status": "located",
+        "page": 127,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 173
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 129,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 191
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 127,
+      "last_candidate_page": 129
+    },
+    {
+      "chapter": "Job.27",
+      "start_anchor": {
+        "status": "located",
+        "page": 129,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 135
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 133,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 209
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 128,
+      "last_candidate_page": 133
+    },
+    {
+      "chapter": "Job.28",
+      "start_anchor": {
+        "status": "located",
+        "page": 133,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 176
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 137,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 197
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 133,
+      "last_candidate_page": 137
+    },
+    {
+      "chapter": "Job.29",
+      "start_anchor": {
+        "status": "located",
+        "page": 137,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 163
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 141,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 184
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 136,
+      "last_candidate_page": 141
+    },
+    {
+      "chapter": "Job.30",
+      "start_anchor": {
+        "status": "located",
+        "page": 141,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 163
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 145,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 158
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 140,
+      "last_candidate_page": 145
+    },
+    {
+      "chapter": "Job.31",
+      "start_anchor": {
+        "status": "located",
+        "page": 145,
+        "independent_exact_7grams": 36,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 234
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 152,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 191
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 145,
+      "last_candidate_page": 152
+    },
+    {
+      "chapter": "Job.32",
+      "start_anchor": {
+        "status": "located",
+        "page": 152,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 151
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 155,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 110
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 152,
+      "last_candidate_page": 155
+    },
+    {
+      "chapter": "Job.33",
+      "start_anchor": {
+        "status": "located",
+        "page": 155,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 156
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 161,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 162
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 155,
+      "last_candidate_page": 161
+    },
+    {
+      "chapter": "Job.34",
+      "start_anchor": {
+        "status": "located",
+        "page": 161,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 37,
+        "all_exact_positions": 75
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 166,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 208
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 160,
+      "last_candidate_page": 167
+    },
+    {
+      "chapter": "Job.35",
+      "start_anchor": {
+        "status": "located",
+        "page": 166,
+        "independent_exact_7grams": 13,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 78
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 169,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 195
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 165,
+      "last_candidate_page": 169
+    },
+    {
+      "chapter": "Job.36",
+      "start_anchor": {
+        "status": "located",
+        "page": 169,
+        "independent_exact_7grams": 7,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 47
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 175,
+        "independent_exact_7grams": 9,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 43
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 168,
+      "last_candidate_page": 175
+    },
+    {
+      "chapter": "Job.37",
+      "start_anchor": {
+        "status": "located",
+        "page": 175,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 170
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 179,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 172
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 175,
+      "last_candidate_page": 179
+    },
+    {
+      "chapter": "Job.38",
+      "start_anchor": {
+        "status": "located",
+        "page": 179,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 217
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 185,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 224
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 179,
+      "last_candidate_page": 186
+    },
+    {
+      "chapter": "Job.39",
+      "start_anchor": {
+        "status": "located",
+        "page": 185,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 160
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 189,
+        "independent_exact_7grams": 4,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 23
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 185,
+      "last_candidate_page": 189
+    },
+    {
+      "chapter": "Job.40",
+      "start_anchor": {
+        "status": "located",
+        "page": 189,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 167
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 193,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 228
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 189,
+      "last_candidate_page": 193
+    },
+    {
+      "chapter": "Job.41",
+      "start_anchor": {
+        "status": "located",
+        "page": 193,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 125
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 196,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 91
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 192,
+      "last_candidate_page": 196
+    },
+    {
+      "chapter": "Job.42",
+      "start_anchor": {
+        "status": "located",
+        "page": 196,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 202
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 202,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 10,
+        "all_exact_positions": 223
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 196,
+      "last_candidate_page": 203
+    },
+    {
+      "chapter": "Ps.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 203,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 174
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 207,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 203,
+      "last_candidate_page": 207
+    },
+    {
+      "chapter": "Ps.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 207,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 141
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 211,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 183
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 206,
+      "last_candidate_page": 211
+    },
+    {
+      "chapter": "Ps.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 211,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 128
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 214,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 171
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 211,
+      "last_candidate_page": 214
+    },
+    {
+      "chapter": "Ps.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 214,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 177
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 217,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 193
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 214,
+      "last_candidate_page": 217
+    },
+    {
+      "chapter": "Ps.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 217,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 157
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 220,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 155
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 216,
+      "last_candidate_page": 221
+    },
+    {
+      "chapter": "Ps.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 220,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 170
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 222,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 126
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 220,
+      "last_candidate_page": 222
+    },
+    {
+      "chapter": "Ps.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 223,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 50,
+        "all_exact_positions": 112
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 226,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 119
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 222,
+      "last_candidate_page": 226
+    },
+    {
+      "chapter": "Ps.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 226,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 146
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 228,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 199
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 226,
+      "last_candidate_page": 228
+    },
+    {
+      "chapter": "Ps.9",
+      "start_anchor": {
+        "status": "located",
+        "page": 228,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 165
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 231,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 180
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 228,
+      "last_candidate_page": 231
+    },
+    {
+      "chapter": "Ps.10",
+      "start_anchor": {
+        "status": "located",
+        "page": 231,
+        "independent_exact_7grams": 6,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 38
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 235,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 209
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 230,
+      "last_candidate_page": 235
+    },
+    {
+      "chapter": "Ps.11",
+      "start_anchor": {
+        "status": "located",
+        "page": 235,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 187
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 237,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 186
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 235,
+      "last_candidate_page": 237
+    },
+    {
+      "chapter": "Ps.12",
+      "start_anchor": {
+        "status": "located",
+        "page": 237,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 176
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 239,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 127
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 236,
+      "last_candidate_page": 239
+    },
+    {
+      "chapter": "Ps.13",
+      "start_anchor": {
+        "status": "located",
+        "page": 239,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 172
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 240,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 201
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 239,
+      "last_candidate_page": 241
+    },
+    {
+      "chapter": "Ps.14",
+      "start_anchor": {
+        "status": "located",
+        "page": 240,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 193
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 242,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 240,
+      "last_candidate_page": 242
+    },
+    {
+      "chapter": "Ps.15",
+      "start_anchor": {
+        "status": "located",
+        "page": 242,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 175
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 243,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 222
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 242,
+      "last_candidate_page": 243
+    },
+    {
+      "chapter": "Ps.16",
+      "start_anchor": {
+        "status": "located",
+        "page": 243,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 166
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 246,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 219
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 243,
+      "last_candidate_page": 246
+    },
+    {
+      "chapter": "Ps.17",
+      "start_anchor": {
+        "status": "located",
+        "page": 246,
+        "independent_exact_7grams": 3,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 16
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 250,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 196
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 245,
+      "last_candidate_page": 250
+    },
+    {
+      "chapter": "Ps.18",
+      "start_anchor": {
+        "status": "located",
+        "page": 250,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 132
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 254,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 188
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 249,
+      "last_candidate_page": 254
+    },
+    {
+      "chapter": "Ps.19",
+      "start_anchor": {
+        "status": "located",
+        "page": 254,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 190
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 257,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 254,
+      "last_candidate_page": 257
+    },
+    {
+      "chapter": "Ps.20",
+      "start_anchor": {
+        "status": "located",
+        "page": 257,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 178
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 259,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 202
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 257,
+      "last_candidate_page": 259
+    },
+    {
+      "chapter": "Ps.21",
+      "start_anchor": {
+        "status": "located",
+        "page": 259,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 165
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 261,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 201
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 258,
+      "last_candidate_page": 261
+    },
+    {
+      "chapter": "Ps.22",
+      "start_anchor": {
+        "status": "located",
+        "page": 261,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 192
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 266,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 212
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 261,
+      "last_candidate_page": 267
+    },
+    {
+      "chapter": "Ps.23",
+      "start_anchor": {
+        "status": "located",
+        "page": 266,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 182
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 269,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 81
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 266,
+      "last_candidate_page": 269
+    },
+    {
+      "chapter": "Ps.24",
+      "start_anchor": {
+        "status": "located",
+        "page": 269,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 200
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 271,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 206
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 269,
+      "last_candidate_page": 272
+    },
+    {
+      "chapter": "Ps.25",
+      "start_anchor": {
+        "status": "located",
+        "page": 271,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 124
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 275,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 177
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 271,
+      "last_candidate_page": 275
+    },
+    {
+      "chapter": "Ps.26",
+      "start_anchor": {
+        "status": "located",
+        "page": 275,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 139
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 277,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 210
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 274,
+      "last_candidate_page": 277
+    },
+    {
+      "chapter": "Ps.27",
+      "start_anchor": {
+        "status": "located",
+        "page": 278,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 170
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 281,
+        "independent_exact_7grams": 8,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 45
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 278,
+      "last_candidate_page": 282
+    },
+    {
+      "chapter": "Ps.28",
+      "start_anchor": {
+        "status": "located",
+        "page": 281,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 190
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 283,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 170
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 281,
+      "last_candidate_page": 283
+    },
+    {
+      "chapter": "Ps.29",
+      "start_anchor": {
+        "status": "located",
+        "page": 283,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 156
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 285,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 131
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 282,
+      "last_candidate_page": 286
+    },
+    {
+      "chapter": "Ps.30",
+      "start_anchor": {
+        "status": "located",
+        "page": 285,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 183
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 287,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 201
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 285,
+      "last_candidate_page": 288
+    },
+    {
+      "chapter": "Ps.31",
+      "start_anchor": {
+        "status": "located",
+        "page": 287,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 161
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 291,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 193
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 286,
+      "last_candidate_page": 291
+    },
+    {
+      "chapter": "Ps.32",
+      "start_anchor": {
+        "status": "located",
+        "page": 291,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 140
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 294,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 187
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 291,
+      "last_candidate_page": 294
+    },
+    {
+      "chapter": "Ps.33",
+      "start_anchor": {
+        "status": "located",
+        "page": 294,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 170
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 297,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 11,
+        "all_exact_positions": 158
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 294,
+      "last_candidate_page": 298
+    },
+    {
+      "chapter": "Ps.34",
+      "start_anchor": {
+        "status": "located",
+        "page": 297,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 147
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 301,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 200
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 297,
+      "last_candidate_page": 301
+    },
+    {
+      "chapter": "Ps.35",
+      "start_anchor": {
+        "status": "located",
+        "page": 301,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 101
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 305,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 199
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 301,
+      "last_candidate_page": 305
+    },
+    {
+      "chapter": "Ps.36",
+      "start_anchor": {
+        "status": "located",
+        "page": 305,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 155
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 308,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 170
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 305,
+      "last_candidate_page": 308
+    },
+    {
+      "chapter": "Ps.37",
+      "start_anchor": {
+        "status": "located",
+        "page": 308,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 184
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 315,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 308,
+      "last_candidate_page": 315
+    },
+    {
+      "chapter": "Ps.38",
+      "start_anchor": {
+        "status": "located",
+        "page": 315,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 125
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 318,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 204
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 315,
+      "last_candidate_page": 319
+    },
+    {
+      "chapter": "Ps.39",
+      "start_anchor": {
+        "status": "located",
+        "page": 318,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 136
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 322,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 190
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 318,
+      "last_candidate_page": 323
+    },
+    {
+      "chapter": "Ps.40",
+      "start_anchor": {
+        "status": "located",
+        "page": 322,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 186
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 325,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 152
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 322,
+      "last_candidate_page": 325
+    },
+    {
+      "chapter": "Ps.41",
+      "start_anchor": {
+        "status": "located",
+        "page": 325,
+        "independent_exact_7grams": 6,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 35
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 328,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 155
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 325,
+      "last_candidate_page": 328
+    },
+    {
+      "chapter": "Ps.42",
+      "start_anchor": {
+        "status": "located",
+        "page": 328,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 160
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 332,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 11,
+        "all_exact_positions": 222
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 328,
+      "last_candidate_page": 333
+    },
+    {
+      "chapter": "Ps.43",
+      "start_anchor": {
+        "status": "located",
+        "page": 332,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 125
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 333,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 190
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 332,
+      "last_candidate_page": 333
+    },
+    {
+      "chapter": "Ps.44",
+      "start_anchor": {
+        "status": "located",
+        "page": 333,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 208
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 337,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 96
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 333,
+      "last_candidate_page": 337
+    },
+    {
+      "chapter": "Ps.45",
+      "start_anchor": {
+        "status": "located",
+        "page": 337,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 187
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 341,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 145
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 337,
+      "last_candidate_page": 341
+    },
+    {
+      "chapter": "Ps.46",
+      "start_anchor": {
+        "status": "located",
+        "page": 341,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 189
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 343,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 180
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 340,
+      "last_candidate_page": 343
+    },
+    {
+      "chapter": "Ps.47",
+      "start_anchor": {
+        "status": "located",
+        "page": 343,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 90
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 345,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 131
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 342,
+      "last_candidate_page": 345
+    },
+    {
+      "chapter": "Ps.48",
+      "start_anchor": {
+        "status": "located",
+        "page": 345,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 157
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 348,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 193
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 345,
+      "last_candidate_page": 349
+    },
+    {
+      "chapter": "Ps.49",
+      "start_anchor": {
+        "status": "located",
+        "page": 348,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 124
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 352,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 175
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 348,
+      "last_candidate_page": 352
+    },
+    {
+      "chapter": "Ps.50",
+      "start_anchor": {
+        "status": "located",
+        "page": 352,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 12,
+        "all_exact_positions": 187
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 356,
+        "independent_exact_7grams": 36,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 240
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 351,
+      "last_candidate_page": 356
+    },
+    {
+      "chapter": "Ps.51",
+      "start_anchor": {
+        "status": "located",
+        "page": 356,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 155
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 362,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 131
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 356,
+      "last_candidate_page": 363
+    },
+    {
+      "chapter": "Ps.52",
+      "start_anchor": {
+        "status": "located",
+        "page": 362,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 142
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 364,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 182
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 362,
+      "last_candidate_page": 365
+    },
+    {
+      "chapter": "Ps.53",
+      "start_anchor": {
+        "status": "located",
+        "page": 364,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 110
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 365,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 170
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 364,
+      "last_candidate_page": 366
+    },
+    {
+      "chapter": "Ps.54",
+      "start_anchor": {
+        "status": "located",
+        "page": 365,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 159
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 366,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 148
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 365,
+      "last_candidate_page": 367
+    },
+    {
+      "chapter": "Ps.55",
+      "start_anchor": {
+        "status": "located",
+        "page": 366,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 125
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 370,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 155
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 365,
+      "last_candidate_page": 370
+    },
+    {
+      "chapter": "Ps.56",
+      "start_anchor": {
+        "status": "located",
+        "page": 370,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 173
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 373,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 214
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 370,
+      "last_candidate_page": 374
+    },
+    {
+      "chapter": "Ps.57",
+      "start_anchor": {
+        "status": "located",
+        "page": 373,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 188
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 375,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 11,
+        "all_exact_positions": 197
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 372,
+      "last_candidate_page": 376
+    },
+    {
+      "chapter": "Ps.58",
+      "start_anchor": {
+        "status": "located",
+        "page": 375,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 13,
+        "all_exact_positions": 111
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 377,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 182
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 374,
+      "last_candidate_page": 377
+    },
+    {
+      "chapter": "Ps.59",
+      "start_anchor": {
+        "status": "located",
+        "page": 377,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 158
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 380,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 211
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 377,
+      "last_candidate_page": 380
+    },
+    {
+      "chapter": "Ps.60",
+      "start_anchor": {
+        "status": "located",
+        "page": 380,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 168
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 383,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 85
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 380,
+      "last_candidate_page": 384
+    },
+    {
+      "chapter": "Ps.61",
+      "start_anchor": {
+        "status": "located",
+        "page": 383,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 188
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 384,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 230
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 383,
+      "last_candidate_page": 384
+    },
+    {
+      "chapter": "Ps.62",
+      "start_anchor": {
+        "status": "located",
+        "page": 384,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 149
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 387,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 183
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 384,
+      "last_candidate_page": 388
+    },
+    {
+      "chapter": "Ps.63",
+      "start_anchor": {
+        "status": "located",
+        "page": 387,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 178
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 390,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 107
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 387,
+      "last_candidate_page": 390
+    },
+    {
+      "chapter": "Ps.64",
+      "start_anchor": {
+        "status": "located",
+        "page": 390,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 167
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 392,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 207
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 390,
+      "last_candidate_page": 392
+    },
+    {
+      "chapter": "Ps.65",
+      "start_anchor": {
+        "status": "located",
+        "page": 392,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 115
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 395,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 192
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 392,
+      "last_candidate_page": 395
+    },
+    {
+      "chapter": "Ps.66",
+      "start_anchor": {
+        "status": "located",
+        "page": 395,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 398,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 186
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 395,
+      "last_candidate_page": 399
+    },
+    {
+      "chapter": "Ps.67",
+      "start_anchor": {
+        "status": "located",
+        "page": 398,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 160
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 400,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 210
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 398,
+      "last_candidate_page": 400
+    },
+    {
+      "chapter": "Ps.68",
+      "start_anchor": {
+        "status": "located",
+        "page": 400,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 154
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 406,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 202
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 400,
+      "last_candidate_page": 406
+    },
+    {
+      "chapter": "Ps.69",
+      "start_anchor": {
+        "status": "located",
+        "page": 406,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 161
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 412,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 176
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 405,
+      "last_candidate_page": 412
+    },
+    {
+      "chapter": "Ps.70",
+      "start_anchor": {
+        "status": "located",
+        "page": 412,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 152
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 413,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 203
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 412,
+      "last_candidate_page": 413
+    },
+    {
+      "chapter": "Ps.71",
+      "start_anchor": {
+        "status": "located",
+        "page": 413,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 147
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 416,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 154
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 413,
+      "last_candidate_page": 416
+    },
+    {
+      "chapter": "Ps.72",
+      "start_anchor": {
+        "status": "located",
+        "page": 416,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 136
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 420,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 167
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 415,
+      "last_candidate_page": 421
+    },
+    {
+      "chapter": "Ps.73",
+      "start_anchor": {
+        "status": "located",
+        "page": 420,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 152
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 426,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 145
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 420,
+      "last_candidate_page": 426
+    },
+    {
+      "chapter": "Ps.74",
+      "start_anchor": {
+        "status": "located",
+        "page": 426,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 201
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 429,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 172
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 426,
+      "last_candidate_page": 429
+    },
+    {
+      "chapter": "Ps.75",
+      "start_anchor": {
+        "status": "located",
+        "page": 429,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 179
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 431,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 12,
+        "all_exact_positions": 191
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 429,
+      "last_candidate_page": 432
+    },
+    {
+      "chapter": "Ps.76",
+      "start_anchor": {
+        "status": "located",
+        "page": 431,
+        "independent_exact_7grams": 3,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 8
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 433,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 430,
+      "last_candidate_page": 433
+    },
+    {
+      "chapter": "Ps.77",
+      "start_anchor": {
+        "status": "located",
+        "page": 433,
+        "independent_exact_7grams": 7,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 37
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 436,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 9,
+        "all_exact_positions": 199
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 432,
+      "last_candidate_page": 437
+    },
+    {
+      "chapter": "Ps.78",
+      "start_anchor": {
+        "status": "located",
+        "page": 436,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 181
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 445,
+        "independent_exact_7grams": 5,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 30
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 436,
+      "last_candidate_page": 445
+    },
+    {
+      "chapter": "Ps.79",
+      "start_anchor": {
+        "status": "located",
+        "page": 445,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 184
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 447,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 209
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 445,
+      "last_candidate_page": 447
+    },
+    {
+      "chapter": "Ps.80",
+      "start_anchor": {
+        "status": "located",
+        "page": 447,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 177
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 450,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 170
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 447,
+      "last_candidate_page": 450
+    },
+    {
+      "chapter": "Ps.81",
+      "start_anchor": {
+        "status": "located",
+        "page": 450,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 196
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 453,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 111
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 450,
+      "last_candidate_page": 453
+    },
+    {
+      "chapter": "Ps.82",
+      "start_anchor": {
+        "status": "located",
+        "page": 453,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 159
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 454,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 205
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 453,
+      "last_candidate_page": 454
+    },
+    {
+      "chapter": "Ps.83",
+      "start_anchor": {
+        "status": "located",
+        "page": 454,
+        "independent_exact_7grams": 4,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 14
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 457,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 179
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 454,
+      "last_candidate_page": 457
+    },
+    {
+      "chapter": "Ps.84",
+      "start_anchor": {
+        "status": "located",
+        "page": 457,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 115
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 460,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 149
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 457,
+      "last_candidate_page": 461
+    },
+    {
+      "chapter": "Ps.85",
+      "start_anchor": {
+        "status": "located",
+        "page": 460,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 167
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 463,
+        "independent_exact_7grams": 6,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 30
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 459,
+      "last_candidate_page": 463
+    },
+    {
+      "chapter": "Ps.86",
+      "start_anchor": {
+        "status": "located",
+        "page": 463,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 190
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 465,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 165
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 463,
+      "last_candidate_page": 465
+    },
+    {
+      "chapter": "Ps.87",
+      "start_anchor": {
+        "status": "located",
+        "page": 465,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 152
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 467,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 464,
+      "last_candidate_page": 467
+    },
+    {
+      "chapter": "Ps.88",
+      "start_anchor": {
+        "status": "located",
+        "page": 467,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 163
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 469,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 467,
+      "last_candidate_page": 469
+    },
+    {
+      "chapter": "Ps.89",
+      "start_anchor": {
+        "status": "located",
+        "page": 470,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 202
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 477,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 19,
+        "all_exact_positions": 151
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 469,
+      "last_candidate_page": 478
+    },
+    {
+      "chapter": "Ps.90",
+      "start_anchor": {
+        "status": "located",
+        "page": 477,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 201
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 481,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 476,
+      "last_candidate_page": 481
+    },
+    {
+      "chapter": "Ps.91",
+      "start_anchor": {
+        "status": "located",
+        "page": 481,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 166
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 484,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 132
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 481,
+      "last_candidate_page": 484
+    },
+    {
+      "chapter": "Ps.92",
+      "start_anchor": {
+        "status": "located",
+        "page": 484,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 117
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 487,
+        "independent_exact_7grams": 12,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 69
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 483,
+      "last_candidate_page": 487
+    },
+    {
+      "chapter": "Ps.93",
+      "start_anchor": {
+        "status": "located",
+        "page": 487,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 159
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 488,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 145
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 487,
+      "last_candidate_page": 488
+    },
+    {
+      "chapter": "Ps.94",
+      "start_anchor": {
+        "status": "located",
+        "page": 488,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 157
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 492,
+        "independent_exact_7grams": 5,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 24
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 488,
+      "last_candidate_page": 492
+    },
+    {
+      "chapter": "Ps.95",
+      "start_anchor": {
+        "status": "located",
+        "page": 492,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 126
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 494,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 177
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 492,
+      "last_candidate_page": 494
+    },
+    {
+      "chapter": "Ps.96",
+      "start_anchor": {
+        "status": "located",
+        "page": 494,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 150
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 496,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 494,
+      "last_candidate_page": 497
+    },
+    {
+      "chapter": "Ps.97",
+      "start_anchor": {
+        "status": "located",
+        "page": 496,
+        "independent_exact_7grams": 8,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 31
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 499,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 193
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 495,
+      "last_candidate_page": 500
+    },
+    {
+      "chapter": "Ps.98",
+      "start_anchor": {
+        "status": "located",
+        "page": 499,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 158
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 500,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 148
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 499,
+      "last_candidate_page": 500
+    },
+    {
+      "chapter": "Ps.99",
+      "start_anchor": {
+        "status": "located",
+        "page": 500,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 184
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 502,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 137
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 499,
+      "last_candidate_page": 503
+    },
+    {
+      "chapter": "Ps.100",
+      "start_anchor": {
+        "status": "located",
+        "page": 502,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 503,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 197
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 502,
+      "last_candidate_page": 503
+    },
+    {
+      "chapter": "Ps.101",
+      "start_anchor": {
+        "status": "located",
+        "page": 503,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 204
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 505,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 215
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 503,
+      "last_candidate_page": 505
+    },
+    {
+      "chapter": "Ps.102",
+      "start_anchor": {
+        "status": "located",
+        "page": 505,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 9,
+        "all_exact_positions": 179
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 509,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 504,
+      "last_candidate_page": 509
+    },
+    {
+      "chapter": "Ps.103",
+      "start_anchor": {
+        "status": "located",
+        "page": 509,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 86
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 513,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 131
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 509,
+      "last_candidate_page": 513
+    },
+    {
+      "chapter": "Ps.104",
+      "start_anchor": {
+        "status": "located",
+        "page": 513,
+        "independent_exact_7grams": 35,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 230
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 518,
+        "independent_exact_7grams": 7,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 31
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 513,
+      "last_candidate_page": 518
+    },
+    {
+      "chapter": "Ps.105",
+      "start_anchor": {
+        "status": "located",
+        "page": 518,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 204
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 523,
+        "independent_exact_7grams": 6,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 38
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 518,
+      "last_candidate_page": 524
+    },
+    {
+      "chapter": "Ps.106",
+      "start_anchor": {
+        "status": "located",
+        "page": 523,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 191
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 528,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 186
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 523,
+      "last_candidate_page": 528
+    },
+    {
+      "chapter": "Ps.107",
+      "start_anchor": {
+        "status": "located",
+        "page": 528,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 133
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 533,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 170
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 528,
+      "last_candidate_page": 533
+    },
+    {
+      "chapter": "Ps.108",
+      "start_anchor": {
+        "status": "located",
+        "page": 533,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 177
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 534,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 189
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 533,
+      "last_candidate_page": 534
+    },
+    {
+      "chapter": "Ps.109",
+      "start_anchor": {
+        "status": "located",
+        "page": 534,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 171
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 538,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 206
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 534,
+      "last_candidate_page": 538
+    },
+    {
+      "chapter": "Ps.110",
+      "start_anchor": {
+        "status": "located",
+        "page": 538,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 154
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 541,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 136
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 538,
+      "last_candidate_page": 541
+    },
+    {
+      "chapter": "Ps.111",
+      "start_anchor": {
+        "status": "located",
+        "page": 541,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 168
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 543,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 165
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 541,
+      "last_candidate_page": 543
+    },
+    {
+      "chapter": "Ps.112",
+      "start_anchor": {
+        "status": "located",
+        "page": 543,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 143
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 545,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 195
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 542,
+      "last_candidate_page": 545
+    },
+    {
+      "chapter": "Ps.113",
+      "start_anchor": {
+        "status": "located",
+        "page": 545,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 177
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 547,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 134
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 545,
+      "last_candidate_page": 548
+    },
+    {
+      "chapter": "Ps.114",
+      "start_anchor": {
+        "status": "located",
+        "page": 547,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 174
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 548,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 182
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 547,
+      "last_candidate_page": 548
+    },
+    {
+      "chapter": "Ps.115",
+      "start_anchor": {
+        "status": "located",
+        "page": 548,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 147
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 551,
+        "independent_exact_7grams": 9,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 46
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 548,
+      "last_candidate_page": 552
+    },
+    {
+      "chapter": "Ps.116",
+      "start_anchor": {
+        "status": "located",
+        "page": 551,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 136
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 554,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 127
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 551,
+      "last_candidate_page": 554
+    },
+    {
+      "chapter": "Ps.117",
+      "start_anchor": {
+        "status": "located",
+        "page": 554,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 145
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 555,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 167
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 554,
+      "last_candidate_page": 555
+    },
+    {
+      "chapter": "Ps.118",
+      "start_anchor": {
+        "status": "located",
+        "page": 555,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 192
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 559,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 71
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 554,
+      "last_candidate_page": 559
+    },
+    {
+      "chapter": "Ps.119",
+      "start_anchor": {
+        "status": "located",
+        "page": 559,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 95
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 589,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 170
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 558,
+      "last_candidate_page": 590
+    },
+    {
+      "chapter": "Ps.120",
+      "start_anchor": {
+        "status": "located",
+        "page": 589,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 171
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 591,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 152
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 589,
+      "last_candidate_page": 591
+    },
+    {
+      "chapter": "Ps.121",
+      "start_anchor": {
+        "status": "located",
+        "page": 591,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 202
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 592,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 174
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 590,
+      "last_candidate_page": 592
+    },
+    {
+      "chapter": "Ps.122",
+      "start_anchor": {
+        "status": "located",
+        "page": 592,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 156
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 594,
+        "independent_exact_7grams": 8,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 25
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 591,
+      "last_candidate_page": 594
+    },
+    {
+      "chapter": "Ps.123",
+      "start_anchor": {
+        "status": "located",
+        "page": 594,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 166
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 595,
+        "independent_exact_7grams": 9,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 51
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 593,
+      "last_candidate_page": 596
+    },
+    {
+      "chapter": "Ps.124",
+      "start_anchor": {
+        "status": "located",
+        "page": 595,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 180
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 596,
+        "independent_exact_7grams": 4,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 14
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 595,
+      "last_candidate_page": 596
+    },
+    {
+      "chapter": "Ps.125",
+      "start_anchor": {
+        "status": "located",
+        "page": 596,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 122
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 597,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 11,
+        "all_exact_positions": 166
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 596,
+      "last_candidate_page": 598
+    },
+    {
+      "chapter": "Ps.126",
+      "start_anchor": {
+        "status": "located",
+        "page": 597,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 141
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 598,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 188
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 597,
+      "last_candidate_page": 598
+    },
+    {
+      "chapter": "Ps.127",
+      "start_anchor": {
+        "status": "located",
+        "page": 598,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 169
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 599,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 183
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 598,
+      "last_candidate_page": 599
+    },
+    {
+      "chapter": "Ps.128",
+      "start_anchor": {
+        "status": "located",
+        "page": 599,
+        "independent_exact_7grams": 13,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 62
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 601,
+        "independent_exact_7grams": 9,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 49
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 599,
+      "last_candidate_page": 601
+    },
+    {
+      "chapter": "Ps.129",
+      "start_anchor": {
+        "status": "located",
+        "page": 601,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 177
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 602,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 147
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 601,
+      "last_candidate_page": 603
+    },
+    {
+      "chapter": "Ps.130",
+      "start_anchor": {
+        "status": "located",
+        "page": 602,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 139
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 603,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 216
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 602,
+      "last_candidate_page": 603
+    },
+    {
+      "chapter": "Ps.131",
+      "start_anchor": {
+        "status": "located",
+        "page": 603,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 193
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 604,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 158
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 603,
+      "last_candidate_page": 605
+    },
+    {
+      "chapter": "Ps.132",
+      "start_anchor": {
+        "status": "located",
+        "page": 604,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 191
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 607,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 109
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 604,
+      "last_candidate_page": 607
+    },
+    {
+      "chapter": "Ps.133",
+      "start_anchor": {
+        "status": "located",
+        "page": 607,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 105
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 608,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 144
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 607,
+      "last_candidate_page": 608
+    },
+    {
+      "chapter": "Ps.134",
+      "start_anchor": {
+        "status": "located",
+        "page": 608,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 129
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 608,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 88
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 608,
+      "last_candidate_page": 609
+    },
+    {
+      "chapter": "Ps.135",
+      "start_anchor": {
+        "status": "located",
+        "page": 608,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 53
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 610,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 172
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 608,
+      "last_candidate_page": 611
+    },
+    {
+      "chapter": "Ps.136",
+      "start_anchor": {
+        "status": "located",
+        "page": 610,
+        "independent_exact_7grams": 5,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 27
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 612,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 187
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 610,
+      "last_candidate_page": 612
+    },
+    {
+      "chapter": "Ps.137",
+      "start_anchor": {
+        "status": "located",
+        "page": 612,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 133
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 614,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 127
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 612,
+      "last_candidate_page": 615
+    },
+    {
+      "chapter": "Ps.138",
+      "start_anchor": {
+        "status": "located",
+        "page": 614,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 106
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 616,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 179
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 614,
+      "last_candidate_page": 616
+    },
+    {
+      "chapter": "Ps.139",
+      "start_anchor": {
+        "status": "located",
+        "page": 616,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 138
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 619,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 616,
+      "last_candidate_page": 620
+    },
+    {
+      "chapter": "Ps.140",
+      "start_anchor": {
+        "status": "located",
+        "page": 619,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 162
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 621,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 134
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 619,
+      "last_candidate_page": 621
+    },
+    {
+      "chapter": "Ps.141",
+      "start_anchor": {
+        "status": "located",
+        "page": 621,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 179
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 622,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 122
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 621,
+      "last_candidate_page": 622
+    },
+    {
+      "chapter": "Ps.142",
+      "start_anchor": {
+        "status": "located",
+        "page": 623,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 158
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 624,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 171
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 623,
+      "last_candidate_page": 624
+    },
+    {
+      "chapter": "Ps.143",
+      "start_anchor": {
+        "status": "located",
+        "page": 624,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 131
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 626,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 180
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 624,
+      "last_candidate_page": 627
+    },
+    {
+      "chapter": "Ps.144",
+      "start_anchor": {
+        "status": "located",
+        "page": 626,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 159
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 629,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 175
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 626,
+      "last_candidate_page": 629
+    },
+    {
+      "chapter": "Ps.145",
+      "start_anchor": {
+        "status": "located",
+        "page": 629,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 172
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 632,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 179
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 628,
+      "last_candidate_page": 632
+    },
+    {
+      "chapter": "Ps.146",
+      "start_anchor": {
+        "status": "located",
+        "page": 632,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 138
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 634,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 193
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 632,
+      "last_candidate_page": 634
+    },
+    {
+      "chapter": "Ps.147",
+      "start_anchor": {
+        "status": "located",
+        "page": 634,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 112
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 637,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 186
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 634,
+      "last_candidate_page": 638
+    },
+    {
+      "chapter": "Ps.148",
+      "start_anchor": {
+        "status": "located",
+        "page": 637,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 162
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 639,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 182
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 637,
+      "last_candidate_page": 639
+    },
+    {
+      "chapter": "Ps.149",
+      "start_anchor": {
+        "status": "located",
+        "page": 639,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 128
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 641,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 215
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 638,
+      "last_candidate_page": 641
+    },
+    {
+      "chapter": "Ps.150",
+      "start_anchor": {
+        "status": "located",
+        "page": 641,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 177
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 642,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 214
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 641,
+      "last_candidate_page": 643
+    },
+    {
+      "chapter": "Prov.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 643,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 196
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 650,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 204
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 643,
+      "last_candidate_page": 650
+    },
+    {
+      "chapter": "Prov.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 650,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 125
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 653,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 153
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 650,
+      "last_candidate_page": 653
+    },
+    {
+      "chapter": "Prov.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 653,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 130
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 659,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 137
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 652,
+      "last_candidate_page": 659
+    },
+    {
+      "chapter": "Prov.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 659,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 663,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 107
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 659,
+      "last_candidate_page": 664
+    },
+    {
+      "chapter": "Prov.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 663,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 62
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 667,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 166
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 663,
+      "last_candidate_page": 667
+    },
+    {
+      "chapter": "Prov.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 667,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 117
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 672,
+        "independent_exact_7grams": 15,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 62
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 666,
+      "last_candidate_page": 673
+    },
+    {
+      "chapter": "Prov.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 672,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 127
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 676,
+        "independent_exact_7grams": 3,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 21
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 672,
+      "last_candidate_page": 677
+    },
+    {
+      "chapter": "Prov.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 676,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 192
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 681,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 195
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 676,
+      "last_candidate_page": 681
+    },
+    {
+      "chapter": "Prov.9",
+      "start_anchor": {
+        "status": "located",
+        "page": 681,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 158
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 684,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 129
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 681,
+      "last_candidate_page": 684
+    },
+    {
+      "chapter": "Prov.10",
+      "start_anchor": {
+        "status": "located",
+        "page": 684,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 182
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 690,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 134
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 684,
+      "last_candidate_page": 690
+    },
+    {
+      "chapter": "Prov.11",
+      "start_anchor": {
+        "status": "located",
+        "page": 690,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 9,
+        "all_exact_positions": 188
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 695,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 14,
+        "all_exact_positions": 189
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 689,
+      "last_candidate_page": 696
+    },
+    {
+      "chapter": "Prov.12",
+      "start_anchor": {
+        "status": "located",
+        "page": 695,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 16,
+        "all_exact_positions": 163
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 699,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 15,
+        "all_exact_positions": 197
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 694,
+      "last_candidate_page": 700
+    },
+    {
+      "chapter": "Prov.13",
+      "start_anchor": {
+        "status": "located",
+        "page": 700,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 18,
+        "all_exact_positions": 153
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 704,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 67
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 699,
+      "last_candidate_page": 704
+    },
+    {
+      "chapter": "Prov.14",
+      "start_anchor": {
+        "status": "located",
+        "page": 704,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 212
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 709,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 703,
+      "last_candidate_page": 710
+    },
+    {
+      "chapter": "Prov.15",
+      "start_anchor": {
+        "status": "located",
+        "page": 709,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 193
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 715,
+        "independent_exact_7grams": 17,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 107
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 708,
+      "last_candidate_page": 715
+    },
+    {
+      "chapter": "Prov.16",
+      "start_anchor": {
+        "status": "located",
+        "page": 715,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 13,
+        "all_exact_positions": 200
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 720,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 204
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 714,
+      "last_candidate_page": 720
+    },
+    {
+      "chapter": "Prov.17",
+      "start_anchor": {
+        "status": "located",
+        "page": 720,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 12,
+        "all_exact_positions": 151
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 724,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 209
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 719,
+      "last_candidate_page": 724
+    },
+    {
+      "chapter": "Prov.18",
+      "start_anchor": {
+        "status": "located",
+        "page": 724,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 208
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 728,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 180
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 723,
+      "last_candidate_page": 729
+    },
+    {
+      "chapter": "Prov.19",
+      "start_anchor": {
+        "status": "located",
+        "page": 728,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 11,
+        "all_exact_positions": 149
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 733,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 186
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 727,
+      "last_candidate_page": 734
+    },
+    {
+      "chapter": "Prov.20",
+      "start_anchor": {
+        "status": "located",
+        "page": 733,
+        "independent_exact_7grams": 35,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 220
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 738,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 96
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 732,
+      "last_candidate_page": 738
+    },
+    {
+      "chapter": "Prov.21",
+      "start_anchor": {
+        "status": "located",
+        "page": 738,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 147
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 743,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 189
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 737,
+      "last_candidate_page": 743
+    },
+    {
+      "chapter": "Prov.22",
+      "start_anchor": {
+        "status": "located",
+        "page": 743,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 188
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 748,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 208
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 742,
+      "last_candidate_page": 748
+    },
+    {
+      "chapter": "Prov.23",
+      "start_anchor": {
+        "status": "located",
+        "page": 748,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 14,
+        "all_exact_positions": 168
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 754,
+        "independent_exact_7grams": 3,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 17
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 747,
+      "last_candidate_page": 755
+    },
+    {
+      "chapter": "Prov.24",
+      "start_anchor": {
+        "status": "located",
+        "page": 754,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 12,
+        "all_exact_positions": 177
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 758,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 196
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 753,
+      "last_candidate_page": 758
+    },
+    {
+      "chapter": "Prov.25",
+      "start_anchor": {
+        "status": "located",
+        "page": 758,
+        "independent_exact_7grams": 6,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 30
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 763,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 225
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 757,
+      "last_candidate_page": 763
+    },
+    {
+      "chapter": "Prov.26",
+      "start_anchor": {
+        "status": "located",
+        "page": 763,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 188
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 767,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 201
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 762,
+      "last_candidate_page": 767
+    },
+    {
+      "chapter": "Prov.27",
+      "start_anchor": {
+        "status": "located",
+        "page": 767,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 10,
+        "all_exact_positions": 153
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 771,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 144
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 766,
+      "last_candidate_page": 772
+    },
+    {
+      "chapter": "Prov.28",
+      "start_anchor": {
+        "status": "located",
+        "page": 772,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 25,
+        "all_exact_positions": 159
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 776,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 139
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 771,
+      "last_candidate_page": 777
+    },
+    {
+      "chapter": "Prov.29",
+      "start_anchor": {
+        "status": "located",
+        "page": 776,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 9,
+        "all_exact_positions": 148
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 781,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 166
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 775,
+      "last_candidate_page": 781
+    },
+    {
+      "chapter": "Prov.30",
+      "start_anchor": {
+        "status": "located",
+        "page": 781,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 128
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 787,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 202
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 781,
+      "last_candidate_page": 787
+    },
+    {
+      "chapter": "Prov.31",
+      "start_anchor": {
+        "status": "located",
+        "page": 787,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 189
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 793,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 103
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 787,
+      "last_candidate_page": 794
+    },
+    {
+      "chapter": "Eccl.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 794,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 175
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 800,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 185
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 794,
+      "last_candidate_page": 800
+    },
+    {
+      "chapter": "Eccl.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 800,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 104
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 806,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 126
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 800,
+      "last_candidate_page": 807
+    },
+    {
+      "chapter": "Eccl.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 806,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 122
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 811,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 140
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 805,
+      "last_candidate_page": 811
+    },
+    {
+      "chapter": "Eccl.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 811,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 142
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 814,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 16,
+        "all_exact_positions": 130
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 810,
+      "last_candidate_page": 815
+    },
+    {
+      "chapter": "Eccl.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 815,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 123
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 820,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 204
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 814,
+      "last_candidate_page": 821
+    },
+    {
+      "chapter": "Eccl.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 820,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 152
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 823,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 10,
+        "all_exact_positions": 216
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 820,
+      "last_candidate_page": 824
+    },
+    {
+      "chapter": "Eccl.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 823,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 114
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 830,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 166
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 823,
+      "last_candidate_page": 831
+    },
+    {
+      "chapter": "Eccl.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 830,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 122
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 834,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 175
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 830,
+      "last_candidate_page": 834
+    },
+    {
+      "chapter": "Eccl.9",
+      "start_anchor": {
+        "status": "located",
+        "page": 834,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 157
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 840,
+        "independent_exact_7grams": 4,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 22
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 834,
+      "last_candidate_page": 840
+    },
+    {
+      "chapter": "Eccl.10",
+      "start_anchor": {
+        "status": "located",
+        "page": 840,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 187
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 843,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 124
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 840,
+      "last_candidate_page": 843
+    },
+    {
+      "chapter": "Eccl.11",
+      "start_anchor": {
+        "status": "located",
+        "page": 843,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 157
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 847,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 158
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 842,
+      "last_candidate_page": 847
+    },
+    {
+      "chapter": "Eccl.12",
+      "start_anchor": {
+        "status": "located",
+        "page": 847,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 186
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 851,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 17,
+        "all_exact_positions": 164
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 847,
+      "last_candidate_page": 852
+    },
+    {
+      "chapter": "Song.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 852,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 136
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 859,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 151
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 851,
+      "last_candidate_page": 859
+    },
+    {
+      "chapter": "Song.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 859,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 96
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 864,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 112
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 859,
+      "last_candidate_page": 865
+    },
+    {
+      "chapter": "Song.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 864,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 126
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 868,
+        "independent_exact_7grams": 4,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 19
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 864,
+      "last_candidate_page": 869
+    },
+    {
+      "chapter": "Song.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 868,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 176
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 872,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 189
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 868,
+      "last_candidate_page": 872
+    },
+    {
+      "chapter": "Song.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 872,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 141
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 878,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 219
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 872,
+      "last_candidate_page": 878
+    },
+    {
+      "chapter": "Song.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 878,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 120
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 882,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 218
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 877,
+      "last_candidate_page": 882
+    },
+    {
+      "chapter": "Song.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 882,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 172
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 885,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 209
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 882,
+      "last_candidate_page": 885
+    },
+    {
+      "chapter": "Song.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 885,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 130
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 890,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 210
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 885,
+      "last_candidate_page": 891
+    }
+  ]
+}

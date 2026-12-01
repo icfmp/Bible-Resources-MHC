@@ -1,0 +1,1884 @@
+{
+  "schema": 1,
+  "volume": 5,
+  "source_sha256": "04c0322902b1c95fd89f61007831b20e7e8c30d47e90cd64057cf6c65ea3c531",
+  "comparison_osis_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "pages": 974,
+  "chapter_count": 89,
+  "status_counts": {
+    "provisional_interval": 84,
+    "weak_edge_review_required": 5
+  },
+  "chapter_intervals_verified": false,
+  "chapters": [
+    {
+      "chapter": "Matt.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 11,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 99
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 23,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 140
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 10,
+      "last_candidate_page": 23
+    },
+    {
+      "chapter": "Matt.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 23,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 98
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 31,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 89
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 22,
+      "last_candidate_page": 32
+    },
+    {
+      "chapter": "Matt.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 31,
+        "independent_exact_7grams": 9,
+        "unmatched_edge_words": 16,
+        "all_exact_positions": 34
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 39,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 114
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 30,
+      "last_candidate_page": 40
+    },
+    {
+      "chapter": "Matt.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 39,
+        "independent_exact_7grams": 10,
+        "unmatched_edge_words": 70,
+        "all_exact_positions": 44
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 51,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 10,
+        "all_exact_positions": 119
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 38,
+      "last_candidate_page": 52
+    },
+    {
+      "chapter": "Matt.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 51,
+        "independent_exact_7grams": 17,
+        "unmatched_edge_words": 13,
+        "all_exact_positions": 89
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 68,
+        "independent_exact_7grams": 8,
+        "unmatched_edge_words": 15,
+        "all_exact_positions": 40
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 50,
+      "last_candidate_page": 69
+    },
+    {
+      "chapter": "Matt.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 68,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 98
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 82,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 176
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 67,
+      "last_candidate_page": 82
+    },
+    {
+      "chapter": "Matt.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 82,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 123
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 92,
+        "independent_exact_7grams": 11,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 63
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 82,
+      "last_candidate_page": 92
+    },
+    {
+      "chapter": "Matt.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 92,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 146
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 103,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 106
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 91,
+      "last_candidate_page": 104
+    },
+    {
+      "chapter": "Matt.9",
+      "start_anchor": {
+        "status": "located",
+        "page": 103,
+        "independent_exact_7grams": 3,
+        "unmatched_edge_words": 22,
+        "all_exact_positions": 7
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 115,
+        "independent_exact_7grams": 11,
+        "unmatched_edge_words": 9,
+        "all_exact_positions": 35
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 102,
+      "last_candidate_page": 116
+    },
+    {
+      "chapter": "Matt.10",
+      "start_anchor": {
+        "status": "located",
+        "page": 115,
+        "independent_exact_7grams": 7,
+        "unmatched_edge_words": 68,
+        "all_exact_positions": 22
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 127,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 136
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 114,
+      "last_candidate_page": 128
+    },
+    {
+      "chapter": "Matt.11",
+      "start_anchor": {
+        "status": "located",
+        "page": 127,
+        "independent_exact_7grams": 15,
+        "unmatched_edge_words": 42,
+        "all_exact_positions": 66
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 139,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 21,
+        "all_exact_positions": 94
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 126,
+      "last_candidate_page": 140
+    },
+    {
+      "chapter": "Matt.12",
+      "start_anchor": {
+        "status": "located",
+        "page": 139,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 115
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 152,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 160
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 138,
+      "last_candidate_page": 152
+    },
+    {
+      "chapter": "Matt.13",
+      "start_anchor": {
+        "status": "located",
+        "page": 152,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 148
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 164,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 172
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 151,
+      "last_candidate_page": 165
+    },
+    {
+      "chapter": "Matt.14",
+      "start_anchor": {
+        "status": "located",
+        "page": 164,
+        "independent_exact_7grams": 8,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 24
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 175,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 106
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 164,
+      "last_candidate_page": 175
+    },
+    {
+      "chapter": "Matt.15",
+      "start_anchor": {
+        "status": "located",
+        "page": 175,
+        "independent_exact_7grams": 4,
+        "unmatched_edge_words": 213,
+        "all_exact_positions": 21
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 187,
+        "independent_exact_7grams": 4,
+        "unmatched_edge_words": 29,
+        "all_exact_positions": 12
+      },
+      "status": "weak_edge_review_required",
+      "verified_boundary": false,
+      "first_candidate_page": 174,
+      "last_candidate_page": 188
+    },
+    {
+      "chapter": "Matt.16",
+      "start_anchor": {
+        "status": "located",
+        "page": 187,
+        "independent_exact_7grams": 12,
+        "unmatched_edge_words": 112,
+        "all_exact_positions": 58
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 198,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 163
+      },
+      "status": "weak_edge_review_required",
+      "verified_boundary": false,
+      "first_candidate_page": 186,
+      "last_candidate_page": 198
+    },
+    {
+      "chapter": "Matt.17",
+      "start_anchor": {
+        "status": "located",
+        "page": 198,
+        "independent_exact_7grams": 9,
+        "unmatched_edge_words": 14,
+        "all_exact_positions": 38
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 207,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 104
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 197,
+      "last_candidate_page": 207
+    },
+    {
+      "chapter": "Matt.18",
+      "start_anchor": {
+        "status": "located",
+        "page": 207,
+        "independent_exact_7grams": 17,
+        "unmatched_edge_words": 21,
+        "all_exact_positions": 86
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 218,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 156
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 206,
+      "last_candidate_page": 219
+    },
+    {
+      "chapter": "Matt.19",
+      "start_anchor": {
+        "status": "located",
+        "page": 218,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 20,
+        "all_exact_positions": 140
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 229,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 123
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 217,
+      "last_candidate_page": 229
+    },
+    {
+      "chapter": "Matt.20",
+      "start_anchor": {
+        "status": "located",
+        "page": 229,
+        "independent_exact_7grams": 10,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 36
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 239,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 92
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 228,
+      "last_candidate_page": 239
+    },
+    {
+      "chapter": "Matt.21",
+      "start_anchor": {
+        "status": "located",
+        "page": 239,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 108
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 252,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 187
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 238,
+      "last_candidate_page": 253
+    },
+    {
+      "chapter": "Matt.22",
+      "start_anchor": {
+        "status": "located",
+        "page": 252,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 120
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 265,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 91
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 251,
+      "last_candidate_page": 265
+    },
+    {
+      "chapter": "Matt.23",
+      "start_anchor": {
+        "status": "located",
+        "page": 265,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 71,
+        "all_exact_positions": 102
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 277,
+        "independent_exact_7grams": 28,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 153
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 264,
+      "last_candidate_page": 277
+    },
+    {
+      "chapter": "Matt.24",
+      "start_anchor": {
+        "status": "located",
+        "page": 277,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 41
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 294,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 173
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 277,
+      "last_candidate_page": 295
+    },
+    {
+      "chapter": "Matt.25",
+      "start_anchor": {
+        "status": "located",
+        "page": 295,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 78
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 308,
+        "independent_exact_7grams": 6,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 31
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 295,
+      "last_candidate_page": 308
+    },
+    {
+      "chapter": "Matt.26",
+      "start_anchor": {
+        "status": "located",
+        "page": 308,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 91
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 328,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 195
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 308,
+      "last_candidate_page": 328
+    },
+    {
+      "chapter": "Matt.27",
+      "start_anchor": {
+        "status": "located",
+        "page": 328,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 88
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 348,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 80
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 328,
+      "last_candidate_page": 348
+    },
+    {
+      "chapter": "Matt.28",
+      "start_anchor": {
+        "status": "located",
+        "page": 348,
+        "independent_exact_7grams": 13,
+        "unmatched_edge_words": 17,
+        "all_exact_positions": 57
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 357,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 140
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 347,
+      "last_candidate_page": 357
+    },
+    {
+      "chapter": "Mark.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 358,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 166
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 365,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 19,
+        "all_exact_positions": 137
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 358,
+      "last_candidate_page": 366
+    },
+    {
+      "chapter": "Mark.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 365,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 74
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 369,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 18,
+        "all_exact_positions": 117
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 364,
+      "last_candidate_page": 370
+    },
+    {
+      "chapter": "Mark.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 369,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 81
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 375,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 105
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 368,
+      "last_candidate_page": 375
+    },
+    {
+      "chapter": "Mark.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 375,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 133
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 380,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 78,
+        "all_exact_positions": 141
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 374,
+      "last_candidate_page": 381
+    },
+    {
+      "chapter": "Mark.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 381,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 98,
+        "all_exact_positions": 89
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 386,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 175
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 380,
+      "last_candidate_page": 386
+    },
+    {
+      "chapter": "Mark.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 386,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 95
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 393,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 172
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 385,
+      "last_candidate_page": 394
+    },
+    {
+      "chapter": "Mark.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 394,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 152
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 399,
+        "independent_exact_7grams": 3,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 9
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 393,
+      "last_candidate_page": 399
+    },
+    {
+      "chapter": "Mark.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 399,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 12,
+        "all_exact_positions": 80
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 404,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 180
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 398,
+      "last_candidate_page": 404
+    },
+    {
+      "chapter": "Mark.9",
+      "start_anchor": {
+        "status": "located",
+        "page": 404,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 102
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 411,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 120
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 403,
+      "last_candidate_page": 412
+    },
+    {
+      "chapter": "Mark.10",
+      "start_anchor": {
+        "status": "located",
+        "page": 411,
+        "independent_exact_7grams": 5,
+        "unmatched_edge_words": 201,
+        "all_exact_positions": 17
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 418,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 219
+      },
+      "status": "weak_edge_review_required",
+      "verified_boundary": false,
+      "first_candidate_page": 410,
+      "last_candidate_page": 418
+    },
+    {
+      "chapter": "Mark.11",
+      "start_anchor": {
+        "status": "located",
+        "page": 418,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 134
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 422,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 146
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 417,
+      "last_candidate_page": 422
+    },
+    {
+      "chapter": "Mark.12",
+      "start_anchor": {
+        "status": "located",
+        "page": 423,
+        "independent_exact_7grams": 9,
+        "unmatched_edge_words": 54,
+        "all_exact_positions": 31
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 429,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 135
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 422,
+      "last_candidate_page": 430
+    },
+    {
+      "chapter": "Mark.13",
+      "start_anchor": {
+        "status": "located",
+        "page": 429,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 31,
+        "all_exact_positions": 66
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 434,
+        "independent_exact_7grams": 34,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 232
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 428,
+      "last_candidate_page": 434
+    },
+    {
+      "chapter": "Mark.14",
+      "start_anchor": {
+        "status": "located",
+        "page": 434,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 45
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 445,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 68
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 434,
+      "last_candidate_page": 445
+    },
+    {
+      "chapter": "Mark.15",
+      "start_anchor": {
+        "status": "located",
+        "page": 445,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 23,
+        "all_exact_positions": 76
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 451,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 154
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 444,
+      "last_candidate_page": 452
+    },
+    {
+      "chapter": "Mark.16",
+      "start_anchor": {
+        "status": "located",
+        "page": 451,
+        "independent_exact_7grams": 3,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 10
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 455,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 128
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 451,
+      "last_candidate_page": 455
+    },
+    {
+      "chapter": "Luke.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 456,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 195
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 473,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 149
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 456,
+      "last_candidate_page": 473
+    },
+    {
+      "chapter": "Luke.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 473,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 86
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 484,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 167
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 473,
+      "last_candidate_page": 484
+    },
+    {
+      "chapter": "Luke.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 484,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 120
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 491,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 103
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 483,
+      "last_candidate_page": 491
+    },
+    {
+      "chapter": "Luke.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 491,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 120
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 499,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 144
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 490,
+      "last_candidate_page": 499
+    },
+    {
+      "chapter": "Luke.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 499,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 143
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 505,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 70
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 498,
+      "last_candidate_page": 506
+    },
+    {
+      "chapter": "Luke.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 505,
+        "independent_exact_7grams": 11,
+        "unmatched_edge_words": 59,
+        "all_exact_positions": 49
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 512,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 147
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 504,
+      "last_candidate_page": 512
+    },
+    {
+      "chapter": "Luke.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 512,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 16,
+        "all_exact_positions": 110
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 520,
+        "independent_exact_7grams": 15,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 70
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 511,
+      "last_candidate_page": 521
+    },
+    {
+      "chapter": "Luke.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 520,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 60
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 527,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 88
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 520,
+      "last_candidate_page": 527
+    },
+    {
+      "chapter": "Luke.9",
+      "start_anchor": {
+        "status": "located",
+        "page": 527,
+        "independent_exact_7grams": 11,
+        "unmatched_edge_words": 74,
+        "all_exact_positions": 54
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 537,
+        "independent_exact_7grams": 17,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 74
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 526,
+      "last_candidate_page": 538
+    },
+    {
+      "chapter": "Luke.10",
+      "start_anchor": {
+        "status": "located",
+        "page": 537,
+        "independent_exact_7grams": 17,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 73
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 547,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 93
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 536,
+      "last_candidate_page": 547
+    },
+    {
+      "chapter": "Luke.11",
+      "start_anchor": {
+        "status": "located",
+        "page": 547,
+        "independent_exact_7grams": 9,
+        "unmatched_edge_words": 67,
+        "all_exact_positions": 47
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 557,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 76
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 546,
+      "last_candidate_page": 557
+    },
+    {
+      "chapter": "Luke.12",
+      "start_anchor": {
+        "status": "located",
+        "page": 557,
+        "independent_exact_7grams": 12,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 44
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 568,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 17,
+        "all_exact_positions": 168
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 556,
+      "last_candidate_page": 569
+    },
+    {
+      "chapter": "Luke.13",
+      "start_anchor": {
+        "status": "located",
+        "page": 568,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 99
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 576,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 66,
+        "all_exact_positions": 108
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 567,
+      "last_candidate_page": 577
+    },
+    {
+      "chapter": "Luke.14",
+      "start_anchor": {
+        "status": "located",
+        "page": 577,
+        "independent_exact_7grams": 13,
+        "unmatched_edge_words": 15,
+        "all_exact_positions": 46
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 583,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 124
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 576,
+      "last_candidate_page": 583
+    },
+    {
+      "chapter": "Luke.15",
+      "start_anchor": {
+        "status": "located",
+        "page": 583,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 75
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 593,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 9,
+        "all_exact_positions": 98
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 582,
+      "last_candidate_page": 594
+    },
+    {
+      "chapter": "Luke.16",
+      "start_anchor": {
+        "status": "located",
+        "page": 593,
+        "independent_exact_7grams": 7,
+        "unmatched_edge_words": 38,
+        "all_exact_positions": 13
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 603,
+        "independent_exact_7grams": 13,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 53
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 592,
+      "last_candidate_page": 604
+    },
+    {
+      "chapter": "Luke.17",
+      "start_anchor": {
+        "status": "located",
+        "page": 603,
+        "independent_exact_7grams": 19,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 86
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 609,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 127
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 602,
+      "last_candidate_page": 609
+    },
+    {
+      "chapter": "Luke.18",
+      "start_anchor": {
+        "status": "located",
+        "page": 609,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 21,
+        "all_exact_positions": 113
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 617,
+        "independent_exact_7grams": 12,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 50
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 608,
+      "last_candidate_page": 618
+    },
+    {
+      "chapter": "Luke.19",
+      "start_anchor": {
+        "status": "located",
+        "page": 617,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 122
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 625,
+        "independent_exact_7grams": 12,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 45
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 616,
+      "last_candidate_page": 626
+    },
+    {
+      "chapter": "Luke.20",
+      "start_anchor": {
+        "status": "located",
+        "page": 625,
+        "independent_exact_7grams": 15,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 75
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 630,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 93
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 624,
+      "last_candidate_page": 630
+    },
+    {
+      "chapter": "Luke.21",
+      "start_anchor": {
+        "status": "located",
+        "page": 630,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 1,
+        "all_exact_positions": 128
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 636,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 193
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 629,
+      "last_candidate_page": 636
+    },
+    {
+      "chapter": "Luke.22",
+      "start_anchor": {
+        "status": "located",
+        "page": 636,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 148
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 646,
+        "independent_exact_7grams": 32,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 191
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 635,
+      "last_candidate_page": 646
+    },
+    {
+      "chapter": "Luke.23",
+      "start_anchor": {
+        "status": "located",
+        "page": 646,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 128
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 655,
+        "independent_exact_7grams": 15,
+        "unmatched_edge_words": 8,
+        "all_exact_positions": 77
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 646,
+      "last_candidate_page": 656
+    },
+    {
+      "chapter": "Luke.24",
+      "start_anchor": {
+        "status": "located",
+        "page": 655,
+        "independent_exact_7grams": 4,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 15
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 667,
+        "independent_exact_7grams": 14,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 53
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 655,
+      "last_candidate_page": 667
+    },
+    {
+      "chapter": "John.1",
+      "start_anchor": {
+        "status": "located",
+        "page": 667,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 139
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 685,
+        "independent_exact_7grams": 27,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 142
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 667,
+      "last_candidate_page": 685
+    },
+    {
+      "chapter": "John.2",
+      "start_anchor": {
+        "status": "located",
+        "page": 685,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 65
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 693,
+        "independent_exact_7grams": 20,
+        "unmatched_edge_words": 11,
+        "all_exact_positions": 85
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 684,
+      "last_candidate_page": 694
+    },
+    {
+      "chapter": "John.3",
+      "start_anchor": {
+        "status": "located",
+        "page": 693,
+        "independent_exact_7grams": 11,
+        "unmatched_edge_words": 51,
+        "all_exact_positions": 39
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 706,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 131
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 692,
+      "last_candidate_page": 706
+    },
+    {
+      "chapter": "John.4",
+      "start_anchor": {
+        "status": "located",
+        "page": 706,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 100
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 722,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 169
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 705,
+      "last_candidate_page": 722
+    },
+    {
+      "chapter": "John.5",
+      "start_anchor": {
+        "status": "located",
+        "page": 722,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 184
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 736,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 111
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 722,
+      "last_candidate_page": 737
+    },
+    {
+      "chapter": "John.6",
+      "start_anchor": {
+        "status": "located",
+        "page": 737,
+        "independent_exact_7grams": 5,
+        "unmatched_edge_words": 170,
+        "all_exact_positions": 20
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 754,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 78
+      },
+      "status": "weak_edge_review_required",
+      "verified_boundary": false,
+      "first_candidate_page": 736,
+      "last_candidate_page": 755
+    },
+    {
+      "chapter": "John.7",
+      "start_anchor": {
+        "status": "located",
+        "page": 754,
+        "independent_exact_7grams": 6,
+        "unmatched_edge_words": 7,
+        "all_exact_positions": 17
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 769,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 113
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 753,
+      "last_candidate_page": 769
+    },
+    {
+      "chapter": "John.8",
+      "start_anchor": {
+        "status": "located",
+        "page": 769,
+        "independent_exact_7grams": 7,
+        "unmatched_edge_words": 18,
+        "all_exact_positions": 16
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 791,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 118
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 768,
+      "last_candidate_page": 791
+    },
+    {
+      "chapter": "John.9",
+      "start_anchor": {
+        "status": "located",
+        "page": 791,
+        "independent_exact_7grams": 13,
+        "unmatched_edge_words": 13,
+        "all_exact_positions": 55
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 805,
+        "independent_exact_7grams": 13,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 61
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 790,
+      "last_candidate_page": 805
+    },
+    {
+      "chapter": "John.10",
+      "start_anchor": {
+        "status": "located",
+        "page": 806,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 97,
+        "all_exact_positions": 87
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 817,
+        "independent_exact_7grams": 24,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 122
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 805,
+      "last_candidate_page": 817
+    },
+    {
+      "chapter": "John.11",
+      "start_anchor": {
+        "status": "located",
+        "page": 817,
+        "independent_exact_7grams": 17,
+        "unmatched_edge_words": 21,
+        "all_exact_positions": 76
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 835,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 6,
+        "all_exact_positions": 87
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 816,
+      "last_candidate_page": 836
+    },
+    {
+      "chapter": "John.12",
+      "start_anchor": {
+        "status": "located",
+        "page": 836,
+        "independent_exact_7grams": 6,
+        "unmatched_edge_words": 185,
+        "all_exact_positions": 23
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 852,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 179
+      },
+      "status": "weak_edge_review_required",
+      "verified_boundary": false,
+      "first_candidate_page": 835,
+      "last_candidate_page": 852
+    },
+    {
+      "chapter": "John.13",
+      "start_anchor": {
+        "status": "located",
+        "page": 852,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 146
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 866,
+        "independent_exact_7grams": 30,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 169
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 852,
+      "last_candidate_page": 867
+    },
+    {
+      "chapter": "John.14",
+      "start_anchor": {
+        "status": "located",
+        "page": 866,
+        "independent_exact_7grams": 22,
+        "unmatched_edge_words": 10,
+        "all_exact_positions": 96
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 878,
+        "independent_exact_7grams": 31,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 191
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 865,
+      "last_candidate_page": 879
+    },
+    {
+      "chapter": "John.15",
+      "start_anchor": {
+        "status": "located",
+        "page": 878,
+        "independent_exact_7grams": 23,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 137
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 887,
+        "independent_exact_7grams": 12,
+        "unmatched_edge_words": 5,
+        "all_exact_positions": 63
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 878,
+      "last_candidate_page": 888
+    },
+    {
+      "chapter": "John.16",
+      "start_anchor": {
+        "status": "located",
+        "page": 887,
+        "independent_exact_7grams": 7,
+        "unmatched_edge_words": 65,
+        "all_exact_positions": 23
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 899,
+        "independent_exact_7grams": 18,
+        "unmatched_edge_words": 13,
+        "all_exact_positions": 78
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 886,
+      "last_candidate_page": 900
+    },
+    {
+      "chapter": "John.17",
+      "start_anchor": {
+        "status": "located",
+        "page": 899,
+        "independent_exact_7grams": 10,
+        "unmatched_edge_words": 2,
+        "all_exact_positions": 38
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 914,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 179
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 898,
+      "last_candidate_page": 915
+    },
+    {
+      "chapter": "John.18",
+      "start_anchor": {
+        "status": "located",
+        "page": 914,
+        "independent_exact_7grams": 21,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 99
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 929,
+        "independent_exact_7grams": 25,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 140
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 914,
+      "last_candidate_page": 929
+    },
+    {
+      "chapter": "John.19",
+      "start_anchor": {
+        "status": "located",
+        "page": 929,
+        "independent_exact_7grams": 11,
+        "unmatched_edge_words": 17,
+        "all_exact_positions": 41
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 944,
+        "independent_exact_7grams": 12,
+        "unmatched_edge_words": 4,
+        "all_exact_positions": 67
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 928,
+      "last_candidate_page": 945
+    },
+    {
+      "chapter": "John.20",
+      "start_anchor": {
+        "status": "located",
+        "page": 944,
+        "independent_exact_7grams": 26,
+        "unmatched_edge_words": 3,
+        "all_exact_positions": 138
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 957,
+        "independent_exact_7grams": 29,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 160
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 943,
+      "last_candidate_page": 957
+    },
+    {
+      "chapter": "John.21",
+      "start_anchor": {
+        "status": "located",
+        "page": 957,
+        "independent_exact_7grams": 16,
+        "unmatched_edge_words": 58,
+        "all_exact_positions": 65
+      },
+      "end_anchor": {
+        "status": "located",
+        "page": 968,
+        "independent_exact_7grams": 33,
+        "unmatched_edge_words": 0,
+        "all_exact_positions": 211
+      },
+      "status": "provisional_interval",
+      "verified_boundary": false,
+      "first_candidate_page": 956,
+      "last_candidate_page": 968
+    }
+  ]
+}
