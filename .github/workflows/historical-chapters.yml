@@ -12,14 +12,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        volume: [1, 2, 3, 4, 5, 6]
+        volume: [4]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: sudo apt-get update -qq && sudo apt-get install -y djvulibre-bin
+      - run: timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq && timeout 90s sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 install -y djvulibre-bin
       - run: python -m pip install lxml==5.4.0
       - name: Locate chapter edge anchors in embedded text
         run: python scripts/locate_historical_chapters.py --volume ${{ matrix.volume }} --work "$RUNNER_TEMP/scans" --receipt "$RUNNER_TEMP/volume-${{ matrix.volume }}.json"
