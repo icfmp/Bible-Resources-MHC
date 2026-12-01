@@ -5,3 +5,13 @@ Dedicated editorial workspace for MHC, distinct from MHCC. The published English
 Use the accepted classic English source for direct contemporary translations and theological review; no artificial modern English edition is required. Work in chapter Markdown with reversible structural slots, retain all source content, reference occurrences, notes and scope. Larger chapters may be processed by existing exposition/paragraph boundaries with a word budget; completion requires both passes of every unit. Generate OSIS only after complete review, then validate and compile SWORD. No new release or substantive editorial revision is authorized by migration.
 
 Migration tracking: #1. Source and PDF witness identity/rights are separate; historical witness bytes must not be redistributed without sufficient authorization.
+
+## Verified migration
+
+- [1,189 current classic English chapter Markdown files](editions/en/classic/), generated from the exact published master.
+- [OSIS round-trip receipt](migration/OSIS_ROUNDTRIP.json): 549,017 text slots, no differences in complete canonical XML; 81 non-chapter text slots remain in the pinned structural template.
+- [Original and cleaned source/module import receipt](migration/IMPORT_RECEIPT.json).
+- [Translation workflow](docs/TRANSLATION_WORKFLOW.md) and [historical witness sources](witnesses/README.md).
+- [Original issue history](archive/issues/INDEX.json): eight issues and 146 comments; active readiness work in #2.
+
+Historical PDF chapter extraction, standalone SWORD build and central catalogue cutover are not yet completed. Existing releases remain unchanged.
