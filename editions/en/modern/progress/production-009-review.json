@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "production-009",
-  "status": "Partial cohort 009: Lev.3 complete two-pass draft with structural checks; 14 planned chapters remain; final editorial acceptance pending",
+  "status": "Partial cohort 009: Lev.3–6 complete two-pass drafts with structural checks; 11 planned chapters remain; final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Lev.3",
@@ -50,24 +50,184 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Lev.4",
+      "source_words": 4129,
+      "slots": 310,
+      "links": 50,
+      "corrected_slots": [
+        18,
+        21,
+        64,
+        68,
+        96,
+        101,
+        105,
+        130,
+        139,
+        140,
+        147,
+        151,
+        162,
+        177,
+        201,
+        208,
+        233,
+        246,
+        257,
+        290,
+        292,
+        303,
+        304,
+        310
+      ],
+      "source_notes": [
+        {
+          "slot": 18,
+          "note": "Retained 'soul' in the embedded biblical quotation to preserve the anchor of Henry's subsequent explanation in slots 89–94."
+        },
+        {
+          "slot": 257,
+          "note": "Henry's wording 'a bullock for a tribe' retained, although the surrounding passage concerns the whole congregation."
+        },
+        {
+          "slots": [
+            252,
+            310
+          ],
+          "note": "Preserved Henry's adapted biblical quotations rather than substituting a separate Bible translation."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Lev.5",
+      "source_words": 2743,
+      "slots": 223,
+      "links": 30,
+      "corrected_slots": [
+        1,
+        6,
+        26,
+        32,
+        52,
+        56,
+        68,
+        75,
+        84,
+        94,
+        104,
+        120,
+        132,
+        134,
+        165,
+        171,
+        190,
+        192,
+        194,
+        196,
+        213,
+        219,
+        223
+      ],
+      "source_notes": [
+        {
+          "slot": 94,
+          "note": "Classic 'his fully in swearing' provisionally rendered 'his folly in swearing'; likely transcription error, historical collation pending. No source modification."
+        },
+        {
+          "slot": 165,
+          "note": "Historical measure 'pottle' retained rather than converted to an unsupported contemporary volume."
+        },
+        {
+          "slot": 223,
+          "note": "Henry's distinction between the uncertain trespass without the additional fifth and his subsequent general expression 'full restitution with interest' retained; no harmonization."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Lev.6",
+      "source_words": 3960,
+      "slots": 306,
+      "links": 40,
+      "corrected_slots": [
+        1,
+        24,
+        28,
+        36,
+        44,
+        48,
+        62,
+        64,
+        71,
+        79,
+        100,
+        114,
+        116,
+        132,
+        136,
+        159,
+        195,
+        216,
+        225,
+        239,
+        250,
+        251,
+        253,
+        257,
+        279,
+        296,
+        298
+      ],
+      "source_notes": [
+        {
+          "slot": 6,
+          "note": "Introductory label and linked range Lev.6.11–18 begin before the grain offering law (Lev.6.14–18). Proposed label and destination repair only; historical collation pending."
+        },
+        {
+          "slot": 80,
+          "note": "Classic 'an offering or sin' provisionally rendered 'an offering for sin', supported by immediate context and the explicit Isa. 53:10 citation. No source modification."
+        },
+        {
+          "slot": 246,
+          "note": "Classic 'Al the furniture' rendered 'All the furnishings'; likely transcription typo, historical collation pending."
+        },
+        {
+          "slot": 250,
+          "note": "Preserved the author's qualification and Jewish writers' distinct claims about priests' initiation and high priest's daily offering."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
-  "reference_repairs": [],
+  "reference_repairs": [
+    {
+      "chapter": "Lev.6",
+      "slot": 6,
+      "label": "vv. 11–18",
+      "source_destination": "Lev.6.11-Lev.6.18",
+      "proposed_label": "vv. 14–18",
+      "proposed_destination": "Lev.6.14-Lev.6.18",
+      "status": "proposed; not applied"
+    }
+  ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 1,
-    "source_words": 2224,
-    "slots": 201,
-    "links": 25,
-    "corrected_slots": 10
+    "chapters": 4,
+    "source_words": 13056,
+    "slots": 1040,
+    "links": 145,
+    "corrected_slots": 84
   },
   "draft_totals": {
-    "chapters": 1,
-    "source_words": 2224,
-    "slots": 201,
-    "links": 25
+    "chapters": 4,
+    "source_words": 13056,
+    "slots": 1040,
+    "links": 145
   },
   "integration_pending": true,
   "validation": {
@@ -75,7 +235,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Lev.3: exact Markdown skeleton and ordered slot IDs, 201 unique nonempty slots, all 25 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Lev.3–6: exact Markdown skeleton and ordered slot IDs, 1040 nonempty slots, all 145 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
