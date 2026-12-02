@@ -1,0 +1,79 @@
+{
+  "chapter": "Exod.28",
+  "headings": [
+    {
+      "slot": 38,
+      "level": 3,
+      "title": "The appointment of the priests"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "The priestly garments"
+    },
+    {
+      "slot": 127,
+      "level": 3,
+      "title": "The ephod"
+    },
+    {
+      "slot": 257,
+      "level": 3,
+      "title": "The breastplate of judgment"
+    },
+    {
+      "slot": 273,
+      "level": 3,
+      "title": "The names of the tribes"
+    },
+    {
+      "slot": 317,
+      "level": 3,
+      "title": "The Urim and Thummim"
+    },
+    {
+      "slot": 406,
+      "level": 3,
+      "title": "The robe, golden plate, and remaining garments"
+    },
+    {
+      "slot": 476,
+      "level": 3,
+      "title": "The garments of the other priests"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 3,
+      "note": "The classic reads 'unanswerable to the glory'; the draft renders the probable intended reading 'in keeping with the glory'. This is a provisional interpretation of an apparent corruption, not an accepted source correction; historical witness required."
+    },
+    {
+      "slot": 147,
+      "note": "Source Isaiah 11:6 seems to refer to Isaiah 11:5, which speaks of the girdle of righteousness; retained pending collation."
+    },
+    {
+      "slot": 298,
+      "note": "Supplied the connective 'but' in the draft to clarify the source's grammatically incomplete 'not only ... carries them' contrast. No doctrinal content added; source unchanged."
+    },
+    {
+      "slot": 495,
+      "note": "Retained the distinction between omissions in the performance of duty and omissions of duty itself."
+    },
+    {
+      "slot": 202,
+      "note": "Uncertain historical gemstone nomenclature retained, including 'ligure'."
+    }
+  ],
+  "source_reference_policy": "74 linked occurrences preserved; implicit allusions not exhaustively audited.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Exod.28",
+      "slot": 147,
+      "label": "Isa. 11:6",
+      "source_destination": "Isa.11.6",
+      "possible_destination": "Isa.11.5",
+      "status": "unresolved; investigate historical witness before correction"
+    }
+  ]
+}

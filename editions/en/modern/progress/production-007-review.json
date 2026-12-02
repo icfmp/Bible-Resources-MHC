@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "twelve complete drafts retained, Exodus 16–21 revised and Exodus 22–27 newly modernized and compared; final cohort acceptance pending",
+  "status": "All thirteen planned manuscripts drafted and compared by the same editor; final cohort acceptance, source collation and integration pending.",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -789,6 +789,40 @@
           "note": "Classic v. 1 targets vv. 1–2; retained."
         }
       ]
+    },
+    {
+      "chapter": "Exod.28",
+      "source_words": 5014,
+      "slots": 511,
+      "links": 74,
+      "corrected_slots": [
+        139,
+        298,
+        413
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 3,
+          "note": "The classic reads 'unanswerable to the glory'; the draft renders the probable intended reading 'in keeping with the glory'. This is a provisional interpretation of an apparent corruption, not an accepted source correction; historical witness required."
+        },
+        {
+          "slot": 147,
+          "note": "Source Isaiah 11:6 seems to refer to Isaiah 11:5, which speaks of the girdle of righteousness; retained pending collation."
+        },
+        {
+          "slot": 298,
+          "note": "Supplied the connective 'but' in the draft to clarify the source's grammatically incomplete 'not only ... carries them' contrast. No doctrinal content added; source unchanged."
+        },
+        {
+          "slot": 495,
+          "note": "Retained the distinction between omissions in the performance of duty and omissions of duty itself."
+        },
+        {
+          "slot": 202,
+          "note": "Uncertain historical gemstone nomenclature retained, including 'ligure'."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -908,6 +942,14 @@
       "source_destination": "Isa.6.5-Isa.6.6",
       "possible_destination": "Isa.4.5-Isa.4.6",
       "status": "unresolved; investigate historical witness before any correction"
+    },
+    {
+      "chapter": "Exod.28",
+      "slot": 147,
+      "label": "Isa. 11:6",
+      "source_destination": "Isa.11.6",
+      "possible_destination": "Isa.11.5",
+      "status": "unresolved; investigate historical witness before correction"
     }
   ],
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
@@ -919,7 +961,7 @@
     "links": 0,
     "corrected_slots": 0,
     "reference_repairs": 10,
-    "open_source_references": 4
+    "open_source_references": 5
   },
   "integration_pending": true,
   "previous_claims": {
@@ -945,5 +987,11 @@
       "links": 72,
       "corrected_slots": 22
     }
-  ]
+  ],
+  "draft_totals": {
+    "chapters": 13,
+    "source_words": 56012,
+    "slots": 4299,
+    "links": 719
+  }
 }

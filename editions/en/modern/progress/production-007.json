@@ -4,25 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "all thirteen first-pass manuscripts saved; Exodus 28 comparative pass and final cohort acceptance pending",
+  "status": "All thirteen planned manuscripts drafted and compared by the same editor; final cohort acceptance, source collation and integration pending.",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.28",
-      "path": "editions/en/modern/partials/Exod.28.md",
-      "source_words": 5014,
-      "slots": 511,
-      "references": 74,
-      "phase": "first_pass_complete",
-      "chapter_complete": false
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.28",
+    "chapter": "Exod.29",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "next_cohort_first_pass"
   },
   "publication": false,
   "source_words_translated": 56012,
@@ -686,6 +676,31 @@
       ],
       "reference_discrepancies": 0,
       "validation_status": "two-pass draft; final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.28",
+      "source_blob": "bb7c1a55a0971b9863bc7850df1aa0f09796f83b",
+      "target_blob": "48ee2a557f70f0c802cf4c37043d11df41225b99",
+      "review_blob": "b6ec35f0efbc3dbfa062b41bed94d5fe92d757f4",
+      "layout_blob": "e3ea165c568ee17cab5697518a57c6547a534872",
+      "source_words": 5014,
+      "slots": 511,
+      "references": 74,
+      "translation": "complete",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "74 linked occurrences reviewed; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        139,
+        298,
+        413
+      ],
+      "reference_discrepancies": 1,
+      "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
     }
   ],
   "validation": {
@@ -701,5 +716,11 @@
     "reference_repairs_applied": false,
     "open_source_references": 4,
     "semantic_review_limit": "Contextual comparisons and corrections saved through Exodus 27. Final cohort acceptance and independent review pending."
+  },
+  "draft_totals": {
+    "chapters": 13,
+    "source_words": 56012,
+    "slots": 4299,
+    "links": 719
   }
 }
