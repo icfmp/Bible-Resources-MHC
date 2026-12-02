@@ -4,7 +4,7 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 20 first pass in progress",
+  "status": "partial cohort; Exodus 20 first pass complete, separate review pending",
   "target_source_words": 60000,
   "completed_chapters": 2,
   "source_words_final_reviewed": 9128,
@@ -12,10 +12,10 @@
     {
       "chapter": "Exod.20",
       "path": "editions/en/modern/partials/Exod.20.md",
-      "first_pass_slots": 163,
+      "first_pass_slots": 450,
       "total_slots": 450,
-      "reference_occurrences_preserved": 19,
-      "source_skeleton": "prefix comparison passed",
+      "reference_occurrences_preserved": 72,
+      "source_skeleton": "passed",
       "comparative_review": "pending",
       "chapter_complete": false,
       "source_notes": [
@@ -27,17 +27,40 @@
             157
           ],
           "note": "Author's baptismal covenant and ecclesiological views, anti-Roman polemic and interpretation of generational judgment retained; no harmonization with modern theology."
+        },
+        {
+          "slot": 281,
+          "note": "Classic 'has bringing' read as 'his bringing'; probable transcription defect."
+        },
+        {
+          "slot": 314,
+          "note": "Classic 'guilty of both' and 'sixth of eighth' read as 'guilt of both' and 'sixth or eighth'; historical collation pending."
+        },
+        {
+          "slot": 428,
+          "note": "Classic sentence 'now that the people of Israel were, with this glorious discovery' appears incomplete; unresolved syntax retained without supplying missing content. 'alter' read as 'altar'."
+        },
+        {
+          "slots": [
+            260,
+            286,
+            297,
+            314,
+            437
+          ],
+          "note": "Authorial family, political, ethical and historical interpretation retained."
         }
-      ]
+      ],
+      "source_words": 7745
     }
   ],
   "next": {
     "chapter": "Exod.20",
-    "slot": 164,
-    "phase": "first_pass"
+    "slot": 1,
+    "phase": "second_pass"
   },
   "publication": false,
-  "source_words_translated": 18461,
+  "source_words_translated": 26206,
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
     "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
