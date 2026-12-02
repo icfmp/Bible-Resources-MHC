@@ -4,11 +4,11 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Cohort 008 in progress; Exodus 34 first-pass checkpoint through slot 186",
+  "status": "Cohort 008 in progress; Exodus 34 first-pass manuscript saved; second comparison pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "source_words_translated": 29002,
+  "source_words_translated": 36317,
   "partial_chapters": [
     {
       "chapter": "Exod.34",
@@ -16,9 +16,9 @@
       "source_words": 7315,
       "slots": 469,
       "references": 63,
-      "phase": "first_pass_partial",
-      "processed_slots": 186,
-      "next_slot": 187,
+      "phase": "first_pass_complete",
+      "processed_slots": 469,
+      "next_slot": 1,
       "chapter_complete": false,
       "source_notes": [
         {
@@ -44,14 +44,31 @@
         {
           "slot": 149,
           "note": "Henry's alternative reading retained without harmonizing with another translation."
+        },
+        {
+          "slot": 345,
+          "note": "Classic 'put him in to' interpreted as 'put him into'; probable transcription spacing."
+        },
+        {
+          "slot": 453,
+          "note": "Latin maxim and Henry's interpretive English gloss retained."
+        },
+        {
+          "slots": [
+            266,
+            344,
+            387,
+            411
+          ],
+          "note": "Authorial historical conjectures and moral/typological interpretation retained, without editorial harmonization."
         }
       ]
     }
   ],
   "next": {
     "chapter": "Exod.34",
-    "slot": 187,
-    "phase": "first_pass"
+    "slot": 1,
+    "phase": "second_pass"
   },
   "publication": false,
   "planned_scope": {
