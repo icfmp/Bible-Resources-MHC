@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "cohort": "production-007",
+  "chapter": "Exod.16",
+  "base_commit": "656a2a5d26f394bec500c0c993d9ec7a36f4e7df",
+  "status": "rework draft; not a new final review",
+  "method": "Read all nineteen Markdown blocks (including three original titles), in context against the accepted classic source; targeted semantic and syntactic repairs are recorded here. This is a reopening audit, not a newly completed two-pass translation.",
+  "reviewed_block_ranges": [
+    [
+      1,
+      15
+    ],
+    [
+      16,
+      18
+    ],
+    [
+      19,
+      78
+    ],
+    [
+      79,
+      79
+    ],
+    [
+      80,
+      85
+    ],
+    [
+      86,
+      86
+    ],
+    [
+      87,
+      101
+    ],
+    [
+      102,
+      145
+    ],
+    [
+      146,
+      150
+    ],
+    [
+      151,
+      153
+    ],
+    [
+      154,
+      195
+    ],
+    [
+      196,
+      196
+    ],
+    [
+      197,
+      203
+    ],
+    [
+      204,
+      250
+    ],
+    [
+      251,
+      304
+    ],
+    [
+      305,
+      336
+    ],
+    [
+      337,
+      339
+    ],
+    [
+      340,
+      361
+    ],
+    [
+      362,
+      390
+    ]
+  ],
+  "changes": [
+    {
+      "slot": 26,
+      "before": "And the children of Israel said to them, If only we had died by the hand of the",
+      "after": "And the children of Israel said to them, Would to God we had died by the hand of the"
+    },
+    {
+      "slot": 54,
+      "before": "gives you meat to eat in the evening, and your fill of bread in the morning; for the",
+      "after": "will give you meat to eat in the evening, and your fill of bread in the morning; for the"
+    },
+    {
+      "slot": 82,
+      "before": ". The whole congregation, or the greater part of them, joined in this rebellion; it was not directly against God that they complained, but (which amounted to the same thing) against Moses and Aaron, God's representatives among them. 1. They expect nothing less than to be killed in the wilderness at the first sign of disaster. If the Lord had wished to kill them, he could easily have done so in the Red Sea; but he preserved them then, and could just as easily provide for them now. It shows great distrust of God and of his power and goodness when, in every distress and at every appearance of danger, we despair of our lives and talk of nothing but being killed very soon. 2. They maliciously accuse Moses of intending to starve them when he brought them out of Egypt, whereas what he had done was both at God's command and with the intention of promoting their welfare. Note, It is nothing new for the greatest kindnesses to be misinterpreted and shamefully represented as the greatest wrongs. The best actions are sometimes painted in the worst colours. Indeed, 3. They so undervalue their deliverance that they wish they had died in Egypt, and even died by the hand of the Lord, that is, by some of the plagues that destroyed the Egyptians, as if it were not the hand of the Lord, but only that of Moses, that brought them into this hungry wilderness. People commonly say of a pain, illness, or sore whose secondary causes they do not see, \"It is what pleases God,\" as if the same were not true of what comes through the hand of man or some visible accident. Astonishing madness! They would rather die by the pots of meat in Egypt, where they found themselves supplied with food, than live under the guidance of the heavenly pillar in a wilderness and be provided for by the hand of God! They declare it better to have fallen in the destruction of God's enemies than to bear the fatherly discipline of his children! We cannot suppose that they had any great abundance in Egypt, however much they now talk of the pots of meat; nor could they fear dying of want in the wilderness while they had their flocks and herds with them. But discontent magnifies the past and disparages the present, without regard to truth or reason. No one speaks more absurdly than those who complain. Their impatience, ingratitude, and distrust of God were all the worse because they had recently received such miraculous favours and convincing proofs both that God could help them in their greatest emergencies and that he really had mercy in store for them. See how",
+      "after": ". The whole congregation—that is, the greater part of them, joined in this rebellion; it was not directly against God that they complained, but (which amounted to the same thing) against Moses and Aaron, God's appointed representatives among them. 1. They expect nothing less than to be killed in the wilderness at the first sign of disaster. If the Lord had wished to kill them, he could easily have done so in the Red Sea; but he preserved them then, and could just as easily provide for them now. It shows great distrust of God and of his power and goodness when, in every distress and at every appearance of danger, we despair of our lives and talk of nothing but being killed very soon. 2. They maliciously accuse Moses of intending to starve them when he brought them out of Egypt, whereas what he had done was both at God's command and with the intention of promoting their welfare. Note, It is nothing new for the greatest kindnesses to be misinterpreted and shamefully represented as the greatest wrongs. The best actions are sometimes painted in the worst colours. Indeed, 3. They so undervalue their deliverance that they wish they had died in Egypt, and even died by the hand of the Lord, that is, by some of the plagues that destroyed the Egyptians, as if it were not the hand of the Lord, but only that of Moses, that brought them into this hungry wilderness. People commonly say of a pain, illness, or sore whose secondary causes they do not see, \"It is what pleases God,\" as if the same were not true of what comes through the hand of man or some visible accident. Astonishing madness! They would rather die by the pots of meat in Egypt, where they found themselves supplied with food, than live under the guidance of the heavenly pillar in a wilderness and be provided for by the hand of God! They declare it better to have fallen in the destruction of God's enemies than to bear the fatherly discipline of his children! We cannot suppose that they had any great abundance in Egypt, however much they now talk of the pots of meat; nor could they fear dying of want in the wilderness while they had their flocks and herds with them. But discontent magnifies the past and disparages the present, without regard to truth or reason. No one speaks more absurdly than those who complain. Their impatience, ingratitude, and distrust of God were all the worse because they had so recently received such miraculous favours and convincing proofs both that God could help them in their greatest emergencies and that he really had mercy in store for them. See how"
+    },
+    {
+      "slot": 90,
+      "before": ". As a God of compassion, he took notice of their need, which was the occasion of their complaints; as a just and holy God, he took notice of their shameful and unworthy accusations against his servant Moses and was greatly displeased with them. Note, When we begin to fret and become troubled, we ought to consider that God hears all our complaints, even when they are silent and only the complaints of the heart. Rulers, parents, and masters do not hear all the complaints of those under them, and it is well that they do not, for perhaps they could not bear them; but God hears and yet bears with them. We must not think that because God does not immediately take vengeance on people for their sins, he therefore takes no notice of them; no, he hears the complaints of Israel and is grieved with this generation, and yet continues to care for them, like the tender parent of a wilful child. (2.) He promises them a prompt, sufficient, and continual supply,",
+      "after": ". As a God of compassion, he took notice of their need, which was the occasion of their complaints; as a just and holy God, he took notice of their shameful and unworthy accusations against his servant Moses and was greatly displeased with them. Note, When we begin to fret and become troubled, we ought to consider that God hears all our complaints, even when they are silent and only the complaints of the heart. Princes, parents, and masters do not hear all the complaints of those under them, and it is well that they do not, for perhaps they could not bear them; but God hears and yet bears with them. We must not think that because God does not immediately take vengeance on people for their sins, he therefore takes no notice of them; no, he hears the complaints of Israel and is grieved with this generation, and yet continues to care for them, like the tender parent of a wilful child. (2.) He promises them a prompt, sufficient, and continual supply,"
+    },
+    {
+      "slot": 94,
+      "before": ". But the people of Israel, serving as a type of the church of the firstborn who are enrolled in heaven and born from above, were themselves under the immediate direction and government of heaven. Receiving their charters, laws, and commissions from heaven, they also received their food from heaven: their law being given through the agency of angels, they also ate angels' food. See what God intended in making this provision for them:",
+      "after": ". But the people of Israel, serving as a type of the church of the firstborn who are enrolled in heaven and born from above, were themselves under heaven's immediate direction and government. Receiving their charters, laws, and commissions from heaven, they also received their food from heaven: their law being given through the agency of angels, they also ate angels' food. See what God intended in making this provision for them:"
+    },
+    {
+      "slot": 114,
+      "before": "Note, God stoops to give even complainers a fair hearing; shall we then despise the cause of those under us when they dispute with us?",
+      "after": "Note, God graciously condescends to give even those who complain a fair hearing; shall we then despise the cause of those under us when they dispute with us?"
+    },
+    {
+      "slot": 122,
+      "before": "it was he who led you into these difficulties, and not we.\" Note, When we complain against those who are the instruments of any trouble to us, whether justly or unjustly, we would do well to consider how much we thereby cast blame upon God; people are only God's hand. Those who quarrel with the rebukes and convictions of the word and are angry with their ministers when a sensitive spot is touched do not know what they are doing, for in this they are striving with their Maker. Let this forever silence complaining: it is daring impiety to complain against God because he is God, and gross absurdity to complain against people because they are only people. (2.) He assures them that their needs will be supplied, so that since they had talked so much about the pots of meat, they should for once have meat in abundance that evening, and bread the next morning, and so on every day thereafter,",
+      "after": "it was he who led you into these difficulties, and not we.\" Note, When we complain against those who are the means by which any trouble comes to us, whether justly or unjustly, we would do well to consider how much we thereby cast blame upon God; people are only God's hand. Those who quarrel with the rebukes and convictions of the word and are angry with their ministers when a sensitive spot is touched do not know what they are doing, for in this they are striving with their Maker. Let this forever silence complaining: it is daring impiety to complain against God because he is God, and gross absurdity to complain against people because they are only people. (2.) He assures them that their needs will be supplied, so that since they had talked so much about the pots of meat, they should for once have meat in abundance that evening, and bread the next morning, and so on every day thereafter,"
+    },
+    {
+      "slot": 146,
+      "before": "3. How God himself manifested his glory, to silence the complaints of the people and to establish the reputation of Moses and Aaron,",
+      "after": "3. How God himself manifested his glory, to silence the complaints of the people and to confer honour on Moses and Aaron,"
+    },
+    {
+      "slot": 150,
+      "before": "One would think that the cloud itself was enough both to inspire awe in them and to encourage them; yet in a few days it had become so familiar to them that it made no impression on them unless it shone with an unusual brightness. Note, What God's ministers say to us is likely to do us good when the glory of God shines with it upon our souls.",
+      "after": "One would think that the cloud itself was enough both to inspire awe in them and to encourage them; yet in a few days it had become so familiar to them that it made no impression on them unless it shone with an unusual brightness. Note, What God's ministers say to us is likely to do us good when the glory of God shines into our souls along with it."
+    },
+    {
+      "slot": 179,
+      "before": "the number of people you have; each of you is to take it for",
+      "after": "the number of people in your household; each of you is to take it for"
+    },
+    {
+      "slot": 180,
+      "before": "them",
+      "after": "those"
+    },
+    {
+      "slot": 203,
+      "before": "as some think; quails, or pheasants, or some kind of wild birds, came up and covered the camp, so tame that they could take as many of them as they pleased. Note, God gives us the good things of this life not only for our needs but also for our delight, so that we may not only serve him but serve him cheerfully.",
+      "after": "as some think; quails, or pheasants, or some kind of wild birds, came up and covered the camp, so tame that they could take as many of them as they pleased. Note, God gives us some of the good things of this life not only for our needs but also for our delight, so that we may not only serve him but serve him cheerfully."
+    },
+    {
+      "slot": 223,
+      "before": "enough is as good as a feast, and more than enough is as bad as overindulgence. Those who have most have, for themselves, only food, clothing, and merriment; and those who have least generally have these too, so that",
+      "after": "enough is as good as a feast, and more than enough is as harmful as a surfeit. Those who have most have, for themselves, only food, clothing, and merriment; and those who have least generally have these too, so that"
+    },
+    {
+      "slot": 233,
+      "before": "etc. See here the folly of hoarding. The manna stored up by some (who thought themselves wiser and better managers than their neighbours, and wanted to provide for themselves in case it failed the next day) rotted, bred worms, and became good for nothing. Note, What is saved out of greed and distrust proves to be what is most wasted. Those riches are corrupted,",
+      "after": "etc. See here the folly of hoarding. The manna stored up by some (who thought themselves wiser and better managers than their neighbours, and would make provision in case it failed the next day) rotted, bred worms, and became good for nothing. Note, What is saved out of greed and distrust proves to be what is most wasted. Those riches are corrupted,"
+    },
+    {
+      "slot": 282,
+      "before": "the sabbath, in it there shall be none.",
+      "after": "the sabbath, there shall be none on that day."
+    },
+    {
+      "slot": 296,
+      "before": "has given you the sabbath, he therefore gives you on the sixth day the bread of two days; each of you is to remain in his place; let no one go out of his place on the seventh day.",
+      "after": "has given you the sabbath, he therefore gives you on the sixth day two days' bread; each of you is to remain in his place; let no one go out of his place on the seventh day."
+    },
+    {
+      "slot": 314,
+      "before": "), even to the surprise of the rulers, before Moses had declared that it was done with regard to the sabbath, if they had not had some knowledge of the sabbath before? The setting apart of one day in seven for holy work, and for holy rest in order to do that work, was a divine appointment ever since God created man on the earth, and the most ancient of expressly instituted laws. The way of keeping the sabbath holy is the good old way. 2. The double provision that God made for the Israelites, and that they were to make for themselves, on the sixth day: God gave them",
+      "after": "), even to the surprise of the rulers, before Moses had declared that it was done with regard to the sabbath, if they had not had some knowledge of the sabbath before? The setting apart of one day in seven for holy work, and for holy rest as a means to that end, was a divine appointment ever since God created man on the earth, and the most ancient of expressly instituted laws. The way of keeping the sabbath holy is the good old way. 2. The double provision that God made for the Israelites, and that they were to make for themselves, on the sixth day: God gave them"
+    },
+    {
+      "slot": 374,
+      "before": "\" see what kind of food it was, and how much each person's daily portion of it was, so that it may be clear that they were neither kept on poor food nor given too little, and then judge between God and Israel whether they had been given any cause to complain and find fault with their provisions, and whether they and their descendants after them did not have a great deal of reason gratefully to acknowledge God's goodness to them. Note, Bread that has been eaten must not be forgotten. God's miracles and mercies are to be remembered forever, to encourage us to trust in him at all times. 2. How the mercy of it continued as long as they had need of it. The manna never ceased until they came to the borders of Canaan, where there was bread enough and to spare,",
+      "after": "\" see what kind of food it was, and how much each person's daily portion of it was, so that it may be clear that they were neither kept on poor fare nor given too small a portion, and then judge between God and Israel whether they had been given any cause to complain and find fault with their provisions, and whether they and their descendants after them did not have a great deal of reason gratefully to acknowledge God's goodness to them. Note, Bread that has been eaten must not be forgotten. God's miracles and mercies are to be remembered forever, to encourage us to trust in him at all times. 2. How the mercy of it continued as long as they had need of it. The manna never ceased until they came to the borders of Canaan, where there was bread enough and to spare,"
+    },
+    {
+      "slot": 390,
+      "before": "Christ in the word is to be applied to the soul, and the means of grace are to be used. Every one of us must gather for ourselves, and gather in the morning of our opportunities, which, if we let them slip, may leave it too late to gather. The manna they gathered was not to be hoarded up, but eaten; those who have received Christ must live upon him by faith and not receive his grace in vain. There was manna enough for all, enough for each, and none had too much; so in Christ there is complete sufficiency and no excess. But those who ate manna grew hungry again, died at last, and with many of them God was not well pleased; whereas those who feed on Christ by faith shall never hunger and shall die no more, and with them God will be forever well pleased. May the Lord evermore give us this bread!",
+      "after": "Christ in the word is to be applied to the soul, and the means of grace are to be used. Every one of us must gather for ourselves, and gather in the morning of our opportunities, which, if we let them slip, may leave it too late to gather. The manna they gathered was not to be hoarded up, but eaten; those who have received Christ must live upon him by faith and not receive his grace in vain. There was manna enough for all, enough for each, and none had too much; so in Christ there is complete sufficiency and nothing superfluous. But those who ate manna grew hungry again, died at last, and with many of them God was not well pleased; whereas those who feed on Christ by faith shall never hunger and shall die no more, and with them God will be forever well pleased. May the Lord evermore give us this bread!"
+    }
+  ],
+  "remaining": [
+    "Fresh contextual modernization and separate full comparison still required before acceptance.",
+    "Inspect historical witness frames 317–323 for uncertain readings, in particular 'won' and suspected transcription errors; no visual verification claimed.",
+    "Verify semantic anchoring and distinguish unlinked quotations/allusions from explicit references.",
+    "Run repository-supported checks before accepting the chapter."
+  ],
+  "checks": {
+    "skeleton_equal": true,
+    "slots": 390,
+    "linked_destinations_preserved": 56
+  },
+  "source_modified": false
+}

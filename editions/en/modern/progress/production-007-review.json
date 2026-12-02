@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "partial cohort; Exodus 16–17 complete separate same-editor comparative review",
+  "status": "superseded as completion evidence; retained as historical review record; renewed contextual audit in progress",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -133,13 +133,19 @@
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
   "independent_review": false,
   "totals": {
-    "chapters": 2,
-    "source_words": 9333,
+    "chapters": 0,
+    "source_words": 0,
     "slots": 680,
     "links": 115,
     "corrected_slots": 18,
     "reference_repairs": 1,
     "open_source_references": 0
   },
-  "integration_pending": true
+  "integration_pending": true,
+  "previous_claims": {
+    "chapters": 2,
+    "source_words": 9333,
+    "commit": "656a2a5d26f394bec500c0c993d9ec7a36f4e7df",
+    "reason": "Owner challenged the method; prior slot-focused review insufficient to establish editorial completion."
+  }
 }
