@@ -4,18 +4,37 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "ten complete drafts retained, Exodus 16–21 revised and Exodus 22–25 newly modernized and compared; final cohort acceptance pending",
+  "status": "ten complete two-pass drafts retained; first-pass manuscripts for Exodus 26–27 saved; comparison pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "partial_chapters": [],
+  "partial_chapters": [
+    {
+      "chapter": "Exod.26",
+      "path": "editions/en/modern/partials/Exod.26.md",
+      "source_words": 2581,
+      "slots": 224,
+      "references": 40,
+      "phase": "first_pass_complete",
+      "chapter_complete": false
+    },
+    {
+      "chapter": "Exod.27",
+      "path": "editions/en/modern/partials/Exod.27.md",
+      "source_words": 1434,
+      "slots": 166,
+      "references": 18,
+      "phase": "first_pass_complete",
+      "chapter_complete": false
+    }
+  ],
   "next": {
     "chapter": "Exod.26",
     "slot": 1,
-    "phase": "first_pass"
+    "phase": "second_pass"
   },
   "publication": false,
-  "source_words_translated": 46983,
+  "source_words_translated": 50998,
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
     "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
