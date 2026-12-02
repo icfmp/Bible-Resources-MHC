@@ -4,7 +4,7 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 16 complete, Exodus 17 first pass partially complete",
+  "status": "partial cohort; Exodus 16 complete, Exodus 17 first pass complete, separate review pending",
   "target_source_words": 60000,
   "completed_chapters": 1,
   "source_words_final_reviewed": 5189,
@@ -12,27 +12,36 @@
     {
       "chapter": "Exod.17",
       "path": "editions/en/modern/partials/Exod.17.md",
-      "first_pass_slots": 150,
+      "first_pass_slots": 290,
       "total_slots": 290,
-      "reference_occurrences_preserved": 35,
-      "source_skeleton": "prefix comparison passed",
+      "reference_occurrences_preserved": 59,
+      "source_skeleton": "full chapter comparison passed",
       "comparative_review": "pending",
       "chapter_complete": false,
       "source_notes": [
         {
           "slot": 55,
           "note": "Classic 'once before the were' rendered as 'once before they had been'; apparent transcription defect, witness collation pending."
+        },
+        {
+          "slot": 277,
+          "note": "Classic 'This is the meantime' interpreted as 'In the meantime'; apparent corruption, collation pending."
+        },
+        {
+          "slot": 290,
+          "note": "Classic 'Whoever make war ... them' modernized to singular verb without altering original plural object; review pending."
         }
-      ]
+      ],
+      "source_words": 4144
     }
   ],
   "next": {
     "chapter": "Exod.17",
-    "slot": 151,
-    "phase": "first_pass"
+    "slot": 1,
+    "phase": "second_pass"
   },
   "publication": false,
-  "source_words_translated": 5189,
+  "source_words_translated": 9333,
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
     "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
