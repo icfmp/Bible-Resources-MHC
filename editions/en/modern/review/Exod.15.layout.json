@@ -1,0 +1,101 @@
+{
+  "chapter": "Exod.15",
+  "headings": [
+    {
+      "slot": 116,
+      "level": 3,
+      "title": "Celebrating God's deliverance"
+    },
+    {
+      "slot": 131,
+      "level": 3,
+      "title": "The character of the song"
+    },
+    {
+      "slot": 135,
+      "level": 3,
+      "title": "Giving glory to God"
+    },
+    {
+      "slot": 197,
+      "level": 3,
+      "title": "Remembering the deliverance"
+    },
+    {
+      "slot": 198,
+      "level": 4,
+      "title": "The destruction of the enemy"
+    },
+    {
+      "slot": 260,
+      "level": 4,
+      "title": "The protection of Israel"
+    },
+    {
+      "slot": 271,
+      "level": 3,
+      "title": "Serving and trusting God"
+    },
+    {
+      "slot": 320,
+      "level": 3,
+      "title": "The song of the whole congregation"
+    },
+    {
+      "slot": 359,
+      "level": 3,
+      "title": "The wilderness of Shur"
+    },
+    {
+      "slot": 364,
+      "level": 3,
+      "title": "The bitter waters of Marah"
+    },
+    {
+      "slot": 397,
+      "level": 3,
+      "title": "Refreshment at Elim"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 171,
+      "note": "The classic reads 'Num. xxxviii. 4', a nonexistent chapter in Numbers; Num. 33:4 appears intended. Preserve the printed label and existing destination pending collation."
+    },
+    {
+      "slot": 290,
+      "note": "The classic prints 'v. 1' after Josh. 2:9–10; Josh. 5:1 appears intended, but the printed label and existing destination are retained pending collation."
+    },
+    {
+      "slots": [
+        264,
+        283,
+        295,
+        309,
+        394
+      ],
+      "note": "Apparent minor transcription or grammar defects rendered in context; compare against printed witness."
+    },
+    {
+      "slots": [
+        118,
+        132,
+        142,
+        155,
+        226,
+        274,
+        279,
+        322,
+        358,
+        366,
+        373,
+        375,
+        379,
+        394,
+        399
+      ],
+      "note": "Henry's historical conjectures, customary gender assumptions, confessional and theological judgments and typological applications retained as authorial content."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}

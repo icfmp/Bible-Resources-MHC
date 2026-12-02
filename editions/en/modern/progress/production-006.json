@@ -6,14 +6,15 @@
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "status": "partial checkpoint; not a completed cohort",
   "target_source_words": 60000,
-  "source_words_translated": 54932,
+  "source_words_translated": 59576,
   "source_words_final_reviewed": 0,
-  "target_words": 52227,
-  "completed_chapters": 12,
+  "target_words": 56768,
+  "completed_chapters": 13,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.15",
-    "slot": 1
+    "chapter": "Exod.3",
+    "slot": 1,
+    "phase": "separate_comparative_review"
   },
   "publication": false,
   "planned_scope": {
@@ -368,15 +369,34 @@
       "all_explicit_references_audit": "pending",
       "osis_reinjection": "deferred until complete corpus",
       "chapter_complete": true
+    },
+    {
+      "chapter": "Exod.15",
+      "source_blob": "11324496bf761e20ae39dff2fb63aa53a7028f61",
+      "target_blob": "70ab3e90458bb5c4b91339e27d9fdb8e21839702",
+      "review_blob": "0d895392e3b649c18d17fca2d0a8bc5f5e083e07",
+      "layout_blob": "31ec3646e87b2b89e6c0906e724d8c8bd9a9dc9c",
+      "source_words": 4644,
+      "target_words": 4541,
+      "slots": 399,
+      "references": 64,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
     }
   ],
   "validation": {
-    "source_words": 54932,
-    "target_words": 52227,
-    "slots": 4080,
-    "references": 707,
-    "source_skeleton": "unchanged in twelve aligned manuscripts",
-    "review_rendering": "twelve generated reading previews",
+    "source_words": 59576,
+    "target_words": 56768,
+    "slots": 4479,
+    "references": 771,
+    "source_skeleton": "unchanged in thirteen aligned manuscripts",
+    "review_rendering": "thirteen generated reading previews",
     "publication": false
   }
 }
