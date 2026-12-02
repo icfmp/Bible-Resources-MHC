@@ -1,0 +1,128 @@
+{
+  "chapter": "Gen.49",
+  "headings": [
+    {
+      "slot": 31,
+      "level": 3,
+      "title": "The opening of Jacob's prophecy"
+    },
+    {
+      "slot": 50,
+      "level": 3,
+      "title": "Reuben loses the privileges of his birthright"
+    },
+    {
+      "slot": 86,
+      "level": 3,
+      "title": "Simeon and Levi"
+    },
+    {
+      "slot": 126,
+      "level": 3,
+      "title": "Judah and the promised Messiah"
+    },
+    {
+      "slot": 215,
+      "level": 3,
+      "title": "Six further blessings"
+    },
+    {
+      "slot": 216,
+      "level": 4,
+      "title": "Zebulun"
+    },
+    {
+      "slot": 224,
+      "level": 4,
+      "title": "Issachar"
+    },
+    {
+      "slot": 235,
+      "level": 4,
+      "title": "Dan"
+    },
+    {
+      "slot": 241,
+      "level": 4,
+      "title": "Waiting for God's salvation"
+    },
+    {
+      "slot": 254,
+      "level": 4,
+      "title": "Gad"
+    },
+    {
+      "slot": 272,
+      "level": 4,
+      "title": "Asher"
+    },
+    {
+      "slot": 280,
+      "level": 4,
+      "title": "Naphtali"
+    },
+    {
+      "slot": 321,
+      "level": 3,
+      "title": "Joseph's blessing"
+    },
+    {
+      "slot": 330,
+      "level": 4,
+      "title": "God's providence through Joseph's trials"
+    },
+    {
+      "slot": 359,
+      "level": 4,
+      "title": "God's promises to Joseph"
+    },
+    {
+      "slot": 396,
+      "level": 3,
+      "title": "Benjamin's blessing"
+    },
+    {
+      "slot": 443,
+      "level": 3,
+      "title": "The blessings summarized"
+    },
+    {
+      "slot": 448,
+      "level": 3,
+      "title": "Jacob's burial instructions"
+    },
+    {
+      "slot": 462,
+      "level": 3,
+      "title": "Jacob dies in faith"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        79,
+        89,
+        92,
+        116,
+        152,
+        154,
+        158,
+        160,
+        161,
+        162,
+        200,
+        237,
+        240,
+        394,
+        400,
+        406
+      ],
+      "note": "Henry's readings (including 'broke down a wall' and Shiloh), historical assertions, typology and polemical language are retained as the author's, not independently established claims. The reference Num. 1:32–33, 35 retains the original grouping and destination."
+    },
+    {
+      "slot": 267,
+      "note": "Latin maxim retained; translation modernized."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comprehensive explicit-reference audit pending."
+}
