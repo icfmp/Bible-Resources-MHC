@@ -1,0 +1,112 @@
+{
+  "chapter": "Exod.25",
+  "headings": [
+    {
+      "slot": 39,
+      "level": 3,
+      "title": "God's instructions to Moses"
+    },
+    {
+      "slot": 49,
+      "level": 3,
+      "title": "The sanctuary as God's royal dwelling"
+    },
+    {
+      "slot": 80,
+      "level": 3,
+      "title": "Materials and pattern"
+    },
+    {
+      "slot": 163,
+      "level": 3,
+      "title": "The ark and its significance"
+    },
+    {
+      "slot": 187,
+      "level": 3,
+      "title": "The mercy seat"
+    },
+    {
+      "slot": 195,
+      "level": 3,
+      "title": "The cherubim"
+    },
+    {
+      "slot": 249,
+      "level": 3,
+      "title": "The table of showbread"
+    },
+    {
+      "slot": 327,
+      "level": 3,
+      "title": "The golden lampstand"
+    },
+    {
+      "slot": 350,
+      "level": 3,
+      "title": "Faithfulness to God's pattern"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 91,
+      "note": "Classic label Micah 4:13 points to Micah 4:3. The wording about dedicating gain to the Lord of the whole earth supports 4:13. Proposed correction only."
+    },
+    {
+      "slot": 255,
+      "note": "Hebrews 9:23 follows Hebrews 9:2 in the classic. Possibly a transcription of 2, 3 or an intentional further reference. Retain pending historical witness collation."
+    },
+    {
+      "slot": 283,
+      "note": "Classic 'for every eat' interpreted as 'eat ... forever'; apparent transcription defect, pending collation."
+    },
+    {
+      "slot": 327,
+      "note": "Classic 'Sun or righteousness' rendered 'Sun of righteousness'; apparent transcription defect, pending collation."
+    },
+    {
+      "slots": [
+        27,
+        112,
+        126,
+        230,
+        244
+      ],
+      "note": "Shittim wood modernized as acacia wood; badgers' skins retained as the classic's specific identification."
+    },
+    {
+      "slots": [
+        46,
+        60,
+        67,
+        68,
+        108,
+        164,
+        193,
+        195,
+        204,
+        217,
+        327
+      ],
+      "note": "Authorial historical conjectures, estimated cubit dimensions, theological claims and typology retained."
+    },
+    {
+      "slots": [
+        8,
+        264
+      ],
+      "note": "First-verse labels followed by etc. refer to larger existing ranges; no destination changes proposed."
+    }
+  ],
+  "source_reference_policy": "55 original link destinations retained; one proposed repair and one unresolved source reference; implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.25",
+      "slot": 91,
+      "label": "Mic. 4:13",
+      "source_destination": "Mic.4.3",
+      "proposed_destination": "Mic.4.13",
+      "status": "proposed; not applied"
+    }
+  ]
+}

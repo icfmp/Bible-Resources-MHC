@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "nine complete drafts retained, Exodus 16–21 revised and Exodus 22–24 newly modernized and compared; final cohort acceptance pending",
+  "status": "ten complete drafts retained, Exodus 16–21 revised and Exodus 22–25 newly modernized and compared; final cohort acceptance pending",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -651,6 +651,85 @@
           "note": "Compound OSIS link preserved, including both nonconsecutive passages in Revelation 4 and the range in Revelation 5."
         }
       ]
+    },
+    {
+      "chapter": "Exod.25",
+      "source_words": 4368,
+      "slots": 356,
+      "links": 55,
+      "corrected_slots": [
+        1,
+        41,
+        46,
+        54,
+        60,
+        67,
+        68,
+        69,
+        86,
+        92,
+        93,
+        102,
+        108,
+        130,
+        156,
+        158,
+        162,
+        163,
+        166,
+        168,
+        184,
+        186,
+        193,
+        204,
+        217,
+        240,
+        249,
+        265,
+        269,
+        276,
+        283,
+        327,
+        342,
+        353,
+        356
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 91,
+          "note": "Micah 4:13 label targets Micah 4:3; proposed correction only."
+        },
+        {
+          "slot": 255,
+          "note": "Hebrews 9:23 follows Hebrews 9:2; possibly a transcription of 2, 3. Preserve pending witness collation."
+        },
+        {
+          "slot": 283,
+          "note": "Classic 'for every eat' interpreted as 'eat ... forever'; apparent transcription defect."
+        },
+        {
+          "slot": 327,
+          "note": "Classic 'Sun or righteousness' rendered 'Sun of righteousness'; apparent transcription defect."
+        },
+        {
+          "slots": [
+            27,
+            112,
+            126,
+            230,
+            244
+          ],
+          "note": "Shittim wood modernized as acacia wood; badgers' skins retained."
+        },
+        {
+          "slots": [
+            8,
+            264
+          ],
+          "note": "First-verse labels followed by etc. refer to larger existing ranges; no changes proposed."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -728,6 +807,14 @@
       "source_destination": "Exod.22.25",
       "proposed_destination": "Exod.22.25-Exod.22.27",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.25",
+      "slot": 91,
+      "label": "Mic. 4:13",
+      "source_destination": "Mic.4.3",
+      "proposed_destination": "Mic.4.13",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [
@@ -746,6 +833,14 @@
       "source_destination": "Exod.23.17-Exod.23.18",
       "possible_destination": "Exod.23.27-Exod.23.28",
       "status": "unresolved; investigate historical witness and authorize correction"
+    },
+    {
+      "chapter": "Exod.25",
+      "slot": 255,
+      "label": "23",
+      "source_destination": "Heb.9.23",
+      "possible_destination": "Heb.9.3",
+      "status": "unresolved; investigate historical witness before any correction"
     }
   ],
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
@@ -756,8 +851,8 @@
     "slots": 0,
     "links": 0,
     "corrected_slots": 0,
-    "reference_repairs": 9,
-    "open_source_references": 2
+    "reference_repairs": 10,
+    "open_source_references": 3
   },
   "integration_pending": true,
   "previous_claims": {
