@@ -114,8 +114,4 @@ See how ready God is to accept the submission of sinners. Pharaoh merely says, *
 
 See how much we need to be warned to be sincere in our submission: *But let Pharaoh no longer act deceitfully.* Those who act deceitfully are justly suspected and must be warned not to return to folly after God has once more spoken peace to them. *Do not be deceived, God is not mocked;* if we think we can deceive God by a counterfeit repentance and a fraudulent surrender of ourselves to him, in the end we will find that we have fatally deceived our own souls.
 
-*
-
-#### The outcome
-
-The outcome.* God graciously removed the plague ([vv. 30–31](osis:Exod.8.30-Exod.8.31)), but Pharaoh treacherously returned to his hardness and *would not let the people go,* [v. 32](osis:Exod.8.32). His pride would not allow him to part with such a jewel of his crown as his dominion over Israel, nor his greed with such a source of revenue as their labor. Ruling sinful desires break through the strongest restraints and make people shamelessly presumptuous and scandalously treacherous. Therefore do not let sin reign, for if it does, it will betray us and drive us into the grossest absurdities.
+*The outcome.* God graciously removed the plague ([vv. 30–31](osis:Exod.8.30-Exod.8.31)), but Pharaoh treacherously returned to his hardness and *would not let the people go,* [v. 32](osis:Exod.8.32). His pride would not allow him to part with such a jewel of his crown as his dominion over Israel, nor his greed with such a source of revenue as their labor. Ruling sinful desires break through the strongest restraints and make people shamelessly presumptuous and scandalously treacherous. Therefore do not let sin reign, for if it does, it will betray us and drive us into the grossest absurdities.

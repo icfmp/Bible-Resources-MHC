@@ -4,7 +4,7 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial checkpoint; not a completed cohort",
+  "status": "first modernization pass complete; separate comparative editorial pass pending",
   "target_source_words": 60000,
   "source_words_translated": 59576,
   "source_words_final_reviewed": 0,
@@ -241,8 +241,8 @@
       "chapter": "Exod.8",
       "source_blob": "771fc1470fef49c52cb456806c596e99db7aa54a",
       "target_blob": "2cb2d6df634b25a5e5a4639d99aca10be7fef483",
-      "review_blob": "6dc528c7ec24ea46fd37dc63d315e2721e18850a",
-      "layout_blob": "4e730118b604609ff9ca4c68853098aea95ded21",
+      "review_blob": "d3c4d88066e6232acd8b7a7b66dd424534b27f7a",
+      "layout_blob": "23365132227b01e0c159077ad68ed29990f18987",
       "source_words": 4563,
       "target_words": 4327,
       "slots": 364,
@@ -373,8 +373,8 @@
     {
       "chapter": "Exod.15",
       "source_blob": "11324496bf761e20ae39dff2fb63aa53a7028f61",
-      "target_blob": "70ab3e90458bb5c4b91339e27d9fdb8e21839702",
-      "review_blob": "0d895392e3b649c18d17fca2d0a8bc5f5e083e07",
+      "target_blob": "ee19aa8603f86172c711cfd8ce52982b66975165",
+      "review_blob": "fcd1e3df3b6ecfda5e3ce1e5f24d010138d7f8e4",
       "layout_blob": "31ec3646e87b2b89e6c0906e724d8c8bd9a9dc9c",
       "source_words": 4644,
       "target_words": 4541,
@@ -397,6 +397,11 @@
     "references": 771,
     "source_skeleton": "unchanged in thirteen aligned manuscripts",
     "review_rendering": "thirteen generated reading previews",
-    "publication": false
+    "publication": false,
+    "reference_note": "All 771 source link destinations preserved. Scoped scan and label review do not replace separate comparative editorial review or final OSIS validation.",
+    "targeted_corrections": [
+      "Exod.8: removed duplicated editorial heading at slot 358 from preview layout",
+      "Exod.15: corrected duplicate comma spanning slots 92–93"
+    ]
   }
 }
