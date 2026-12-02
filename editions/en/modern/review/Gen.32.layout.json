@@ -1,0 +1,126 @@
+{
+  "chapter": "Gen.32",
+  "headings": [
+    {
+      "slot": 23,
+      "level": 3,
+      "title": "The angels of God meet Jacob"
+    },
+    {
+      "slot": 65,
+      "level": 3,
+      "title": "Jacob prepares to meet Esau"
+    },
+    {
+      "slot": 66,
+      "level": 4,
+      "title": "A humble message"
+    },
+    {
+      "slot": 78,
+      "level": 4,
+      "title": "Alarming news"
+    },
+    {
+      "slot": 91,
+      "level": 4,
+      "title": "Jacob's precautions"
+    },
+    {
+      "slot": 111,
+      "level": 3,
+      "title": "Prayer in distress"
+    },
+    {
+      "slot": 127,
+      "level": 4,
+      "title": "The request"
+    },
+    {
+      "slot": 135,
+      "level": 4,
+      "title": "The pleas"
+    },
+    {
+      "slot": 141,
+      "level": 5,
+      "title": "God's covenant with his fathers"
+    },
+    {
+      "slot": 148,
+      "level": 5,
+      "title": "God's command"
+    },
+    {
+      "slot": 151,
+      "level": 5,
+      "title": "Unworthiness"
+    },
+    {
+      "slot": 179,
+      "level": 5,
+      "title": "Gratitude for past mercies"
+    },
+    {
+      "slot": 184,
+      "level": 5,
+      "title": "The danger"
+    },
+    {
+      "slot": 188,
+      "level": 5,
+      "title": "God's promises"
+    },
+    {
+      "slot": 242,
+      "level": 3,
+      "title": "Prayer accompanied by action"
+    },
+    {
+      "slot": 243,
+      "level": 4,
+      "title": "A generous gift"
+    },
+    {
+      "slot": 261,
+      "level": 4,
+      "title": "A humble message"
+    },
+    {
+      "slot": 305,
+      "level": 3,
+      "title": "Wrestling with God"
+    },
+    {
+      "slot": 321,
+      "level": 4,
+      "title": "The struggle"
+    },
+    {
+      "slot": 330,
+      "level": 4,
+      "title": "The outcome"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        82,
+        86,
+        47,
+        317,
+        346
+      ],
+      "note": "Henry's conjectures about Esau's intentions, angels, and Jacob's injury retained as authorial interpretations, not independently verified assertions."
+    },
+    {
+      "slot": 175,
+      "note": "The classic reads 'just be ready' later in the paragraph, apparently a typo for 'must be ready'; rendered contextually."
+    },
+    {
+      "slot": 242,
+      "note": "The proverbial expression 'Help thyself, and God will help thee' retained in its authorial context."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

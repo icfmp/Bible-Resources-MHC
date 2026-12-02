@@ -1,0 +1,167 @@
+{
+  "chapter": "Gen.31",
+  "headings": [
+    {
+      "slot": 73,
+      "level": 3,
+      "title": "Jacob resolves to return"
+    },
+    {
+      "slot": 74,
+      "level": 4,
+      "title": "Just cause for departure"
+    },
+    {
+      "slot": 75,
+      "level": 5,
+      "title": "Laban's sons"
+    },
+    {
+      "slot": 93,
+      "level": 5,
+      "title": "Laban's changed attitude"
+    },
+    {
+      "slot": 101,
+      "level": 4,
+      "title": "Divine direction"
+    },
+    {
+      "slot": 129,
+      "level": 4,
+      "title": "The consent of his wives"
+    },
+    {
+      "slot": 130,
+      "level": 5,
+      "title": "Jacob explains"
+    },
+    {
+      "slot": 151,
+      "level": 5,
+      "title": "Rachel and Leah agree"
+    },
+    {
+      "slot": 170,
+      "level": 3,
+      "title": "Jacob leaves Laban"
+    },
+    {
+      "slot": 188,
+      "level": 3,
+      "title": "God restrains Laban"
+    },
+    {
+      "slot": 249,
+      "level": 3,
+      "title": "Laban's accusations"
+    },
+    {
+      "slot": 250,
+      "level": 4,
+      "title": "The secret departure"
+    },
+    {
+      "slot": 269,
+      "level": 4,
+      "title": "The stolen images"
+    },
+    {
+      "slot": 274,
+      "level": 3,
+      "title": "Jacob's defense"
+    },
+    {
+      "slot": 283,
+      "level": 3,
+      "title": "The unsuccessful search"
+    },
+    {
+      "slot": 320,
+      "level": 3,
+      "title": "The power of provocation"
+    },
+    {
+      "slot": 323,
+      "level": 3,
+      "title": "A good conscience"
+    },
+    {
+      "slot": 326,
+      "level": 3,
+      "title": "A faithful servant"
+    },
+    {
+      "slot": 331,
+      "level": 3,
+      "title": "A harsh master"
+    },
+    {
+      "slot": 336,
+      "level": 3,
+      "title": "God protects the wronged"
+    },
+    {
+      "slot": 403,
+      "level": 3,
+      "title": "Laban's professions"
+    },
+    {
+      "slot": 413,
+      "level": 3,
+      "title": "The covenant of peace"
+    },
+    {
+      "slot": 414,
+      "level": 4,
+      "title": "Its terms"
+    },
+    {
+      "slot": 419,
+      "level": 4,
+      "title": "Its ceremony"
+    },
+    {
+      "slot": 459,
+      "level": 3,
+      "title": "Parting as friends"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        111,
+        201,
+        291,
+        423,
+        433,
+        441
+      ],
+      "note": "Apparent transcription errors resolved contextually; classic unchanged."
+    },
+    {
+      "slot": 320,
+      "note": "The classic repeats 'a heat that transported him into'; rendered once, pending collation."
+    },
+    {
+      "slot": 451,
+      "note": "The classic repeats 'but witnesses to us if we be faithful'; rendered once, pending collation."
+    },
+    {
+      "slot": 70,
+      "note": "The KJV syntax 'that is ours' is rendered idiomatically while preserving the original three text slots."
+    },
+    {
+      "slots": [
+        138,
+        181,
+        185,
+        254,
+        338,
+        455
+      ],
+      "note": "Henry's chronology, conjectures and theological interpretation retained."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

@@ -1,0 +1,66 @@
+{
+  "chapter": "Gen.33",
+  "headings": [
+    {
+      "slot": 25,
+      "level": 3,
+      "title": "Jacob sees Esau approaching"
+    },
+    {
+      "slot": 33,
+      "level": 3,
+      "title": "Jacob arranges his household"
+    },
+    {
+      "slot": 36,
+      "level": 3,
+      "title": "Their reconciliation"
+    },
+    {
+      "slot": 95,
+      "level": 3,
+      "title": "Jacob's family"
+    },
+    {
+      "slot": 118,
+      "level": 3,
+      "title": "Jacob's gift"
+    },
+    {
+      "slot": 151,
+      "level": 3,
+      "title": "The brothers' onward journey"
+    },
+    {
+      "slot": 178,
+      "level": 3,
+      "title": "Jacob settles in Canaan"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        39,
+        40,
+        41
+      ],
+      "note": "Henry's interpretation of Genesis 4:7 retained."
+    },
+    {
+      "slots": [
+        109,
+        110
+      ],
+      "note": "Source reference Psalm 128:3 retained; wording may suggest Psalm 127:3. Pending reference audit."
+    },
+    {
+      "slots": [
+        171,
+        187,
+        189
+      ],
+      "note": "Source's two readings of Shalem retained."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}
