@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "cohort": "production-004",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "in progress; durable checkpoint; separate exhaustive editorial and explicit-reference audits pending",
+  "target_source_words": 60000,
+  "source_words_translated": 6678,
+  "source_words_final_reviewed": 0,
+  "completed_chapters": 1,
+  "partial_chapters": [],
+  "next": {
+    "chapter": "Gen.28",
+    "slot": 1,
+    "after": "Continue remaining eleven articles Gen.28–38 in the same cohort."
+  },
+  "publication": false,
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Gen.27",
+        "words": 6678,
+        "slots": 448,
+        "paragraphs": 27,
+        "references": 68,
+        "markdown_sha256": "f234a71052cb04e847c3171306a46b9b2044b0d55e56a155ec9cec8b8ab063ed"
+      },
+      {
+        "chapter": "Gen.28",
+        "words": 5421,
+        "slots": 301,
+        "paragraphs": 24,
+        "references": 61,
+        "markdown_sha256": "9ce259e81791f1c3ca9f781554a6eec0fa0b156f305cddaf1026c1ad44541048"
+      },
+      {
+        "chapter": "Gen.29",
+        "words": 4009,
+        "slots": 300,
+        "paragraphs": 12,
+        "references": 49,
+        "markdown_sha256": "62667179f913b1a9bdde62c056db228289bb2f252573ed949dd64978a7b3ad5d"
+      },
+      {
+        "chapter": "Gen.30",
+        "words": 5431,
+        "slots": 353,
+        "paragraphs": 21,
+        "references": 52,
+        "markdown_sha256": "50b8dfd6fd29c9e351839e995811cec333cf58f1c62b07a8dd9e71f08c9adb95"
+      },
+      {
+        "chapter": "Gen.31",
+        "words": 7033,
+        "slots": 464,
+        "paragraphs": 34,
+        "references": 72,
+        "markdown_sha256": "40e373ee17d9da487e35006193c1da295e2eb7ae02fadbc139f1a8b7ae511b96"
+      },
+      {
+        "chapter": "Gen.32",
+        "words": 6511,
+        "slots": 413,
+        "paragraphs": 26,
+        "references": 66,
+        "markdown_sha256": "01db462cc8d07293586d1562d45e69d8d0a8da8a67d1b96118f0a412f9cea921"
+      },
+      {
+        "chapter": "Gen.33",
+        "words": 3556,
+        "slots": 202,
+        "paragraphs": 17,
+        "references": 38,
+        "markdown_sha256": "aeb786d99d3ed77a4257d4dbe54c4e16f82cc460cd4d3a04c4b1c4f0a219d87b"
+      },
+      {
+        "chapter": "Gen.34",
+        "words": 4112,
+        "slots": 207,
+        "paragraphs": 16,
+        "references": 26,
+        "markdown_sha256": "a6ead3c862de686feace4b2d5d51664f531698a43c2fa07124dfcacc6b312221"
+      },
+      {
+        "chapter": "Gen.35",
+        "words": 4465,
+        "slots": 317,
+        "paragraphs": 16,
+        "references": 56,
+        "markdown_sha256": "03643bfc4b9d89a23343f6dd9a941537c9a4c594ebe342d73be8ab4d7d72e5e8"
+      },
+      {
+        "chapter": "Gen.36",
+        "words": 2694,
+        "slots": 274,
+        "paragraphs": 9,
+        "references": 32,
+        "markdown_sha256": "a2630a988fbb9b7b022b11ef3bd7e57b562f10e3b5844d3ce407e5f03fc07a8c"
+      },
+      {
+        "chapter": "Gen.37",
+        "words": 5151,
+        "slots": 299,
+        "paragraphs": 16,
+        "references": 48,
+        "markdown_sha256": "eebdb59976e5f4955c6ee94a2d049e9ec4c8cc4fd76476461bdccf2615793ced"
+      },
+      {
+        "chapter": "Gen.38",
+        "words": 3442,
+        "slots": 216,
+        "paragraphs": 12,
+        "references": 24,
+        "markdown_sha256": "2bd1d00be92f2ed01235007bd1609dc95c76e8c201b057f31af0866e97f2ddef"
+      }
+    ],
+    "source_words": 58503,
+    "slots": 3794,
+    "paragraphs": 230,
+    "references": 592,
+    "first_excluded_article": {
+      "chapter": "Gen.39",
+      "words": 3844,
+      "slots": 240,
+      "paragraphs": 20,
+      "references": 38,
+      "markdown_sha256": "1f25eed77c53b5f67b84821eb8523a52655dafe2e75e447a84c50539ff59ff75"
+    },
+    "next_cohort_start": "Gen.39"
+  },
+  "completion_rule": "Translate all selected articles, then complete comparative review and manuscript/reference/structure checks for all selected articles, then commit the complete cohort. Existing interrupted work remains reusable but is not a complete article or cohort.",
+  "target_words": 6296,
+  "articles": [
+    {
+      "chapter": "Gen.27",
+      "source_blob": "88b9f5a3e0b28017509698a74bc008468c301d18",
+      "target_blob": "46077b58550bf23bc9e12f7faee8f7d01bc18567",
+      "review_blob": "c846956544247ecf067dda49d23596e496ccddf3",
+      "layout_blob": "25c7efc5c9210f07f63e2490d44a25b054949701",
+      "source_words": 6678,
+      "target_words": 6296,
+      "slots": 448,
+      "references": 68,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting and assembly; separate exhaustive editorial pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    }
+  ],
+  "validation": {
+    "complete_articles": 1,
+    "source_words": 6678,
+    "target_words": 6296,
+    "slots_preserved": 448,
+    "existing_references_preserved": 68,
+    "source_skeleton": "unchanged",
+    "review_rendering": "one reading preview reproduced from manuscript and layout",
+    "semantic_review_limit": "same editor; separate exhaustive editorial and independent reference audits pending",
+    "source_anomalies": "Recorded in layout metadata. Source text remains unchanged.",
+    "publication": false
+  }
+}

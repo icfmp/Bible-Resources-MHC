@@ -1,0 +1,105 @@
+{
+  "chapter": "Gen.27",
+  "headings": [
+    {
+      "slot": 38,
+      "level": 3,
+      "title": "Isaac's intention"
+    },
+    {
+      "slot": 41,
+      "level": 3,
+      "title": "Isaac's instructions to Esau"
+    },
+    {
+      "slot": 105,
+      "level": 3,
+      "title": "Rebekah's plan"
+    },
+    {
+      "slot": 106,
+      "level": 4,
+      "title": "A good aim"
+    },
+    {
+      "slot": 109,
+      "level": 4,
+      "title": "Unjustifiable means"
+    },
+    {
+      "slot": 197,
+      "level": 3,
+      "title": "Jacob's deception"
+    },
+    {
+      "slot": 225,
+      "level": 3,
+      "title": "The blessing obtained"
+    },
+    {
+      "slot": 226,
+      "level": 4,
+      "title": "Isaac's doubts"
+    },
+    {
+      "slot": 230,
+      "level": 4,
+      "title": "Isaac blesses Jacob"
+    },
+    {
+      "slot": 313,
+      "level": 3,
+      "title": "Esau loses the covenant blessing"
+    },
+    {
+      "slot": 364,
+      "level": 3,
+      "title": "Esau receives an ordinary blessing"
+    },
+    {
+      "slot": 365,
+      "level": 4,
+      "title": "His request"
+    },
+    {
+      "slot": 378,
+      "level": 4,
+      "title": "The blessing he receives"
+    },
+    {
+      "slot": 425,
+      "level": 3,
+      "title": "Esau's hatred"
+    },
+    {
+      "slot": 436,
+      "level": 3,
+      "title": "Rebekah's response"
+    },
+    {
+      "slot": 437,
+      "level": 4,
+      "title": "Jacob warned to flee"
+    },
+    {
+      "slot": 444,
+      "level": 4,
+      "title": "A wife from his relatives"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 123,
+      "note": "Prov. 23:32 retained as printed; the quoted expression 'deceitful meat' appears at Prov. 23:3. Pending collation."
+    },
+    {
+      "slot": 246,
+      "note": "Apparent source typo 'Cursed by' rendered as 'Cursed be', in agreement with the quoted verse 29; classic untouched."
+    },
+    {
+      "slot": 241,
+      "note": "Henry's baptismal and covenant interpretation preserved."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}
