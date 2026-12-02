@@ -1,0 +1,68 @@
+{
+  "chapter": "Gen.50",
+  "headings": [
+    {
+      "slot": 25,
+      "level": 3,
+      "title": "Joseph's final respects"
+    },
+    {
+      "slot": 67,
+      "level": 3,
+      "title": "The funeral in Canaan"
+    },
+    {
+      "slot": 103,
+      "level": 3,
+      "title": "Maintaining family unity"
+    },
+    {
+      "slot": 104,
+      "level": 4,
+      "title": "The brothers seek forgiveness"
+    },
+    {
+      "slot": 129,
+      "level": 4,
+      "title": "Joseph's compassion and forgiveness"
+    },
+    {
+      "slot": 176,
+      "level": 3,
+      "title": "Joseph's long life"
+    },
+    {
+      "slot": 180,
+      "level": 3,
+      "title": "Joseph's family"
+    },
+    {
+      "slot": 185,
+      "level": 3,
+      "title": "Joseph's faith in God's promise"
+    },
+    {
+      "slot": 206,
+      "level": 3,
+      "title": "Joseph's death and burial"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        27,
+        29,
+        31,
+        35,
+        67,
+        81,
+        185,
+        194,
+        202,
+        212
+      ],
+      "note": "Henry's conjectures, historical observations, chronology and theological applications retained. The source's account of embalming is presented as Henry's historical report, not independently verified."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comprehensive explicit-reference audit pending."
+}

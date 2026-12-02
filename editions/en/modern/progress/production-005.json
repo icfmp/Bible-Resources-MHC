@@ -6,12 +6,12 @@
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "status": "in_progress",
   "target_source_words": 60000,
-  "source_words_translated": 45138,
+  "source_words_translated": 48943,
   "source_words_final_reviewed": 0,
-  "completed_chapters": 11,
+  "completed_chapters": 12,
   "partial_chapters": [],
   "next": {
-    "chapter": "Gen.50",
+    "chapter": "Exod.1",
     "slot": 1,
     "after": "Continue within the fixed cohort 005 through Exod.2."
   },
@@ -148,7 +148,7 @@
     "next_cohort_start": "Exod.3"
   },
   "completion_rule": "Complete all planned articles and comparative editorial and reference checks before certifying the cohort; partial checkpoint is not a completed cohort.",
-  "target_words": 42819,
+  "target_words": 46472,
   "articles": [
     {
       "chapter": "Gen.39",
@@ -358,15 +358,34 @@
       "all_explicit_references_audit": "pending",
       "osis_reinjection": "deferred until complete corpus",
       "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.50",
+      "source_blob": "8f80112a2451c66ecf171fdf5cf1019e2c95858e",
+      "target_blob": "d813f92e2bb114d7a49de7b0f52c73ede9353616",
+      "review_blob": "f4fbc6bf22870fee84975078bc9482fa9dedb38c",
+      "layout_blob": "53120a4854ba39a723eebadf402c04f5144061b8",
+      "source_words": 3805,
+      "target_words": 3653,
+      "slots": 212,
+      "references": 38,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting and assembly; separate exhaustive editorial pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
     }
   ],
   "validation": {
-    "source_words": 45138,
-    "target_words": 42819,
-    "slots": 3129,
-    "references": 450,
-    "source_skeleton": "unchanged in eleven aligned manuscripts",
-    "review_rendering": "eleven generated reading previews",
+    "source_words": 48943,
+    "target_words": 46472,
+    "slots": 3341,
+    "references": 488,
+    "source_skeleton": "unchanged in twelve aligned manuscripts",
+    "review_rendering": "twelve generated reading previews",
     "semantic_review_limit": "Separate exhaustive comparative review and comprehensive reference audit pending",
     "publication": false
   }
