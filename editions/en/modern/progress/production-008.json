@@ -16,9 +16,9 @@
       "source_words": 12170,
       "slots": 741,
       "references": 116,
-      "phase": "first_pass_complete",
+      "phase": "second_pass_partial",
       "processed_slots": 741,
-      "next_slot": 1,
+      "next_slot": 216,
       "chapter_complete": false,
       "source_notes": [
         {
@@ -56,13 +56,45 @@
         {
           "slot": 529,
           "note": "Henry's historical and theological interpretation of the episode is retained as authorial content, not a contemporary prescription."
+        },
+        {
+          "slot": 129,
+          "note": "Second pass resolved rhetorical ambiguity in favour of the preceding context: Israel did not shrink from the expense of idolatry; the classic wording is recorded, not silently changed in the source."
         }
+      ],
+      "second_pass_compared_slots": 215,
+      "review_corrected_slots": [
+        5,
+        21,
+        32,
+        61,
+        63,
+        69,
+        70,
+        74,
+        77,
+        81,
+        93,
+        101,
+        102,
+        108,
+        112,
+        116,
+        129,
+        136,
+        151,
+        159,
+        179,
+        190,
+        191,
+        193,
+        197
       ]
     }
   ],
   "next": {
     "chapter": "Exod.32",
-    "slot": 1,
+    "slot": 216,
     "phase": "second_pass"
   },
   "publication": false,
