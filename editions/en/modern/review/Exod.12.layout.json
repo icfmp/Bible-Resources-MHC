@@ -1,0 +1,125 @@
+{
+  "chapter": "Exod.12",
+  "headings": [
+    {
+      "slot": 125,
+      "level": 3,
+      "title": "A new beginning"
+    },
+    {
+      "slot": 142,
+      "level": 3,
+      "title": "The Passover sacrifice"
+    },
+    {
+      "slot": 156,
+      "level": 3,
+      "title": "The blood of protection"
+    },
+    {
+      "slot": 167,
+      "level": 3,
+      "title": "The annual memorial"
+    },
+    {
+      "slot": 181,
+      "level": 3,
+      "title": "Christ our Passover"
+    },
+    {
+      "slot": 228,
+      "level": 3,
+      "title": "The application of Christ's blood"
+    },
+    {
+      "slot": 259,
+      "level": 3,
+      "title": "Feeding on Christ"
+    },
+    {
+      "slot": 276,
+      "level": 3,
+      "title": "The feast of a holy life"
+    },
+    {
+      "slot": 324,
+      "level": 3,
+      "title": "Instructions to the families of Israel"
+    },
+    {
+      "slot": 338,
+      "level": 3,
+      "title": "Teaching the next generation"
+    },
+    {
+      "slot": 381,
+      "level": 3,
+      "title": "Reverence and obedience"
+    },
+    {
+      "slot": 430,
+      "level": 3,
+      "title": "The final judgment"
+    },
+    {
+      "slot": 461,
+      "level": 3,
+      "title": "Israel set free"
+    },
+    {
+      "slot": 534,
+      "level": 3,
+      "title": "The journey begins"
+    },
+    {
+      "slot": 608,
+      "level": 3,
+      "title": "Further instructions for the Passover"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 237,
+      "note": "The classic reads 'in the conservatory of this blood'; modern renders apparent sense 'is the place where this blood is kept', pending printed-witness collation."
+    },
+    {
+      "slot": 263,
+      "note": "The classic 'Those hat gather' is rendered 'Those who gather', an apparent typographical correction."
+    },
+    {
+      "slot": 390,
+      "note": "The printed v. 23 appears to refer to the obedience narrated in v. 28; preserve source reference pending collation."
+    },
+    {
+      "slots": [
+        133,
+        137,
+        148,
+        162,
+        207,
+        213,
+        217,
+        341,
+        353,
+        434,
+        443,
+        475,
+        485,
+        491,
+        536,
+        544,
+        548,
+        556,
+        560,
+        564,
+        573,
+        618,
+        625,
+        629,
+        636
+      ],
+      "note": "Henry's chronology, conjectures, typological arguments, historical and confessional judgments are retained as authorial content, not independently established findings."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}
