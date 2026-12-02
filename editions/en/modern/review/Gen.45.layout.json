@@ -1,0 +1,61 @@
+{
+  "chapter": "Gen.45",
+  "headings": [
+    {
+      "slot": 64,
+      "level": 3,
+      "title": "Joseph dismisses his attendants"
+    },
+    {
+      "slot": 67,
+      "level": 3,
+      "title": "Tears of affection"
+    },
+    {
+      "slot": 76,
+      "level": 3,
+      "title": "Joseph reveals his identity"
+    },
+    {
+      "slot": 93,
+      "level": 3,
+      "title": "God's providence and forgiveness"
+    },
+    {
+      "slot": 127,
+      "level": 3,
+      "title": "Joseph's promise to his family"
+    },
+    {
+      "slot": 153,
+      "level": 3,
+      "title": "Reconciliation and fellowship"
+    },
+    {
+      "slot": 185,
+      "level": 3,
+      "title": "Pharaoh's kindness"
+    },
+    {
+      "slot": 195,
+      "level": 3,
+      "title": "Joseph's generosity and warning"
+    },
+    {
+      "slot": 234,
+      "level": 3,
+      "title": "Jacob receives the good news"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        153,
+        185,
+        187
+      ],
+      "note": "Henry's chronology and the apparent contradiction 'not better stocked' in the classic retained; latter requires collation. No silent source correction."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comprehensive explicit-reference audit pending."
+}
