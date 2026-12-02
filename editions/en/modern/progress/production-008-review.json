@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "production-008",
-  "status": "Cohort 008 in progress; Exodus 29–31 two-pass drafts retained; remaining eleven articles pending",
+  "status": "Cohort 008 in progress; Exodus 29–32 two-pass drafts retained; remaining ten articles pending",
   "articles": [
     {
       "chapter": "Exod.29",
@@ -156,6 +156,157 @@
           "note": "Clarified antecedent as Bezaleel; authorial conjectures retained."
         }
       ]
+    },
+    {
+      "chapter": "Exod.32",
+      "source_words": 12170,
+      "slots": 741,
+      "links": 116,
+      "corrected_slots": [
+        5,
+        21,
+        32,
+        61,
+        63,
+        69,
+        70,
+        74,
+        77,
+        81,
+        93,
+        101,
+        102,
+        108,
+        112,
+        116,
+        129,
+        136,
+        151,
+        159,
+        179,
+        190,
+        191,
+        193,
+        197,
+        223,
+        225,
+        240,
+        242,
+        255,
+        269,
+        289,
+        291,
+        297,
+        310,
+        311,
+        313,
+        320,
+        324,
+        355,
+        359,
+        363,
+        364,
+        362,
+        384,
+        386,
+        393,
+        395,
+        405,
+        410,
+        430,
+        431,
+        437,
+        478,
+        484,
+        490,
+        495,
+        496,
+        547,
+        573,
+        619,
+        628,
+        632,
+        635,
+        639,
+        641,
+        654,
+        674,
+        679,
+        682,
+        687,
+        694,
+        707,
+        722,
+        732,
+        738
+      ],
+      "source_notes": [
+        {
+          "slot": 89,
+          "note": "Classic 'presence of Gold' rendered 'presence of God'; apparent source typo."
+        },
+        {
+          "slot": 81,
+          "note": "Classic 'want to food' rendered 'lack of food'."
+        },
+        {
+          "slot": 171,
+          "note": "Classic 'what shall be think of it' rendered 'what are we to think of it'."
+        },
+        {
+          "slot": 147,
+          "note": "Henry's polemical claim about Roman Catholic image veneration preserved as authorial content, modernizing the historically pejorative label 'papists' to 'Roman Catholics'."
+        },
+        {
+          "slot": 249,
+          "note": "The reference is to Joshua 7:10 in context, not Exodus; check original destination."
+        },
+        {
+          "slot": 129,
+          "note": "Potential inversion in draft 'Did they not shrink ...' must be corrected against classic during comparison."
+        },
+        {
+          "slot": 400,
+          "note": "Classic 'put in into his heart' interpreted 'put it into Moses’ heart'."
+        },
+        {
+          "slot": 523,
+          "note": "Classic 'case in their teeth' rendered 'thrown in their faces', probable typo for 'cast'."
+        },
+        {
+          "slot": 529,
+          "note": "Henry's historical and theological interpretation of the episode is retained as authorial content, not a contemporary prescription."
+        },
+        {
+          "slot": 129,
+          "note": "Second pass resolved rhetorical ambiguity in favour of the preceding context: Israel did not shrink from the expense of idolatry; the classic wording is recorded, not silently changed in the source."
+        },
+        {
+          "slot": 134,
+          "note": "The reference follows Ezekiel 20:8 and quotes Ezekiel 23:8; source links to Exodus 23:8. Proposed destination repair only."
+        },
+        {
+          "slot": 249,
+          "note": "Joshua is named in the immediate context; Joshua 7:10 matches the quotation, not Exodus 7:10. Proposed destination repair only."
+        },
+        {
+          "slot": 264,
+          "note": "Noncanonical-looking book alias Eze in source destination; verify supported alias and canonical OSIS mapping at integration."
+        },
+        {
+          "slot": 405,
+          "note": "Beauty and Union modernizes the traditional staff names; source singular 'staff' retained."
+        },
+        {
+          "slot": 601,
+          "note": "Abrupt conditional and unusual punctuation at Exodus 32:32 retained, as Henry explicitly discusses the unfinished expression."
+        },
+        {
+          "slot": 431,
+          "note": "Restored the opening parenthesis inadvertently omitted in the first-pass heading."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -174,6 +325,22 @@
       "source_destination": "Isa.56.3",
       "proposed_destination": "Isa.66.3",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.32",
+      "slot": 134,
+      "label": "ch. 23:8",
+      "source_destination": "Exod.23.8",
+      "proposed_destination": "Ezek.23.8",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.32",
+      "slot": 249,
+      "label": "ch. 7:10",
+      "source_destination": "Exod.7.10",
+      "proposed_destination": "Josh.7.10",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [
@@ -184,6 +351,13 @@
       "source_destination": "2Kgs.1.39",
       "possible_destination": "1Kgs.1.39",
       "status": "unresolved; investigate historical witness before any correction"
+    },
+    {
+      "chapter": "Exod.32",
+      "slot": 264,
+      "label": "Ezek. 14:14",
+      "source_destination": "Eze.14.14",
+      "status": "unresolved; verify alias mapping"
     }
   ],
   "source_reference_policy": "Preserve all original destinations; proposals separately recorded.",
@@ -194,14 +368,14 @@
     "slots": 0,
     "links": 0,
     "corrected_slots": 0,
-    "reference_repairs": 2,
-    "open_source_references": 1
+    "reference_repairs": 4,
+    "open_source_references": 2
   },
   "draft_totals": {
-    "chapters": 3,
-    "source_words": 11049,
-    "slots": 977,
-    "links": 152
+    "chapters": 4,
+    "source_words": 23219,
+    "slots": 1718,
+    "links": 268
   },
   "integration_pending": true
 }

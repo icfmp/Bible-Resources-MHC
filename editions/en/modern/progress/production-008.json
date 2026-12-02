@@ -4,98 +4,16 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Cohort 008 in progress; Exodus 32 first pass through slot 329 checkpointed; remaining slots retain classic text and are not counted as translated",
+  "status": "Cohort 008 in progress; Exodus 29–32 two-pass drafts retained; remaining ten articles pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
   "source_words_translated": 23219,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.32",
-      "path": "editions/en/modern/partials/Exod.32.md",
-      "source_words": 12170,
-      "slots": 741,
-      "references": 116,
-      "phase": "second_pass_partial",
-      "processed_slots": 741,
-      "next_slot": 216,
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 89,
-          "note": "Classic 'presence of Gold' rendered 'presence of God'; apparent source typo."
-        },
-        {
-          "slot": 81,
-          "note": "Classic 'want to food' rendered 'lack of food'."
-        },
-        {
-          "slot": 171,
-          "note": "Classic 'what shall be think of it' rendered 'what are we to think of it'."
-        },
-        {
-          "slot": 147,
-          "note": "Henry's polemical claim about Roman Catholic image veneration preserved as authorial content, modernizing the historically pejorative label 'papists' to 'Roman Catholics'."
-        },
-        {
-          "slot": 249,
-          "note": "The reference is to Joshua 7:10 in context, not Exodus; check original destination."
-        },
-        {
-          "slot": 129,
-          "note": "Potential inversion in draft 'Did they not shrink ...' must be corrected against classic during comparison."
-        },
-        {
-          "slot": 400,
-          "note": "Classic 'put in into his heart' interpreted 'put it into Moses’ heart'."
-        },
-        {
-          "slot": 523,
-          "note": "Classic 'case in their teeth' rendered 'thrown in their faces', probable typo for 'cast'."
-        },
-        {
-          "slot": 529,
-          "note": "Henry's historical and theological interpretation of the episode is retained as authorial content, not a contemporary prescription."
-        },
-        {
-          "slot": 129,
-          "note": "Second pass resolved rhetorical ambiguity in favour of the preceding context: Israel did not shrink from the expense of idolatry; the classic wording is recorded, not silently changed in the source."
-        }
-      ],
-      "second_pass_compared_slots": 215,
-      "review_corrected_slots": [
-        5,
-        21,
-        32,
-        61,
-        63,
-        69,
-        70,
-        74,
-        77,
-        81,
-        93,
-        101,
-        102,
-        108,
-        112,
-        116,
-        129,
-        136,
-        151,
-        159,
-        179,
-        190,
-        191,
-        193,
-        197
-      ]
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.32",
-    "slot": 216,
-    "phase": "second_pass"
+    "chapter": "Exod.33",
+    "slot": 1,
+    "phase": "first_pass"
   },
   "publication": false,
   "planned_scope": {
@@ -357,6 +275,104 @@
       ],
       "reference_discrepancies": 0,
       "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.32",
+      "source_blob": "cba8620b6b571d47a179b4e08a746a64aa5d415f",
+      "target_blob": "49ad29b4fe0033d9eb4178ac8bec02e80737b59b",
+      "review_blob": "f635ff7f02e3aec41533e1ca4ab1a24ac5f8eedc",
+      "layout_blob": "2f45247315b8cf567b4bc34fe5ff8ddb0cf6c233",
+      "source_words": 12170,
+      "slots": 741,
+      "references": 116,
+      "translation": "complete draft",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "116 linked occurrences compared; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        5,
+        21,
+        32,
+        61,
+        63,
+        69,
+        70,
+        74,
+        77,
+        81,
+        93,
+        101,
+        102,
+        108,
+        112,
+        116,
+        129,
+        136,
+        151,
+        159,
+        179,
+        190,
+        191,
+        193,
+        197,
+        223,
+        225,
+        240,
+        242,
+        255,
+        269,
+        289,
+        291,
+        297,
+        310,
+        311,
+        313,
+        320,
+        324,
+        355,
+        359,
+        363,
+        364,
+        362,
+        384,
+        386,
+        393,
+        395,
+        405,
+        410,
+        430,
+        431,
+        437,
+        478,
+        484,
+        490,
+        495,
+        496,
+        547,
+        573,
+        619,
+        628,
+        632,
+        635,
+        639,
+        641,
+        654,
+        674,
+        679,
+        682,
+        687,
+        694,
+        707,
+        722,
+        732,
+        738
+      ],
+      "reference_discrepancies": 3,
+      "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
     }
   ],
   "validation": {
@@ -365,9 +381,9 @@
     "previous_cohort_acceptance_pending": true
   },
   "draft_totals": {
-    "chapters": 3,
-    "source_words": 11049,
-    "slots": 977,
-    "links": 152
+    "chapters": 4,
+    "source_words": 23219,
+    "slots": 1718,
+    "links": 268
   }
 }

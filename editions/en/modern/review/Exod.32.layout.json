@@ -1,0 +1,189 @@
+{
+  "chapter": "Exod.32",
+  "headings": [
+    {
+      "slot": 61,
+      "level": 3,
+      "title": "Israel's rebellion during Moses' absence"
+    },
+    {
+      "slot": 62,
+      "level": 3,
+      "title": "The people's demand"
+    },
+    {
+      "slot": 119,
+      "level": 3,
+      "title": "Aaron's demand for jewellery"
+    },
+    {
+      "slot": 127,
+      "level": 3,
+      "title": "The making of the golden calf"
+    },
+    {
+      "slot": 140,
+      "level": 3,
+      "title": "The worship of the calf"
+    },
+    {
+      "slot": 232,
+      "level": 3,
+      "title": "God informs Moses"
+    },
+    {
+      "slot": 251,
+      "level": 3,
+      "title": "God's displeasure"
+    },
+    {
+      "slot": 272,
+      "level": 3,
+      "title": "Moses' intercession"
+    },
+    {
+      "slot": 325,
+      "level": 3,
+      "title": "God's merciful response"
+    },
+    {
+      "slot": 374,
+      "level": 3,
+      "title": "The tablets of testimony"
+    },
+    {
+      "slot": 379,
+      "level": 3,
+      "title": "Moses and Joshua"
+    },
+    {
+      "slot": 386,
+      "level": 3,
+      "title": "Moses' indignation"
+    },
+    {
+      "slot": 470,
+      "level": 3,
+      "title": "Calling the offenders to account"
+    },
+    {
+      "slot": 473,
+      "level": 3,
+      "title": "Aaron's responsibility"
+    },
+    {
+      "slot": 508,
+      "level": 3,
+      "title": "Judgment upon the people"
+    },
+    {
+      "slot": 612,
+      "level": 3,
+      "title": "Moses' further intercession"
+    },
+    {
+      "slot": 613,
+      "level": 3,
+      "title": "Calling the people to repentance"
+    },
+    {
+      "slot": 651,
+      "level": 3,
+      "title": "Pleading for mercy"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 89,
+      "note": "Classic 'presence of Gold' rendered 'presence of God'; apparent source typo."
+    },
+    {
+      "slot": 81,
+      "note": "Classic 'want to food' rendered 'lack of food'."
+    },
+    {
+      "slot": 171,
+      "note": "Classic 'what shall be think of it' rendered 'what are we to think of it'."
+    },
+    {
+      "slot": 147,
+      "note": "Henry's polemical claim about Roman Catholic image veneration preserved as authorial content, modernizing the historically pejorative label 'papists' to 'Roman Catholics'."
+    },
+    {
+      "slot": 249,
+      "note": "The reference is to Joshua 7:10 in context, not Exodus; check original destination."
+    },
+    {
+      "slot": 129,
+      "note": "Potential inversion in draft 'Did they not shrink ...' must be corrected against classic during comparison."
+    },
+    {
+      "slot": 400,
+      "note": "Classic 'put in into his heart' interpreted 'put it into Moses’ heart'."
+    },
+    {
+      "slot": 523,
+      "note": "Classic 'case in their teeth' rendered 'thrown in their faces', probable typo for 'cast'."
+    },
+    {
+      "slot": 529,
+      "note": "Henry's historical and theological interpretation of the episode is retained as authorial content, not a contemporary prescription."
+    },
+    {
+      "slot": 129,
+      "note": "Second pass resolved rhetorical ambiguity in favour of the preceding context: Israel did not shrink from the expense of idolatry; the classic wording is recorded, not silently changed in the source."
+    },
+    {
+      "slot": 134,
+      "note": "The reference follows Ezekiel 20:8 and quotes Ezekiel 23:8; source links to Exodus 23:8. Proposed destination repair only."
+    },
+    {
+      "slot": 249,
+      "note": "Joshua is named in the immediate context; Joshua 7:10 matches the quotation, not Exodus 7:10. Proposed destination repair only."
+    },
+    {
+      "slot": 264,
+      "note": "Noncanonical-looking book alias Eze in source destination; verify supported alias and canonical OSIS mapping at integration."
+    },
+    {
+      "slot": 405,
+      "note": "Beauty and Union modernizes the traditional staff names; source singular 'staff' retained."
+    },
+    {
+      "slot": 601,
+      "note": "Abrupt conditional and unusual punctuation at Exodus 32:32 retained, as Henry explicitly discusses the unfinished expression."
+    },
+    {
+      "slot": 431,
+      "note": "Restored the opening parenthesis inadvertently omitted in the first-pass heading."
+    }
+  ],
+  "source_reference_policy": "116 linked occurrences compared; all original destinations retained. Implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.32",
+      "slot": 134,
+      "label": "ch. 23:8",
+      "source_destination": "Exod.23.8",
+      "proposed_destination": "Ezek.23.8",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.32",
+      "slot": 249,
+      "label": "ch. 7:10",
+      "source_destination": "Exod.7.10",
+      "proposed_destination": "Josh.7.10",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Exod.32",
+      "slot": 264,
+      "label": "Ezek. 14:14",
+      "source_destination": "Eze.14.14",
+      "status": "unresolved; verify alias mapping"
+    }
+  ]
+}
