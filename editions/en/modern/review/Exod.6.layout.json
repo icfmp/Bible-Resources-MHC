@@ -1,0 +1,86 @@
+{
+  "chapter": "Exod.6",
+  "headings": [
+    {
+      "slot": 55,
+      "level": 3,
+      "title": "God reassures Moses"
+    },
+    {
+      "slot": 80,
+      "level": 3,
+      "title": "The grounds of Israel's hope"
+    },
+    {
+      "slot": 81,
+      "level": 4,
+      "title": "God's name"
+    },
+    {
+      "slot": 98,
+      "level": 4,
+      "title": "God's covenant"
+    },
+    {
+      "slot": 102,
+      "level": 4,
+      "title": "God's compassion"
+    },
+    {
+      "slot": 107,
+      "level": 4,
+      "title": "God's promises"
+    },
+    {
+      "slot": 118,
+      "level": 4,
+      "title": "God's gracious purposes"
+    },
+    {
+      "slot": 151,
+      "level": 3,
+      "title": "Moses sent back to Pharaoh"
+    },
+    {
+      "slot": 163,
+      "level": 4,
+      "title": "Renewed objections"
+    },
+    {
+      "slot": 172,
+      "level": 4,
+      "title": "God's solemn charge"
+    },
+    {
+      "slot": 260,
+      "level": 3,
+      "title": "The ancestry of Moses and Aaron"
+    },
+    {
+      "slot": 289,
+      "level": 3,
+      "title": "Returning to the narrative"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 266,
+      "note": "The classic lists Levi, Kohath and Amram and then says 'the father, grandfather, and great grandfather, of Moses', in reversed order relative to the names. The modern text gives the relationships in the corresponding order, as supported by Henry's list and the preceding genealogy; verify against printed witness."
+    },
+    {
+      "slots": [
+        87,
+        89,
+        126,
+        130,
+        136,
+        264,
+        266,
+        268,
+        274
+      ],
+      "note": "Henry's exegetical, theological and historical claims retained. His reading of the divine name in Exodus 6:3 is not replaced by a different interpretation."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}
