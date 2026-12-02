@@ -105,6 +105,22 @@
         400
       ],
       "note": "Henry's geographical conjectures, historical and traditional claims, theological reasoning and typological applications retained as authorial content."
+    },
+    {
+      "slot": 16,
+      "note": "Classic cites verse 31 and the destination agrees, but the division of the sea occurs at verse 21. Possible source citation error; no silent change."
+    },
+    {
+      "slot": 310,
+      "note": "Classic 'smileth through Rahab' rendered 'strikes through Rahab' as apparent corruption of 'smiteth'. Collation pending."
+    },
+    {
+      "slot": 328,
+      "note": "Classic 'Israel is' rendered 'Israelites' as apparent typo."
+    },
+    {
+      "slot": 374,
+      "note": "Classic 'upon he word' rendered 'at the word' as apparent typo."
     }
   ],
   "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."

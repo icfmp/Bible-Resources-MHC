@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-006",
   "reviewed_commit": "956005669db84ce9a1c7e313717e4b7f806cc822",
-  "status": "partial separate comparative review; ten of thirteen chapters reviewed",
+  "status": "complete separate same-editor comparative review; all thirteen chapters reviewed",
   "articles": [
     {
       "chapter": "Exod.3",
@@ -186,6 +186,74 @@
           "note": "'Borrowed' rendered 'asked ... for' in light of Henry's explanation at slot 491."
         }
       ]
+    },
+    {
+      "chapter": "Exod.13",
+      "source_words": 4166,
+      "slots": 336,
+      "links": 60,
+      "changed_slots_reviewed": 201,
+      "corrected_slots": [
+        211
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 80,
+          "note": "Classic 'Christ it the' rendered 'Christ is the' as apparent typo."
+        },
+        {
+          "slot": 199,
+          "note": "Classic heading 'The Pillar of Fire and Fire' rendered 'The pillar of cloud and fire' according to the section's subject. Collation pending."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.14",
+      "source_words": 6529,
+      "slots": 409,
+      "links": 81,
+      "changed_slots_reviewed": 256,
+      "corrected_slots": [
+        374
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 16,
+          "note": "Classic cites verse 31 and the destination agrees, but the division of the sea occurs at verse 21. Possible source citation error; no silent change."
+        },
+        {
+          "slot": 310,
+          "note": "Classic 'smileth through Rahab' rendered 'strikes through Rahab' as apparent corruption of 'smiteth'. Collation pending."
+        },
+        {
+          "slot": 328,
+          "note": "Classic 'Israel is' rendered 'Israelites' as apparent typo."
+        },
+        {
+          "slot": 374,
+          "note": "Classic 'upon he word' rendered 'at the word' as apparent typo."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.15",
+      "source_words": 4644,
+      "slots": 399,
+      "links": 64,
+      "changed_slots_reviewed": 233,
+      "corrected_slots": [
+        196,
+        299
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 171,
+          "note": "Classic Num. xxxviii. 4, destination Num.38.4, is invalid (Numbers has 36 chapters). Num.33.4 is a plausible intended reference to judgment upon Egypt's gods. Preserve printed label and destination pending verification against an authoritative classic edition."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -220,6 +288,14 @@
       "source_destination": "Ps.26.6",
       "proposed_destination": "Ps.26.4 Ps.26.6",
       "status": "recorded for modern OSIS integration; not applied to source"
+    },
+    {
+      "chapter": "Exod.14",
+      "slot": 10,
+      "label": "vv. 13–14",
+      "source_destination": "Exod.14.13",
+      "proposed_destination": "Exod.14.13-Exod.14.14",
+      "status": "recorded for modern OSIS integration; not applied to source"
     }
   ],
   "open_source_references": [
@@ -229,8 +305,34 @@
       "label": "ch. 9:22",
       "possible_intended": "Exod.4.22",
       "status": "collation pending"
+    },
+    {
+      "chapter": "Exod.14",
+      "slot": 16,
+      "label": "v. 31",
+      "possible_intended": "Exod.14.21",
+      "status": "collation pending"
+    },
+    {
+      "chapter": "Exod.15",
+      "slot": 171,
+      "label": "Num. 38:4",
+      "source_destination": "Num.38.4",
+      "possible_intended": "Num.33.4",
+      "status": "invalid source reference; collation pending"
     }
   ],
   "source_reference_policy": "Immutable classic; original destinations retained in aligned manuscript. Apply reviewed repairs at final OSIS integration. Multi-target behavior pending.",
-  "independent_review": false
+  "independent_review": false,
+  "totals": {
+    "chapters": 13,
+    "source_words": 59576,
+    "slots": 4479,
+    "links": 771,
+    "corrected_slots": 22,
+    "unlinked_candidates": 0,
+    "reference_repairs": 5,
+    "open_source_references": 3
+  },
+  "integration_pending": true
 }
