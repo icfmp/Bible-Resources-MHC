@@ -3,7 +3,7 @@
   "cohort": "production-007",
   "chapter": "Exod.16",
   "base_commit": "656a2a5d26f394bec500c0c993d9ec7a36f4e7df",
-  "status": "rework draft; not a new final review",
+  "status": "Contextual manuscript comparison performed again; corrections saved. This is same-editor rework, not an independent audit or final editorial certification.",
   "method": "Read all nineteen Markdown blocks (including three original titles), in context against the accepted classic source; targeted semantic and syntactic repairs are recorded here. This is a reopening audit, not a newly completed two-pass translation.",
   "reviewed_block_ranges": [
     [
@@ -188,13 +188,62 @@
       "slot": 223,
       "before": "enough is as good as a feast, and more than enough is as harmful as a surfeit. Those who have most have, for themselves, only food, clothing, and merriment; and those who have least generally have these too, so that",
       "after": "enough is as good as a feast, and more than enough is as bad as eating to excess. Those who have most have, for themselves, only food, clothing, and merriment; and those who have least generally have these too, so that"
+    },
+    {
+      "slot": 16,
+      "before": "The Israelites complain for bread. (",
+      "after": "The Israelites complain about their lack of bread. ("
+    },
+    {
+      "slot": 26,
+      "before": "And the children of Israel said to them, We wish to God we had died by the hand of the",
+      "after": "And the children of Israel said to them, We wish to God that we had died by the hand of the"
+    },
+    {
+      "slot": 51,
+      "before": "This shall be,",
+      "after": "This will happen,"
+    },
+    {
+      "slot": 54,
+      "before": "will give you meat to eat in the evening, and your fill of bread in the morning; for the",
+      "after": "gives you meat to eat in the evening, and your fill of bread in the morning; for the"
+    },
+    {
+      "slot": 82,
+      "before": ". The whole congregation—that is, the greater part of them, joined in this rebellion; it was not directly against God that they complained, but (which amounted to the same thing) against Moses and Aaron, God's appointed representatives among them. 1. They expect nothing less than to be killed in the wilderness at the first sign of disaster. If the Lord had wished to kill them, he could easily have done so in the Red Sea; but he preserved them then, and could just as easily provide for them now. It shows great distrust of God and of his power and goodness when, in every distress and at every appearance of danger, we despair of our lives and talk of nothing but being killed very soon. 2. They maliciously accuse Moses of intending to starve them when he brought them out of Egypt, whereas what he had done was both at God's command and with the intention of promoting their welfare. Note, It is nothing new for the greatest kindnesses to be misinterpreted and shamefully represented as the greatest wrongs. The best actions are sometimes painted in the worst colours. Indeed, 3. They so undervalue their deliverance that they wish they had died in Egypt, and even died by the hand of the Lord, that is, by some of the plagues that destroyed the Egyptians, as if it were not the hand of the Lord, but only that of Moses, that brought them into this hungry wilderness. People commonly say of a pain, illness, or sore whose secondary causes they do not see, \"It is what pleases God,\" as if the same were not true of what comes through the hand of man or some visible accident. Astonishing madness! They would rather die by the pots of meat in Egypt, where they found themselves supplied with food, than live under the guidance of the heavenly pillar in a wilderness and be provided for by the hand of God! They declare it better to have fallen in the destruction of God's enemies than to bear the fatherly discipline of his children! We cannot suppose that they had any great abundance in Egypt, however much they now talk of the pots of meat; nor could they fear dying of want in the wilderness while they had their flocks and herds with them. But discontent magnifies the past and disparages the present, without regard to truth or reason. No one speaks more absurdly than those who complain. Their impatience, ingratitude, and distrust of God were all the worse because they had so recently received such miraculous favours and convincing proofs both that God could help them in their greatest emergencies and that he really had mercy in store for them. See how",
+      "after": ". The whole congregation—that is, the greater part of them—joined in this rebellion. Their complaints were not directed immediately against God, but against Moses and Aaron, God's appointed representatives among them, which amounted to the same thing. 1. At the first sign of disaster they expect nothing less than to be killed in the wilderness. If the Lord had wished to kill them, he could easily have done so in the Red Sea; but he preserved them then, and could just as easily provide for them now. It shows great distrust of God and of his power and goodness when, in every distress and at every appearance of danger, we despair of our lives and speak of nothing but being killed before long. 2. They maliciously accuse Moses of intending to starve them when he brought them out of Egypt, whereas what he had done was both at God's command and with the intention of promoting their welfare. Note, It is nothing new for the greatest kindnesses to be misinterpreted and shamefully represented as the greatest wrongs. The best actions are sometimes painted in the worst colours. Indeed, 3. They so undervalue their deliverance that they wish they had died in Egypt, and even died by the hand of the Lord, that is, by some of the plagues that destroyed the Egyptians, as if it were not the hand of the Lord, but only that of Moses, that brought them into this hungry wilderness. People commonly say of a pain, illness, or sore whose secondary causes they do not see, \"It is what pleases God,\" as if the same were not true of what comes through the hand of man or some visible accident. Astonishing madness! They would rather die by the pots of meat in Egypt, where they found themselves supplied with food, than live under the guidance of the heavenly pillar in a wilderness and be provided for by the hand of God! They declare it better to have fallen in the destruction of God's enemies than to bear the fatherly discipline of his children! We cannot suppose that they had any great abundance in Egypt, however grandly they now speak of the pots of meat; nor could they fear dying of want in the wilderness while they had their flocks and herds with them. But discontent magnifies the past and disparages the present, without regard to truth or reason. No one speaks more absurdly than those who complain. Their impatience, ingratitude, and distrust of God were all the worse because they had so recently received such miraculous favours and convincing proofs both that God could help them in their greatest emergencies and that he really had mercy in store for them. See how"
+    },
+    {
+      "slot": 94,
+      "before": ". But the people of Israel, serving as a type of the church of the firstborn who are enrolled in heaven and born from above, were themselves under heaven's immediate direction and government. Receiving their charters, laws, and commissions from heaven, they also received their food from heaven: their law being given through the agency of angels, they also ate angels' food. See what God intended in making this provision for them:",
+      "after": ". But the people of Israel, serving as a type of the church of the firstborn who are enrolled in heaven and born from above, were themselves under the immediate direction and government of heaven, receiving their charters, laws, and commissions from heaven; from heaven they also received their food. Their law was given through the agency of angels, and they also ate angels' food. See what God intended in making this provision for them:"
+    },
+    {
+      "slot": 114,
+      "before": "Note, God graciously condescends to give even those who complain a fair hearing; shall we then despise the cause of those under us when they dispute with us?",
+      "after": "Note, God stoops to give even those who complain a fair hearing. Shall we then despise the cause of those under us when they dispute with us?"
+    },
+    {
+      "slot": 193,
+      "before": "Nevertheless they did not listen to Moses; some of them left some of it until the morning, and it bred worms and stank; and Moses was angry with them.",
+      "after": "Nevertheless, they did not listen to Moses; some of them kept a portion until the morning, and it bred worms and stank. Moses was angry with them."
+    },
+    {
+      "slot": 315,
+      "before": "on the sixth day the bread of two days,",
+      "after": "on the sixth day two days' bread,"
+    },
+    {
+      "slot": 390,
+      "before": "Christ in the word is to be applied to the soul, and the means of grace are to be used. Every one of us must gather for ourselves, and gather in the morning of our opportunities, which, if we let them slip, may leave it too late to gather. The manna they gathered was not to be hoarded up, but eaten; those who have received Christ must live upon him by faith and not receive his grace in vain. There was manna enough for all, enough for each, and none had too much; so in Christ there is complete sufficiency and nothing superfluous. But those who ate manna grew hungry again, died at last, and with many of them God was not well pleased; whereas those who feed on Christ by faith shall never hunger and shall die no more, and with them God will be forever well pleased. May the Lord evermore give us this bread!",
+      "after": "Christ in the word is to be applied to the soul, and the means of grace are to be used. Each of us must gather for ourselves, and gather in the morning of our opportunities; if we let them slip, it may be too late to gather. The manna they gathered was not to be hoarded up, but eaten; those who have received Christ must live upon him by faith and not receive his grace in vain. There was manna enough for all, enough for each, and none had too much; so in Christ there is complete sufficiency and nothing superfluous. But those who ate manna grew hungry again, died at last, and with many of them God was not well pleased; whereas those who feed on Christ by faith shall never hunger and shall die no more, and with them God will be forever well pleased. May the Lord always give us this bread!"
     }
   ],
   "remaining": [
-    "Fresh contextual modernization and separate full comparison still required before acceptance.",
-    "Inspect historical witness frames 317–323 for uncertain readings, in particular 'won' and suspected transcription errors; no visual verification claimed.",
-    "Verify semantic anchoring and distinguish unlinked quotations/allusions from explicit references.",
-    "Run repository-supported checks before accepting the chapter."
+    "Historical witness collation for documented source variants.",
+    "Independent editorial audit and final integration.",
+    "Cohort-level validation remains pending."
   ],
   "checks": {
     "skeleton_equal": true,
@@ -202,7 +251,7 @@
     "linked_destinations_preserved": 56
   },
   "source_modified": false,
-  "latest_rework_base": "56f720430a573348f1b02b3ce7377cd07a5b49b6",
+  "latest_rework_base": "a89a7dfb74d7ade723daf2c3fddb27a1e916af56",
   "witness_investigation": {
     "kind": "preliminary textual extraction, not visual inspection",
     "url": "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Exodus.pdf#page=60",

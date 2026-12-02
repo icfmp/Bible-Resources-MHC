@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "partial cohort; Exodus 18–19 and 21 complete two-pass production; Exodus 20 two-pass draft with one unresolved source clause; Exodus 16–17 reworked drafts remain separately flagged; final integration, source collation and independent review pending",
+  "status": "cohort 007 partial: six complete drafts retained; renewed comparison of Exodus 16–17 saved; previous completion claims withdrawn; no new final acceptance asserted",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -511,11 +511,11 @@
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
   "independent_review": false,
   "totals": {
-    "chapters": 3,
-    "source_words": 13038,
-    "slots": 1080,
-    "links": 197,
-    "corrected_slots": 91,
+    "chapters": 0,
+    "source_words": 0,
+    "slots": 0,
+    "links": 0,
+    "corrected_slots": 0,
     "reference_repairs": 8,
     "open_source_references": 1
   },
@@ -524,7 +524,16 @@
     "chapters": 2,
     "source_words": 9333,
     "commit": "656a2a5d26f394bec500c0c993d9ec7a36f4e7df",
-    "reason": "Owner challenged the method; prior slot-focused review insufficient to establish editorial completion."
+    "reason": "Owner challenged the method; prior slot-focused review insufficient to establish editorial completion.",
+    "latest_withdrawal": {
+      "base_commit": "a89a7dfb74d7ade723daf2c3fddb27a1e916af56",
+      "chapters": [
+        "Exod.18",
+        "Exod.19",
+        "Exod.21"
+      ],
+      "source_words": 13038
+    }
   },
   "blocked_reviewed_drafts": [
     {

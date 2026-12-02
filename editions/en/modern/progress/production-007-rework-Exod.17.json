@@ -3,7 +3,7 @@
   "cohort": "production-007",
   "chapter": "Exod.17",
   "base_commit": "56f720430a573348f1b02b3ce7377cd07a5b49b6",
-  "status": "rework draft; not accepted as a completed two-pass translation",
+  "status": "Contextual manuscript comparison performed again; corrections saved. This is same-editor rework, not an independent audit or final editorial certification.",
   "method": "Read all seventeen original Markdown blocks (including two original titles) as continuous text against the classic source. Record contextual changes, retain original anchors and references.",
   "reviewed_block_ranges": [
     [
@@ -200,12 +200,62 @@
       "slot": 258,
       "before": "recount it in the hearing of Joshua,",
       "after": "repeat it to Joshua,"
+    },
+    {
+      "slot": 20,
+      "before": "The Israelites complain for water. (",
+      "after": "The Israelites complain about their lack of water. ("
+    },
+    {
+      "slot": 64,
+      "before": "If they had no water to drink, they were bound to be thirsty; but this indicates not only that they lacked water and felt the hardship it caused, but that their passion intensified their appetites, and they were violent and impatient in their desire; their thirst drove them to outrageous behaviour. Natural desires, even those that are most intense, need to be kept under the restraint and control of religion and reason. See what language this excessive desire produced. 1. They challenged Moses to supply them (",
+      "after": "If they had no water to drink, they were bound to be thirsty. But this indicates not only that they lacked water and felt the hardship of that lack, but that their passion intensified their appetites and that they were violent and impatient in their desire. Their thirst drove them to outrageous behaviour. Natural desires, even those that are most intense, need to be kept under the restraint and control of religion and reason. See what language this excessive desire produced. 1. They challenged Moses to supply them ("
+    },
+    {
+      "slot": 74,
+      "before": ". Many who have not only intended well but done well for their generation have had their best services misunderstood in this way, and their patience thereby tested by thoughtless, ungrateful people. Their malice against Moses rose to such a degree that they were",
+      "after": ". Many who have not only had good intentions but rendered good service to their generation have had their best services misrepresented in this way, and their patience thereby tested by thoughtless, ungrateful people. Their malice against Moses rose to such a degree that they were"
+    },
+    {
+      "slot": 88,
+      "before": "Note, It is a great provocation to God for us to question his presence, providence, or promise, especially for his Israel to do so, who are so particularly bound to trust him.",
+      "after": "Note, It is a great provocation to God for us to question his presence, providence, or promise, especially when his own Israel does so, for they are so particularly bound to trust him."
+    },
+    {
+      "slot": 95,
+      "before": "He showed them whom their complaints really implicated, and that the accusations they cast on him fell on God himself:",
+      "after": "He showed them against whom their complaints were really directed, and that the accusations they cast on him fell on God himself:"
+    },
+    {
+      "slot": 201,
+      "before": "II. Israel's engagement with Amalek, in their own necessary defence against the aggressors. Observe,",
+      "after": "II. Israel's battle with Amalek, in necessary defence of themselves against the aggressors. Observe,"
+    },
+    {
+      "slot": 204,
+      "before": "He is commanded to select a detachment of choice men from the thousands of Israel and drive back the Amalekites,",
+      "after": "He is commanded to select a detachment of the best men from the thousands of Israel and drive back the Amalekites,"
+    },
+    {
+      "slot": 226,
+      "before": "the spirit may be willing, the flesh will be weak.",
+      "after": "the spirit is willing, the flesh will be weak."
+    },
+    {
+      "slot": 237,
+      "before": "To convince Israel that the hand of Moses (with whom they had just been quarrelling) contributed more to their safety than their own hands, and his rod more than their sword, their success rises and falls as Moses raises or lowers his hands. It seems that the balance wavered for some time before it turned in Israel's favour. Even the best cause must expect disappointments mixed in with its successes; though the battle is the Lord's, Amalek may prevail for a time. The reason was that Moses lowered his hands. Note, The church's cause is commonly more or less successful according as the church's friends are more or less strong in faith and fervent in prayer. (3.) The care taken to support Moses. When he could no longer stand, he sat down, not in a ceremonial chair, but on a stone (",
+      "after": "To convince Israel that the hand of Moses (with whom they had just been quarrelling) contributed more to their safety than their own hands, and his rod more than their sword, their success rises and falls as Moses raises or lowers his hands. It seems that the balance wavered for some time before it turned in Israel's favour. Even the best cause must expect disappointments mixed in with its successes; though the battle is the Lord's, Amalek may prevail for a time. The reason was that Moses lowered his hands. Note, The church's cause is commonly more or less successful according as the church's friends are more or less strong in faith and fervent in prayer. (3.) The care taken to support Moses. When he could no longer stand, he sat down, not in a chair of honour, but on a stone ("
+    },
+    {
+      "slot": 289,
+      "before": "This was written to direct Israel never to make any alliance with the Amalekites, but to regard them as irreconcilable enemies, doomed to ruin. Amalek's destruction was a type of the destruction of all the enemies of Christ and his kingdom. Those who",
+      "after": "This was written to direct Israel never to make any alliance with the Amalekites, but to regard them as irreconcilable enemies, doomed to ruin. Amalek's destruction was a type of the destruction of all the enemies of Christ and his kingdom. As for those who"
     }
   ],
   "remaining": [
-    "Renewed full comparison and semantic reference anchoring required.",
-    "Historical witness collation needed for slots 55 and 277.",
-    "Repository-supported checks required before acceptance."
+    "Historical witness collation for documented source variants.",
+    "Independent editorial audit and final integration.",
+    "Cohort-level validation remains pending."
   ],
   "checks": {
     "skeleton_equal": true,
@@ -213,5 +263,5 @@
     "linked_destinations_preserved": 59
   },
   "source_modified": false,
-  "latest_rework_base": "56f720430a573348f1b02b3ce7377cd07a5b49b6"
+  "latest_rework_base": "a89a7dfb74d7ade723daf2c3fddb27a1e916af56"
 }

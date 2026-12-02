@@ -4,15 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 18–19 and 21 complete two-pass production; Exodus 20 two-pass draft with one unresolved source clause; Exodus 16–17 reworked drafts remain separately flagged; final integration, source collation and independent review pending",
+  "status": "cohort 007 partial: six complete drafts retained; renewed comparison of Exodus 16–17 saved; previous completion claims withdrawn; no new final acceptance asserted",
   "target_source_words": 60000,
-  "completed_chapters": 3,
-  "source_words_final_reviewed": 13038,
+  "completed_chapters": 0,
+  "source_words_final_reviewed": 0,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.22",
+    "chapter": "Exod.18",
     "slot": 1,
-    "phase": "first_pass"
+    "phase": "renewed_contextual_comparison"
   },
   "publication": false,
   "source_words_translated": 30116,
@@ -144,14 +144,14 @@
     {
       "chapter": "Exod.16",
       "source_blob": "3371ade38bcf0241fe1f9737288118fd8afb9ba9",
-      "target_blob": "dca139124b12f1ddf4704cead258a729d2f7228c",
-      "review_blob": "998a9cda6999e114cb1cc97546093e8aace7ae7e",
+      "target_blob": "7fbc873147e0148b195d4096da12c549d11523bd",
+      "review_blob": "e6e7eef3677ad86e6681e954a9259c720c24410e",
       "layout_blob": "f8acae80187623a4a4c3f8049f1820d8dc0d53f0",
       "source_words": 5189,
       "slots": 390,
       "references": 56,
       "translation": "complete draft; editorial rework required",
-      "same_editor_review": "prior review insufficient; reopened",
+      "same_editor_review": "renewed contextual comparison performed; corrections saved; source questions and final cohort acceptance pending",
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "existing_reference_targets": "all preserved in manuscript and preview in original order",
@@ -168,20 +168,20 @@
         336
       ],
       "reference_discrepancies": 0,
-      "validation_status": "not accepted",
+      "validation_status": "revised draft; final cohort acceptance pending",
       "rework_receipt": "editions/en/modern/progress/production-007-rework-Exod.16.json"
     },
     {
       "chapter": "Exod.17",
       "source_blob": "057208465e04db3b8d504fd85d5dea811a07c75c",
-      "target_blob": "6048c8af14ffa0ba1592b2e1ee55507fb79bb3eb",
-      "review_blob": "379b12e21bad803dc56f896ba8431bb1d4858549",
+      "target_blob": "1ac45358a3024d033d1ecbcd4ddab375a537e1f6",
+      "review_blob": "ec47a05eab0355bab9eca4b60a5a7e8e755bb0e1",
       "layout_blob": "2d32119706b63d719c70d94bb4398d625e067424",
       "source_words": 4144,
       "slots": 290,
       "references": 59,
       "translation": "complete draft; editorial rework required",
-      "same_editor_review": "prior review insufficient; reopened",
+      "same_editor_review": "renewed contextual comparison performed; corrections saved; source questions and final cohort acceptance pending",
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "existing_reference_targets": "all preserved in manuscript and preview in original order",
@@ -202,7 +202,7 @@
         290
       ],
       "reference_discrepancies": 1,
-      "validation_status": "not accepted",
+      "validation_status": "revised draft; final cohort acceptance pending",
       "rework_receipt": "editions/en/modern/progress/production-007-rework-Exod.17.json"
     },
     {
@@ -221,7 +221,7 @@
       "existing_reference_targets": "all preserved in manuscript and preview",
       "all_explicit_references_audit": "58 linked occurrences reviewed; 1 incomplete destination recorded; implicit allusions not exhaustively audited",
       "osis_reinjection": "deferred",
-      "chapter_complete": true,
+      "chapter_complete": false,
       "review_corrected_slots": [
         39,
         58,
@@ -237,7 +237,8 @@
         315,
         316
       ],
-      "reference_discrepancies": 1
+      "reference_discrepancies": 1,
+      "validation_status": "previous acceptance withdrawn; manuscript and historical review evidence retained for reassessment"
     },
     {
       "chapter": "Exod.19",
@@ -255,7 +256,7 @@
       "existing_reference_targets": "all preserved in manuscript and preview",
       "all_explicit_references_audit": "78 linked occurrences reviewed; 2 proposed repairs and 1 unresolved source reference; implicit allusions not exhaustively audited",
       "osis_reinjection": "deferred",
-      "chapter_complete": true,
+      "chapter_complete": false,
       "review_corrected_slots": [
         55,
         73,
@@ -275,7 +276,8 @@
         384,
         411
       ],
-      "reference_discrepancies": 3
+      "reference_discrepancies": 3,
+      "validation_status": "previous acceptance withdrawn; manuscript and historical review evidence retained for reassessment"
     },
     {
       "chapter": "Exod.20",
@@ -337,7 +339,7 @@
       "existing_reference_targets": "all preserved in manuscript and preview",
       "all_explicit_references_audit": "61 linked occurrences reviewed; 1 proposed repair; implicit allusions not exhaustively audited",
       "osis_reinjection": "deferred",
-      "chapter_complete": true,
+      "chapter_complete": false,
       "review_corrected_slots": [
         1,
         2,
@@ -401,21 +403,22 @@
         296,
         297
       ],
-      "reference_discrepancies": 1
+      "reference_discrepancies": 1,
+      "validation_status": "previous acceptance withdrawn; manuscript and historical review evidence retained for reassessment"
     }
   ],
   "validation": {
-    "source_words": 13038,
-    "slots": 1080,
-    "references": 197,
+    "source_words": 0,
+    "slots": 0,
+    "references": 0,
     "source_skeleton": "both revised manuscripts preserve original structural skeleton and existing reference destinations",
     "review_rendering": "two reading previews",
     "publication": false,
     "review_receipt": "editions/en/modern/progress/production-007-review.json",
-    "reviewed_chapters": 3,
+    "reviewed_chapters": 0,
     "reference_repairs_recorded": 8,
     "reference_repairs_applied": false,
     "open_source_references": 1,
-    "semantic_review_limit": "Separate same-editor comparisons complete for Exodus 18–19 and 21. Exodus 20 compared but source slot 428 unresolved. Earlier reopened drafts remain flagged. No independent review claimed."
+    "semantic_review_limit": "Previous acceptance withdrawn. Exodus 16–17 have newly recorded contextual revisions. Final cohort acceptance and independent review pending."
   }
 }
