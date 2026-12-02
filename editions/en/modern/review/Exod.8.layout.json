@@ -1,0 +1,129 @@
+{
+  "chapter": "Exod.8",
+  "headings": [
+    {
+      "slot": 91,
+      "level": 3,
+      "title": "God's power and Pharaoh's humiliation"
+    },
+    {
+      "slot": 94,
+      "level": 4,
+      "title": "The warning"
+    },
+    {
+      "slot": 111,
+      "level": 4,
+      "title": "The plague of frogs"
+    },
+    {
+      "slot": 120,
+      "level": 4,
+      "title": "The magicians' imitation"
+    },
+    {
+      "slot": 127,
+      "level": 4,
+      "title": "Pharaoh asks for prayer"
+    },
+    {
+      "slot": 133,
+      "level": 4,
+      "title": "The removal of the frogs"
+    },
+    {
+      "slot": 156,
+      "level": 4,
+      "title": "Pharaoh's renewed hardness"
+    },
+    {
+      "slot": 179,
+      "level": 3,
+      "title": "The plague of lice"
+    },
+    {
+      "slot": 180,
+      "level": 4,
+      "title": "The dust becomes lice"
+    },
+    {
+      "slot": 191,
+      "level": 4,
+      "title": "The finger of God"
+    },
+    {
+      "slot": 204,
+      "level": 4,
+      "title": "Pharaoh's obstinacy"
+    },
+    {
+      "slot": 273,
+      "level": 3,
+      "title": "The plague of flies"
+    },
+    {
+      "slot": 274,
+      "level": 4,
+      "title": "The warning"
+    },
+    {
+      "slot": 285,
+      "level": 4,
+      "title": "God sets his people apart"
+    },
+    {
+      "slot": 310,
+      "level": 4,
+      "title": "The plague arrives"
+    },
+    {
+      "slot": 321,
+      "level": 4,
+      "title": "Pharaoh's reluctant concessions"
+    },
+    {
+      "slot": 339,
+      "level": 4,
+      "title": "A conditional release"
+    },
+    {
+      "slot": 358,
+      "level": 4,
+      "title": "The outcome"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 182,
+      "note": "The classic reads 'these live out of'; the modern reading 'these lice from' follows the immediately preceding account. Apparent transcription error retained in the classic and flagged for collation."
+    },
+    {
+      "slot": 134,
+      "note": "The classic Latin 'Nellum occurrit tempus regi' is preserved rather than silently emended to the conventional maxim. Printed-witness collation needed."
+    },
+    {
+      "slot": 202,
+      "note": "Henry reports the traditional dying words attributed to Julian; not independently verified as historical fact."
+    },
+    {
+      "slots": [
+        91,
+        106,
+        133,
+        143,
+        155,
+        160,
+        193,
+        201,
+        278,
+        287,
+        289,
+        317,
+        320,
+        343
+      ],
+      "note": "Henry's conjectures, theology, typological arguments and historical judgments retained as authorial content."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}

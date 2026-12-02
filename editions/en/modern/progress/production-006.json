@@ -6,13 +6,13 @@
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "status": "partial checkpoint; not a completed cohort",
   "target_source_words": 60000,
-  "source_words_translated": 20943,
+  "source_words_translated": 25506,
   "source_words_final_reviewed": 0,
-  "target_words": 20008,
-  "completed_chapters": 5,
+  "target_words": 24335,
+  "completed_chapters": 6,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.8",
+    "chapter": "Exod.9",
     "slot": 1
   },
   "publication": false,
@@ -235,15 +235,34 @@
       "all_explicit_references_audit": "pending",
       "osis_reinjection": "deferred until complete corpus",
       "chapter_complete": true
+    },
+    {
+      "chapter": "Exod.8",
+      "source_blob": "771fc1470fef49c52cb456806c596e99db7aa54a",
+      "target_blob": "2cb2d6df634b25a5e5a4639d99aca10be7fef483",
+      "review_blob": "6dc528c7ec24ea46fd37dc63d315e2721e18850a",
+      "layout_blob": "4e730118b604609ff9ca4c68853098aea95ded21",
+      "source_words": 4563,
+      "target_words": 4327,
+      "slots": 364,
+      "references": 61,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
     }
   ],
   "validation": {
-    "source_words": 20943,
-    "target_words": 20008,
-    "slots": 1432,
-    "references": 251,
-    "source_skeleton": "unchanged in five aligned manuscripts",
-    "review_rendering": "five generated reading previews",
+    "source_words": 25506,
+    "target_words": 24335,
+    "slots": 1796,
+    "references": 312,
+    "source_skeleton": "unchanged in six aligned manuscripts",
+    "review_rendering": "six generated reading previews",
     "publication": false
   }
 }
