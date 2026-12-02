@@ -1,0 +1,75 @@
+{
+  "chapter": "Exod.5",
+  "headings": [
+    {
+      "slot": 33,
+      "level": 3,
+      "title": "The ambassadors' courage"
+    },
+    {
+      "slot": 36,
+      "level": 4,
+      "title": "God's demand"
+    },
+    {
+      "slot": 60,
+      "level": 4,
+      "title": "Pharaoh's defiance"
+    },
+    {
+      "slot": 99,
+      "level": 3,
+      "title": "A humble request refused"
+    },
+    {
+      "slot": 100,
+      "level": 4,
+      "title": "The reasonableness of the request"
+    },
+    {
+      "slot": 109,
+      "level": 4,
+      "title": "Pharaoh's unreasonable accusations and orders"
+    },
+    {
+      "slot": 136,
+      "level": 3,
+      "title": "The burdens of slavery increase"
+    },
+    {
+      "slot": 195,
+      "level": 3,
+      "title": "The officers' distress"
+    },
+    {
+      "slot": 198,
+      "level": 4,
+      "title": "Their complaint to Pharaoh"
+    },
+    {
+      "slot": 215,
+      "level": 4,
+      "title": "Their accusation against Moses and Aaron"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 52,
+      "note": "The classic reads chapter 9:22, although the words 'Israel is my son' are in Exodus 4:22. Retained the printed label and existing destination; record for reference collation."
+    },
+    {
+      "slots": [
+        35,
+        51,
+        63,
+        119,
+        145,
+        147,
+        218,
+        226
+      ],
+      "note": "Henry's conjectures and historical and theological judgments retained."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}
