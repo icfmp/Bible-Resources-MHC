@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-006",
   "reviewed_commit": "956005669db84ce9a1c7e313717e4b7f806cc822",
-  "status": "partial separate comparative review; seven of thirteen chapters reviewed",
+  "status": "partial separate comparative review; ten of thirteen chapters reviewed",
   "articles": [
     {
       "chapter": "Exod.3",
@@ -114,6 +114,76 @@
         {
           "slot": 204,
           "note": "Classic duplicates the words 'Note, God can send plagues upon thy soul.' Modern version removes the duplicated phrase, retaining its sense once. Slot 333 'plan reference' rendered 'clear reference' (apparent typo for 'plain')."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.10",
+      "source_words": 4739,
+      "slots": 391,
+      "links": 61,
+      "changed_slots_reviewed": 237,
+      "corrected_slots": [
+        219,
+        377
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 96,
+          "note": "Classic reads 'calamities of that king'; modern reads 'kind' as apparent typographical correction. Collation pending."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.11",
+      "source_words": 2015,
+      "slots": 130,
+      "links": 28,
+      "changed_slots_reviewed": 83,
+      "corrected_slots": [],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 37,
+          "note": "Classic's 'would not have defrauded them' appears inconsistent with the argument; modern reads 'would have cheated them'. Collation pending."
+        },
+        {
+          "slot": 26,
+          "note": "'Borrow' rendered 'ask ... for' in light of Henry's own explanation in Exodus 12, slot 491 ('borrowed, or rather required')."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.12",
+      "source_words": 7603,
+      "slots": 639,
+      "links": 106,
+      "changed_slots_reviewed": 381,
+      "corrected_slots": [
+        62,
+        193,
+        271,
+        515,
+        551
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 237,
+          "note": "Classic 'in the conservatory' rendered 'is the place where this blood is kept' as apparent source typo."
+        },
+        {
+          "slot": 282,
+          "note": "Classic 'and insincerity' interpreted as 'and in sincerity' in context; collation pending."
+        },
+        {
+          "slot": 263,
+          "note": "Classic 'Those hat gather' rendered 'Those who gather'."
+        },
+        {
+          "slot": 423,
+          "note": "'Borrowed' rendered 'asked ... for' in light of Henry's explanation at slot 491."
         }
       ]
     }
