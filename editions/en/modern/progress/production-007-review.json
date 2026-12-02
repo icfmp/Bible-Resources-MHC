@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "cohort 007 partial: six complete drafts retained; renewed comparison of Exodus 16–17 saved; previous completion claims withdrawn; no new final acceptance asserted",
+  "status": "cohort 007 partial: six complete drafts retained; renewed contextual comparison of Exodus 16–19 saved; previous completion claims withdrawn",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -137,7 +137,13 @@
         273,
         291,
         315,
-        316
+        316,
+        53,
+        80,
+        138,
+        155,
+        270,
+        283
       ],
       "unlinked": "Implicit allusions not exhaustively audited.",
       "source_notes": [
@@ -171,7 +177,24 @@
           ],
           "note": "Authorial chronology, conjectural identification, ecclesiology and political interpretation preserved."
         }
-      ]
+      ],
+      "renewed_contextual_comparison": {
+        "base_commit": "34e643ce279f3870e26c40c5d184132a71bf46dc",
+        "corrected_slots": [
+          39,
+          53,
+          58,
+          80,
+          138,
+          148,
+          155,
+          190,
+          194,
+          270,
+          283
+        ],
+        "independent": false
+      }
     },
     {
       "chapter": "Exod.19",
@@ -196,7 +219,14 @@
         275,
         360,
         384,
-        411
+        411,
+        61,
+        95,
+        133,
+        150,
+        213,
+        254,
+        268
       ],
       "unlinked": "Implicit allusions not exhaustively audited.",
       "source_notes": [
@@ -248,7 +278,22 @@
           ],
           "note": "Authorial chronology, historical and geographical claims, natural-history illustration, typology, doctrinal distinctions and conjectures preserved."
         }
-      ]
+      ],
+      "renewed_contextual_comparison": {
+        "base_commit": "34e643ce279f3870e26c40c5d184132a71bf46dc",
+        "corrected_slots": [
+          55,
+          61,
+          95,
+          133,
+          150,
+          213,
+          231,
+          254,
+          268
+        ],
+        "independent": false
+      }
     },
     {
       "chapter": "Exod.20",
