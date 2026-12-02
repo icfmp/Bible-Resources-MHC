@@ -1,0 +1,73 @@
+{
+  "chapter": "Gen.46",
+  "headings": [
+    {
+      "slot": 30,
+      "level": 3,
+      "title": "Jacob seeks God's guidance"
+    },
+    {
+      "slot": 44,
+      "level": 3,
+      "title": "God answers Jacob"
+    },
+    {
+      "slot": 56,
+      "level": 4,
+      "title": "The covenant renewed"
+    },
+    {
+      "slot": 61,
+      "level": 4,
+      "title": "God addresses Jacob's fears"
+    },
+    {
+      "slot": 74,
+      "level": 4,
+      "title": "Promises of comfort"
+    },
+    {
+      "slot": 160,
+      "level": 3,
+      "title": "Jacob and his household move"
+    },
+    {
+      "slot": 226,
+      "level": 3,
+      "title": "The joyful reunion"
+    },
+    {
+      "slot": 227,
+      "level": 4,
+      "title": "Jacob's prudence"
+    },
+    {
+      "slot": 230,
+      "level": 4,
+      "title": "Joseph's affection"
+    },
+    {
+      "slot": 237,
+      "level": 4,
+      "title": "Jacob's satisfaction"
+    },
+    {
+      "slot": 241,
+      "level": 3,
+      "title": "Settling in Goshen"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        185,
+        191,
+        193,
+        195,
+        245
+      ],
+      "note": "Henry's conjectures, chronology and the difference between the Septuagint and Hebrew count are retained. The source typo 'to met him' at slot 230 is rendered 'to meet him'."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comprehensive explicit-reference audit pending."
+}
