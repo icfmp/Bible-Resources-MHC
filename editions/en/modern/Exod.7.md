@@ -128,7 +128,7 @@ Aaron, who carried the staff of authority, is directed to summon the plague by s
 
 See here the almighty power of God. Every creature is to us whatever he makes it to be, water or blood.
 
-See how changeable all things under the sun are, and what changes we may encounter in them. What is water today may be blood tomorrow. What is always fleeting may soon become distressing. A river, at best, flows away, but divine justice can quickly make it harmful.
+See how changeable all things under the sun are, and what changes we may encounter in them. What is water today may be blood tomorrow. What is always unable to satisfy us may soon become a source of distress. A river, at best, flows away, but divine justice can quickly make it harmful.
 
 See what harm sin does. If the things that have been our comforts become our burdens, we have ourselves to blame. It is sin that turns our waters into blood.
 <!--/s:0198-->

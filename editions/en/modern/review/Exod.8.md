@@ -80,7 +80,7 @@ Like the plague of frogs, it was announced before it was inflicted. Moses is dir
 
 Those who would accomplish great things for God and their generation must rise early and make good use of the morning. Pharaoh was up early for his superstitious devotions to the river. Shall we seek more sleep and slumber when some service is to be done that would stand well in our account on the great day?
 
-Those who would prove themselves God's faithful servants must not be afraid of people's faces. Moses must *stand before Pharaoh,* proud as he was, and tell him something deeply humiliating. If he refused to release his captives, Moses must challenge him to contend with an army of flies that would obey God's orders if Pharaoh would not. See a similar warning, [Isa. 7:18](osis:Isa.7.18), *The Lord will hiss* (or whistle) *for the fly and the bee,* calling them to come and serve his purposes.
+Those who would prove themselves God's faithful servants must not be afraid to face other people. Moses must *stand before Pharaoh,* proud as he was, and tell him something deeply humiliating. If he refused to release his captives, Moses must challenge him to contend with an army of flies that would obey God's orders if Pharaoh would not. See a similar warning, [Isa. 7:18](osis:Isa.7.18), *The Lord will hiss* (or whistle) *for the fly and the bee,* calling them to come and serve his purposes.
 
 #### God sets his people apart
 

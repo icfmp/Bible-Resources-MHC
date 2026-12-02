@@ -103,6 +103,10 @@
         362
       ],
       "note": "Henry's conjectures, providential interpretations, historical and theological judgments are retained as authorial content, not independent factual or medical conclusions."
+    },
+    {
+      "slot": 204,
+      "note": "Classic duplicates the words 'Note, God can send plagues upon thy soul.' Modern version removes the duplicated phrase, retaining its sense once. Slot 333 'plan reference' rendered 'clear reference' (apparent typo for 'plain')."
     }
   ],
   "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."

@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-006",
   "reviewed_commit": "956005669db84ce9a1c7e313717e4b7f806cc822",
-  "status": "partial separate comparative review; three of thirteen chapters reviewed",
+  "status": "partial separate comparative review; seven of thirteen chapters reviewed",
   "articles": [
     {
       "chapter": "Exod.3",
@@ -52,9 +52,106 @@
           "note": "Classic printed ch. 9:22 agrees with destination but context points to Exod. 4:22. Retain pending source collation."
         }
       ]
+    },
+    {
+      "chapter": "Exod.6",
+      "source_words": 3190,
+      "slots": 299,
+      "links": 47,
+      "changed_slots_reviewed": 168,
+      "corrected_slots": [
+        69
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 266,
+          "note": "Classic names Levi, Kohath and Amram then lists 'father, grandfather, and great grandfather' in reverse relationship order. Modern edition explicitly pairs great-grandfather, grandfather, father with that sequence; this editorial correction is recorded for collation."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.7",
+      "source_words": 3567,
+      "slots": 213,
+      "links": 35,
+      "changed_slots_reviewed": 136,
+      "corrected_slots": [
+        198
+      ],
+      "unlinked": [],
+      "source_notes": []
+    },
+    {
+      "chapter": "Exod.8",
+      "source_words": 4563,
+      "slots": 364,
+      "links": 61,
+      "changed_slots_reviewed": 226,
+      "corrected_slots": [
+        276
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 134,
+          "note": "Classic Latin 'Nellum occurrit tempus regi' retained (possible corruption of 'Nullum tempus occurrit regi'); Henry's explanatory gloss retained."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.9",
+      "source_words": 4374,
+      "slots": 379,
+      "links": 59,
+      "changed_slots_reviewed": 227,
+      "corrected_slots": [
+        70,
+        362
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 204,
+          "note": "Classic duplicates the words 'Note, God can send plagues upon thy soul.' Modern version removes the duplicated phrase, retaining its sense once. Slot 333 'plan reference' rendered 'clear reference' (apparent typo for 'plain')."
+        }
+      ]
     }
   ],
-  "reference_repairs": [],
+  "reference_repairs": [
+    {
+      "chapter": "Exod.6",
+      "slot": 156,
+      "label": "Ezek. 3:11",
+      "source_destination": "Ezek.3.1",
+      "proposed_destination": "Ezek.3.11",
+      "status": "recorded for modern OSIS integration; not applied to source"
+    },
+    {
+      "chapter": "Exod.7",
+      "slot": 60,
+      "label": "v. 26 (continuation of Ps.105)",
+      "source_destination": "Exod.7.26",
+      "proposed_destination": "Ps.105.26",
+      "status": "recorded for modern OSIS integration; not applied to source"
+    },
+    {
+      "chapter": "Exod.8",
+      "slot": 330,
+      "label": "2 Cor. 6:14 and following",
+      "source_destination": "2Cor.6.14 Ps.26.4",
+      "proposed_destination": "2Cor.6.14-2Cor.6.18",
+      "status": "recorded for modern OSIS integration; not applied to source"
+    },
+    {
+      "chapter": "Exod.8",
+      "slot": 332,
+      "label": "Ps. 26:4, 6",
+      "source_destination": "Ps.26.6",
+      "proposed_destination": "Ps.26.4 Ps.26.6",
+      "status": "recorded for modern OSIS integration; not applied to source"
+    }
+  ],
   "open_source_references": [
     {
       "chapter": "Exod.5",
