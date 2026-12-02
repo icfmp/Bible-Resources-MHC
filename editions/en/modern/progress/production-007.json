@@ -4,18 +4,28 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "twelve complete drafts retained, Exodus 16–21 revised and Exodus 22–27 newly modernized and compared; final cohort acceptance pending",
+  "status": "all thirteen first-pass manuscripts saved; Exodus 28 comparative pass and final cohort acceptance pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "partial_chapters": [],
+  "partial_chapters": [
+    {
+      "chapter": "Exod.28",
+      "path": "editions/en/modern/partials/Exod.28.md",
+      "source_words": 5014,
+      "slots": 511,
+      "references": 74,
+      "phase": "first_pass_complete",
+      "chapter_complete": false
+    }
+  ],
   "next": {
     "chapter": "Exod.28",
     "slot": 1,
-    "phase": "first_pass"
+    "phase": "second_pass"
   },
   "publication": false,
-  "source_words_translated": 50998,
+  "source_words_translated": 56012,
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
     "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
