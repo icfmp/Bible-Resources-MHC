@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "cohort": "production-006",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "partial checkpoint; not a completed cohort",
+  "target_source_words": 60000,
+  "source_words_translated": 5408,
+  "source_words_final_reviewed": 0,
+  "target_words": 5190,
+  "completed_chapters": 1,
+  "partial_chapters": [],
+  "next": {
+    "chapter": "Exod.4",
+    "slot": 1
+  },
+  "publication": false,
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Exod.3",
+        "words": 5408,
+        "slots": 308,
+        "paragraphs": 28,
+        "references": 62,
+        "markdown_sha256": "f5d502dbefbe849763bbc326e2da4166c585bafa2df11da9b0599491e3180af3"
+      },
+      {
+        "chapter": "Exod.4",
+        "words": 5378,
+        "slots": 380,
+        "paragraphs": 31,
+        "references": 70,
+        "markdown_sha256": "04f1f5b6faf311050e7f05d75747edab2b57f4546fd3254d84b5ebd77f2ee799"
+      },
+      {
+        "chapter": "Exod.5",
+        "words": 3400,
+        "slots": 232,
+        "paragraphs": 17,
+        "references": 37,
+        "markdown_sha256": "670f1c139e4cca16bf4003f142e3d664e07927a4bc241afd8cfbbff7237e285e"
+      },
+      {
+        "chapter": "Exod.6",
+        "words": 3190,
+        "slots": 299,
+        "paragraphs": 16,
+        "references": 47,
+        "markdown_sha256": "b47bc63298e3bc8e3534872aec4e241cd10d29bd0009cb8fbec70f704fe35d0c"
+      },
+      {
+        "chapter": "Exod.7",
+        "words": 3567,
+        "slots": 213,
+        "paragraphs": 13,
+        "references": 35,
+        "markdown_sha256": "89bf62a72188b8ee77dbf46a97e9efdf27e6a6820966829a5b4b618bdfdb1949"
+      },
+      {
+        "chapter": "Exod.8",
+        "words": 4563,
+        "slots": 364,
+        "paragraphs": 23,
+        "references": 61,
+        "markdown_sha256": "dccd54d4bc9a4fcacca6ba46bdb0dfde5fdf3a0321fffe2f71dc4ae67c2d161d"
+      },
+      {
+        "chapter": "Exod.9",
+        "words": 4374,
+        "slots": 379,
+        "paragraphs": 19,
+        "references": 59,
+        "markdown_sha256": "ddcf8d9c49f323bda696294f4d100d9c44fbf2b233f0ddadff6ec900e23a8b98"
+      },
+      {
+        "chapter": "Exod.10",
+        "words": 4739,
+        "slots": 391,
+        "paragraphs": 16,
+        "references": 61,
+        "markdown_sha256": "5cb26801b5772de19a08722f1d2fccf2fef3557b342128e76c3930939d6e25a7"
+      },
+      {
+        "chapter": "Exod.11",
+        "words": 2015,
+        "slots": 130,
+        "paragraphs": 6,
+        "references": 28,
+        "markdown_sha256": "a61b3fa3ecbc948705fd66f6aeb93181de329fa169abb9765cfa431f5124f0af"
+      },
+      {
+        "chapter": "Exod.12",
+        "words": 7603,
+        "slots": 639,
+        "paragraphs": 28,
+        "references": 106,
+        "markdown_sha256": "78d1265b8b0494959df34272e9e6c11e4e69fd09de7cca99360971bd8d2b1c64"
+      },
+      {
+        "chapter": "Exod.13",
+        "words": 4166,
+        "slots": 336,
+        "paragraphs": 15,
+        "references": 60,
+        "markdown_sha256": "0fbf289f2eb62fb815ff9790183c19d88e09f886db9c047345f64531fe2be58c"
+      },
+      {
+        "chapter": "Exod.14",
+        "words": 6529,
+        "slots": 409,
+        "paragraphs": 26,
+        "references": 81,
+        "markdown_sha256": "9a01610283158c30657224e173c11dbdf6258398e8e5ee705291ff197ffb010c"
+      },
+      {
+        "chapter": "Exod.15",
+        "words": 4644,
+        "slots": 399,
+        "paragraphs": 17,
+        "references": 64,
+        "markdown_sha256": "0589f0a9ab2295708a8df47efa5abf9ec996c0dd12e18de30dc0552cf2880a41"
+      }
+    ],
+    "source_words": 59576,
+    "slots": 4479,
+    "paragraphs": 255,
+    "references": 771,
+    "first_excluded_article": {
+      "chapter": "Exod.16",
+      "words": 5189,
+      "slots": 390,
+      "paragraphs": 16,
+      "references": 56,
+      "markdown_sha256": "867599c6f8583035703f65edc7f6e92ae515211158537210c47113fb513f76e1"
+    },
+    "next_cohort_start": "Exod.16"
+  },
+  "completion_rule": "All planned articles modernized and separately comparatively reviewed; preserve source skeleton and reference audit; no intermediate OSIS or PR.",
+  "articles": [
+    {
+      "chapter": "Exod.3",
+      "source_blob": "48e9f9aac19a03ef490f18f02915fca307fde581",
+      "target_blob": "4e8d3c19a3c9264d727e0213e32c6960cf496b66",
+      "review_blob": "c7dd423921ee2a56222a6d90afae60428fefe0da",
+      "layout_blob": "811f9bf7e3bd1fc5727e2a203d1bb41c3c1a8376",
+      "source_words": 5408,
+      "target_words": 5190,
+      "slots": 308,
+      "references": 62,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    }
+  ],
+  "validation": {
+    "source_words": 5408,
+    "target_words": 5190,
+    "slots": 308,
+    "references": 62,
+    "source_skeleton": "unchanged",
+    "publication": false
+  }
+}
