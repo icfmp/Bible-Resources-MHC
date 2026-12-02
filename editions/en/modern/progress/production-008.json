@@ -8,7 +8,7 @@
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "source_words_translated": 11049,
+  "source_words_translated": 23219,
   "partial_chapters": [
     {
       "chapter": "Exod.32",
@@ -16,9 +16,9 @@
       "source_words": 12170,
       "slots": 741,
       "references": 116,
-      "phase": "first_pass_partial",
-      "processed_slots": 507,
-      "next_slot": 508,
+      "phase": "first_pass_complete",
+      "processed_slots": 741,
+      "next_slot": 1,
       "chapter_complete": false,
       "source_notes": [
         {
@@ -48,14 +48,22 @@
         {
           "slot": 400,
           "note": "Classic 'put in into his heart' interpreted 'put it into Moses’ heart'."
+        },
+        {
+          "slot": 523,
+          "note": "Classic 'case in their teeth' rendered 'thrown in their faces', probable typo for 'cast'."
+        },
+        {
+          "slot": 529,
+          "note": "Henry's historical and theological interpretation of the episode is retained as authorial content, not a contemporary prescription."
         }
       ]
     }
   ],
   "next": {
     "chapter": "Exod.32",
-    "slot": 508,
-    "phase": "first_pass"
+    "slot": 1,
+    "phase": "second_pass"
   },
   "publication": false,
   "planned_scope": {
