@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "cohort": "production-007",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "partial first-pass modernization; comparative review pending",
+  "target_source_words": 60000,
+  "completed_chapters": 0,
+  "source_words_final_reviewed": 0,
+  "partial_chapters": [
+    {
+      "chapter": "Exod.16",
+      "path": "editions/en/modern/partials/Exod.16.md",
+      "first_pass_slots": 150,
+      "total_slots": 390,
+      "source_words_partial_whitespace_count": 2335,
+      "reference_occurrences_preserved": 27,
+      "source_skeleton": "prefix comparison passed",
+      "comparative_review": "pending",
+      "chapter_complete": false
+    }
+  ],
+  "next": {
+    "chapter": "Exod.16",
+    "slot": 151,
+    "phase": "first_pass"
+  },
+  "publication": false
+}
