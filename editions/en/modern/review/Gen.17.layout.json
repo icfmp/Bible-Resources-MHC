@@ -1,0 +1,135 @@
+{
+  "chapter": "Gen.17",
+  "headings": [
+    {
+      "slot": 43,
+      "level": 3,
+      "title": "The time of the visit"
+    },
+    {
+      "slot": 53,
+      "level": 3,
+      "title": "The manner of revelation"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "Abraham's posture"
+    },
+    {
+      "slot": 76,
+      "level": 3,
+      "title": "The scope of the covenant"
+    },
+    {
+      "slot": 79,
+      "level": 4,
+      "title": "God's all-sufficiency"
+    },
+    {
+      "slot": 120,
+      "level": 4,
+      "title": "Walking before God"
+    },
+    {
+      "slot": 146,
+      "level": 3,
+      "title": "The father of many nations"
+    },
+    {
+      "slot": 156,
+      "level": 3,
+      "title": "A new name"
+    },
+    {
+      "slot": 196,
+      "level": 3,
+      "title": "The continuance of the covenant"
+    },
+    {
+      "slot": 197,
+      "level": 3,
+      "title": "The contents of the covenant"
+    },
+    {
+      "slot": 210,
+      "level": 3,
+      "title": "The sign of circumcision"
+    },
+    {
+      "slot": 262,
+      "level": 3,
+      "title": "The promise of a son by Sarah"
+    },
+    {
+      "slot": 274,
+      "level": 3,
+      "title": "Sarah's new name"
+    },
+    {
+      "slot": 291,
+      "level": 3,
+      "title": "Abraham's joyful reception"
+    },
+    {
+      "slot": 309,
+      "level": 3,
+      "title": "Abraham's prayer for Ishmael"
+    },
+    {
+      "slot": 317,
+      "level": 3,
+      "title": "God's answer"
+    },
+    {
+      "slot": 318,
+      "level": 4,
+      "title": "Common blessings for Ishmael"
+    },
+    {
+      "slot": 333,
+      "level": 4,
+      "title": "Covenant blessings for Isaac"
+    },
+    {
+      "slot": 373,
+      "level": 3,
+      "title": "Abraham's obedience"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 196,
+      "source": "by the Spirit of Christ's seed",
+      "modern": "by the Spirit to Christ's offspring",
+      "reason": "Probable source transcription error or grammatical anomaly; interpretive rendering noted, source unchanged; requires collation."
+    },
+    {
+      "slots": [
+        120,
+        196,
+        207,
+        219,
+        226,
+        228,
+        382
+      ],
+      "note": "Henry's covenant theology, sacramental interpretation and conclusions about children of believers preserved without adapting to a different ecclesiology."
+    },
+    {
+      "slots": [
+        96,
+        97,
+        104,
+        106,
+        109,
+        165,
+        274,
+        281,
+        285
+      ],
+      "note": "Author's etymological proposals retained as given; not silently revised."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "cohort": "production-003",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "in progress; durable checkpoint of three complete articles; remaining eight planned articles not yet translated; independent semantic and comprehensive explicit-reference audits pending",
+  "target_source_words": 60000,
+  "source_words_translated": 15550,
+  "source_words_final_reviewed": 0,
+  "completed_chapters": 3,
+  "partial_chapters": [],
+  "next": {
+    "chapter": "Gen.19",
+    "slot": 1,
+    "after": "Complete remaining articles Gen.19–26 of the same cohort before closing it."
+  },
+  "publication": false,
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Gen.16",
+        "words": 4369,
+        "slots": 322,
+        "paragraphs": 31,
+        "references": 52,
+        "markdown_sha256": "a1b56e88d6a0a040c2a8fec852852882e35ae275cde9833b4a78dc6e38154620"
+      },
+      {
+        "chapter": "Gen.17",
+        "words": 5127,
+        "slots": 383,
+        "paragraphs": 26,
+        "references": 77,
+        "markdown_sha256": "36791d5443f7e6b5b331b77288a63d0c3c2da3653b314ac2c4e9b0028b909508"
+      },
+      {
+        "chapter": "Gen.18",
+        "words": 6054,
+        "slots": 433,
+        "paragraphs": 36,
+        "references": 79,
+        "markdown_sha256": "08beb48c38cfb7b2037f9a2536470b492ceea3050293c7b8259cc39f22d62928"
+      },
+      {
+        "chapter": "Gen.19",
+        "words": 6716,
+        "slots": 403,
+        "paragraphs": 37,
+        "references": 80,
+        "markdown_sha256": "94808e2f95502d82b1b143782339445a10d982996637cb122d0a2e2db82a7a1b"
+      },
+      {
+        "chapter": "Gen.20",
+        "words": 3344,
+        "slots": 231,
+        "paragraphs": 23,
+        "references": 41,
+        "markdown_sha256": "c6e26f695b9eb5a4ef8021bdb6c8549f194fb055dbb5e0d1a46ee09639053334"
+      },
+      {
+        "chapter": "Gen.21",
+        "words": 5353,
+        "slots": 353,
+        "paragraphs": 35,
+        "references": 65,
+        "markdown_sha256": "ae056eba217ae78008025618b751cca349f93a63e59629b7f9ec3e94864c5469"
+      },
+      {
+        "chapter": "Gen.22",
+        "words": 5228,
+        "slots": 324,
+        "paragraphs": 33,
+        "references": 53,
+        "markdown_sha256": "e74e8bdc87ba0e17ec40e71a62c62aaff72e8b3c528328768863f98d5d34d8b8"
+      },
+      {
+        "chapter": "Gen.23",
+        "words": 2862,
+        "slots": 184,
+        "paragraphs": 12,
+        "references": 32,
+        "markdown_sha256": "36b89f0c0c732761394785ed3a53973f1dbd92353b7c39f02535e23c5e96035c"
+      },
+      {
+        "chapter": "Gen.24",
+        "words": 7975,
+        "slots": 610,
+        "paragraphs": 32,
+        "references": 97,
+        "markdown_sha256": "c60635e29f20e01bcee4d0af1e68974ac2367227232872f52eaeb5452e7648ff"
+      },
+      {
+        "chapter": "Gen.25",
+        "words": 5654,
+        "slots": 405,
+        "paragraphs": 28,
+        "references": 65,
+        "markdown_sha256": "93fe1dd1e336cbf462f9a40c5c239db6e8e3a049d58240cee2285e1e604e0d00"
+      },
+      {
+        "chapter": "Gen.26",
+        "words": 4622,
+        "slots": 341,
+        "paragraphs": 28,
+        "references": 57,
+        "markdown_sha256": "7a69beefa76b851ec64d95013361d2e25dbb3d143a0a37eb2c331dce1566f8b1"
+      }
+    ],
+    "source_words": 57304,
+    "slots": 3989,
+    "paragraphs": 321,
+    "references": 698,
+    "first_excluded_article": {
+      "chapter": "Gen.27",
+      "words": 6678,
+      "slots": 448,
+      "paragraphs": 27,
+      "references": 68,
+      "markdown_sha256": "f234a71052cb04e847c3171306a46b9b2044b0d55e56a155ec9cec8b8ab063ed"
+    },
+    "next_cohort_start": "Gen.27"
+  },
+  "completion_rule": "Translate all selected articles, then complete comparative review and manuscript/reference/structure checks for all selected articles, then commit the complete cohort. Existing interrupted work remains reusable but is not a complete article or cohort.",
+  "target_words": 15179,
+  "articles": [
+    {
+      "chapter": "Gen.16",
+      "source_blob": "4dfdb57fbde150ef077a6b3eb3c033a301c8234c",
+      "target_blob": "2d5071c5b84468a757c3ec602880047f985cd2f1",
+      "review_blob": "fed13167396278e80d03d18e02c6e7a0a4f21014",
+      "layout_blob": "e516be54a76c594395aa27fd92c8a985d99551bb",
+      "source_words": 4369,
+      "target_words": 4272,
+      "slots": 322,
+      "references": 52,
+      "translation": "complete",
+      "same_editor_review": "performed during section translation and assembly, with structural and reference preservation checks; cohort-wide final review pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.17",
+      "source_blob": "6c2fce754d0b0d2ff022cd42c0280cc5a1fb33cd",
+      "target_blob": "daf965eee334f3bd7f80e3f36fd56b48d3427708",
+      "review_blob": "3407ae2aa1386289c5e1f2a1b7d4ed07e10e8398",
+      "layout_blob": "2fbbe8fb82e18934615fdd90526d418695878633",
+      "source_words": 5127,
+      "target_words": 4988,
+      "slots": 383,
+      "references": 77,
+      "translation": "complete",
+      "same_editor_review": "performed during section translation and assembly, with structural and reference preservation checks; cohort-wide final review pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.18",
+      "source_blob": "b792c569ab0f0126ec350219570e7042fa803041",
+      "target_blob": "c044c75d49f09f9b23b4a1a06ff35f945ab68e58",
+      "review_blob": "962664e13ff506028e255b59c78a6a7d35b8f472",
+      "layout_blob": "3c81f3a6cc36aed49f98e5978d449bae054a6bc5",
+      "source_words": 6054,
+      "target_words": 5919,
+      "slots": 433,
+      "references": 79,
+      "translation": "complete",
+      "same_editor_review": "performed during section translation and assembly, with structural and reference preservation checks; cohort-wide final review pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    }
+  ],
+  "validation": {
+    "complete_articles": 3,
+    "source_words": 15550,
+    "target_words": 15179,
+    "slots_preserved": 1138,
+    "existing_references_preserved": 208,
+    "source_skeleton": "unchanged in three aligned manuscripts",
+    "review_rendering": "three Markdown previews with headings and paragraphs",
+    "semantic_review_limit": "same editor; no independent adjudication or claim that all source errors or unlinked explicit references are resolved",
+    "source_anomalies": "Recorded in per-chapter layout metadata. Source text remains unchanged.",
+    "publication": false
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "chapter": "Gen.16",
+  "headings": [
+    {
+      "slot": 26,
+      "level": 3,
+      "title": "Sarai's proposal"
+    },
+    {
+      "slot": 30,
+      "level": 3,
+      "title": "Sarai's barrenness"
+    },
+    {
+      "slot": 31,
+      "level": 4,
+      "title": "Her childlessness"
+    },
+    {
+      "slot": 36,
+      "level": 4,
+      "title": "Acknowledging providence"
+    },
+    {
+      "slot": 43,
+      "level": 4,
+      "title": "Impatience with God's timing"
+    },
+    {
+      "slot": 45,
+      "level": 4,
+      "title": "Abram's compliance"
+    },
+    {
+      "slot": 60,
+      "level": 3,
+      "title": "Sarai is despised"
+    },
+    {
+      "slot": 69,
+      "level": 3,
+      "title": "Abram is reproached"
+    },
+    {
+      "slot": 82,
+      "level": 3,
+      "title": "Hagar's suffering and flight"
+    },
+    {
+      "slot": 116,
+      "level": 3,
+      "title": "The angel stops Hagar"
+    },
+    {
+      "slot": 121,
+      "level": 3,
+      "title": "The angel questions her"
+    },
+    {
+      "slot": 124,
+      "level": 4,
+      "title": "Her name and position"
+    },
+    {
+      "slot": 131,
+      "level": 4,
+      "title": "Where have you come from?"
+    },
+    {
+      "slot": 148,
+      "level": 4,
+      "title": "Hagar's answer"
+    },
+    {
+      "slot": 153,
+      "level": 4,
+      "title": "The command to return"
+    },
+    {
+      "slot": 190,
+      "level": 3,
+      "title": "The promise concerning her descendants"
+    },
+    {
+      "slot": 237,
+      "level": 3,
+      "title": "Hagar's response to God"
+    },
+    {
+      "slot": 240,
+      "level": 4,
+      "title": "The God who sees me"
+    },
+    {
+      "slot": 262,
+      "level": 4,
+      "title": "Wonder at God's favor"
+    },
+    {
+      "slot": 298,
+      "level": 3,
+      "title": "The name of the well"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 2,
+      "note": "The source reference ch. xiv. 16 is retained, although the gift of servants is narrated in Gen.12:16. Requires source collation."
+    },
+    {
+      "slot": 215,
+      "note": "Henry's historical supposition about the Turks retained as an authorial historical claim, not asserted as current fact."
+    },
+    {
+      "slot": 295,
+      "note": "Apparent source typo 'a careless' rendered as 'as careless'; source unchanged."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}
