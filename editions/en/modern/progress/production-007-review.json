@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "seven complete drafts retained, Exodus 16–21 revised and Exodus 22 newly modernized and compared; final cohort acceptance pending",
+  "status": "eight complete drafts retained, Exodus 16–21 revised and Exodus 22–23 newly modernized and compared; final cohort acceptance pending",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -566,6 +566,57 @@
           "note": "Classic 'liquors' rendered 'liquid produce' in the firstfruits context."
         }
       ]
+    },
+    {
+      "chapter": "Exod.23",
+      "source_words": 4846,
+      "slots": 295,
+      "links": 51,
+      "corrected_slots": [
+        28,
+        32,
+        39,
+        51,
+        55,
+        66,
+        93,
+        148,
+        161,
+        162,
+        169,
+        174,
+        193,
+        208,
+        238,
+        244,
+        262,
+        275,
+        291,
+        295
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 53,
+          "note": "Classic reads 'all the guilty of lying'; grammatical modernization renders 'all the guilt of lying'."
+        },
+        {
+          "slot": 85,
+          "note": "Classic Latin 'per mediatatem linguae' retained verbatim; potential transcription variant of per medietatem linguae requires collation."
+        },
+        {
+          "slot": 84,
+          "note": "Historical English jury practice retained in author's context."
+        },
+        {
+          "slot": 195,
+          "note": "Author's reported explanation of a Gentile custom retained as conjectural."
+        },
+        {
+          "slot": 284,
+          "note": "Source cites verses 17–18 but the paragraph discusses verses 27–28. Both original label and destination retained; possible correction recorded."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -653,6 +704,14 @@
       "source_destination": "Deut.4.5",
       "possible_destination": "Deut.4.15",
       "status": "unresolved; investigate historical witness and authorize correction"
+    },
+    {
+      "chapter": "Exod.23",
+      "slot": 284,
+      "label": "vv. 17–18",
+      "source_destination": "Exod.23.17-Exod.23.18",
+      "possible_destination": "Exod.23.27-Exod.23.28",
+      "status": "unresolved; investigate historical witness and authorize correction"
     }
   ],
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
@@ -664,7 +723,7 @@
     "links": 0,
     "corrected_slots": 0,
     "reference_repairs": 9,
-    "open_source_references": 1
+    "open_source_references": 2
   },
   "integration_pending": true,
   "previous_claims": {

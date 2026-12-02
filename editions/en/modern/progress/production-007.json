@@ -4,25 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "seven complete drafts and Exodus 23 first-pass manuscript saved; second pass and cohort acceptance pending",
+  "status": "eight complete drafts retained, Exodus 16–21 revised and Exodus 22–23 newly modernized and compared; final cohort acceptance pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.23",
-      "path": "editions/en/modern/partials/Exod.23.md",
-      "source_words": 4846,
-      "slots": 295,
-      "references": 51,
-      "phase": "first_pass_complete",
-      "chapter_complete": false
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.23",
+    "chapter": "Exod.24",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "source_words_translated": 38944,
@@ -481,6 +471,48 @@
         278,
         279,
         286
+      ],
+      "reference_discrepancies": 1,
+      "validation_status": "two-pass draft; final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.23",
+      "source_blob": "4cdf5663a5b0d0b528c34d94b36d9c77aab6de94",
+      "target_blob": "5fdf3f1235d6c71e1fc3c85abc194638019ba471",
+      "review_blob": "51dc7f57b401f538ae92b3539f69b9cbd4517fea",
+      "layout_blob": "0206d18ca84490326bdbfd1548a2f3e161ca174a",
+      "source_words": 4846,
+      "slots": 295,
+      "references": 51,
+      "translation": "complete",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "one unresolved source reference; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        28,
+        32,
+        39,
+        51,
+        55,
+        66,
+        93,
+        148,
+        161,
+        162,
+        169,
+        174,
+        193,
+        208,
+        238,
+        244,
+        262,
+        275,
+        291,
+        295
       ],
       "reference_discrepancies": 1,
       "validation_status": "two-pass draft; final cohort acceptance pending"

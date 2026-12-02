@@ -1,0 +1,104 @@
+{
+  "chapter": "Exod.23",
+  "headings": [
+    {
+      "slot": 48,
+      "level": 3,
+      "title": "Judicial proceedings"
+    },
+    {
+      "slot": 49,
+      "level": 3,
+      "title": "False witnesses and slander"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "Impartial judgment"
+    },
+    {
+      "slot": 93,
+      "level": 3,
+      "title": "Kindness to enemies"
+    },
+    {
+      "slot": 146,
+      "level": 3,
+      "title": "The sabbatical year"
+    },
+    {
+      "slot": 154,
+      "level": 3,
+      "title": "The weekly sabbath"
+    },
+    {
+      "slot": 157,
+      "level": 3,
+      "title": "Avoiding idolatry"
+    },
+    {
+      "slot": 163,
+      "level": 3,
+      "title": "The annual feasts"
+    },
+    {
+      "slot": 183,
+      "level": 3,
+      "title": "Directions for the feasts"
+    },
+    {
+      "slot": 229,
+      "level": 3,
+      "title": "Promises and obedience"
+    },
+    {
+      "slot": 230,
+      "level": 3,
+      "title": "Guidance through the wilderness"
+    },
+    {
+      "slot": 268,
+      "level": 3,
+      "title": "Blessings in Canaan"
+    },
+    {
+      "slot": 283,
+      "level": 3,
+      "title": "The conquest and separation from idolatry"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 53,
+      "note": "Classic reads 'all the guilty of lying'; grammatical modernization renders 'all the guilt of lying'."
+    },
+    {
+      "slot": 85,
+      "note": "Classic Latin 'per mediatatem linguae' retained verbatim; potential transcription variant of per medietatem linguae requires collation."
+    },
+    {
+      "slot": 84,
+      "note": "Historical English jury practice retained in author's context."
+    },
+    {
+      "slot": 195,
+      "note": "Author's reported explanation of a Gentile custom retained as conjectural."
+    },
+    {
+      "slot": 284,
+      "note": "Source cites verses 17–18 but the paragraph discusses verses 27–28. Both original label and destination retained; possible correction recorded."
+    }
+  ],
+  "source_reference_policy": "51 original link destinations retained; one unresolved source reference; implicit allusions not exhaustively audited.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Exod.23",
+      "slot": 284,
+      "label": "vv. 17–18",
+      "source_destination": "Exod.23.17-Exod.23.18",
+      "possible_destination": "Exod.23.27-Exod.23.28",
+      "status": "unresolved; investigate historical witness and authorize correction"
+    }
+  ]
+}
