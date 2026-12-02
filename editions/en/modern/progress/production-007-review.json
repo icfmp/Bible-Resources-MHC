@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "eight complete drafts retained, Exodus 16–21 revised and Exodus 22–23 newly modernized and compared; final cohort acceptance pending",
+  "status": "nine complete drafts retained, Exodus 16–21 revised and Exodus 22–24 newly modernized and compared; final cohort acceptance pending",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -615,6 +615,40 @@
         {
           "slot": 284,
           "note": "Source cites verses 17–18 but the paragraph discusses verses 27–28. Both original label and destination retained; possible correction recorded."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.24",
+      "source_words": 3671,
+      "slots": 251,
+      "links": 48,
+      "corrected_slots": [
+        77,
+        87,
+        102,
+        135,
+        155,
+        173,
+        178,
+        201,
+        211,
+        234,
+        248
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 105,
+          "note": "Classic reads 'therefore he will not be represented by an altar', apparently at odds with the surrounding explanation. Retained verbatim in meaning pending historical collation."
+        },
+        {
+          "slot": 116,
+          "note": "Classic reads 'God has sealed to you to be a people'; uncertain construction retained pending collation."
+        },
+        {
+          "slot": 150,
+          "note": "Compound OSIS link preserved, including both nonconsecutive passages in Revelation 4 and the range in Revelation 5."
         }
       ]
     }

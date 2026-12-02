@@ -4,25 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "eight complete drafts and Exodus 24 first-pass manuscript saved; second pass and cohort acceptance pending",
+  "status": "nine complete drafts retained, Exodus 16–21 revised and Exodus 22–24 newly modernized and compared; final cohort acceptance pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.24",
-      "path": "editions/en/modern/partials/Exod.24.md",
-      "source_words": 3671,
-      "slots": 251,
-      "references": 48,
-      "phase": "first_pass_complete",
-      "chapter_complete": false
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.24",
+    "chapter": "Exod.25",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "source_words_translated": 42615,
@@ -526,6 +516,39 @@
       ],
       "reference_discrepancies": 1,
       "validation_status": "two-pass draft; final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.24",
+      "source_blob": "a88727351f4fb2471453036bee0fca26fac8226b",
+      "target_blob": "e11f06b68331a88c02a36a49a76da6fd8d1a03ac",
+      "review_blob": "ee7833d73ba1f51ca3394eb933f465522b6e241f",
+      "layout_blob": "136a2e2b5f866582afb2b3aa6132580a302270ac",
+      "source_words": 3671,
+      "slots": 251,
+      "references": 48,
+      "translation": "complete",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "48 linked occurrences reviewed; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        77,
+        87,
+        102,
+        135,
+        155,
+        173,
+        178,
+        201,
+        211,
+        234,
+        248
+      ],
+      "reference_discrepancies": 0,
+      "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
     }
   ],
   "validation": {

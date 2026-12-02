@@ -1,0 +1,71 @@
+{
+  "chapter": "Exod.24",
+  "headings": [
+    {
+      "slot": 59,
+      "level": 3,
+      "title": "The summons to approach God"
+    },
+    {
+      "slot": 67,
+      "level": 3,
+      "title": "The covenant between God and Israel"
+    },
+    {
+      "slot": 68,
+      "level": 3,
+      "title": "The law communicated"
+    },
+    {
+      "slot": 71,
+      "level": 3,
+      "title": "The people's consent"
+    },
+    {
+      "slot": 79,
+      "level": 3,
+      "title": "The written covenant"
+    },
+    {
+      "slot": 102,
+      "level": 3,
+      "title": "The covenant sealed with blood"
+    },
+    {
+      "slot": 140,
+      "level": 3,
+      "title": "The vision and fellowship of the elders"
+    },
+    {
+      "slot": 200,
+      "level": 3,
+      "title": "Further instructions to Moses"
+    },
+    {
+      "slot": 201,
+      "level": 3,
+      "title": "Waiting on the mountain"
+    },
+    {
+      "slot": 224,
+      "level": 3,
+      "title": "Forty days in the cloud"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 105,
+      "note": "Classic reads 'therefore he will not be represented by an altar', apparently at odds with the surrounding explanation. Retained verbatim in meaning pending historical collation."
+    },
+    {
+      "slot": 116,
+      "note": "Classic reads 'God has sealed to you to be a people'; uncertain construction retained pending collation."
+    },
+    {
+      "slot": 150,
+      "note": "Compound OSIS link preserved, including both nonconsecutive passages in Revelation 4 and the range in Revelation 5."
+    }
+  ],
+  "source_reference_policy": "48 original link destinations retained; implicit allusions not exhaustively audited.",
+  "reference_repairs": []
+}
