@@ -1,0 +1,56 @@
+{
+  "chapter": "Gen.23",
+  "headings": [
+    {
+      "slot": 27,
+      "level": 3,
+      "title": "Abraham mourns Sarah"
+    },
+    {
+      "slot": 81,
+      "level": 3,
+      "title": "A humble request"
+    },
+    {
+      "slot": 96,
+      "level": 3,
+      "title": "The Hittites' generosity"
+    },
+    {
+      "slot": 101,
+      "level": 3,
+      "title": "The proposed burial place"
+    },
+    {
+      "slot": 108,
+      "level": 3,
+      "title": "Ephron's offer"
+    },
+    {
+      "slot": 114,
+      "level": 3,
+      "title": "Abraham insists on paying"
+    },
+    {
+      "slot": 132,
+      "level": 3,
+      "title": "The price of the land"
+    },
+    {
+      "slot": 169,
+      "level": 3,
+      "title": "The purchase and burial"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 84,
+      "note": "Acts 6:5 retained as printed; the quoted passage appears to be Acts 7:5, pending collation."
+    },
+    {
+      "slot": 134,
+      "note": "Historical value in Henry's contemporary British currency retained, not converted to modern money."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

@@ -1,0 +1,112 @@
+{
+  "chapter": "Gen.26",
+  "headings": [
+    {
+      "slot": 31,
+      "level": 3,
+      "title": "Isaac's faith tested"
+    },
+    {
+      "slot": 35,
+      "level": 3,
+      "title": "God's guidance and renewed promises"
+    },
+    {
+      "slot": 98,
+      "level": 3,
+      "title": "Isaac's deception"
+    },
+    {
+      "slot": 101,
+      "level": 3,
+      "title": "The deception exposed"
+    },
+    {
+      "slot": 163,
+      "level": 3,
+      "title": "God's blessing on Isaac"
+    },
+    {
+      "slot": 186,
+      "level": 3,
+      "title": "The Philistines' envy"
+    },
+    {
+      "slot": 203,
+      "level": 3,
+      "title": "Diligence and peace"
+    },
+    {
+      "slot": 207,
+      "level": 4,
+      "title": "Reopening the old wells"
+    },
+    {
+      "slot": 211,
+      "level": 4,
+      "title": "Digging new wells"
+    },
+    {
+      "slot": 217,
+      "level": 4,
+      "title": "Opposition"
+    },
+    {
+      "slot": 232,
+      "level": 4,
+      "title": "Room to flourish"
+    },
+    {
+      "slot": 250,
+      "level": 3,
+      "title": "Communion with God"
+    },
+    {
+      "slot": 292,
+      "level": 3,
+      "title": "Abimelech seeks reconciliation"
+    },
+    {
+      "slot": 298,
+      "level": 3,
+      "title": "Isaac's caution"
+    },
+    {
+      "slot": 301,
+      "level": 3,
+      "title": "A proposal of friendship"
+    },
+    {
+      "slot": 318,
+      "level": 3,
+      "title": "Isaac's generosity"
+    },
+    {
+      "slot": 324,
+      "level": 3,
+      "title": "A new well"
+    },
+    {
+      "slot": 335,
+      "level": 3,
+      "title": "Esau's choices and his parents' grief"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        22,
+        62,
+        121,
+        264,
+        330
+      ],
+      "note": "Historical date labels retained as printed, including the apparent inconsistency at slot 62; not silently harmonized."
+    },
+    {
+      "slot": 313,
+      "note": "The source has an apparent missing possessive before 'present address'; restored as 'Their' in the modernization."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

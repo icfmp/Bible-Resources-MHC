@@ -1,0 +1,93 @@
+{
+  "chapter": "Gen.20",
+  "headings": [
+    {
+      "slot": 27,
+      "level": 3,
+      "title": "Abraham moves to Gerar"
+    },
+    {
+      "slot": 68,
+      "level": 3,
+      "title": "God warns Abimelech"
+    },
+    {
+      "slot": 75,
+      "level": 3,
+      "title": "Abimelech's plea"
+    },
+    {
+      "slot": 85,
+      "level": 3,
+      "title": "God's answer"
+    },
+    {
+      "slot": 86,
+      "level": 4,
+      "title": "Integrity acknowledged"
+    },
+    {
+      "slot": 90,
+      "level": 4,
+      "title": "God restrains sin"
+    },
+    {
+      "slot": 95,
+      "level": 4,
+      "title": "Restitution required"
+    },
+    {
+      "slot": 135,
+      "level": 3,
+      "title": "A warning for the household"
+    },
+    {
+      "slot": 138,
+      "level": 3,
+      "title": "Abimelech rebukes Abraham"
+    },
+    {
+      "slot": 149,
+      "level": 3,
+      "title": "Abraham's excuses"
+    },
+    {
+      "slot": 150,
+      "level": 4,
+      "title": "His suspicions"
+    },
+    {
+      "slot": 159,
+      "level": 4,
+      "title": "His ambiguous words"
+    },
+    {
+      "slot": 172,
+      "level": 4,
+      "title": "His former agreement"
+    },
+    {
+      "slot": 205,
+      "level": 3,
+      "title": "Abimelech's kindness"
+    },
+    {
+      "slot": 224,
+      "level": 3,
+      "title": "Abraham's prayer"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 97,
+      "source": "not that thou art better informed",
+      "modern": "now that you are better informed",
+      "reason": "Probable transcription error; original unchanged."
+    },
+    {
+      "slot": 222,
+      "note": "The reference is to Job 31:1 in the author's wording. Existing destination retained pending audit."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

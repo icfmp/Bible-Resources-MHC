@@ -1,0 +1,87 @@
+{
+  "chapter": "Gen.22",
+  "headings": [
+    {
+      "slot": 27,
+      "level": 3,
+      "title": "The time of the trial"
+    },
+    {
+      "slot": 36,
+      "level": 3,
+      "title": "The author of the trial"
+    },
+    {
+      "slot": 46,
+      "level": 3,
+      "title": "The command"
+    },
+    {
+      "slot": 59,
+      "level": 4,
+      "title": "The beloved son"
+    },
+    {
+      "slot": 81,
+      "level": 4,
+      "title": "The place"
+    },
+    {
+      "slot": 84,
+      "level": 4,
+      "title": "The offering"
+    },
+    {
+      "slot": 114,
+      "level": 3,
+      "title": "The difficulties of obedience"
+    },
+    {
+      "slot": 131,
+      "level": 3,
+      "title": "Abraham's obedience"
+    },
+    {
+      "slot": 148,
+      "level": 4,
+      "title": "Isaac's question and Abraham's answer"
+    },
+    {
+      "slot": 174,
+      "level": 4,
+      "title": "The offering and its significance"
+    },
+    {
+      "slot": 215,
+      "level": 3,
+      "title": "Isaac rescued"
+    },
+    {
+      "slot": 220,
+      "level": 3,
+      "title": "Abraham commended"
+    },
+    {
+      "slot": 223,
+      "level": 3,
+      "title": "A substitute provided"
+    },
+    {
+      "slot": 236,
+      "level": 3,
+      "title": "The Lord will provide"
+    },
+    {
+      "slot": 269,
+      "level": 3,
+      "title": "The covenant confirmed"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 166,
+      "note": "The reference Ps. 89:20 is preserved as in the source; possible mismatch with the ransom quotation, pending collation."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

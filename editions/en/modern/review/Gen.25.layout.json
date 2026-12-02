@@ -1,0 +1,127 @@
+{
+  "chapter": "Gen.25",
+  "headings": [
+    {
+      "slot": 54,
+      "level": 3,
+      "title": "Abraham's children by Keturah"
+    },
+    {
+      "slot": 55,
+      "level": 3,
+      "title": "The division of his estate"
+    },
+    {
+      "slot": 72,
+      "level": 3,
+      "title": "Abraham's age and death"
+    },
+    {
+      "slot": 89,
+      "level": 3,
+      "title": "His burial"
+    },
+    {
+      "slot": 127,
+      "level": 3,
+      "title": "Isaac's blessing and Ishmael's family"
+    },
+    {
+      "slot": 234,
+      "level": 3,
+      "title": "Children given in answer to prayer"
+    },
+    {
+      "slot": 257,
+      "level": 3,
+      "title": "The prophecy concerning the twins"
+    },
+    {
+      "slot": 260,
+      "level": 4,
+      "title": "Rebekah's distress"
+    },
+    {
+      "slot": 276,
+      "level": 4,
+      "title": "Seeking God's counsel"
+    },
+    {
+      "slot": 286,
+      "level": 4,
+      "title": "God's answer"
+    },
+    {
+      "slot": 294,
+      "level": 3,
+      "title": "The differences between the twins"
+    },
+    {
+      "slot": 297,
+      "level": 4,
+      "title": "Their physical appearance"
+    },
+    {
+      "slot": 304,
+      "level": 4,
+      "title": "Their birth"
+    },
+    {
+      "slot": 311,
+      "level": 4,
+      "title": "Their characters and occupations"
+    },
+    {
+      "slot": 318,
+      "level": 4,
+      "title": "Their parents' affections"
+    },
+    {
+      "slot": 349,
+      "level": 3,
+      "title": "Jacob desires the birthright"
+    },
+    {
+      "slot": 357,
+      "level": 3,
+      "title": "Esau despises the birthright"
+    },
+    {
+      "slot": 364,
+      "level": 4,
+      "title": "His appetite"
+    },
+    {
+      "slot": 384,
+      "level": 4,
+      "title": "His reasoning"
+    },
+    {
+      "slot": 399,
+      "level": 4,
+      "title": "His lack of repentance"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        135,
+        308
+      ],
+      "note": "Source names and reference labels preserved even where a possible inconsistency is apparent; pending collation."
+    },
+    {
+      "slots": [
+        54,
+        135,
+        141,
+        251,
+        278,
+        300,
+        317
+      ],
+      "note": "Henry's historical conjectures, etymologies and interpretive claims retained rather than harmonized."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

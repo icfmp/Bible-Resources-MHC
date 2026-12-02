@@ -1,0 +1,153 @@
+{
+  "chapter": "Gen.21",
+  "headings": [
+    {
+      "slot": 40,
+      "level": 3,
+      "title": "God fulfills his promise"
+    },
+    {
+      "slot": 52,
+      "level": 3,
+      "title": "Abraham's obedience"
+    },
+    {
+      "slot": 53,
+      "level": 4,
+      "title": "Isaac's name"
+    },
+    {
+      "slot": 62,
+      "level": 4,
+      "title": "Circumcision"
+    },
+    {
+      "slot": 65,
+      "level": 3,
+      "title": "Sarah's response"
+    },
+    {
+      "slot": 66,
+      "level": 4,
+      "title": "Joy"
+    },
+    {
+      "slot": 81,
+      "level": 4,
+      "title": "Wonder"
+    },
+    {
+      "slot": 97,
+      "level": 3,
+      "title": "Isaac's infancy"
+    },
+    {
+      "slot": 131,
+      "level": 3,
+      "title": "Ishmael's mockery"
+    },
+    {
+      "slot": 148,
+      "level": 3,
+      "title": "Sarah's proposal"
+    },
+    {
+      "slot": 156,
+      "level": 3,
+      "title": "Abraham's grief"
+    },
+    {
+      "slot": 160,
+      "level": 3,
+      "title": "God's decision"
+    },
+    {
+      "slot": 207,
+      "level": 3,
+      "title": "Abraham sends them away"
+    },
+    {
+      "slot": 212,
+      "level": 3,
+      "title": "In the wilderness"
+    },
+    {
+      "slot": 213,
+      "level": 4,
+      "title": "Their distress"
+    },
+    {
+      "slot": 218,
+      "level": 4,
+      "title": "God's gracious provision"
+    },
+    {
+      "slot": 243,
+      "level": 3,
+      "title": "Ishmael settles in Paran"
+    },
+    {
+      "slot": 284,
+      "level": 3,
+      "title": "Abimelech proposes an alliance"
+    },
+    {
+      "slot": 285,
+      "level": 4,
+      "title": "The reason for the alliance"
+    },
+    {
+      "slot": 298,
+      "level": 4,
+      "title": "The terms of friendship"
+    },
+    {
+      "slot": 303,
+      "level": 3,
+      "title": "Abraham's agreement"
+    },
+    {
+      "slot": 308,
+      "level": 4,
+      "title": "Settling the dispute over the well"
+    },
+    {
+      "slot": 319,
+      "level": 4,
+      "title": "A gift of friendship"
+    },
+    {
+      "slot": 324,
+      "level": 4,
+      "title": "The oath at Beersheba"
+    },
+    {
+      "slot": 341,
+      "level": 3,
+      "title": "Abraham's worship"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        39,
+        178,
+        221,
+        318
+      ],
+      "note": "Apparent source defects ('person eminence', incomplete clause on external dispensation, 'made his', 'perptuam') rendered in context and documented for collation."
+    },
+    {
+      "slots": [
+        131,
+        141,
+        148,
+        164,
+        218,
+        242
+      ],
+      "note": "Henry's chronology and covenant interpretations retained."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}
