@@ -1010,5 +1010,19 @@
     "source_words": 56012,
     "slots": 4299,
     "links": 719
+  },
+  "structural_audit": {
+    "audited_commit": "eadc4c86f0d9e43fda8594ec1b312388dabfde98",
+    "totals": {
+      "chapters": 13,
+      "source_words": 56012,
+      "nonempty_slots": 4299,
+      "linked_occurrences": 719,
+      "exact_skeleton_matches": 13,
+      "exact_link_order_matches": 13,
+      "exact_preview_regenerations": 13,
+      "receipt_blob_matches": 52
+    },
+    "scope": "Structural checks only; not independent semantic review, historical source collation, OSIS reinjection, module testing or final acceptance."
   }
 }

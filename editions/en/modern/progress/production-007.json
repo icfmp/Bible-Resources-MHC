@@ -724,15 +724,149 @@
     "source_words": 0,
     "slots": 0,
     "references": 0,
-    "source_skeleton": "Per-article checks passed; final full-cohort audit pending.",
-    "review_rendering": "Thirteen reading previews saved; final full-cohort audit pending.",
+    "source_skeleton": "All thirteen classic and modern skeletons match exactly; every modern slot is nonempty.",
+    "review_rendering": "All thirteen previews reproduced exactly from their stored manuscripts and layout.",
     "publication": false,
     "review_receipt": "editions/en/modern/progress/production-007-review.json",
     "reviewed_chapters": 0,
     "reference_repairs_recorded": 10,
     "reference_repairs_applied": false,
     "open_source_references": 5,
-    "semantic_review_limit": "Contextual comparisons and corrections saved through Exodus 28. Final cohort acceptance and independent review pending."
+    "semantic_review_limit": "Contextual comparisons and corrections saved through Exodus 28. Final cohort acceptance and independent review pending.",
+    "structural_audit": {
+      "audited_commit": "eadc4c86f0d9e43fda8594ec1b312388dabfde98",
+      "chapters": [
+        {
+          "chapter": "Exod.16",
+          "source_blob": "3371ade38bcf0241fe1f9737288118fd8afb9ba9",
+          "target_blob": "7fbc873147e0148b195d4096da12c549d11523bd",
+          "review_blob": "e6e7eef3677ad86e6681e954a9259c720c24410e",
+          "layout_blob": "f8acae80187623a4a4c3f8049f1820d8dc0d53f0",
+          "slots": 390,
+          "links": 56
+        },
+        {
+          "chapter": "Exod.17",
+          "source_blob": "057208465e04db3b8d504fd85d5dea811a07c75c",
+          "target_blob": "1ac45358a3024d033d1ecbcd4ddab375a537e1f6",
+          "review_blob": "ec47a05eab0355bab9eca4b60a5a7e8e755bb0e1",
+          "layout_blob": "2d32119706b63d719c70d94bb4398d625e067424",
+          "slots": 290,
+          "links": 59
+        },
+        {
+          "chapter": "Exod.18",
+          "source_blob": "3257ea9683a69dc9760ce7fda7afe34e079adeda",
+          "target_blob": "490bcad55b140dd88f0aafa0ff9536e1e1c0e2e3",
+          "review_blob": "03ccd5b61505b20594ebb15ed6d586cffa7e7731",
+          "layout_blob": "99f1371097e53427e031664815bb827fe06771fc",
+          "slots": 338,
+          "links": 58
+        },
+        {
+          "chapter": "Exod.19",
+          "source_blob": "bf0917a7e853b96a206f8f2fd31d703a9452012e",
+          "target_blob": "7986a09b42bb0e9640a86a57723a4e2487448de6",
+          "review_blob": "ba827a7397e0fb8a97149d4a9136a934f2bb778f",
+          "layout_blob": "662e3e5e692d69e7c17709e16c43fed7c92be94f",
+          "slots": 440,
+          "links": 78
+        },
+        {
+          "chapter": "Exod.20",
+          "source_blob": "a3131c33904a7e8d75241ad06d10d531e9ff272d",
+          "target_blob": "a16c23466da05780c488dfb9a53806569bbf4bed",
+          "review_blob": "27bd65103aeb1473e488a240fe4b708ba854cfec",
+          "layout_blob": "cdc839b443bbaa676eed001e2ba0436938db34e6",
+          "slots": 450,
+          "links": 72
+        },
+        {
+          "chapter": "Exod.21",
+          "source_blob": "74eaa848a46d766b880bbd29815e7bdeecfbb85b",
+          "target_blob": "0da2161dabdefa025df22518e6de9ce76b90ae23",
+          "review_blob": "271533c5736cf74b23ee2109cbfc1b8bf7092d1b",
+          "layout_blob": "04028ec6bd056834621197a7af11c6fe254576a5",
+          "slots": 302,
+          "links": 61
+        },
+        {
+          "chapter": "Exod.22",
+          "source_blob": "b29d4c9557f11a316f2ee7737f4ae87c05b4eb35",
+          "target_blob": "8cf1a962d6f253c7c2fc65986e7dd69cc9e606d1",
+          "review_blob": "c6b18a5ceba14d7a0dc1019f3e77f27646ee6a20",
+          "layout_blob": "1d63cf25462f0344ff6e202254bc73ae41c76659",
+          "slots": 286,
+          "links": 49
+        },
+        {
+          "chapter": "Exod.23",
+          "source_blob": "4cdf5663a5b0d0b528c34d94b36d9c77aab6de94",
+          "target_blob": "5fdf3f1235d6c71e1fc3c85abc194638019ba471",
+          "review_blob": "51dc7f57b401f538ae92b3539f69b9cbd4517fea",
+          "layout_blob": "0206d18ca84490326bdbfd1548a2f3e161ca174a",
+          "slots": 295,
+          "links": 51
+        },
+        {
+          "chapter": "Exod.24",
+          "source_blob": "a88727351f4fb2471453036bee0fca26fac8226b",
+          "target_blob": "e11f06b68331a88c02a36a49a76da6fd8d1a03ac",
+          "review_blob": "ee7833d73ba1f51ca3394eb933f465522b6e241f",
+          "layout_blob": "136a2e2b5f866582afb2b3aa6132580a302270ac",
+          "slots": 251,
+          "links": 48
+        },
+        {
+          "chapter": "Exod.25",
+          "source_blob": "95d397b3e299fe66959092fee52d81f0ad1c8371",
+          "target_blob": "23d19142a913ff682504cafe9fec916f1f38f5d4",
+          "review_blob": "17865fab399a53ac918d76a8075abcf561c6b06b",
+          "layout_blob": "6a6a1a4e2227a930fca406cbe023c8be10629507",
+          "slots": 356,
+          "links": 55
+        },
+        {
+          "chapter": "Exod.26",
+          "source_blob": "daa8e98061aa806ba8767752e2e1c7309a37a248",
+          "target_blob": "d9df846ea091686bc382314a46e1fe948a9b7f4d",
+          "review_blob": "3758791ceca2b004f31ebfcbcd6331357d89b7d4",
+          "layout_blob": "cb1e5c7ed5f9f10e589d0880ddeb595b1422146e",
+          "slots": 224,
+          "links": 40
+        },
+        {
+          "chapter": "Exod.27",
+          "source_blob": "c1eabaa3a0e98ff5b5bd8a0699ce0990009e32d2",
+          "target_blob": "8e685ad2ff82d1fdc09a2147e6028e4396d14fd6",
+          "review_blob": "f7ecd9e2b655c1f023d181d525cb12aca37b3e81",
+          "layout_blob": "1928603eee8f902dc4c2ef028e97454f650038f5",
+          "slots": 166,
+          "links": 18
+        },
+        {
+          "chapter": "Exod.28",
+          "source_blob": "bb7c1a55a0971b9863bc7850df1aa0f09796f83b",
+          "target_blob": "bc1756c01a732eaf3b4b8f593be12a6bf6913f75",
+          "review_blob": "88ee5be6be96462c62df3f428eb3f6ebc8d7d4e6",
+          "layout_blob": "5d67d3e2d2014417ba009ba05d5c9a31719b40a0",
+          "slots": 511,
+          "links": 74
+        }
+      ],
+      "totals": {
+        "chapters": 13,
+        "source_words": 56012,
+        "nonempty_slots": 4299,
+        "linked_occurrences": 719,
+        "exact_skeleton_matches": 13,
+        "exact_link_order_matches": 13,
+        "exact_preview_regenerations": 13,
+        "receipt_blob_matches": 52
+      },
+      "method": "Fetched all four stored artifacts per chapter at the audited commit; compared classic and modern skeletons after replacing slot contents with IDs; checked every target slot for nonempty content; compared ordered OSIS destinations across source, target and preview; reconstructed previews from stored layout headings and compared exact text; checked all four blob identifiers against the ledger.",
+      "scope": "Structural checks only; not independent semantic review, historical source collation, OSIS reinjection, module testing or final acceptance."
+    }
   },
   "draft_totals": {
     "chapters": 13,
