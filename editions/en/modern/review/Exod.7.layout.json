@@ -1,0 +1,73 @@
+{
+  "chapter": "Exod.7",
+  "headings": [
+    {
+      "slot": 35,
+      "level": 3,
+      "title": "God gives Moses authority"
+    },
+    {
+      "slot": 52,
+      "level": 3,
+      "title": "Moses and Aaron obey"
+    },
+    {
+      "slot": 85,
+      "level": 3,
+      "title": "The signs before Pharaoh"
+    },
+    {
+      "slot": 167,
+      "level": 3,
+      "title": "The significance of the first plague"
+    },
+    {
+      "slot": 188,
+      "level": 3,
+      "title": "God's warning"
+    },
+    {
+      "slot": 196,
+      "level": 3,
+      "title": "The waters turned into blood"
+    },
+    {
+      "slot": 199,
+      "level": 3,
+      "title": "Pharaoh's refusal to repent"
+    },
+    {
+      "slot": 204,
+      "level": 3,
+      "title": "The Egyptians seek relief"
+    },
+    {
+      "slot": 207,
+      "level": 3,
+      "title": "Seven days of judgment"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        35,
+        39,
+        43,
+        47,
+        63,
+        93,
+        95,
+        101,
+        167,
+        173,
+        179,
+        183,
+        187,
+        192,
+        206
+      ],
+      "note": "Henry's conjectures, historical observations, typological arguments and theological judgments preserved as authorial content."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}

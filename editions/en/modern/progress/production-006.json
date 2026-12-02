@@ -6,13 +6,13 @@
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "status": "partial checkpoint; not a completed cohort",
   "target_source_words": 60000,
-  "source_words_translated": 17376,
+  "source_words_translated": 20943,
   "source_words_final_reviewed": 0,
-  "target_words": 16640,
-  "completed_chapters": 4,
+  "target_words": 20008,
+  "completed_chapters": 5,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.7",
+    "chapter": "Exod.8",
     "slot": 1
   },
   "publication": false,
@@ -216,15 +216,34 @@
       "all_explicit_references_audit": "pending",
       "osis_reinjection": "deferred until complete corpus",
       "chapter_complete": true
+    },
+    {
+      "chapter": "Exod.7",
+      "source_blob": "b3ca8577c264aa3662a577de2c84e35cb71e78e6",
+      "target_blob": "8e94338cbd3169df3be12cbe54dad038872a9419",
+      "review_blob": "53280b3ff13aa2d755adcc96ff71f96780720f6c",
+      "layout_blob": "47bb640b9e8c7bc490dc9bf1b40d3a728e354eba",
+      "source_words": 3567,
+      "target_words": 3368,
+      "slots": 213,
+      "references": 35,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
     }
   ],
   "validation": {
-    "source_words": 17376,
-    "target_words": 16640,
-    "slots": 1219,
-    "references": 216,
-    "source_skeleton": "unchanged in four aligned manuscripts",
-    "review_rendering": "four generated reading previews",
+    "source_words": 20943,
+    "target_words": 20008,
+    "slots": 1432,
+    "references": 251,
+    "source_skeleton": "unchanged in five aligned manuscripts",
+    "review_rendering": "five generated reading previews",
     "publication": false
   }
 }
