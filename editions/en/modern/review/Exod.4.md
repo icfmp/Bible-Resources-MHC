@@ -50,7 +50,7 @@ Consider how Moses tries to excuse himself from the work.
 
 #### Lack of eloquence
 
-He pleads that he is not a good speaker: *O my Lord! I am not eloquent,* [v. 10](osis:Exod.4.10). He was a great philosopher, statesman, and theologian, yet no public speaker. He was a man of clear understanding, deep thought, and sound judgment, but he lacked a fluent tongue or ready expression. He therefore considered himself unfit to speak before people of high rank about important matters and feared being overwhelmed by the Egyptians.
+He pleads that he is not a good speaker: *O my Lord! I am not eloquent,* [v. 10](osis:Exod.4.10). He was a great philosopher, statesman, and theologian, yet not an eloquent speaker. He was a man of clear understanding, deep thought, and sound judgment, but he lacked a fluent tongue or ready expression. He therefore considered himself unfit to speak before people of high rank about important matters and feared being overwhelmed by the Egyptians.
 
 We must not judge people by the ease and fluency of their speech. Moses was *mighty in word* ([Acts 7:22](osis:Acts.7.22)), yet not eloquent. What he said was strong, forceful, and to the point, and came down like the dew ([Deut. 32:2](osis:Deut.32.2)), although he did not express himself with the ease, fluency, and elegance of some who do not possess a tenth of his good sense. Paul's speech was regarded as contemptible, [2 Cor. 10:10](osis:2Cor.10.10). Much wisdom and genuine worth lie concealed behind a slow tongue.
 

@@ -90,7 +90,7 @@ Having spoken to Moses, God also gives him freedom to speak, and Moses makes use
 
 Moses objects that he is inadequate for the service to which he has been called ([v. 11](osis:Exod.3.11)): *Who am I?* He considers himself unworthy of the honor and not *par negotio—equal to the task.* He thinks he lacks courage and therefore cannot go to Pharaoh to make a demand that might cost him his life. He thinks he lacks skill and therefore cannot bring the children of Israel out of Egypt. They are unarmed, undisciplined, completely discouraged, and utterly unable to help themselves. In human terms it is impossible to bring them out.
 
-Moses was incomparably the best-qualified man alive for this work, distinguished for learning, wisdom, experience, courage, faith, and holiness. Yet he says, *Who am I?* The better qualified a person is for service, the lower his opinion of himself commonly is. See [Judg. 9:8](osis:Judg.9.8)and following.
+Moses was incomparably the best-qualified man alive for this work, distinguished for learning, wisdom, experience, courage, faith, and holiness. Yet he says, *Who am I?* The better qualified a person is for service, the more modest his opinion of himself tends to be. See [Judg. 9:8](osis:Judg.9.8)and following.
 
 The difficulties of the work were indeed very great, enough to alarm even Moses and shake his faith. Even wise and faithful instruments of God may be greatly discouraged by the difficulties that stand in the way of the church's salvation.
 
@@ -120,7 +120,7 @@ God readily gives Moses full instructions in this matter. He will now be known b
 
 #### I AM THAT I AM
 
-The first name describes what God is in himself ([v. 14](osis:Exod.3.14)): *I am that I am.* This explains his name *Jehovah,* and signifies that he is self-existent. His existence is derived from himself, and he depends on no other. The greatest and best person in the world must say, By the grace of God *I am what I am;* but God says absolutely, and it is more than any creature, human or angelic, can say,*I am that I am.* Being self-existent, he must also be self-sufficient, and therefore sufficient for all, the inexhaustible source of existence and happiness.
+The first name describes what God is in himself ([v. 14](osis:Exod.3.14)): *I am that I am.* This explains his name *Jehovah,* and signifies that he is self-existent. He exists of himself and depends on no other. The greatest and best person in the world must say, By the grace of God *I am what I am;* but God says absolutely, and it is more than any creature, human or angelic, can say,*I am that I am.* Being self-existent, he must also be self-sufficient, and therefore sufficient for all, the inexhaustible source of existence and happiness.
 
 It signifies that he is eternal and unchangeable, always the same, yesterday, today, and forever. He will be what he will be and what he is. See [Rev. 1:8](osis:Rev.1.8).
 

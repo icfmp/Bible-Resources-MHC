@@ -4,15 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "first modernization pass complete; separate comparative editorial pass pending",
+  "status": "first modernization pass complete; separate comparative editorial pass partially complete",
   "target_source_words": 60000,
   "source_words_translated": 59576,
-  "source_words_final_reviewed": 0,
-  "target_words": 56768,
+  "source_words_final_reviewed": 14186,
+  "target_words": 56765,
   "completed_chapters": 13,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.3",
+    "chapter": "Exod.6",
     "slot": 1,
     "phase": "separate_comparative_review"
   },
@@ -145,59 +145,74 @@
     {
       "chapter": "Exod.3",
       "source_blob": "48e9f9aac19a03ef490f18f02915fca307fde581",
-      "target_blob": "4e8d3c19a3c9264d727e0213e32c6960cf496b66",
-      "review_blob": "c7dd423921ee2a56222a6d90afae60428fefe0da",
-      "layout_blob": "811f9bf7e3bd1fc5727e2a203d1bb41c3c1a8376",
+      "target_blob": "d4b7087119fda10aaf4ae1dcba2c077197408fec",
+      "review_blob": "6dc8cd1229da834683040e4f92d6732c0192b593",
+      "layout_blob": "5cbaae86b9b35209d9515d258a7c44e528ef1d55",
       "source_words": 5408,
-      "target_words": 5190,
+      "target_words": 5189,
       "slots": 308,
       "references": 62,
       "translation": "complete",
-      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "same_editor_review": "complete; separate comparison of all changed slots against classic and targeted corrections",
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "existing_reference_targets": "all preserved in manuscript and preview in original order",
-      "all_explicit_references_audit": "pending",
+      "all_explicit_references_audit": "existing link labels and destinations reviewed; scoped lexical scan recorded; integration pending",
       "osis_reinjection": "deferred until complete corpus",
-      "chapter_complete": true
+      "chapter_complete": true,
+      "review_corrected_slots": [
+        204,
+        236
+      ],
+      "reference_discrepancies": 0
     },
     {
       "chapter": "Exod.4",
       "source_blob": "a00a5af53e724f52b1bde1d27fe05d6d5339c8a5",
-      "target_blob": "08d73a6f813192dd296993d1690b3a1f0c6484be",
-      "review_blob": "09301cb6174ca9729732cb52a7fe6576ee6f503a",
+      "target_blob": "8e5b51fcfa956b5eb887f4dde7cbec96de937a68",
+      "review_blob": "0426446fb206f5b8b025a274731ffbf6385bc890",
       "layout_blob": "79f8434bfb26d75e82d05e0d23054b8bc62249cb",
       "source_words": 5378,
-      "target_words": 5115,
+      "target_words": 5116,
       "slots": 380,
       "references": 70,
       "translation": "complete",
-      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "same_editor_review": "complete; separate comparison of all changed slots against classic and targeted corrections",
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "existing_reference_targets": "all preserved in manuscript and preview in original order",
-      "all_explicit_references_audit": "pending",
+      "all_explicit_references_audit": "existing link labels and destinations reviewed; scoped lexical scan recorded; integration pending",
       "osis_reinjection": "deferred until complete corpus",
-      "chapter_complete": true
+      "chapter_complete": true,
+      "review_corrected_slots": [
+        156
+      ],
+      "reference_discrepancies": 0
     },
     {
       "chapter": "Exod.5",
       "source_blob": "2a2f55da97415014f104d57215b672ff256e6ac3",
-      "target_blob": "dcdf34e6188b001eb78f52cbc30feb6070942b45",
-      "review_blob": "da6bc48b43de6e5dd2ed389a461764b539ee926d",
-      "layout_blob": "b9bfa71a62a5d19ca566c8ac1914922a7920a677",
+      "target_blob": "fb098e34f7a9425946c8c5fdf060f93de0d5e824",
+      "review_blob": "6725200be3385703106a131c793c13080d812845",
+      "layout_blob": "035efcb5de553fc8670f4853595873edcaacfaa4",
       "source_words": 3400,
-      "target_words": 3240,
+      "target_words": 3237,
       "slots": 232,
       "references": 37,
       "translation": "complete",
-      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "same_editor_review": "complete; separate comparison of all changed slots against classic and targeted corrections",
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "existing_reference_targets": "all preserved in manuscript and preview in original order",
-      "all_explicit_references_audit": "pending",
+      "all_explicit_references_audit": "existing link labels and destinations reviewed; scoped lexical scan recorded; integration pending",
       "osis_reinjection": "deferred until complete corpus",
-      "chapter_complete": true
+      "chapter_complete": true,
+      "review_corrected_slots": [
+        36,
+        60,
+        218
+      ],
+      "reference_discrepancies": 0
     },
     {
       "chapter": "Exod.6",
@@ -392,7 +407,7 @@
   ],
   "validation": {
     "source_words": 59576,
-    "target_words": 56768,
+    "target_words": 56765,
     "slots": 4479,
     "references": 771,
     "source_skeleton": "unchanged in thirteen aligned manuscripts",
@@ -402,6 +417,10 @@
     "targeted_corrections": [
       "Exod.8: removed duplicated editorial heading at slot 358 from preview layout",
       "Exod.15: corrected duplicate comma spanning slots 92–93"
-    ]
+    ],
+    "review_receipt": "editions/en/modern/progress/production-006-review.json",
+    "reviewed_chapters": 3,
+    "reference_repairs_recorded": 0,
+    "reference_repairs_applied": false
   }
 }

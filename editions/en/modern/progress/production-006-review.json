@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "cohort": "production-006",
+  "reviewed_commit": "956005669db84ce9a1c7e313717e4b7f806cc822",
+  "status": "partial separate comparative review; three of thirteen chapters reviewed",
+  "articles": [
+    {
+      "chapter": "Exod.3",
+      "source_words": 5408,
+      "slots": 308,
+      "links": 62,
+      "changed_slots_reviewed": 207,
+      "corrected_slots": [
+        204,
+        236
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 37,
+          "note": "The classic reads 'calls his servants out of that work which of old he designed them for'; the modern text reads 'calls his servants to the work', an apparent source wording anomaly. Collation pending."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.4",
+      "source_words": 5378,
+      "slots": 380,
+      "links": 70,
+      "changed_slots_reviewed": 261,
+      "corrected_slots": [
+        156
+      ],
+      "unlinked": [],
+      "source_notes": []
+    },
+    {
+      "chapter": "Exod.5",
+      "source_words": 3400,
+      "slots": 232,
+      "links": 37,
+      "changed_slots_reviewed": 148,
+      "corrected_slots": [
+        36,
+        60,
+        218
+      ],
+      "unlinked": [],
+      "source_notes": [
+        {
+          "slot": 52,
+          "note": "Classic printed ch. 9:22 agrees with destination but context points to Exod. 4:22. Retain pending source collation."
+        }
+      ]
+    }
+  ],
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Exod.5",
+      "slot": 52,
+      "label": "ch. 9:22",
+      "possible_intended": "Exod.4.22",
+      "status": "collation pending"
+    }
+  ],
+  "source_reference_policy": "Immutable classic; original destinations retained in aligned manuscript. Apply reviewed repairs at final OSIS integration. Multi-target behavior pending.",
+  "independent_review": false
+}
