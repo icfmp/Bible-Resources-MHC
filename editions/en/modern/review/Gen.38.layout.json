@@ -1,0 +1,60 @@
+{
+  "chapter": "Gen.38",
+  "headings": [
+    {
+      "slot": 55,
+      "level": 3,
+      "title": "Judah's choices and his sons"
+    },
+    {
+      "slot": 122,
+      "level": 3,
+      "title": "Tamar's deception"
+    },
+    {
+      "slot": 131,
+      "level": 3,
+      "title": "Judah's sin"
+    },
+    {
+      "slot": 140,
+      "level": 3,
+      "title": "Judah's concern for his reputation"
+    },
+    {
+      "slot": 186,
+      "level": 3,
+      "title": "Judah's severity"
+    },
+    {
+      "slot": 197,
+      "level": 3,
+      "title": "Judah acknowledges his sin"
+    },
+    {
+      "slot": 212,
+      "level": 3,
+      "title": "Grace in Judah's family"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        57,
+        77,
+        122,
+        124,
+        186,
+        190,
+        212,
+        214
+      ],
+      "note": "Henry's conjectures, historical judgments and theological interpretations retained; his alternative interpretation of the punishment of Tamar remains explicitly tentative."
+    },
+    {
+      "slot": 150,
+      "note": "The classic's 'damned' denotes condemnation in contrast to public shame; retained in that sense."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

@@ -1,0 +1,70 @@
+{
+  "chapter": "Gen.34",
+  "headings": [
+    {
+      "slot": 20,
+      "level": 3,
+      "title": "Dinah and Shechem"
+    },
+    {
+      "slot": 77,
+      "level": 3,
+      "title": "The indignation of Jacob's sons"
+    },
+    {
+      "slot": 92,
+      "level": 3,
+      "title": "The marriage proposal"
+    },
+    {
+      "slot": 98,
+      "level": 3,
+      "title": "The deception of Jacob's sons"
+    },
+    {
+      "slot": 135,
+      "level": 3,
+      "title": "The agreement accepted"
+    },
+    {
+      "slot": 172,
+      "level": 3,
+      "title": "The murder of the inhabitants"
+    },
+    {
+      "slot": 184,
+      "level": 3,
+      "title": "The plundering of the town"
+    },
+    {
+      "slot": 197,
+      "level": 3,
+      "title": "Jacob's grief and indignation"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        20,
+        24,
+        30,
+        34,
+        38,
+        90,
+        177,
+        207
+      ],
+      "note": "Henry's conjectures and historical judgments concerning Dinah, including his attribution of responsibility to her, are retained as authorial opinions, not editorial endorsement. The biblical account describes Shechem's act; no modern editorial claim about Dinah's consent is added."
+    },
+    {
+      "slots": [
+        98,
+        108,
+        175,
+        196
+      ],
+      "note": "Henry's interpretation of divine judgment and his condemnation of the brothers' treachery preserved."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

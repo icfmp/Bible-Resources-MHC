@@ -1,0 +1,76 @@
+{
+  "chapter": "Gen.35",
+  "headings": [
+    {
+      "slot": 47,
+      "level": 3,
+      "title": "God reminds Jacob of his vow"
+    },
+    {
+      "slot": 69,
+      "level": 3,
+      "title": "Preparing the household"
+    },
+    {
+      "slot": 95,
+      "level": 3,
+      "title": "Putting away idols"
+    },
+    {
+      "slot": 108,
+      "level": 3,
+      "title": "God's protection on the journey"
+    },
+    {
+      "slot": 151,
+      "level": 3,
+      "title": "An altar at Bethel"
+    },
+    {
+      "slot": 170,
+      "level": 3,
+      "title": "Deborah's death"
+    },
+    {
+      "slot": 177,
+      "level": 3,
+      "title": "God renews the covenant"
+    },
+    {
+      "slot": 206,
+      "level": 3,
+      "title": "A lasting memorial"
+    },
+    {
+      "slot": 234,
+      "level": 3,
+      "title": "Rachel's death and burial"
+    },
+    {
+      "slot": 285,
+      "level": 3,
+      "title": "Jacob's journey and family troubles"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        52,
+        92,
+        172,
+        174,
+        201,
+        250,
+        291,
+        299,
+        311
+      ],
+      "note": "Henry's chronology, conjectures, historical attributions and theological interpretations retained as authorial claims, including the cited Jewish writers' view and Lightfoot's baptismal interpretation."
+    },
+    {
+      "slot": 248,
+      "note": "The original's 'breeding' in the series concerning motherhood is rendered 'being conceived'; historical wording retained in the classic."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

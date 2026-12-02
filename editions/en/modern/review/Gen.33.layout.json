@@ -17,6 +17,21 @@
       "title": "Their reconciliation"
     },
     {
+      "slot": 37,
+      "level": 4,
+      "title": "Jacob's humility"
+    },
+    {
+      "slot": 43,
+      "level": 4,
+      "title": "Esau's welcome"
+    },
+    {
+      "slot": 60,
+      "level": 4,
+      "title": "Their tears"
+    },
+    {
       "slot": 95,
       "level": 3,
       "title": "Jacob's family"
@@ -25,6 +40,16 @@
       "slot": 118,
       "level": 3,
       "title": "Jacob's gift"
+    },
+    {
+      "slot": 119,
+      "level": 4,
+      "title": "Esau declines the gift"
+    },
+    {
+      "slot": 130,
+      "level": 4,
+      "title": "Jacob urges him to accept"
     },
     {
       "slot": 151,

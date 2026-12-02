@@ -1,0 +1,56 @@
+{
+  "chapter": "Gen.36",
+  "headings": [
+    {
+      "slot": 41,
+      "level": 3,
+      "title": "Esau's family and inheritance"
+    },
+    {
+      "slot": 128,
+      "level": 3,
+      "title": "Esau's descendants and their rank"
+    },
+    {
+      "slot": 186,
+      "level": 3,
+      "title": "The Horites"
+    },
+    {
+      "slot": 250,
+      "level": 3,
+      "title": "Edom's kings and chiefs"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        89,
+        131,
+        197,
+        250,
+        267
+      ],
+      "note": "The KJV's historical title 'duke' is modernized as 'chief', while Henry's discussion of dukes, coronets, and the possible military role is retained."
+    },
+    {
+      "slots": [
+        159,
+        200,
+        202
+      ],
+      "note": "The classic's reading 'mules' and Henry's alternative reading 'waters, hot-baths' are both preserved, without choosing a different textual reading."
+    },
+    {
+      "slots": [
+        59,
+        186,
+        250,
+        252,
+        261
+      ],
+      "note": "Henry's chronology, conjectures and theological interpretation retained."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

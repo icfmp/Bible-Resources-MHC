@@ -1,0 +1,78 @@
+{
+  "chapter": "Gen.37",
+  "headings": [
+    {
+      "slot": 39,
+      "level": 3,
+      "title": "Jacob's family and Joseph's character"
+    },
+    {
+      "slot": 85,
+      "level": 3,
+      "title": "Joseph's prophetic dreams"
+    },
+    {
+      "slot": 96,
+      "level": 3,
+      "title": "His brothers' resentment"
+    },
+    {
+      "slot": 111,
+      "level": 3,
+      "title": "His father's response"
+    },
+    {
+      "slot": 150,
+      "level": 3,
+      "title": "Joseph's kindness and obedience"
+    },
+    {
+      "slot": 156,
+      "level": 3,
+      "title": "His brothers' malice"
+    },
+    {
+      "slot": 183,
+      "level": 3,
+      "title": "Reuben's intervention"
+    },
+    {
+      "slot": 226,
+      "level": 3,
+      "title": "Joseph's suffering and sale"
+    },
+    {
+      "slot": 279,
+      "level": 3,
+      "title": "Jacob's grief"
+    },
+    {
+      "slot": 297,
+      "level": 3,
+      "title": "Joseph sold to Potiphar"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        43,
+        107,
+        296
+      ],
+      "note": "Apparent grammatical/transcription defects in the classic resolved in context. The classic's 'does not prepare' at slot 296 appears inconsistent with the pendulum illustration and is tentatively read as 'does but prepare'; needs collation."
+    },
+    {
+      "slots": [
+        51,
+        59,
+        61,
+        150,
+        185,
+        253,
+        287
+      ],
+      "note": "Alternative readings and Henry's conjectures and imagined illustrations retained, not presented as independently established events."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}
