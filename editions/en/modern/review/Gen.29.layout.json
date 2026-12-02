@@ -1,0 +1,55 @@
+{
+  "chapter": "Gen.29",
+  "headings": [
+    {
+      "slot": 47,
+      "level": 3,
+      "title": "God guides Jacob to his destination"
+    },
+    {
+      "slot": 96,
+      "level": 3,
+      "title": "Rachel and Jacob meet"
+    },
+    {
+      "slot": 171,
+      "level": 3,
+      "title": "The agreement with Laban"
+    },
+    {
+      "slot": 184,
+      "level": 3,
+      "title": "Seven years of faithful service"
+    },
+    {
+      "slot": 194,
+      "level": 3,
+      "title": "Laban's deception"
+    },
+    {
+      "slot": 201,
+      "level": 3,
+      "title": "Laban's excuse and settlement"
+    },
+    {
+      "slot": 253,
+      "level": 3,
+      "title": "Leah's children"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        183,
+        210,
+        221
+      ],
+      "note": "Henry's chronology, marriage interpretation and polemical description of Islam retained as authorial claims, not modern editorial statements."
+    },
+    {
+      "slot": 277,
+      "note": "Apparent source typo 'by joined' rendered 'be joined'; classic unchanged."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

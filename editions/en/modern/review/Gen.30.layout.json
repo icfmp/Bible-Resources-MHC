@@ -1,0 +1,102 @@
+{
+  "chapter": "Gen.30",
+  "headings": [
+    {
+      "slot": 46,
+      "level": 3,
+      "title": "Rachel and Jacob disagree"
+    },
+    {
+      "slot": 49,
+      "level": 4,
+      "title": "Rachel's envy"
+    },
+    {
+      "slot": 66,
+      "level": 4,
+      "title": "Jacob's rebuke"
+    },
+    {
+      "slot": 93,
+      "level": 3,
+      "title": "The two servants"
+    },
+    {
+      "slot": 94,
+      "level": 4,
+      "title": "Bilhah's children"
+    },
+    {
+      "slot": 113,
+      "level": 4,
+      "title": "Zilpah's children"
+    },
+    {
+      "slot": 159,
+      "level": 3,
+      "title": "Leah bears more children"
+    },
+    {
+      "slot": 189,
+      "level": 3,
+      "title": "Rachel bears Joseph"
+    },
+    {
+      "slot": 260,
+      "level": 3,
+      "title": "Jacob desires to return home"
+    },
+    {
+      "slot": 272,
+      "level": 3,
+      "title": "Laban wants Jacob to stay"
+    },
+    {
+      "slot": 292,
+      "level": 3,
+      "title": "A new agreement"
+    },
+    {
+      "slot": 297,
+      "level": 4,
+      "title": "Jacob's reasons"
+    },
+    {
+      "slot": 311,
+      "level": 4,
+      "title": "Trusting God's providence"
+    },
+    {
+      "slot": 339,
+      "level": 3,
+      "title": "Jacob's resourcefulness"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 68,
+      "note": "Apparent source typo 'reproofs and products' rendered as 'are the products'; classic unchanged."
+    },
+    {
+      "slot": 63,
+      "note": "Henry's stated count of Hannah's further children retained, pending collation."
+    },
+    {
+      "slots": [
+        163,
+        165,
+        169,
+        319,
+        339,
+        343,
+        345
+      ],
+      "note": "Henry's conjectures and historical explanations, including the account of animal coloration, retained as the author's views, not modern scientific claims."
+    },
+    {
+      "slot": 343,
+      "note": "The classic sentence is syntactically incomplete; the missing action is supplied from context and verse 40, pending collation."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

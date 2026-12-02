@@ -1,0 +1,104 @@
+{
+  "chapter": "Gen.28",
+  "headings": [
+    {
+      "slot": 39,
+      "level": 3,
+      "title": "Isaac's command"
+    },
+    {
+      "slot": 52,
+      "level": 3,
+      "title": "Isaac's blessing"
+    },
+    {
+      "slot": 59,
+      "level": 4,
+      "title": "The promise of heirs"
+    },
+    {
+      "slot": 69,
+      "level": 4,
+      "title": "The promise of an inheritance"
+    },
+    {
+      "slot": 75,
+      "level": 3,
+      "title": "Jacob departs"
+    },
+    {
+      "slot": 86,
+      "level": 3,
+      "title": "Esau's response"
+    },
+    {
+      "slot": 128,
+      "level": 3,
+      "title": "A hard place to sleep"
+    },
+    {
+      "slot": 135,
+      "level": 3,
+      "title": "A comforting dream"
+    },
+    {
+      "slot": 138,
+      "level": 4,
+      "title": "The ladder"
+    },
+    {
+      "slot": 151,
+      "level": 4,
+      "title": "God's words of encouragement"
+    },
+    {
+      "slot": 152,
+      "level": 5,
+      "title": "The promises renewed"
+    },
+    {
+      "slot": 159,
+      "level": 5,
+      "title": "Promises suited to Jacob's needs"
+    },
+    {
+      "slot": 214,
+      "level": 3,
+      "title": "Jacob's surprise"
+    },
+    {
+      "slot": 222,
+      "level": 3,
+      "title": "Reverent awe"
+    },
+    {
+      "slot": 239,
+      "level": 3,
+      "title": "A lasting memorial"
+    },
+    {
+      "slot": 263,
+      "level": 3,
+      "title": "Jacob's vow"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 140,
+      "note": "The classic repeats the phrase 'are executed on earth, and the actions and affairs of this earth are all known in heaven'; the evident duplication is rendered once and recorded here for collation."
+    },
+    {
+      "slots": [
+        33,
+        54,
+        79
+      ],
+      "note": "Apparent grammatical defects in the classic resolved in modern wording; classic remains unchanged."
+    },
+    {
+      "slot": 132,
+      "note": "Henry's historical and cultural judgments retained."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}
