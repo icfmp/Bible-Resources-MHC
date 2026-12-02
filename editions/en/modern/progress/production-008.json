@@ -4,16 +4,63 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Cohort 008 in progress; Exodus 29 two-pass draft saved; remaining thirteen articles pending",
+  "status": "Cohort 008 in progress; Exodus 29 two-pass draft retained; Exodus 30–31 first-pass drafts saved",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "source_words_translated": 4398,
-  "partial_chapters": [],
+  "source_words_translated": 11049,
+  "partial_chapters": [
+    {
+      "chapter": "Exod.30",
+      "path": "editions/en/modern/partials/Exod.30.md",
+      "source_words": 3673,
+      "slots": 319,
+      "references": 54,
+      "phase": "first_pass_complete",
+      "chapter_complete": false,
+      "source_notes": [
+        {
+          "slot": 12,
+          "note": "Classic title plural 'Tabernacles' interpreted as singular, pending witness collation."
+        },
+        {
+          "slot": 87,
+          "note": "Classic 'so much our desires' provisionally rendered 'so ... must rise'; suspected 'must' transcription."
+        },
+        {
+          "slot": 297,
+          "note": "2 Kings 1:39 is not a valid verse; context points to 1 Kings 1:39. Destination preserved pending historical collation."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.31",
+      "path": "editions/en/modern/partials/Exod.31.md",
+      "source_words": 2978,
+      "slots": 211,
+      "references": 35,
+      "phase": "first_pass_complete",
+      "chapter_complete": false,
+      "source_notes": [
+        {
+          "slot": 130,
+          "note": "Classic 'by was of preparation' interpreted as 'by way of preparation'."
+        },
+        {
+          "slot": 184,
+          "note": "Classic 'cut him off the sword of justice' interpreted as 'cut him off by the sword of justice'; historical collation pending."
+        },
+        {
+          "slot": 46,
+          "note": "Clarified antecedent of 'appoint him' as Bezaleel; traditional conjecture concerning Hur and Miriam retained."
+        }
+      ]
+    }
+  ],
   "next": {
     "chapter": "Exod.30",
     "slot": 1,
-    "phase": "first_pass"
+    "phase": "second_pass"
   },
   "publication": false,
   "planned_scope": {
