@@ -1,0 +1,91 @@
+{
+  "chapter": "Gen.47",
+  "headings": [
+    {
+      "slot": 57,
+      "level": 3,
+      "title": "Joseph's respect for Pharaoh"
+    },
+    {
+      "slot": 63,
+      "level": 3,
+      "title": "Joseph's respect for his brothers"
+    },
+    {
+      "slot": 64,
+      "level": 4,
+      "title": "Acknowledging his relatives"
+    },
+    {
+      "slot": 66,
+      "level": 4,
+      "title": "Introducing them to Pharaoh"
+    },
+    {
+      "slot": 79,
+      "level": 4,
+      "title": "A place in Goshen"
+    },
+    {
+      "slot": 82,
+      "level": 3,
+      "title": "Joseph's respect for his father"
+    },
+    {
+      "slot": 83,
+      "level": 4,
+      "title": "Jacob meets Pharaoh"
+    },
+    {
+      "slot": 130,
+      "level": 4,
+      "title": "Providing for his family"
+    },
+    {
+      "slot": 196,
+      "level": 3,
+      "title": "The severity of the famine"
+    },
+    {
+      "slot": 219,
+      "level": 3,
+      "title": "The price of food"
+    },
+    {
+      "slot": 230,
+      "level": 3,
+      "title": "The settlement between Pharaoh and his people"
+    },
+    {
+      "slot": 238,
+      "level": 3,
+      "title": "The provision for the priests"
+    },
+    {
+      "slot": 256,
+      "level": 3,
+      "title": "Jacob's final years and burial"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        78,
+        93,
+        204,
+        219,
+        229,
+        230,
+        232,
+        234,
+        237
+      ],
+      "note": "Henry's geographical conjectures, historical and political judgments and theological interpretation of the Egyptian settlement retained as authorial opinions. 'Villanage' rendered 'serfdom'."
+    },
+    {
+      "slot": 142,
+      "note": "The classic heading 'Distressed Occasioned' is rendered 'Distress caused' as a grammatical modernization."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comprehensive explicit-reference audit pending."
+}
