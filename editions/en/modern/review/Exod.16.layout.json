@@ -1,0 +1,69 @@
+{
+  "chapter": "Exod.16",
+  "headings": [
+    {
+      "slot": 79,
+      "level": 3,
+      "title": "Israel's complaint"
+    },
+    {
+      "slot": 86,
+      "level": 3,
+      "title": "God's gracious provision"
+    },
+    {
+      "slot": 196,
+      "level": 3,
+      "title": "Quails and manna"
+    },
+    {
+      "slot": 305,
+      "level": 3,
+      "title": "The sabbath and the manna"
+    },
+    {
+      "slot": 362,
+      "level": 3,
+      "title": "The memorial and the spiritual meaning of manna"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 319,
+      "note": "Source reads 'kept of for'; translated as 'kept for'. Apparent transmission typo; historical collation pending."
+    },
+    {
+      "slot": 336,
+      "note": "Source reads 'on he seventh day'; rendered 'on the seventh day'. Apparent typo; historical collation pending."
+    },
+    {
+      "slot": 374,
+      "note": "Source reads 'gratefully to won God's goodness'; interpreted as 'gratefully to acknowledge God's goodness' (possibly 'own'). Collation and editorial approval pending."
+    },
+    {
+      "slot": 14,
+      "note": "The classic visible label 'ver. 32' is immediately followed by '&c.'; the existing range Exod.16.32–36 represents this closing section. Label and destination retained; no repair proposed."
+    },
+    {
+      "slot": 229,
+      "note": "Classic has a closing quotation mark without a corresponding opening quotation mark in this paragraph; retained pending witness collation."
+    },
+    {
+      "slots": [
+        203,
+        204,
+        208,
+        247,
+        305,
+        314,
+        319,
+        336,
+        376,
+        380,
+        390
+      ],
+      "note": "Authorial historical conjectures, medical speculation, sabbath teaching and typology retained; not silently updated or harmonized."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; all 56 existing link labels and destinations compared. No explicit-reference repair proposed. Unlinked biblical allusions remain unchanged; final integration and source collation pending."
+}

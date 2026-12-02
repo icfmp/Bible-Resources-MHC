@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "cohort": "production-007",
+  "reviewed_commit": "0c203f86bc2304e35ce76ae6122f8eeb4f6c8856",
+  "status": "partial cohort; Exodus 16 complete separate same-editor comparative review of all 390 slots in context",
+  "articles": [
+    {
+      "chapter": "Exod.16",
+      "source_words": 5189,
+      "slots": 390,
+      "links": 56,
+      "changed_slots_reviewed": 187,
+      "corrected_slots": [
+        79,
+        90,
+        94,
+        208,
+        229,
+        325,
+        336
+      ],
+      "unlinked": "No exhaustive implicit-allusion audit claimed; existing explicit linked references checked.",
+      "source_notes": [
+        {
+          "slot": 319,
+          "note": "Source reads 'kept of for'; translated as 'kept for'. Apparent transmission typo; historical collation pending."
+        },
+        {
+          "slot": 336,
+          "note": "Source reads 'on he seventh day'; rendered 'on the seventh day'. Apparent typo; historical collation pending."
+        },
+        {
+          "slot": 374,
+          "note": "Source reads 'gratefully to won God's goodness'; interpreted as 'gratefully to acknowledge God's goodness' (possibly 'own'). Collation and editorial approval pending."
+        },
+        {
+          "slot": 14,
+          "note": "The classic visible label 'ver. 32' is immediately followed by '&c.'; the existing range Exod.16.32–36 represents this closing section. Label and destination retained; no repair proposed."
+        },
+        {
+          "slot": 229,
+          "note": "Classic has a closing quotation mark without a corresponding opening quotation mark in this paragraph; retained pending witness collation."
+        },
+        {
+          "slots": [
+            203,
+            204,
+            208,
+            247,
+            305,
+            314,
+            319,
+            336,
+            376,
+            380,
+            390
+          ],
+          "note": "Authorial historical conjectures, medical speculation, sabbath teaching and typology retained; not silently updated or harmonized."
+        }
+      ]
+    }
+  ],
+  "reference_repairs": [],
+  "open_source_references": [],
+  "source_reference_policy": "Existing destinations unchanged; all 56 existing link labels and destinations compared. No explicit-reference repair proposed. Unlinked biblical allusions remain unchanged; final integration and source collation pending.",
+  "independent_review": false,
+  "totals": {
+    "chapters": 1,
+    "source_words": 5189,
+    "slots": 390,
+    "links": 56,
+    "corrected_slots": 7,
+    "reference_repairs": 0,
+    "open_source_references": 0
+  },
+  "integration_pending": true
+}
