@@ -4,15 +4,53 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Cohort 008 in progress; Exodus 29–33 two-pass drafts retained; remaining nine articles pending",
+  "status": "Cohort 008 in progress; Exodus 34 first-pass checkpoint through slot 186",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
   "source_words_translated": 29002,
-  "partial_chapters": [],
+  "partial_chapters": [
+    {
+      "chapter": "Exod.34",
+      "path": "editions/en/modern/partials/Exod.34.md",
+      "source_words": 7315,
+      "slots": 469,
+      "references": 63,
+      "phase": "first_pass_partial",
+      "processed_slots": 186,
+      "next_slot": 187,
+      "chapter_complete": false,
+      "source_notes": [
+        {
+          "slot": 141,
+          "note": "Classic 'for giveth' modernized to 'forgives'; apparent transcription spacing."
+        },
+        {
+          "slot": 142,
+          "note": "The classic duplicates 'because in this divine grace is most magnified'; repetition intentionally retained pending historical collation."
+        },
+        {
+          "slot": 55,
+          "note": "Henry's conjecture about slate and historical measurements retained."
+        },
+        {
+          "slot": 109,
+          "note": "Latin in transitu and English gloss retained."
+        },
+        {
+          "slot": 117,
+          "note": "Latin ex mero motu and English gloss retained."
+        },
+        {
+          "slot": 149,
+          "note": "Henry's alternative reading retained without harmonizing with another translation."
+        }
+      ]
+    }
+  ],
   "next": {
     "chapter": "Exod.34",
-    "slot": 1,
+    "slot": 187,
     "phase": "first_pass"
   },
   "publication": false,
