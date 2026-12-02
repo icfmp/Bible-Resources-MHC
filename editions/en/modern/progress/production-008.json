@@ -4,63 +4,16 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Cohort 008 in progress; Exodus 29 two-pass draft retained; Exodus 30–31 first-pass drafts saved",
+  "status": "Cohort 008 in progress; Exodus 29–31 two-pass drafts retained; remaining eleven articles pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
   "source_words_translated": 11049,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.30",
-      "path": "editions/en/modern/partials/Exod.30.md",
-      "source_words": 3673,
-      "slots": 319,
-      "references": 54,
-      "phase": "first_pass_complete",
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 12,
-          "note": "Classic title plural 'Tabernacles' interpreted as singular, pending witness collation."
-        },
-        {
-          "slot": 87,
-          "note": "Classic 'so much our desires' provisionally rendered 'so ... must rise'; suspected 'must' transcription."
-        },
-        {
-          "slot": 297,
-          "note": "2 Kings 1:39 is not a valid verse; context points to 1 Kings 1:39. Destination preserved pending historical collation."
-        }
-      ]
-    },
-    {
-      "chapter": "Exod.31",
-      "path": "editions/en/modern/partials/Exod.31.md",
-      "source_words": 2978,
-      "slots": 211,
-      "references": 35,
-      "phase": "first_pass_complete",
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 130,
-          "note": "Classic 'by was of preparation' interpreted as 'by way of preparation'."
-        },
-        {
-          "slot": 184,
-          "note": "Classic 'cut him off the sword of justice' interpreted as 'cut him off by the sword of justice'; historical collation pending."
-        },
-        {
-          "slot": 46,
-          "note": "Clarified antecedent of 'appoint him' as Bezaleel; traditional conjecture concerning Hur and Miriam retained."
-        }
-      ]
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.30",
+    "chapter": "Exod.32",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "planned_scope": {
@@ -244,6 +197,84 @@
       ],
       "reference_discrepancies": 1,
       "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.30",
+      "source_blob": "ebd9afcd6df71c33a6904ed37ee7edef15015b60",
+      "target_blob": "8511dca0c57044fe70d3a04ec68050af132f4a12",
+      "review_blob": "8f78f4c48428ac319811ae87f91d7cb3a57ac3e0",
+      "layout_blob": "9f8b0a28eef3662a6a393cd3138a4d6392782cd0",
+      "source_words": 3673,
+      "slots": 319,
+      "references": 54,
+      "translation": "complete draft",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "54 linked occurrences reviewed; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        29,
+        30,
+        48,
+        70,
+        78,
+        83,
+        111,
+        122,
+        160,
+        170,
+        175,
+        195,
+        231,
+        280,
+        298
+      ],
+      "reference_discrepancies": 2,
+      "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.31",
+      "source_blob": "b7c2ee6c957ae18efd19c81f669696112dab44a2",
+      "target_blob": "b996a8543107892b111e26e42a199d26ace842f7",
+      "review_blob": "04844bb2cb21a683637c40e7edce3ae792b1b2a7",
+      "layout_blob": "c84a43c37852bacbcbf2ca9df94d721f177bd0d1",
+      "source_words": 2978,
+      "slots": 211,
+      "references": 35,
+      "translation": "complete draft",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "35 linked occurrences reviewed; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        18,
+        24,
+        32,
+        38,
+        46,
+        49,
+        57,
+        67,
+        71,
+        72,
+        94,
+        105,
+        134,
+        138,
+        145,
+        155,
+        157,
+        169,
+        204
+      ],
+      "reference_discrepancies": 0,
+      "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
     }
   ],
   "validation": {
@@ -252,9 +283,9 @@
     "previous_cohort_acceptance_pending": true
   },
   "draft_totals": {
-    "chapters": 1,
-    "source_words": 4398,
-    "slots": 447,
-    "links": 63
+    "chapters": 3,
+    "source_words": 11049,
+    "slots": 977,
+    "links": 152
   }
 }

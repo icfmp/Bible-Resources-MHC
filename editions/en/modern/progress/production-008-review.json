@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "production-008",
-  "status": "Cohort 008 in progress; Exodus 29 two-pass draft saved; remaining thirteen articles pending",
+  "status": "Cohort 008 in progress; Exodus 29–31 two-pass drafts retained; remaining eleven articles pending",
   "articles": [
     {
       "chapter": "Exod.29",
@@ -68,6 +68,94 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.30",
+      "source_words": 3673,
+      "slots": 319,
+      "links": 54,
+      "corrected_slots": [
+        29,
+        30,
+        48,
+        70,
+        78,
+        83,
+        111,
+        122,
+        160,
+        170,
+        175,
+        195,
+        231,
+        280,
+        298
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 12,
+          "note": "Classic title plural 'Tabernacles' interpreted as singular."
+        },
+        {
+          "slot": 87,
+          "note": "Classic 'so much our desires' provisionally rendered 'so ... must rise'; suspected 'must' transcription."
+        },
+        {
+          "slot": 101,
+          "note": "Isa. 66:3 label targets Isa. 56:3; proposed correction only."
+        },
+        {
+          "slot": 297,
+          "note": "2 Kings 1:39 does not exist; Solomon's anointing is in 1 Kings 1:39. Retained pending collation."
+        },
+        {
+          "slot": 29,
+          "note": "Plural pronoun refers to two rings."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.31",
+      "source_words": 2978,
+      "slots": 211,
+      "links": 35,
+      "corrected_slots": [
+        18,
+        24,
+        32,
+        38,
+        46,
+        49,
+        57,
+        67,
+        71,
+        72,
+        94,
+        105,
+        134,
+        138,
+        145,
+        155,
+        157,
+        169,
+        204
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 130,
+          "note": "Classic 'by was of preparation' interpreted as 'by way of preparation'."
+        },
+        {
+          "slot": 184,
+          "note": "Classic 'cut him off the sword of justice' interpreted as 'cut him off by the sword of justice'."
+        },
+        {
+          "slot": 46,
+          "note": "Clarified antecedent as Bezaleel; authorial conjectures retained."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -78,9 +166,26 @@
       "source_destination": "Luke.21.20",
       "proposed_destination": "Luke.11.20",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.30",
+      "slot": 101,
+      "label": "Isa. 66:3",
+      "source_destination": "Isa.56.3",
+      "proposed_destination": "Isa.66.3",
+      "status": "proposed; not applied"
     }
   ],
-  "open_source_references": [],
+  "open_source_references": [
+    {
+      "chapter": "Exod.30",
+      "slot": 297,
+      "label": "2 Kings 1:39",
+      "source_destination": "2Kgs.1.39",
+      "possible_destination": "1Kgs.1.39",
+      "status": "unresolved; investigate historical witness before any correction"
+    }
+  ],
   "source_reference_policy": "Preserve all original destinations; proposals separately recorded.",
   "independent_review": false,
   "totals": {
@@ -89,14 +194,14 @@
     "slots": 0,
     "links": 0,
     "corrected_slots": 0,
-    "reference_repairs": 1,
-    "open_source_references": 0
+    "reference_repairs": 2,
+    "open_source_references": 1
   },
   "draft_totals": {
-    "chapters": 1,
-    "source_words": 4398,
-    "slots": 447,
-    "links": 63
+    "chapters": 3,
+    "source_words": 11049,
+    "slots": 977,
+    "links": 152
   },
   "integration_pending": true
 }

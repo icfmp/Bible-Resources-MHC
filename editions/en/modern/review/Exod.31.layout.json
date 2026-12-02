@@ -1,0 +1,81 @@
+{
+  "chapter": "Exod.31",
+  "headings": [
+    {
+      "slot": 37,
+      "level": 3,
+      "title": "The need for skilled craftsmen"
+    },
+    {
+      "slot": 40,
+      "level": 3,
+      "title": "The appointment of Bezaleel and Aholiab"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "God's gifts for the work"
+    },
+    {
+      "slot": 128,
+      "level": 3,
+      "title": "The command to observe the Sabbath"
+    },
+    {
+      "slot": 139,
+      "level": 3,
+      "title": "The meaning of the Sabbath"
+    },
+    {
+      "slot": 165,
+      "level": 3,
+      "title": "Keeping the Sabbath"
+    },
+    {
+      "slot": 170,
+      "level": 3,
+      "title": "God's example of rest"
+    },
+    {
+      "slot": 173,
+      "level": 3,
+      "title": "The penalty for breaking the Sabbath"
+    },
+    {
+      "slot": 185,
+      "level": 3,
+      "title": "The tablets of testimony"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 130,
+      "note": "Classic 'by was of preparation' interpreted as 'by way of preparation'; apparent transcription defect."
+    },
+    {
+      "slot": 184,
+      "note": "Classic 'cut him off the sword of justice' interpreted as 'cut him off by the sword of justice'; historical collation pending."
+    },
+    {
+      "slot": 46,
+      "note": "Clarified antecedent of 'appoint him' as Bezaleel; traditional conjecture concerning Hur and Miriam retained."
+    },
+    {
+      "slots": [
+        37,
+        46,
+        53,
+        134,
+        145,
+        150,
+        169,
+        184,
+        193
+      ],
+      "note": "Historical conjectures and Henry's moral/Sabbath teaching, including his application to magistrates, retained as authorial content."
+    }
+  ],
+  "source_reference_policy": "35 original link destinations retained; implicit allusions not exhaustively audited.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

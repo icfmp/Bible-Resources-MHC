@@ -1,0 +1,86 @@
+{
+  "chapter": "Exod.30",
+  "headings": [
+    {
+      "slot": 55,
+      "level": 3,
+      "title": "Instructions for the altar of incense"
+    },
+    {
+      "slot": 78,
+      "level": 3,
+      "title": "Christ's mediation and the prayers of the saints"
+    },
+    {
+      "slot": 133,
+      "level": 3,
+      "title": "The ransom money"
+    },
+    {
+      "slot": 185,
+      "level": 3,
+      "title": "The washing basin"
+    },
+    {
+      "slot": 281,
+      "level": 3,
+      "title": "The holy oil and incense"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 12,
+      "note": "Classic title plural 'Tabernacles' interpreted as singular, pending witness collation."
+    },
+    {
+      "slot": 87,
+      "note": "Classic 'so much our desires' provisionally rendered 'so ... must rise'; suspected 'must' transcription."
+    },
+    {
+      "slot": 101,
+      "note": "Isaiah 66:3 label and the quotation about blessing an idol match Isaiah 66:3, not the existing destination Isaiah 56:3."
+    },
+    {
+      "slot": 297,
+      "note": "2 Kings 1:39 does not exist; Solomon's anointing is in 1 Kings 1:39. Literal source label and target preserved pending witness collation."
+    },
+    {
+      "slot": 29,
+      "note": "Modern plural pronoun refers to the two rings; source singular 'it' retained in classic."
+    },
+    {
+      "slots": [
+        55,
+        66,
+        133,
+        145,
+        185,
+        291,
+        296,
+        309
+      ],
+      "note": "Authorial historical measurements, conjectures, traditions and theological claims preserved, including historical currency."
+    }
+  ],
+  "source_reference_policy": "54 original link destinations retained; implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.30",
+      "slot": 101,
+      "label": "Isa. 66:3",
+      "source_destination": "Isa.56.3",
+      "proposed_destination": "Isa.66.3",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Exod.30",
+      "slot": 297,
+      "label": "2 Kings 1:39",
+      "source_destination": "2Kgs.1.39",
+      "possible_destination": "1Kgs.1.39",
+      "status": "unresolved; investigate historical witness before any correction"
+    }
+  ]
+}
