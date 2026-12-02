@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "cohort": "production-009",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "Partial cohort 009: Lev.3 complete two-pass draft with structural checks; 14 planned chapters remain; final editorial acceptance pending",
+  "target_source_words": 60000,
+  "completed_chapters": 0,
+  "source_words_final_reviewed": 0,
+  "source_words_translated": 2224,
+  "partial_chapters": [],
+  "next": {
+    "chapter": "Lev.4",
+    "slot": 1,
+    "phase": "first_pass"
+  },
+  "publication": false,
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Lev.3",
+        "words": 2224,
+        "slots": 201,
+        "paragraphs": 7,
+        "references": 25,
+        "markdown_sha256": "d477e64bdd43273b2e7c6ce921ebac11e6eefe06fb69b23deb1ccc0809dca5d8"
+      },
+      {
+        "chapter": "Lev.4",
+        "words": 4129,
+        "slots": 310,
+        "paragraphs": 12,
+        "references": 50,
+        "markdown_sha256": "13250231f1ef3bfbdff679981b9428a2c360890a445b9d85bec3ce0fe7ef3526"
+      },
+      {
+        "chapter": "Lev.5",
+        "words": 2743,
+        "slots": 223,
+        "paragraphs": 10,
+        "references": 30,
+        "markdown_sha256": "83c316dfb51b71e6290cdc2e6b2992a4a8090d1fb780ee6e6c55e9449d70a2cd"
+      },
+      {
+        "chapter": "Lev.6",
+        "words": 3960,
+        "slots": 306,
+        "paragraphs": 18,
+        "references": 40,
+        "markdown_sha256": "776f24027f2cd0c515bc5143c05fd8b9b69f3c031c5a02521f68abe3dd12e43b"
+      },
+      {
+        "chapter": "Lev.7",
+        "words": 4178,
+        "slots": 326,
+        "paragraphs": 14,
+        "references": 46,
+        "markdown_sha256": "8df0a43a5dd1f874d90f880e93900102b71994c37804e1dadd3abd107e19bc3e"
+      },
+      {
+        "chapter": "Lev.8",
+        "words": 3390,
+        "slots": 341,
+        "paragraphs": 14,
+        "references": 48,
+        "markdown_sha256": "a4f719e3b636312a13bda2328dd165f9e06e00e56bc2ac3228e94ca05ef3acec"
+      },
+      {
+        "chapter": "Lev.9",
+        "words": 3292,
+        "slots": 244,
+        "paragraphs": 13,
+        "references": 34,
+        "markdown_sha256": "e9f9597caa365288e38166ef04a4b06e0a4bb2d1462febbff6c58faf1d768eb6"
+      },
+      {
+        "chapter": "Lev.10",
+        "words": 6829,
+        "slots": 459,
+        "paragraphs": 23,
+        "references": 81,
+        "markdown_sha256": "d1ae94a48a4cdf5e8a7e956008425e3ad17530c448ec3961734ae48c766a2985"
+      },
+      {
+        "chapter": "Lev.11",
+        "words": 4696,
+        "slots": 377,
+        "paragraphs": 11,
+        "references": 53,
+        "markdown_sha256": "83d49a29b0e1dd414cd443443fd766cde978e4f8a0e6b521b36dd0d82f98c8c6"
+      },
+      {
+        "chapter": "Lev.12",
+        "words": 1171,
+        "slots": 71,
+        "paragraphs": 5,
+        "references": 11,
+        "markdown_sha256": "ad048113b40c4b11a547aece5eb5c511d420103a614fc14511a34471d326f81a"
+      },
+      {
+        "chapter": "Lev.13",
+        "words": 4796,
+        "slots": 529,
+        "paragraphs": 15,
+        "references": 44,
+        "markdown_sha256": "af75f8428a20f612b486f58ab6802d133c2ee9b21bf11baa486cf6f897542ba9"
+      },
+      {
+        "chapter": "Lev.14",
+        "words": 5618,
+        "slots": 429,
+        "paragraphs": 14,
+        "references": 52,
+        "markdown_sha256": "dedd6366e39ff9cf9666262b870f41c8a12bb8a2341c09b22bf115dad22d6d93"
+      },
+      {
+        "chapter": "Lev.15",
+        "words": 2582,
+        "slots": 203,
+        "paragraphs": 7,
+        "references": 19,
+        "markdown_sha256": "cdf213c6202667f03c35c700aaedb29b8c38f3393195d387175ccb45354a9c9d"
+      },
+      {
+        "chapter": "Lev.16",
+        "words": 6677,
+        "slots": 455,
+        "paragraphs": 23,
+        "references": 82,
+        "markdown_sha256": "11e3e22b833c6552b94bf9fcf2843128f5ff09a121e907487e01929245dab4d6"
+      },
+      {
+        "chapter": "Lev.17",
+        "words": 3292,
+        "slots": 262,
+        "paragraphs": 10,
+        "references": 48,
+        "markdown_sha256": "d9eef26c9105ceb8851184bcf92bb0c8af3e1197bcb2fc374ccf3a18597af46c"
+      }
+    ],
+    "source_words": 59577,
+    "slots": 4736,
+    "paragraphs": 196,
+    "references": 663,
+    "first_excluded_article": {
+      "chapter": "Lev.18",
+      "words": 3995,
+      "slots": 322,
+      "paragraphs": 15,
+      "references": 45,
+      "markdown_sha256": "8e0d61b32ec6dad4a3a1fa6a6e7796eeb277ab342797bb05ef2d9bead6bc4c91"
+    },
+    "next_cohort_start": "Lev.18"
+  },
+  "completion_rule": "All planned articles modernized and separately comparatively reviewed; preserve source skeleton and reference audit; no intermediate OSIS or PR.",
+  "articles": [
+    {
+      "chapter": "Lev.3",
+      "source_blob": "ccdcb0c1ed18185aea3bb3355ded383029497425",
+      "target_blob": "9c2c2cf23ae586b7702f06112c714189151135c1",
+      "source_words": 2224,
+      "slots": 201,
+      "references": 25,
+      "translation": "complete draft",
+      "same_editor_review": "contextual comparison against classic Markdown; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript",
+      "all_explicit_references_audit": "25 linked occurrences compared; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        1,
+        7,
+        49,
+        59,
+        70,
+        80,
+        92,
+        115,
+        163,
+        164
+      ],
+      "reference_discrepancies": 0,
+      "validation_status": "two-pass draft; final editorial acceptance pending"
+    }
+  ],
+  "validation": {
+    "publication": false,
+    "independent_review": false,
+    "previous_cohort_acceptance_pending": true,
+    "production_complete": false,
+    "structural_checks": "Passed for Lev.3: exact Markdown skeleton and ordered slot IDs, 201 unique nonempty slots, all 25 ordered reference destinations and anchors unchanged.",
+    "same_editor_comparison_complete_for_saved_chapters": true,
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated",
+    "osis_reinjection": "deferred",
+    "historical_witness_collation": "not performed"
+  },
+  "draft_totals": {
+    "chapters": 1,
+    "source_words": 2224,
+    "slots": 201,
+    "links": 25
+  }
+}
