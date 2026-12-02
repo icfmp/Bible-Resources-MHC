@@ -1,0 +1,65 @@
+{
+  "chapter": "Exod.26",
+  "headings": [
+    {
+      "slot": 35,
+      "level": 3,
+      "title": "The tabernacle as a movable dwelling"
+    },
+    {
+      "slot": 55,
+      "level": 3,
+      "title": "The inner curtains"
+    },
+    {
+      "slot": 104,
+      "level": 3,
+      "title": "The outer coverings"
+    },
+    {
+      "slot": 151,
+      "level": 3,
+      "title": "The supporting boards"
+    },
+    {
+      "slot": 200,
+      "level": 3,
+      "title": "The two veils"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 216,
+      "note": "Classic reads 'We have not boldness to enter into the holiest' in apparent contradiction to the context and Heb. 10:19. Negative retained; possibly 'now'. Historical witness and editorial decision required."
+    },
+    {
+      "slot": 125,
+      "note": "Isa. 6:5–6 matches the literal classic label, but the language of a defence and covert over dwellings points to Isa. 4:5–6. Unresolved pending witness collation."
+    },
+    {
+      "slot": 99,
+      "note": "Badgers' skins retained as Henry discusses this rendering explicitly in slots 111–112."
+    },
+    {
+      "slots": [
+        39,
+        104,
+        151,
+        174
+      ],
+      "note": "Authorial historical and construction conjectures retained."
+    }
+  ],
+  "source_reference_policy": "40 original link destinations retained; implicit allusions not exhaustively audited.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Exod.26",
+      "slot": 125,
+      "label": "Isa. 6:5–6",
+      "source_destination": "Isa.6.5-Isa.6.6",
+      "possible_destination": "Isa.4.5-Isa.4.6",
+      "status": "unresolved; investigate historical witness before any correction"
+    }
+  ]
+}

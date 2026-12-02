@@ -1,0 +1,42 @@
+{
+  "chapter": "Exod.27",
+  "headings": [
+    {
+      "slot": 34,
+      "level": 3,
+      "title": "The altar of burnt offering"
+    },
+    {
+      "slot": 53,
+      "level": 3,
+      "title": "Christ as the antitype of the altar"
+    },
+    {
+      "slot": 132,
+      "level": 3,
+      "title": "The courtyard"
+    },
+    {
+      "slot": 156,
+      "level": 3,
+      "title": "The continual burning of the lamps"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 35,
+      "note": "Classic label v. 1 targets Exod.27.1–2. The broader target includes the dimensions and is retained; no alteration proposed."
+    },
+    {
+      "slots": [
+        53,
+        132,
+        160
+      ],
+      "note": "Authorial typology and measurements retained, without historical or doctrinal harmonization."
+    }
+  ],
+  "source_reference_policy": "18 original link destinations retained; implicit allusions not exhaustively audited.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

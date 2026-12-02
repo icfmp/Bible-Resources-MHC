@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "ten complete drafts retained, Exodus 16–21 revised and Exodus 22–25 newly modernized and compared; final cohort acceptance pending",
+  "status": "twelve complete drafts retained, Exodus 16–21 revised and Exodus 22–27 newly modernized and compared; final cohort acceptance pending",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -730,6 +730,65 @@
           "note": "First-verse labels followed by etc. refer to larger existing ranges; no changes proposed."
         }
       ]
+    },
+    {
+      "chapter": "Exod.26",
+      "source_words": 2581,
+      "slots": 224,
+      "links": 40,
+      "corrected_slots": [
+        22,
+        27,
+        30,
+        34,
+        41,
+        72,
+        97,
+        104,
+        138,
+        150,
+        156,
+        163,
+        169,
+        187,
+        185,
+        220
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 216,
+          "note": "Classic 'We have not boldness' conflicts with context and Heb. 10:19. Negative retained; possibly 'now'; witness collation required."
+        },
+        {
+          "slot": 125,
+          "note": "Isa. 6:5–6 matches label but context points to Isa. 4:5–6; unresolved."
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.27",
+      "source_words": 1434,
+      "slots": 166,
+      "links": 18,
+      "corrected_slots": [
+        20,
+        24,
+        34,
+        44,
+        65,
+        132,
+        147,
+        156,
+        160
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 35,
+          "note": "Classic v. 1 targets vv. 1–2; retained."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -841,6 +900,14 @@
       "source_destination": "Heb.9.23",
       "possible_destination": "Heb.9.3",
       "status": "unresolved; investigate historical witness before any correction"
+    },
+    {
+      "chapter": "Exod.26",
+      "slot": 125,
+      "label": "Isa. 6:5–6",
+      "source_destination": "Isa.6.5-Isa.6.6",
+      "possible_destination": "Isa.4.5-Isa.4.6",
+      "status": "unresolved; investigate historical witness before any correction"
     }
   ],
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
@@ -852,7 +919,7 @@
     "links": 0,
     "corrected_slots": 0,
     "reference_repairs": 10,
-    "open_source_references": 3
+    "open_source_references": 4
   },
   "integration_pending": true,
   "previous_claims": {
