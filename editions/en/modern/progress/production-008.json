@@ -17,8 +17,8 @@
       "slots": 741,
       "references": 116,
       "phase": "first_pass_partial",
-      "processed_slots": 329,
-      "next_slot": 330,
+      "processed_slots": 507,
+      "next_slot": 508,
       "chapter_complete": false,
       "source_notes": [
         {
@@ -44,13 +44,17 @@
         {
           "slot": 129,
           "note": "Potential inversion in draft 'Did they not shrink ...' must be corrected against classic during comparison."
+        },
+        {
+          "slot": 400,
+          "note": "Classic 'put in into his heart' interpreted 'put it into Moses’ heart'."
         }
       ]
     }
   ],
   "next": {
     "chapter": "Exod.32",
-    "slot": 330,
+    "slot": 508,
     "phase": "first_pass"
   },
   "publication": false,
