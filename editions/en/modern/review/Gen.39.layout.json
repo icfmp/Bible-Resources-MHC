@@ -1,0 +1,91 @@
+{
+  "chapter": "Gen.39",
+  "headings": [
+    {
+      "slot": 48,
+      "level": 3,
+      "title": "Joseph in Potiphar's household"
+    },
+    {
+      "slot": 52,
+      "level": 4,
+      "title": "God prospers Joseph"
+    },
+    {
+      "slot": 57,
+      "level": 4,
+      "title": "His master's trust"
+    },
+    {
+      "slot": 73,
+      "level": 4,
+      "title": "Blessing for the household"
+    },
+    {
+      "slot": 102,
+      "level": 3,
+      "title": "The temptation"
+    },
+    {
+      "slot": 103,
+      "level": 4,
+      "title": "The beginnings of sin"
+    },
+    {
+      "slot": 115,
+      "level": 4,
+      "title": "Persistent temptation"
+    },
+    {
+      "slot": 125,
+      "level": 3,
+      "title": "Joseph's victory"
+    },
+    {
+      "slot": 126,
+      "level": 4,
+      "title": "The strength of the temptation"
+    },
+    {
+      "slot": 129,
+      "level": 4,
+      "title": "The strength of his resistance"
+    },
+    {
+      "slot": 130,
+      "level": 5,
+      "title": "Sound reason"
+    },
+    {
+      "slot": 161,
+      "level": 5,
+      "title": "Steadfast determination"
+    },
+    {
+      "slot": 181,
+      "level": 3,
+      "title": "The false accusation"
+    },
+    {
+      "slot": 221,
+      "level": 3,
+      "title": "Joseph in prison"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        102,
+        126,
+        181,
+        223
+      ],
+      "note": "Henry's conjectures and historical judgments retained as authorial statements."
+    },
+    {
+      "slot": 139,
+      "note": "Latin maxim and English explanation retained."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

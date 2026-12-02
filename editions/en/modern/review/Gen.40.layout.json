@@ -1,0 +1,59 @@
+{
+  "chapter": "Gen.40",
+  "headings": [
+    {
+      "slot": 31,
+      "level": 3,
+      "title": "Two prisoners entrusted to Joseph"
+    },
+    {
+      "slot": 100,
+      "level": 3,
+      "title": "God's providence in their dreams"
+    },
+    {
+      "slot": 103,
+      "level": 3,
+      "title": "The prisoners' distress"
+    },
+    {
+      "slot": 108,
+      "level": 3,
+      "title": "Joseph's compassion"
+    },
+    {
+      "slot": 116,
+      "level": 3,
+      "title": "The interpretation of the dreams"
+    },
+    {
+      "slot": 134,
+      "level": 3,
+      "title": "Joseph's request"
+    },
+    {
+      "slot": 159,
+      "level": 3,
+      "title": "The dreams fulfilled and Joseph forgotten"
+    },
+    {
+      "slot": 182,
+      "level": 3,
+      "title": "Joseph and Christ"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        31,
+        33,
+        131,
+        159,
+        171,
+        182
+      ],
+      "note": "Henry's conjectures, historical observations and typological attributions retained. Cupbearer replaces the older occupational title butler."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

@@ -1,0 +1,71 @@
+{
+  "chapter": "Gen.41",
+  "headings": [
+    {
+      "slot": 35,
+      "level": 3,
+      "title": "Waiting for God's time"
+    },
+    {
+      "slot": 83,
+      "level": 3,
+      "title": "Joseph recommended to Pharaoh"
+    },
+    {
+      "slot": 169,
+      "level": 3,
+      "title": "Pharaoh recounts the dreams"
+    },
+    {
+      "slot": 172,
+      "level": 3,
+      "title": "The meaning of the dreams"
+    },
+    {
+      "slot": 247,
+      "level": 3,
+      "title": "Joseph's wise advice"
+    },
+    {
+      "slot": 259,
+      "level": 3,
+      "title": "The honor given to Joseph"
+    },
+    {
+      "slot": 348,
+      "level": 3,
+      "title": "Joseph's family"
+    },
+    {
+      "slot": 363,
+      "level": 3,
+      "title": "The predictions fulfilled"
+    },
+    {
+      "slot": 386,
+      "level": 3,
+      "title": "Joseph's faithful stewardship"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        43,
+        169,
+        171,
+        177,
+        286,
+        294,
+        303,
+        304,
+        398
+      ],
+      "note": "Henry's theological position, historical observations, alternative readings and conjectures are preserved; the observations about rainfall, river levels and grain prices are not independently verified."
+    },
+    {
+      "slot": 274,
+      "note": "The classic reads 'Him commission'; rendered 'His commission' as an apparent transcription error."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

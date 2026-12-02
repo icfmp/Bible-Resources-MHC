@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "cohort": "production-005",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "in_progress",
+  "target_source_words": 60000,
+  "source_words_translated": 11492,
+  "source_words_final_reviewed": 0,
+  "completed_chapters": 3,
+  "partial_chapters": [],
+  "next": {
+    "chapter": "Gen.42",
+    "slot": 1,
+    "after": "Continue within the same fixed cohort 005 through Exod.2."
+  },
+  "publication": false,
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Gen.39",
+        "words": 3844,
+        "slots": 240,
+        "paragraphs": 20,
+        "references": 38,
+        "markdown_sha256": "1f25eed77c53b5f67b84821eb8523a52655dafe2e75e447a84c50539ff59ff75"
+      },
+      {
+        "chapter": "Gen.40",
+        "words": 2701,
+        "slots": 186,
+        "paragraphs": 12,
+        "references": 24,
+        "markdown_sha256": "82d1ce61f2912bacc4f799fdd9516101b4354828fb199eefc8e59dad72f76bf6"
+      },
+      {
+        "chapter": "Gen.41",
+        "words": 4947,
+        "slots": 403,
+        "paragraphs": 15,
+        "references": 58,
+        "markdown_sha256": "76ab5d5f9873713c9571061ed883787c1495d33b0b366e181bd64c7edffbdafe"
+      },
+      {
+        "chapter": "Gen.42",
+        "words": 4171,
+        "slots": 323,
+        "paragraphs": 22,
+        "references": 38,
+        "markdown_sha256": "95092c87fc452a5b2f785181391edf1c612bb3fc4aea0de8a1b357351b8decee"
+      },
+      {
+        "chapter": "Gen.43",
+        "words": 3652,
+        "slots": 269,
+        "paragraphs": 19,
+        "references": 29,
+        "markdown_sha256": "bddca37f40a1ff77dea55e2c3dafc16409bbd4840dc64d59aa810130b10e4a7d"
+      },
+      {
+        "chapter": "Gen.44",
+        "words": 3097,
+        "slots": 219,
+        "paragraphs": 13,
+        "references": 24,
+        "markdown_sha256": "8470ecd5750b32ffe10ea63ab31af131560c8410f13366f7b5d1ea0ded92d186"
+      },
+      {
+        "chapter": "Gen.45",
+        "words": 3831,
+        "slots": 256,
+        "paragraphs": 14,
+        "references": 39,
+        "markdown_sha256": "5e5de762f96d446138ec599eec527143523dbf29712567fba0de71a437936f1d"
+      },
+      {
+        "chapter": "Gen.46",
+        "words": 3668,
+        "slots": 251,
+        "paragraphs": 16,
+        "references": 31,
+        "markdown_sha256": "234c11e5fdb67ccc81f7c9977a6c451600ffde11e2d0e324e2b87fe7c2ebf506"
+      },
+      {
+        "chapter": "Gen.47",
+        "words": 4546,
+        "slots": 277,
+        "paragraphs": 21,
+        "references": 50,
+        "markdown_sha256": "176cbfab933d939d21441678166e0ac915cf59d0911df1fc61df7cbd48c2ce5a"
+      },
+      {
+        "chapter": "Gen.48",
+        "words": 3432,
+        "slots": 231,
+        "paragraphs": 13,
+        "references": 45,
+        "markdown_sha256": "cef23add1236e4f59afa0f2123df8cf7b31cc8ae89b6226a94bae64df48dff8f"
+      },
+      {
+        "chapter": "Gen.49",
+        "words": 7249,
+        "slots": 474,
+        "paragraphs": 27,
+        "references": 74,
+        "markdown_sha256": "e5e629679d3de3df7470a6963d7aad308a1ed6ccc7b69f1ee925b7bfb6706eb7"
+      },
+      {
+        "chapter": "Gen.50",
+        "words": 3805,
+        "slots": 212,
+        "paragraphs": 14,
+        "references": 38,
+        "markdown_sha256": "ef31fc0d52d49b8ae063d4f0e63126015b2cd6033df8fef479af8eaa22cb04a1"
+      },
+      {
+        "chapter": "Exod.1",
+        "words": 3881,
+        "slots": 262,
+        "paragraphs": 15,
+        "references": 50,
+        "markdown_sha256": "81b87b354a7a6659e38d6f6e8af5cc3ff6811995ca8a8d4e9fa585d336c8679f"
+      },
+      {
+        "chapter": "Exod.2",
+        "words": 6389,
+        "slots": 327,
+        "paragraphs": 26,
+        "references": 60,
+        "markdown_sha256": "8f17dda731f6a7026665fb177fe11f1829d55fa4818d97410616e1e44bf0dbef"
+      }
+    ],
+    "source_words": 59213,
+    "slots": 3930,
+    "paragraphs": 247,
+    "references": 598,
+    "first_excluded_article": {
+      "chapter": "Exod.3",
+      "words": 5408,
+      "slots": 308,
+      "paragraphs": 28,
+      "references": 62,
+      "markdown_sha256": "f5d502dbefbe849763bbc326e2da4166c585bafa2df11da9b0599491e3180af3"
+    },
+    "next_cohort_start": "Exod.3"
+  },
+  "completion_rule": "Complete all planned articles and comparative editorial and reference checks before certifying the cohort; partial checkpoint is not a completed cohort.",
+  "target_words": 10743,
+  "articles": [
+    {
+      "chapter": "Gen.39",
+      "source_blob": "fb30fa3b814d38bfba0c44921951c385fb56a99d",
+      "target_blob": "52bc30be107d6a843f6e4260fe0b1a206011b130",
+      "review_blob": "2ad656ff4ff2479ddf9c3132467236f31cabb136",
+      "layout_blob": "132bf2244059a6e3c49b9134f6e72f0b4f4f98ec",
+      "source_words": 3844,
+      "target_words": 3565,
+      "slots": 240,
+      "references": 38,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting and assembly; separate exhaustive editorial pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.40",
+      "source_blob": "663f26154e75d2690ddf4b79fe825dff5c204ed9",
+      "target_blob": "bc2b28ea8b6a25f1176a4647f304dfcac9957cfc",
+      "review_blob": "9b3be92317474c482ea2bbafb40fa6efff7e2b78",
+      "layout_blob": "cd3b6b41948ec1a325ddacd5cf33a711b18b0074",
+      "source_words": 2701,
+      "target_words": 2511,
+      "slots": 186,
+      "references": 24,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting and assembly; separate exhaustive editorial pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    },
+    {
+      "chapter": "Gen.41",
+      "source_blob": "9a1d17e4d5b42e6f5d3c9ddd60c1405794163bbb",
+      "target_blob": "dde3436211590c6f4a8eced4bb60d5297baa3c8c",
+      "review_blob": "cc7f459ae2e664f324c25dbff5317069b2a06550",
+      "layout_blob": "996d6507a22cddf41656c8b84ea5877e26b55791",
+      "source_words": 4947,
+      "target_words": 4667,
+      "slots": 403,
+      "references": 58,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting and assembly; separate exhaustive editorial pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
+    }
+  ],
+  "validation": {
+    "source_words": 11492,
+    "target_words": 10743,
+    "slots": 829,
+    "references": 120,
+    "source_skeleton": "unchanged in three aligned manuscripts",
+    "review_rendering": "three generated reading previews",
+    "semantic_review_limit": "Separate exhaustive comparative review and comprehensive reference audit pending",
+    "publication": false
+  }
+}
