@@ -4,25 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "six revised manuscripts and Exodus 22 first-pass manuscript saved; second pass and cohort acceptance pending",
+  "status": "seven complete drafts retained, Exodus 16–21 revised and Exodus 22 newly modernized and compared; final cohort acceptance pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.22",
-      "path": "editions/en/modern/partials/Exod.22.md",
-      "source_words": 3982,
-      "slots": 286,
-      "references": 49,
-      "phase": "first_pass_complete",
-      "chapter_complete": false
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.22",
+    "chapter": "Exod.23",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "source_words_translated": 34098,
@@ -445,6 +435,45 @@
       ],
       "reference_discrepancies": 1,
       "validation_status": "revised draft; final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.22",
+      "source_blob": "b29d4c9557f11a316f2ee7737f4ae87c05b4eb35",
+      "target_blob": "8cf1a962d6f253c7c2fc65986e7dd69cc9e606d1",
+      "review_blob": "c6b18a5ceba14d7a0dc1019f3e77f27646ee6a20",
+      "layout_blob": "1d63cf25462f0344ff6e202254bc73ae41c76659",
+      "source_words": 3982,
+      "slots": 286,
+      "references": 49,
+      "translation": "complete",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "one proposed repair; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        38,
+        39,
+        66,
+        72,
+        103,
+        122,
+        134,
+        148,
+        194,
+        196,
+        203,
+        213,
+        235,
+        261,
+        278,
+        279,
+        286
+      ],
+      "reference_discrepancies": 1,
+      "validation_status": "two-pass draft; final cohort acceptance pending"
     }
   ],
   "validation": {
@@ -459,6 +488,6 @@
     "reference_repairs_recorded": 8,
     "reference_repairs_applied": false,
     "open_source_references": 1,
-    "semantic_review_limit": "Renewed contextual comparisons and recorded corrections for Exodus 16–21; no final acceptance or independent review claimed."
+    "semantic_review_limit": "Contextual comparisons performed by same editor; no independent review or final acceptance claimed."
   }
 }

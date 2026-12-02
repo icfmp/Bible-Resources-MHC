@@ -1,0 +1,114 @@
+{
+  "chapter": "Exod.22",
+  "headings": [
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "Theft and restitution"
+    },
+    {
+      "slot": 73,
+      "level": 3,
+      "title": "Trespass by livestock"
+    },
+    {
+      "slot": 76,
+      "level": 3,
+      "title": "Damage by fire"
+    },
+    {
+      "slot": 136,
+      "level": 3,
+      "title": "Property entrusted to others"
+    },
+    {
+      "slot": 146,
+      "level": 3,
+      "title": "Loans"
+    },
+    {
+      "slot": 172,
+      "level": 3,
+      "title": "Marriage and compensation"
+    },
+    {
+      "slot": 177,
+      "level": 3,
+      "title": "Witchcraft"
+    },
+    {
+      "slot": 182,
+      "level": 3,
+      "title": "Bestiality"
+    },
+    {
+      "slot": 186,
+      "level": 3,
+      "title": "Idolatry"
+    },
+    {
+      "slot": 189,
+      "level": 3,
+      "title": "Oppression of the vulnerable"
+    },
+    {
+      "slot": 190,
+      "level": 3,
+      "title": "Treatment of strangers"
+    },
+    {
+      "slot": 199,
+      "level": 3,
+      "title": "Widows and fatherless children"
+    },
+    {
+      "slot": 244,
+      "level": 3,
+      "title": "Lending and interest"
+    },
+    {
+      "slot": 253,
+      "level": 3,
+      "title": "Respect for authority"
+    },
+    {
+      "slot": 271,
+      "level": 3,
+      "title": "Firstfruits"
+    },
+    {
+      "slot": 280,
+      "level": 3,
+      "title": "Holiness and diet"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 12,
+      "note": "The reference label covers verses 25–27 but the original destination includes only verse 25; proposed repair recorded."
+    },
+    {
+      "slot": 68,
+      "note": "The author's historical statement about English penal transportation and plantation slavery is retained; not a modern historical or legal endorsement."
+    },
+    {
+      "slot": 181,
+      "note": "Historical English criminal law and the author's theological argument preserved without updating or endorsing them."
+    },
+    {
+      "slot": 235,
+      "note": "Classic 'liquors' rendered 'liquid produce' in the firstfruits context."
+    }
+  ],
+  "source_reference_policy": "49 original link destinations retained; one proposed repair recorded; implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.22",
+      "slot": 12,
+      "label": "vv. 25–27",
+      "source_destination": "Exod.22.25",
+      "proposed_destination": "Exod.22.25-Exod.22.27",
+      "status": "proposed; not applied"
+    }
+  ]
+}

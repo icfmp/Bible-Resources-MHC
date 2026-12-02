@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "six complete drafts retained; renewed contextual comparison of Exodus 16–21 saved; source questions and cohort acceptance pending",
+  "status": "seven complete drafts retained, Exodus 16–21 revised and Exodus 22 newly modernized and compared; final cohort acceptance pending",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -522,6 +522,50 @@
         ],
         "independent": false
       }
+    },
+    {
+      "chapter": "Exod.22",
+      "source_words": 3982,
+      "slots": 286,
+      "links": 49,
+      "corrected_slots": [
+        38,
+        39,
+        66,
+        72,
+        103,
+        122,
+        134,
+        148,
+        194,
+        196,
+        203,
+        213,
+        235,
+        261,
+        278,
+        279,
+        286
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 12,
+          "note": "The reference label covers verses 25–27 but the original destination includes only verse 25; proposed repair recorded."
+        },
+        {
+          "slot": 68,
+          "note": "The author's historical statement about English penal transportation and plantation slavery is retained; not a modern historical or legal endorsement."
+        },
+        {
+          "slot": 181,
+          "note": "Historical English criminal law and the author's theological argument preserved without updating or endorsing them."
+        },
+        {
+          "slot": 235,
+          "note": "Classic 'liquors' rendered 'liquid produce' in the firstfruits context."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -591,6 +635,14 @@
       "source_destination": "Exod.21.26",
       "proposed_destination": "Exod.21.26-Exod.21.27",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.22",
+      "slot": 12,
+      "label": "vv. 25–27",
+      "source_destination": "Exod.22.25",
+      "proposed_destination": "Exod.22.25-Exod.22.27",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [
@@ -611,7 +663,7 @@
     "slots": 0,
     "links": 0,
     "corrected_slots": 0,
-    "reference_repairs": 8,
+    "reference_repairs": 9,
     "open_source_references": 1
   },
   "integration_pending": true,
