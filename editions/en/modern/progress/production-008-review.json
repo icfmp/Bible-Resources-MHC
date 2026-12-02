@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "cohort": "production-008",
+  "status": "Cohort 008 in progress; Exodus 29 two-pass draft saved; remaining thirteen articles pending",
+  "articles": [
+    {
+      "chapter": "Exod.29",
+      "source_words": 4398,
+      "slots": 447,
+      "links": 63,
+      "corrected_slots": [
+        26,
+        38,
+        80,
+        143,
+        170,
+        173,
+        189,
+        197,
+        198,
+        211,
+        238,
+        265,
+        279,
+        287,
+        301,
+        311,
+        324,
+        336,
+        340,
+        352,
+        367,
+        375,
+        386,
+        387,
+        410,
+        431,
+        432
+      ],
+      "source_notes": [
+        {
+          "slot": 301,
+          "note": "Classic 'taking the mat of his altar' provisionally rendered 'receiving the food of his altar'; likely 'meat', historical collation pending."
+        },
+        {
+          "slot": 197,
+          "note": "Clarified that the priest ordained on behalf of men is Aaron, not Moses, as the next clause requires. No change to source."
+        },
+        {
+          "slot": 375,
+          "note": "Clarified the antecedent of 'which renders us ... unworthy' as sin, not atonement."
+        },
+        {
+          "slot": 391,
+          "note": "Traditional measure 'tenth deal' rendered 'tenth measure'; no unit supplied."
+        },
+        {
+          "slot": 363,
+          "note": "Luke 11:20 label and context identify Luke 11:20, but source destination is Luke 21:20. Proposed repair, not applied."
+        },
+        {
+          "slots": [
+            6,
+            182,
+            357
+          ],
+          "note": "Preserved the first-verse label with following etc., the literal Hebrew gloss, and Henry's adaptation of Hebrews 9:14 without substituting a separate Bible translation."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "chapter": "Exod.29",
+      "slot": 363,
+      "label": "Luke 11:20",
+      "source_destination": "Luke.21.20",
+      "proposed_destination": "Luke.11.20",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": [],
+  "source_reference_policy": "Preserve all original destinations; proposals separately recorded.",
+  "independent_review": false,
+  "totals": {
+    "chapters": 0,
+    "source_words": 0,
+    "slots": 0,
+    "links": 0,
+    "corrected_slots": 0,
+    "reference_repairs": 1,
+    "open_source_references": 0
+  },
+  "draft_totals": {
+    "chapters": 1,
+    "source_words": 4398,
+    "slots": 447,
+    "links": 63
+  },
+  "integration_pending": true
+}

@@ -4,36 +4,16 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Fixed cohort 008; Exodus 29 first-pass manuscript saved; comparison pending",
+  "status": "Cohort 008 in progress; Exodus 29 two-pass draft saved; remaining thirteen articles pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
   "source_words_translated": 4398,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.29",
-      "path": "editions/en/modern/partials/Exod.29.md",
-      "source_words": 4398,
-      "slots": 447,
-      "references": 63,
-      "phase": "first_pass_complete",
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 301,
-          "note": "Classic reads 'taking the mat of his altar'; provisionally interpreted as food (possibly 'meat'); historical witness required."
-        },
-        {
-          "slot": 391,
-          "note": "Traditional measure 'tenth deal' rendered 'tenth measure'; avoid inferring a unit not given by the classic."
-        }
-      ]
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.29",
+    "chapter": "Exod.30",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "planned_scope": {
@@ -168,16 +148,66 @@
     "next_cohort_start": "Lev.3"
   },
   "completion_rule": "All planned articles modernized and separately comparatively reviewed; preserve source skeleton and reference audit; no intermediate OSIS or PR.",
-  "articles": [],
+  "articles": [
+    {
+      "chapter": "Exod.29",
+      "source_blob": "bc6da96ecbe214f2ecbd8db8c0378d2b554f34ca",
+      "target_blob": "d0c7ac352d9a63b0a12fbee1bcf3a7522e834e59",
+      "review_blob": "663dfdd24977f756554c1ed15b34612573a79923",
+      "layout_blob": "8dbe9d67758e6581c55c0965f4f651e593c00193",
+      "source_words": 4398,
+      "slots": 447,
+      "references": 63,
+      "translation": "complete draft",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "63 linked occurrences reviewed; 1 proposed destination repair; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        26,
+        38,
+        80,
+        143,
+        170,
+        173,
+        189,
+        197,
+        198,
+        211,
+        238,
+        265,
+        279,
+        287,
+        301,
+        311,
+        324,
+        336,
+        340,
+        352,
+        367,
+        375,
+        386,
+        387,
+        410,
+        431,
+        432
+      ],
+      "reference_discrepancies": 1,
+      "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
+    }
+  ],
   "validation": {
     "publication": false,
     "independent_review": false,
     "previous_cohort_acceptance_pending": true
   },
   "draft_totals": {
-    "chapters": 0,
-    "source_words": 0,
-    "slots": 0,
-    "links": 0
+    "chapters": 1,
+    "source_words": 4398,
+    "slots": 447,
+    "links": 63
   }
 }

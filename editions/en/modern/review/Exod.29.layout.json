@@ -1,0 +1,117 @@
+{
+  "chapter": "Exod.29",
+  "headings": [
+    {
+      "slot": 166,
+      "level": 3,
+      "title": "The consecration of the priests"
+    },
+    {
+      "slot": 168,
+      "level": 3,
+      "title": "The meaning of consecration"
+    },
+    {
+      "slot": 197,
+      "level": 3,
+      "title": "The minister of consecration"
+    },
+    {
+      "slot": 204,
+      "level": 3,
+      "title": "The place of consecration"
+    },
+    {
+      "slot": 212,
+      "level": 3,
+      "title": "The ceremonies of consecration"
+    },
+    {
+      "slot": 213,
+      "level": 3,
+      "title": "Washing"
+    },
+    {
+      "slot": 232,
+      "level": 3,
+      "title": "Holy garments"
+    },
+    {
+      "slot": 242,
+      "level": 3,
+      "title": "Anointing"
+    },
+    {
+      "slot": 255,
+      "level": 3,
+      "title": "Sacrifices"
+    },
+    {
+      "slot": 321,
+      "level": 3,
+      "title": "Seven days of consecration"
+    },
+    {
+      "slot": 334,
+      "level": 3,
+      "title": "Christ and the spiritual priesthood"
+    },
+    {
+      "slot": 367,
+      "level": 3,
+      "title": "The consecration of the altar"
+    },
+    {
+      "slot": 422,
+      "level": 3,
+      "title": "The daily sacrifices"
+    },
+    {
+      "slot": 432,
+      "level": 3,
+      "title": "God's promises of his presence"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 301,
+      "note": "Classic 'taking the mat of his altar' provisionally rendered 'receiving the food of his altar'; likely 'meat', historical collation pending."
+    },
+    {
+      "slot": 197,
+      "note": "Clarified that the priest ordained on behalf of men is Aaron, not Moses, as the next clause requires. No change to source."
+    },
+    {
+      "slot": 375,
+      "note": "Clarified the antecedent of 'which renders us ... unworthy' as sin, not atonement."
+    },
+    {
+      "slot": 391,
+      "note": "Traditional measure 'tenth deal' rendered 'tenth measure'; no unit supplied."
+    },
+    {
+      "slot": 363,
+      "note": "Luke 11:20 label and context identify Luke 11:20, but source destination is Luke 21:20. Proposed repair, not applied."
+    },
+    {
+      "slots": [
+        6,
+        182,
+        357
+      ],
+      "note": "Preserved the first-verse label with following etc., the literal Hebrew gloss, and Henry's adaptation of Hebrews 9:14 without substituting a separate Bible translation."
+    }
+  ],
+  "source_reference_policy": "63 linked occurrences retained; one proposed destination repair; implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.29",
+      "slot": 363,
+      "label": "Luke 11:20",
+      "source_destination": "Luke.21.20",
+      "proposed_destination": "Luke.11.20",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": []
+}
