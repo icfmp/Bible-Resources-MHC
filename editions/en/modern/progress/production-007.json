@@ -4,41 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 16 complete, Exodus 17 first pass complete, separate review pending",
+  "status": "partial cohort; Exodus 16–17 complete modernization and separate same-editor comparative pass; final integration, source collation and independent validation pending",
   "target_source_words": 60000,
-  "completed_chapters": 1,
-  "source_words_final_reviewed": 5189,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.17",
-      "path": "editions/en/modern/partials/Exod.17.md",
-      "first_pass_slots": 290,
-      "total_slots": 290,
-      "reference_occurrences_preserved": 59,
-      "source_skeleton": "full chapter comparison passed",
-      "comparative_review": "pending",
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 55,
-          "note": "Classic 'once before the were' rendered as 'once before they had been'; apparent transcription defect, witness collation pending."
-        },
-        {
-          "slot": 277,
-          "note": "Classic 'This is the meantime' interpreted as 'In the meantime'; apparent corruption, collation pending."
-        },
-        {
-          "slot": 290,
-          "note": "Classic 'Whoever make war ... them' modernized to singular verb without altering original plural object; review pending."
-        }
-      ],
-      "source_words": 4144
-    }
-  ],
+  "completed_chapters": 2,
+  "source_words_final_reviewed": 9333,
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.17",
+    "chapter": "Exod.18",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "source_words_translated": 9333,
@@ -194,18 +168,50 @@
         336
       ],
       "reference_discrepancies": 0
+    },
+    {
+      "chapter": "Exod.17",
+      "source_blob": "057208465e04db3b8d504fd85d5dea811a07c75c",
+      "target_blob": "41092bfd5b07c4b2b3477bf1ce871ffdfdee3c0f",
+      "review_blob": "5c907eaed035dd0f7be551429ad8f6c9705a6001",
+      "layout_blob": "2d32119706b63d719c70d94bb4398d625e067424",
+      "source_words": 4144,
+      "slots": 290,
+      "references": 59,
+      "translation": "complete",
+      "same_editor_review": "complete; separate comparison of all 290 slots against classic and targeted corrections",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "59 linked occurrences reviewed; 1 incorrect destination recorded; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true,
+      "review_corrected_slots": [
+        6,
+        59,
+        103,
+        108,
+        145,
+        150,
+        226,
+        237,
+        244,
+        289,
+        290
+      ],
+      "reference_discrepancies": 1
     }
   ],
   "validation": {
-    "source_words": 5189,
-    "slots": 390,
-    "references": 56,
-    "source_skeleton": "unchanged in completed manuscript",
-    "review_rendering": "one reading preview",
+    "source_words": 9333,
+    "slots": 680,
+    "references": 115,
+    "source_skeleton": "unchanged in two completed manuscripts",
+    "review_rendering": "two reading previews",
     "publication": false,
     "review_receipt": "editions/en/modern/progress/production-007-review.json",
-    "reviewed_chapters": 1,
-    "reference_repairs_recorded": 0,
+    "reviewed_chapters": 2,
+    "reference_repairs_recorded": 1,
     "reference_repairs_applied": false,
     "open_source_references": 0,
     "semantic_review_limit": "Separate same-editor comparative pass complete; independent review and source collation pending."

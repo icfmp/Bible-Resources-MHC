@@ -1,0 +1,109 @@
+{
+  "chapter": "Exod.17",
+  "headings": [
+    {
+      "slot": 55,
+      "level": 3,
+      "title": "Israel's lack of water"
+    },
+    {
+      "slot": 60,
+      "level": 3,
+      "title": "Discontent and distrust"
+    },
+    {
+      "slot": 89,
+      "level": 3,
+      "title": "Moses' response"
+    },
+    {
+      "slot": 106,
+      "level": 3,
+      "title": "God's gracious provision"
+    },
+    {
+      "slot": 144,
+      "level": 3,
+      "title": "Massah and Meribah"
+    },
+    {
+      "slot": 193,
+      "level": 3,
+      "title": "Amalek's attack"
+    },
+    {
+      "slot": 201,
+      "level": 3,
+      "title": "Israel's defence"
+    },
+    {
+      "slot": 202,
+      "level": 4,
+      "title": "Joshua's service"
+    },
+    {
+      "slot": 207,
+      "level": 4,
+      "title": "Moses' intercession"
+    },
+    {
+      "slot": 242,
+      "level": 3,
+      "title": "The defeat of Amalek"
+    },
+    {
+      "slot": 247,
+      "level": 3,
+      "title": "Memorials of the victory"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 55,
+      "note": "Classic 'once before the were' rendered as 'once before they had been'; apparent transcription defect, witness collation pending."
+    },
+    {
+      "slot": 277,
+      "note": "Classic 'This is the meantime' interpreted as 'In the meantime'; apparent corruption, collation pending."
+    },
+    {
+      "slots": [
+        289,
+        290
+      ],
+      "note": "Classic 'Whoever make war ... them' rendered 'Those who make war ... them' to preserve plural object and resolve grammatical discord."
+    },
+    {
+      "slot": 134,
+      "note": "The reference follows Isa. 43:20 and quotes the way in the wilderness from Isa. 43:19. Existing destination Exod.17.19 is invalid (chapter ends at 16). Proposed repair Isa.43.19; not applied to source or aligned manuscript."
+    },
+    {
+      "slots": [
+        115,
+        117,
+        124,
+        187,
+        196,
+        198,
+        231,
+        239,
+        259,
+        277,
+        280,
+        289
+      ],
+      "note": "Authorial historical conjectures, providential judgments, typology and alternate biblical reading retained as authorial content; not silently harmonized."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; 59 linked occurrences reviewed. One proposed destination repair recorded for final integration. Implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.17",
+      "slot": 134,
+      "label": "v. 19",
+      "source_destination": "Exod.17.19",
+      "proposed_destination": "Isa.43.19",
+      "status": "recorded for modern OSIS integration; not applied to source or aligned manuscript"
+    }
+  ]
+}

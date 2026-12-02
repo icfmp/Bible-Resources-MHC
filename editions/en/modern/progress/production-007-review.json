@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "cohort": "production-007",
-  "reviewed_commit": "0c203f86bc2304e35ce76ae6122f8eeb4f6c8856",
-  "status": "partial cohort; Exodus 16 complete separate same-editor comparative review of all 390 slots in context",
+  "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
+  "status": "partial cohort; Exodus 16–17 complete separate same-editor comparative review",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -58,19 +58,87 @@
           "note": "Authorial historical conjectures, medical speculation, sabbath teaching and typology retained; not silently updated or harmonized."
         }
       ]
+    },
+    {
+      "chapter": "Exod.17",
+      "source_words": 4144,
+      "slots": 290,
+      "links": 59,
+      "changed_slots_reviewed": 144,
+      "corrected_slots": [
+        6,
+        59,
+        103,
+        108,
+        145,
+        150,
+        226,
+        237,
+        244,
+        289,
+        290
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited; existing explicit linked references checked.",
+      "source_notes": [
+        {
+          "slot": 55,
+          "note": "Classic 'once before the were' rendered as 'once before they had been'; apparent transcription defect, witness collation pending."
+        },
+        {
+          "slot": 277,
+          "note": "Classic 'This is the meantime' interpreted as 'In the meantime'; apparent corruption, collation pending."
+        },
+        {
+          "slots": [
+            289,
+            290
+          ],
+          "note": "Classic 'Whoever make war ... them' rendered 'Those who make war ... them' to preserve plural object and resolve grammatical discord."
+        },
+        {
+          "slot": 134,
+          "note": "The reference follows Isa. 43:20 and quotes the way in the wilderness from Isa. 43:19. Existing destination Exod.17.19 is invalid (chapter ends at 16). Proposed repair Isa.43.19; not applied to source or aligned manuscript."
+        },
+        {
+          "slots": [
+            115,
+            117,
+            124,
+            187,
+            196,
+            198,
+            231,
+            239,
+            259,
+            277,
+            280,
+            289
+          ],
+          "note": "Authorial historical conjectures, providential judgments, typology and alternate biblical reading retained as authorial content; not silently harmonized."
+        }
+      ]
     }
   ],
-  "reference_repairs": [],
+  "reference_repairs": [
+    {
+      "chapter": "Exod.17",
+      "slot": 134,
+      "label": "v. 19",
+      "source_destination": "Exod.17.19",
+      "proposed_destination": "Isa.43.19",
+      "status": "recorded for modern OSIS integration; not applied to source or aligned manuscript"
+    }
+  ],
   "open_source_references": [],
-  "source_reference_policy": "Existing destinations unchanged; all 56 existing link labels and destinations compared. No explicit-reference repair proposed. Unlinked biblical allusions remain unchanged; final integration and source collation pending.",
+  "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
   "independent_review": false,
   "totals": {
-    "chapters": 1,
-    "source_words": 5189,
-    "slots": 390,
-    "links": 56,
-    "corrected_slots": 7,
-    "reference_repairs": 0,
+    "chapters": 2,
+    "source_words": 9333,
+    "slots": 680,
+    "links": 115,
+    "corrected_slots": 18,
+    "reference_repairs": 1,
     "open_source_references": 0
   },
   "integration_pending": true
