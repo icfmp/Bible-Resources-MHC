@@ -4,14 +4,31 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 16 complete modernization and separate same-editor comparative pass; final integration, source collation and independent validation pending",
+  "status": "partial cohort; Exodus 16 complete, Exodus 17 first pass partially complete",
   "target_source_words": 60000,
   "completed_chapters": 1,
   "source_words_final_reviewed": 5189,
-  "partial_chapters": [],
+  "partial_chapters": [
+    {
+      "chapter": "Exod.17",
+      "path": "editions/en/modern/partials/Exod.17.md",
+      "first_pass_slots": 150,
+      "total_slots": 290,
+      "reference_occurrences_preserved": 35,
+      "source_skeleton": "prefix comparison passed",
+      "comparative_review": "pending",
+      "chapter_complete": false,
+      "source_notes": [
+        {
+          "slot": 55,
+          "note": "Classic 'once before the were' rendered as 'once before they had been'; apparent transcription defect, witness collation pending."
+        }
+      ]
+    }
+  ],
   "next": {
     "chapter": "Exod.17",
-    "slot": 1,
+    "slot": 151,
     "phase": "first_pass"
   },
   "publication": false,
