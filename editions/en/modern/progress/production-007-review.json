@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "Exodus 18 two-pass receipt; prior Exodus 16–17 completion claims superseded, rework receipts retained",
+  "status": "Exodus 18–19 two-pass receipts; prior Exodus 16–17 completion claims superseded, rework receipts retained",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -172,6 +172,83 @@
           "note": "Authorial chronology, conjectural identification, ecclesiology and political interpretation preserved."
         }
       ]
+    },
+    {
+      "chapter": "Exod.19",
+      "source_words": 4684,
+      "slots": 440,
+      "links": 78,
+      "changed_slots_reviewed": 205,
+      "corrected_slots": [
+        55,
+        73,
+        82,
+        92,
+        104,
+        115,
+        135,
+        146,
+        151,
+        172,
+        207,
+        209,
+        231,
+        275,
+        360,
+        384,
+        411
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 104,
+          "note": "Classic 'a high hand an out-stretched arm'; conjunction interpreted as missing."
+        },
+        {
+          "slot": 429,
+          "note": "Classic 'Moses and Aaron on'; read as 'only', pending collation."
+        },
+        {
+          "slot": 148,
+          "note": "Classic label Tit. ii. 14 leads to Titus.2.4; proposed destination Titus.2.14."
+        },
+        {
+          "slot": 382,
+          "note": "Classic label Psalm 114:4, 7 contains two nonconsecutive verses, but link covers only verse 4. Preserve source occurrence; represent both destinations at integration without broadening to unrelated intermediate verses."
+        },
+        {
+          "slot": 431,
+          "note": "Classic label Deut. iv. 5 does not match quotation 'saw no manner of similitude'; Deut. 4:15 is the likely intended destination; document as unresolved source reference rather than silently correct."
+        },
+        {
+          "slot": 16,
+          "note": "Label ver. 21 followed by &c.; target range 21–25 covers closing section."
+        },
+        {
+          "slots": [
+            59,
+            63,
+            65,
+            95,
+            101,
+            103,
+            111,
+            133,
+            145,
+            157,
+            163,
+            235,
+            283,
+            348,
+            363,
+            398,
+            420,
+            423,
+            429
+          ],
+          "note": "Authorial chronology, historical and geographical claims, natural-history illustration, typology, doctrinal distinctions and conjectures preserved."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -190,19 +267,47 @@
       "source_destination": "1Pet.2.13",
       "proposed_destination": "1Pet.2.13-1Pet.2.14",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.19",
+      "slot": 148,
+      "label": "Titus 2:14",
+      "source_destination": "Titus.2.4",
+      "proposed_destination": "Titus.2.14",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.19",
+      "slot": 382,
+      "label": "Ps. 114:4, 7",
+      "source_destination": "Ps.114.4",
+      "proposed_destinations": [
+        "Ps.114.4",
+        "Ps.114.7"
+      ],
+      "status": "proposed; verify supported noncontiguous representation; not applied"
     }
   ],
-  "open_source_references": [],
+  "open_source_references": [
+    {
+      "chapter": "Exod.19",
+      "slot": 431,
+      "label": "Deut. 4:5",
+      "source_destination": "Deut.4.5",
+      "possible_destination": "Deut.4.15",
+      "status": "unresolved; investigate historical witness and authorize correction"
+    }
+  ],
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
   "independent_review": false,
   "totals": {
-    "chapters": 1,
-    "source_words": 4444,
-    "slots": 338,
-    "links": 58,
-    "corrected_slots": 13,
-    "reference_repairs": 2,
-    "open_source_references": 0
+    "chapters": 2,
+    "source_words": 9128,
+    "slots": 778,
+    "links": 136,
+    "corrected_slots": 30,
+    "reference_repairs": 4,
+    "open_source_references": 1
   },
   "integration_pending": true,
   "previous_claims": {

@@ -4,37 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 19 first pass complete, separate review pending",
+  "status": "partial cohort; Exodus 18–19 complete two-pass production; Exodus 16–17 reworked drafts remain separately flagged; final integration, source collation and independent review pending",
   "target_source_words": 60000,
-  "completed_chapters": 1,
-  "source_words_final_reviewed": 4444,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.19",
-      "path": "editions/en/modern/partials/Exod.19.md",
-      "first_pass_slots": 440,
-      "total_slots": 440,
-      "source_words": 4684,
-      "reference_occurrences_preserved": 78,
-      "source_skeleton": "passed",
-      "comparative_review": "pending",
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 104,
-          "note": "Classic 'a high hand an out-stretched arm'; conjunction interpreted as missing."
-        },
-        {
-          "slot": 429,
-          "note": "Classic 'Moses and Aaron on'; read as 'only', pending collation."
-        }
-      ]
-    }
-  ],
+  "completed_chapters": 2,
+  "source_words_final_reviewed": 9128,
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.19",
+    "chapter": "Exod.20",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "source_words_translated": 18461,
@@ -260,20 +238,58 @@
         316
       ],
       "reference_discrepancies": 1
+    },
+    {
+      "chapter": "Exod.19",
+      "source_blob": "bf0917a7e853b96a206f8f2fd31d703a9452012e",
+      "target_blob": "fd41b441d27650bf787523fd733d7b32137c59ea",
+      "review_blob": "fecaa03b0599f13842d2f1922f741c50cd23f6a1",
+      "layout_blob": "662e3e5e692d69e7c17709e16c43fed7c92be94f",
+      "source_words": 4684,
+      "slots": 440,
+      "references": 78,
+      "translation": "complete",
+      "same_editor_review": "complete; separate full comparison in original Markdown blocks",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "78 linked occurrences reviewed; 2 proposed repairs and 1 unresolved source reference; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": true,
+      "review_corrected_slots": [
+        55,
+        73,
+        82,
+        92,
+        104,
+        115,
+        135,
+        146,
+        151,
+        172,
+        207,
+        209,
+        231,
+        275,
+        360,
+        384,
+        411
+      ],
+      "reference_discrepancies": 3
     }
   ],
   "validation": {
-    "source_words": 4444,
-    "slots": 338,
-    "references": 58,
+    "source_words": 9128,
+    "slots": 778,
+    "references": 136,
     "source_skeleton": "both revised manuscripts preserve original structural skeleton and existing reference destinations",
     "review_rendering": "two reading previews",
     "publication": false,
     "review_receipt": "editions/en/modern/progress/production-007-review.json",
-    "reviewed_chapters": 1,
-    "reference_repairs_recorded": 2,
+    "reviewed_chapters": 2,
+    "reference_repairs_recorded": 4,
     "reference_repairs_applied": false,
-    "open_source_references": 0,
-    "semantic_review_limit": "Exodus 18 complete separate same-editor comparison. Exodus 16–17 completion status remains withdrawn. No independent review claimed."
+    "open_source_references": 1,
+    "semantic_review_limit": "Exodus 18–19 complete separate same-editor comparison. Exodus 16–17 completion status remains withdrawn. No independent review claimed."
   }
 }

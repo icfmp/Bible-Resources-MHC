@@ -1,0 +1,147 @@
+{
+  "chapter": "Exod.19",
+  "headings": [
+    {
+      "slot": 55,
+      "level": 3,
+      "title": "The date and place of the covenant"
+    },
+    {
+      "slot": 66,
+      "level": 3,
+      "title": "The covenant and its promises"
+    },
+    {
+      "slot": 169,
+      "level": 3,
+      "title": "Israel accepts the covenant"
+    },
+    {
+      "slot": 216,
+      "level": 3,
+      "title": "God announces his coming"
+    },
+    {
+      "slot": 246,
+      "level": 3,
+      "title": "Preparation for God's coming"
+    },
+    {
+      "slot": 343,
+      "level": 3,
+      "title": "The day of the Lord"
+    },
+    {
+      "slot": 349,
+      "level": 4,
+      "title": "God the preacher"
+    },
+    {
+      "slot": 367,
+      "level": 4,
+      "title": "The mountain as his throne"
+    },
+    {
+      "slot": 391,
+      "level": 4,
+      "title": "The summons to the congregation"
+    },
+    {
+      "slot": 404,
+      "level": 4,
+      "title": "Moses gathers the hearers"
+    },
+    {
+      "slot": 407,
+      "level": 4,
+      "title": "Thunder and lightning"
+    },
+    {
+      "slot": 411,
+      "level": 4,
+      "title": "Reverence and the boundaries"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 104,
+      "note": "Classic 'a high hand an out-stretched arm'; conjunction interpreted as missing."
+    },
+    {
+      "slot": 429,
+      "note": "Classic 'Moses and Aaron on'; read as 'only', pending collation."
+    },
+    {
+      "slot": 148,
+      "note": "Classic label Tit. ii. 14 leads to Titus.2.4; proposed destination Titus.2.14."
+    },
+    {
+      "slot": 382,
+      "note": "Classic label Psalm 114:4, 7 contains two nonconsecutive verses, but link covers only verse 4. Preserve source occurrence; represent both destinations at integration without broadening to unrelated intermediate verses."
+    },
+    {
+      "slot": 431,
+      "note": "Classic label Deut. iv. 5 does not match quotation 'saw no manner of similitude'; Deut. 4:15 is the likely intended destination; document as unresolved source reference rather than silently correct."
+    },
+    {
+      "slot": 16,
+      "note": "Label ver. 21 followed by &c.; target range 21–25 covers closing section."
+    },
+    {
+      "slots": [
+        59,
+        63,
+        65,
+        95,
+        101,
+        103,
+        111,
+        133,
+        145,
+        157,
+        163,
+        235,
+        283,
+        348,
+        363,
+        398,
+        420,
+        423,
+        429
+      ],
+      "note": "Authorial chronology, historical and geographical claims, natural-history illustration, typology, doctrinal distinctions and conjectures preserved."
+    }
+  ],
+  "source_reference_policy": "Existing 78 link destinations unchanged; two proposed repairs and one unresolved source reference recorded. Implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.19",
+      "slot": 148,
+      "label": "Titus 2:14",
+      "source_destination": "Titus.2.4",
+      "proposed_destination": "Titus.2.14",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.19",
+      "slot": 382,
+      "label": "Ps. 114:4, 7",
+      "source_destination": "Ps.114.4",
+      "proposed_destinations": [
+        "Ps.114.4",
+        "Ps.114.7"
+      ],
+      "status": "proposed; verify supported noncontiguous representation; not applied"
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Exod.19",
+      "slot": 431,
+      "label": "Deut. 4:5",
+      "source_destination": "Deut.4.5",
+      "possible_destination": "Deut.4.15",
+      "status": "unresolved; investigate historical witness and authorize correction"
+    }
+  ]
+}
