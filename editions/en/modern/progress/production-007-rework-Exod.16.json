@@ -178,6 +178,16 @@
       "slot": 390,
       "before": "Christ in the word is to be applied to the soul, and the means of grace are to be used. Every one of us must gather for ourselves, and gather in the morning of our opportunities, which, if we let them slip, may leave it too late to gather. The manna they gathered was not to be hoarded up, but eaten; those who have received Christ must live upon him by faith and not receive his grace in vain. There was manna enough for all, enough for each, and none had too much; so in Christ there is complete sufficiency and no excess. But those who ate manna grew hungry again, died at last, and with many of them God was not well pleased; whereas those who feed on Christ by faith shall never hunger and shall die no more, and with them God will be forever well pleased. May the Lord evermore give us this bread!",
       "after": "Christ in the word is to be applied to the soul, and the means of grace are to be used. Every one of us must gather for ourselves, and gather in the morning of our opportunities, which, if we let them slip, may leave it too late to gather. The manna they gathered was not to be hoarded up, but eaten; those who have received Christ must live upon him by faith and not receive his grace in vain. There was manna enough for all, enough for each, and none had too much; so in Christ there is complete sufficiency and nothing superfluous. But those who ate manna grew hungry again, died at last, and with many of them God was not well pleased; whereas those who feed on Christ by faith shall never hunger and shall die no more, and with them God will be forever well pleased. May the Lord evermore give us this bread!"
+    },
+    {
+      "slot": 26,
+      "before": "And the children of Israel said to them, Would to God we had died by the hand of the",
+      "after": "And the children of Israel said to them, We wish to God we had died by the hand of the"
+    },
+    {
+      "slot": 223,
+      "before": "enough is as good as a feast, and more than enough is as harmful as a surfeit. Those who have most have, for themselves, only food, clothing, and merriment; and those who have least generally have these too, so that",
+      "after": "enough is as good as a feast, and more than enough is as bad as eating to excess. Those who have most have, for themselves, only food, clothing, and merriment; and those who have least generally have these too, so that"
     }
   ],
   "remaining": [
@@ -191,5 +201,38 @@
     "slots": 390,
     "linked_destinations_preserved": 56
   },
-  "source_modified": false
+  "source_modified": false,
+  "latest_rework_base": "56f720430a573348f1b02b3ce7377cd07a5b49b6",
+  "witness_investigation": {
+    "kind": "preliminary textual extraction, not visual inspection",
+    "url": "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Exodus.pdf#page=60",
+    "pdf_page": 60,
+    "readings": [
+      {
+        "slot": 319,
+        "classic": "kept of for",
+        "witness": "kept for",
+        "status": "textual corroboration only"
+      },
+      {
+        "slot": 336,
+        "classic": "on he seventh day",
+        "witness": "on the seventh day",
+        "status": "textual corroboration only"
+      },
+      {
+        "slot": 374,
+        "classic": "gratefully to won",
+        "witness": "gratefully to own",
+        "status": "textual corroboration only"
+      },
+      {
+        "slot": 390,
+        "classic": "the morning of our opportunities",
+        "witness": "the morning of our days, the morning of our opportunities",
+        "status": "additional variant in witness; do not restore without edition comparison and approval"
+      }
+    ],
+    "limitations": "PDF screenshot attempts failed; original indexed 1828 facsimile frames not accessible via current web access. Edition identity of the external PDF not established. No change to classic authorized."
+  }
 }

@@ -4,7 +4,7 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "reopened: previous editorial completion claims withdrawn; Exodus 16–17 retained as complete drafts, not accepted as validated production",
+  "status": "reopened: both complete drafts compared again in continuous original Markdown blocks; contextual revisions saved; new acceptance gates not yet met",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
@@ -12,7 +12,7 @@
   "next": {
     "chapter": "Exod.16",
     "slot": 1,
-    "phase": "renewed_contextual_editorial_pass"
+    "phase": "renewed_full_comparison_and_source_variant_resolution"
   },
   "publication": false,
   "source_words_translated": 9333,
@@ -144,8 +144,8 @@
     {
       "chapter": "Exod.16",
       "source_blob": "3371ade38bcf0241fe1f9737288118fd8afb9ba9",
-      "target_blob": "528c88e38192ae671719a7272b59b0f1f1ff3a10",
-      "review_blob": "4c3bdff847b1839c9547e0c62cbfb972970b4d36",
+      "target_blob": "dca139124b12f1ddf4704cead258a729d2f7228c",
+      "review_blob": "998a9cda6999e114cb1cc97546093e8aace7ae7e",
       "layout_blob": "f8acae80187623a4a4c3f8049f1820d8dc0d53f0",
       "source_words": 5189,
       "slots": 390,
@@ -174,8 +174,8 @@
     {
       "chapter": "Exod.17",
       "source_blob": "057208465e04db3b8d504fd85d5dea811a07c75c",
-      "target_blob": "41092bfd5b07c4b2b3477bf1ce871ffdfdee3c0f",
-      "review_blob": "5c907eaed035dd0f7be551429ad8f6c9705a6001",
+      "target_blob": "6048c8af14ffa0ba1592b2e1ee55507fb79bb3eb",
+      "review_blob": "379b12e21bad803dc56f896ba8431bb1d4858549",
       "layout_blob": "2d32119706b63d719c70d94bb4398d625e067424",
       "source_words": 4144,
       "slots": 290,
@@ -202,14 +202,15 @@
         290
       ],
       "reference_discrepancies": 1,
-      "validation_status": "not accepted"
+      "validation_status": "not accepted",
+      "rework_receipt": "editions/en/modern/progress/production-007-rework-Exod.17.json"
     }
   ],
   "validation": {
     "source_words": 0,
     "slots": 680,
     "references": 115,
-    "source_skeleton": "previous structural checks retained; Exodus 16 rework skeleton checked",
+    "source_skeleton": "both revised manuscripts preserve original structural skeleton and existing reference destinations",
     "review_rendering": "two reading previews",
     "publication": false,
     "review_receipt": "editions/en/modern/progress/production-007-review.json",
@@ -217,6 +218,6 @@
     "reference_repairs_recorded": 1,
     "reference_repairs_applied": false,
     "open_source_references": 0,
-    "semantic_review_limit": "Previous completion claim withdrawn. Contextual rework and new full comparative review, reference anchoring and source-variant investigations pending."
+    "semantic_review_limit": "Both contextual rework drafts saved. No new complete two-pass acceptance, exhaustive semantic reference audit or visual witness collation claimed."
   }
 }

@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "cohort": "production-007",
+  "chapter": "Exod.17",
+  "base_commit": "56f720430a573348f1b02b3ce7377cd07a5b49b6",
+  "status": "rework draft; not accepted as a completed two-pass translation",
+  "method": "Read all seventeen original Markdown blocks (including two original titles) as continuous text against the classic source. Record contextual changes, retain original anchors and references.",
+  "reviewed_block_ranges": [
+    [
+      1,
+      19
+    ],
+    [
+      20,
+      22
+    ],
+    [
+      23,
+      54
+    ],
+    [
+      55,
+      59
+    ],
+    [
+      60,
+      88
+    ],
+    [
+      89,
+      105
+    ],
+    [
+      106,
+      143
+    ],
+    [
+      144,
+      150
+    ],
+    [
+      151,
+      153
+    ],
+    [
+      154,
+      186
+    ],
+    [
+      187,
+      192
+    ],
+    [
+      193,
+      200
+    ],
+    [
+      201,
+      201
+    ],
+    [
+      202,
+      206
+    ],
+    [
+      207,
+      241
+    ],
+    [
+      242,
+      246
+    ],
+    [
+      247,
+      290
+    ]
+  ],
+  "changes": [
+    {
+      "slot": 24,
+      "before": "And all the congregation of the children of Israel journeyed from the wilderness of Sin, by their stages, according to the commandment of the",
+      "after": "And all the congregation of the children of Israel journeyed from the wilderness of Sin, in successive stages, according to the commandment of the"
+    },
+    {
+      "slot": 36,
+      "before": "this",
+      "after": "it"
+    },
+    {
+      "slot": 38,
+      "before": "you have brought us up out of Egypt, to kill us and our children and our livestock with thirst?",
+      "after": "you have brought us up out of Egypt to kill us and our children and our livestock with thirst?"
+    },
+    {
+      "slot": 42,
+      "before": ", saying, What shall I do with this people? They are almost ready to stone me.",
+      "after": ", saying, What am I to do with these people? They are almost ready to stone me."
+    },
+    {
+      "slot": 64,
+      "before": "If they had no water to drink, they necessarily thirsted; but this indicates not only that they lacked water and felt the hardship of that lack, but that their passion intensified their appetites, and they were violent and impatient in their desire; their thirst drove them to outrageous behaviour. Natural desires, even those that are most intense, need to be kept under the restraint and control of religion and reason. See what language this excessive desire produced. 1. They challenged Moses to supply them (",
+      "after": "If they had no water to drink, they were bound to be thirsty; but this indicates not only that they lacked water and felt the hardship it caused, but that their passion intensified their appetites, and they were violent and impatient in their desire; their thirst drove them to outrageous behaviour. Natural desires, even those that are most intense, need to be kept under the restraint and control of religion and reason. See what language this excessive desire produced. 1. They challenged Moses to supply them ("
+    },
+    {
+      "slot": 68,
+      "before": "demanding it as a debt, and strongly suspecting that he was unable to pay it. Because they had been supplied with bread, they insist that they must be supplied with water too. Indeed, to those who by faith and prayer live a life of dependence on God, one favour is a pledge of another and may be humbly pleaded; but the unthankful and unbelieving have reason to think that abusing former favours forfeits further favours:",
+      "after": "demanding it as something owed to them, and strongly suspecting that he could not meet that obligation. Because they had been supplied with bread, they insist that they must be supplied with water too. Indeed, to those who by faith and prayer live a life of dependence on God, one favour is a pledge of another and may be humbly pleaded; but the unthankful and unbelieving have reason to think that abusing former favours forfeits further favours:"
+    },
+    {
+      "slot": 86,
+      "before": "which means not only a distrust of God in general, but a distrust of him after they had received such proofs of his power and goodness to confirm his promise. In effect, they suppose that Moses was an impostor, Aaron a deceiver, the pillar of cloud and fire a mere fraud and illusion that deceived their senses, that long series of miracles which had rescued them, served them, and fed them a succession of deceptions, and the promise of Canaan a cruel joke played on them. It was all so, if",
+      "after": "which means not only a distrust of God in general, but a distrust of him after they had received such proofs of his power and goodness to confirm his promise. In effect, they suppose that Moses was an impostor, Aaron a deceiver, the pillar of cloud and fire a mere fraud and illusion that deceived their senses, that long series of miracles which had rescued them, served them, and fed them a succession of deceptions, and the promise of Canaan a mockery of their hopes. It was all so, if"
+    },
+    {
+      "slot": 95,
+      "before": "He showed them whom their complaints were directed against, and that the accusations they cast on him fell on God himself:",
+      "after": "He showed them whom their complaints really implicated, and that the accusations they cast on him fell on God himself:"
+    },
+    {
+      "slot": 108,
+      "before": ". He commands Moses to go ahead of the people and expose himself to danger at his post, though they spoke of stoning him. He must take his rod with him, not (as God might justly have commanded) to summon some plague to chastise them for their distrust and complaining, but to bring water to supply their need. Oh, the wonderful patience and forbearance of God towards sinners who provoke him! He loads with benefits those who burden him with their sins, sustains those who are at war with him, and extends the hand of his generosity to those who lift up their heel against him. Thus he teaches us, if our enemy is hungry, to feed him, and if he is thirsty, as Israel was now,",
+      "after": ". He commands Moses to go ahead of the people and risk his own safety in carrying out his duty, though they spoke of stoning him. He must take his rod with him, not (as God might justly have commanded) to summon some plague to chastise them for their distrust and complaining, but to bring water to supply their need. Oh, the wonderful patience and forbearance of God towards sinners who provoke him! He loads with benefits those who burden him with their sins, sustains those who are at war with him, and extends the hand of his generosity to those who lift up their heel against him. Thus he teaches us, if our enemy is hungry, to feed him, and if he is thirsty, as Israel was now,"
+    },
+    {
+      "slot": 120,
+      "before": ". God showed the care he took of his people in giving them water when they lacked it; he showed his power in bringing the water out of a rock; and he honoured Moses by appointing that the water should flow out when he struck the rock. This fine water that came out of the rock is called",
+      "after": ". God showed the care he took of his people in giving them water when they lacked it; he showed his power in bringing the water out of a rock; and he honoured Moses by appointing that the water should flow out when he struck the rock. This pleasant water that came out of the rock is called"
+    },
+    {
+      "slot": 128,
+      "before": ". Let this direct us to live in dependence, 1. On God's providence, even in the greatest hardships and difficulties. God can open springs to supply us where we least expect them,",
+      "after": ". Let this teach us to live in dependence, 1. On God's providence, even in the greatest hardships and difficulties. God can open springs to supply us where we least expect them,"
+    },
+    {
+      "slot": 155,
+      "before": "Then came Amalek, and fought with Israel in Rephidim.",
+      "after": "Then Amalek came and fought against Israel in Rephidim."
+    },
+    {
+      "slot": 173,
+      "before": "a memorial in a book, and recount",
+      "after": "a memorial in a book, and repeat"
+    },
+    {
+      "slot": 175,
+      "before": "in the hearing of Joshua; for I will utterly blot out the remembrance of Amalek from under heaven.",
+      "after": "to Joshua; for I will utterly blot out the remembrance of Amalek from under heaven."
+    },
+    {
+      "slot": 193,
+      "before": "I. Amalek's attempt: They",
+      "after": "I. Amalek's attack: They"
+    },
+    {
+      "slot": 196,
+      "before": ". The Amalekites were the descendants of Esau, who hated Jacob because of the birthright and blessing; and this was an expression of that hereditary enmity, a malice that ran in the blood, and perhaps was now intensified by the movement of the promise towards its fulfilment. Consider this, 1. As Israel's affliction. They had been quarrelling with Moses (",
+      "after": ". The Amalekites were the descendants of Esau, who hated Jacob because of the birthright and blessing; and this was an act of that inherited hostility, a malice that ran in the blood, and perhaps was now intensified by the progress towards the fulfilment of the promise. Consider this, 1. As Israel's affliction. They had been quarrelling with Moses ("
+    },
+    {
+      "slot": 202,
+      "before": "1. The post assigned to Joshua, of whom this is the first mention. He is appointed commander-in-chief in this expedition, so that he might be trained for the services intended for him after the death of Moses, and be a",
+      "after": "1. The post assigned to Joshua, of whom this is the first mention. He is appointed commander-in-chief in this expedition, so that he might be trained for the duties for which he was destined after the death of Moses, and be a"
+    },
+    {
+      "slot": 206,
+      "before": ". When the Egyptians pursued them, Israel had to stand still and see what God would do; but now they were required to exert themselves. Note, God is to be trusted while we make use of means.",
+      "after": ". When the Egyptians pursued them, Israel had to stand still and see what God would do; but now they were required to exert themselves. Note, We must trust God while making use of the means available to us."
+    },
+    {
+      "slot": 207,
+      "before": "2. The post assumed by Moses:",
+      "after": "2. The position Moses took:"
+    },
+    {
+      "slot": 225,
+      "before": "We do not find that Joshua's hands were heavy in fighting, but Moses' hands were heavy in praying. The more spiritual any service is, the more liable we are to fail and grow weary in it. The work of prayer, if done with due intensity of mind and vigour of affection, will be found to be hard work, and, though",
+      "after": "We do not find that Joshua's hands were heavy in fighting, but Moses' hands were heavy in praying. The more spiritual any service is, the more liable we are to fail and grow weary in it. The work of prayer, if done with the proper concentration of mind and fervour of affection, will be found to be hard work, and, though"
+    },
+    {
+      "slot": 231,
+      "before": "in prayer (so the Chaldee explains it)",
+      "after": "in prayer (so the Chaldean translation explains it)"
+    },
+    {
+      "slot": 237,
+      "before": "To convince Israel that the hand of Moses (with whom they had just been quarrelling) contributed more to their safety than their own hands, and his rod more than their sword, their success rises and falls as Moses raises or lowers his hands. It seems that the balance wavered for some time before it turned in Israel's favour. Even the best cause must expect disappointments to temper its successes; though the battle is the Lord's, Amalek may prevail for a time. The reason was that Moses lowered his hands. Note, The church's cause is commonly more or less successful according as the church's friends are more or less strong in faith and fervent in prayer. (3.) The care taken to support Moses. When he could no longer stand, he sat down, not in a ceremonial chair, but on a stone (",
+      "after": "To convince Israel that the hand of Moses (with whom they had just been quarrelling) contributed more to their safety than their own hands, and his rod more than their sword, their success rises and falls as Moses raises or lowers his hands. It seems that the balance wavered for some time before it turned in Israel's favour. Even the best cause must expect disappointments mixed in with its successes; though the battle is the Lord's, Amalek may prevail for a time. The reason was that Moses lowered his hands. Note, The church's cause is commonly more or less successful according as the church's friends are more or less strong in faith and fervent in prayer. (3.) The care taken to support Moses. When he could no longer stand, he sat down, not in a ceremonial chair, but on a stone ("
+    },
+    {
+      "slot": 241,
+      "before": "and though it was with much difficulty that he held out, yet his willing mind was accepted. No doubt it was a great encouragement to the people to see Joshua before them on the battlefield and Moses above them on the top of the hill. Christ is both to us—our Joshua, the captain of our salvation who fights our battles, and our Moses, who in heaven ever lives to make intercession, so that our faith may not fail.",
+      "after": "and though it was with much difficulty that he held out, yet his willingness was accepted. No doubt it was a great encouragement to the people to see Joshua before them on the battlefield and Moses above them on the top of the hill. Christ is both to us—our Joshua, the captain of our salvation who fights our battles, and our Moses, who in heaven ever lives to make intercession, so that our faith may not fail."
+    },
+    {
+      "slot": 247,
+      "before": "IV. The memorials of this victory set up. 1. Moses took care that God should have the glory of it (",
+      "after": "IV. The memorials erected for this victory. 1. Moses took care that God should have the glory of it ("
+    },
+    {
+      "slot": 258,
+      "before": "recount it in the hearing of Joshua,",
+      "after": "repeat it to Joshua,"
+    }
+  ],
+  "remaining": [
+    "Renewed full comparison and semantic reference anchoring required.",
+    "Historical witness collation needed for slots 55 and 277.",
+    "Repository-supported checks required before acceptance."
+  ],
+  "checks": {
+    "skeleton_equal": true,
+    "slots": 290,
+    "linked_destinations_preserved": 59
+  },
+  "source_modified": false,
+  "latest_rework_base": "56f720430a573348f1b02b3ce7377cd07a5b49b6"
+}

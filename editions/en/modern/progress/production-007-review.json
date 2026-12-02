@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "superseded as completion evidence; retained as historical review record; renewed contextual audit in progress",
+  "status": "superseded as completion evidence; contextual rework receipts retained separately",
   "articles": [
     {
       "chapter": "Exod.16",
