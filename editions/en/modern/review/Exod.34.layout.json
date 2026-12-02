@@ -1,0 +1,147 @@
+{
+  "chapter": "Exod.34",
+  "headings": [
+    {
+      "slot": 29,
+      "title": "The preparation of the tablets"
+    },
+    {
+      "slot": 56,
+      "title": "Moses goes up the mountain"
+    },
+    {
+      "slot": 106,
+      "title": "The proclamation of God's name"
+    },
+    {
+      "slot": 119,
+      "title": "God's greatness"
+    },
+    {
+      "slot": 122,
+      "title": "God's goodness"
+    },
+    {
+      "slot": 146,
+      "title": "God's justice"
+    },
+    {
+      "slot": 157,
+      "title": "Moses' response"
+    },
+    {
+      "slot": 168,
+      "title": "Moses' prayer"
+    },
+    {
+      "slot": 225,
+      "title": "God's part in the covenant"
+    },
+    {
+      "slot": 246,
+      "title": "Israel's part in the covenant"
+    },
+    {
+      "slot": 317,
+      "title": "The solemn feasts"
+    },
+    {
+      "slot": 318,
+      "title": "The Sabbath"
+    },
+    {
+      "slot": 323,
+      "title": "The assemblies"
+    },
+    {
+      "slot": 332,
+      "title": "The three feasts"
+    },
+    {
+      "slot": 345,
+      "title": "The words of the covenant"
+    },
+    {
+      "slot": 387,
+      "title": "Communion with God"
+    },
+    {
+      "slot": 398,
+      "title": "Moses comes down from the mountain"
+    },
+    {
+      "slot": 432,
+      "title": "The veil"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 141,
+      "note": "Classic 'for giveth' modernized to 'forgives'; apparent transcription spacing."
+    },
+    {
+      "slot": 142,
+      "note": "The classic duplicates 'because in this divine grace is most magnified'; repetition intentionally retained pending historical collation."
+    },
+    {
+      "slot": 55,
+      "note": "Henry's conjecture about slate and historical measurements retained."
+    },
+    {
+      "slot": 109,
+      "note": "Latin in transitu and English gloss retained."
+    },
+    {
+      "slot": 117,
+      "note": "Latin ex mero motu and English gloss retained."
+    },
+    {
+      "slot": 149,
+      "note": "Henry's alternative reading retained without harmonizing with another translation."
+    },
+    {
+      "slot": 345,
+      "note": "Classic 'put him in to' interpreted as 'put him into'; probable transcription spacing."
+    },
+    {
+      "slot": 453,
+      "note": "Latin maxim and Henry's interpretive English gloss retained."
+    },
+    {
+      "slots": [
+        266,
+        344,
+        387,
+        411
+      ],
+      "note": "Authorial historical conjectures and moral/typological interpretation retained, without editorial harmonization."
+    },
+    {
+      "slot": 98,
+      "note": "Psalm 113:6 supports the condescension argument; the adjacent wording also alludes to Psalm 8:4. Existing reference retained."
+    },
+    {
+      "slot": 44,
+      "note": "The reference to verse 12 follows Hebrews 8:10 and quotes Hebrews 8:12. Source destination retained; repair proposed separately."
+    },
+    {
+      "slot": 354,
+      "note": "Henry's baptismal and covenant terminology retained."
+    },
+    {
+      "slot": 366,
+      "note": "God identified as the antecedent of 'him' in the account of Moses' conversation."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "chapter": "Exod.34",
+      "slot": 44,
+      "label": "v. 12",
+      "source_destination": "Exod.34.12",
+      "proposed_destination": "Heb.8.12",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": []
+}

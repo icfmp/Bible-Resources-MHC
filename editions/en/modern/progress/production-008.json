@@ -4,71 +4,16 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Cohort 008 in progress; Exodus 34 first-pass manuscript saved; second comparison pending",
+  "status": "Cohort 008 in progress; Exodus 29–34 two-pass drafts retained; remaining eight articles pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
   "source_words_translated": 36317,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.34",
-      "path": "editions/en/modern/partials/Exod.34.md",
-      "source_words": 7315,
-      "slots": 469,
-      "references": 63,
-      "phase": "first_pass_complete",
-      "processed_slots": 469,
-      "next_slot": 1,
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 141,
-          "note": "Classic 'for giveth' modernized to 'forgives'; apparent transcription spacing."
-        },
-        {
-          "slot": 142,
-          "note": "The classic duplicates 'because in this divine grace is most magnified'; repetition intentionally retained pending historical collation."
-        },
-        {
-          "slot": 55,
-          "note": "Henry's conjecture about slate and historical measurements retained."
-        },
-        {
-          "slot": 109,
-          "note": "Latin in transitu and English gloss retained."
-        },
-        {
-          "slot": 117,
-          "note": "Latin ex mero motu and English gloss retained."
-        },
-        {
-          "slot": 149,
-          "note": "Henry's alternative reading retained without harmonizing with another translation."
-        },
-        {
-          "slot": 345,
-          "note": "Classic 'put him in to' interpreted as 'put him into'; probable transcription spacing."
-        },
-        {
-          "slot": 453,
-          "note": "Latin maxim and Henry's interpretive English gloss retained."
-        },
-        {
-          "slots": [
-            266,
-            344,
-            387,
-            411
-          ],
-          "note": "Authorial historical conjectures and moral/typological interpretation retained, without editorial harmonization."
-        }
-      ]
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.34",
+    "chapter": "Exod.35",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "planned_scope": {
@@ -499,6 +444,59 @@
       ],
       "reference_discrepancies": 0,
       "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.34",
+      "source_blob": "a4cca427b8807cc20f0df285b16ee70e1763a267",
+      "target_blob": "59f5b8f4f4b2f9a6a20d27a35eaad732f341ed24",
+      "review_blob": "659f9513b64be96d6e2dc08fff88e30bd565760e",
+      "layout_blob": "fab6f767086725334d1321cb0029f760207bbb71",
+      "source_words": 7315,
+      "slots": 469,
+      "references": 63,
+      "translation": "complete draft",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "63 linked occurrences compared; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        50,
+        63,
+        82,
+        88,
+        110,
+        119,
+        124,
+        130,
+        133,
+        134,
+        136,
+        150,
+        176,
+        197,
+        213,
+        217,
+        220,
+        238,
+        253,
+        270,
+        274,
+        293,
+        345,
+        366,
+        393,
+        410,
+        422,
+        437,
+        439,
+        442,
+        450
+      ],
+      "reference_discrepancies": 1,
+      "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
     }
   ],
   "validation": {
@@ -507,9 +505,9 @@
     "previous_cohort_acceptance_pending": true
   },
   "draft_totals": {
-    "chapters": 5,
-    "source_words": 29002,
-    "slots": 2112,
-    "links": 325
+    "chapters": 6,
+    "source_words": 36317,
+    "slots": 2581,
+    "links": 388
   }
 }

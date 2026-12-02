@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "production-008",
-  "status": "Cohort 008 in progress; Exodus 29–33 two-pass drafts retained; remaining nine articles pending",
+  "status": "Cohort 008 in progress; Exodus 29–34 two-pass drafts retained; remaining eight articles pending",
   "articles": [
     {
       "chapter": "Exod.29",
@@ -408,6 +408,105 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.34",
+      "source_words": 7315,
+      "slots": 469,
+      "links": 63,
+      "corrected_slots": [
+        50,
+        63,
+        82,
+        88,
+        110,
+        119,
+        124,
+        130,
+        133,
+        134,
+        136,
+        150,
+        176,
+        197,
+        213,
+        217,
+        220,
+        238,
+        253,
+        270,
+        274,
+        293,
+        345,
+        366,
+        393,
+        410,
+        422,
+        437,
+        439,
+        442,
+        450
+      ],
+      "source_notes": [
+        {
+          "slot": 141,
+          "note": "Classic 'for giveth' modernized to 'forgives'; apparent transcription spacing."
+        },
+        {
+          "slot": 142,
+          "note": "The classic duplicates 'because in this divine grace is most magnified'; repetition intentionally retained pending historical collation."
+        },
+        {
+          "slot": 55,
+          "note": "Henry's conjecture about slate and historical measurements retained."
+        },
+        {
+          "slot": 109,
+          "note": "Latin in transitu and English gloss retained."
+        },
+        {
+          "slot": 117,
+          "note": "Latin ex mero motu and English gloss retained."
+        },
+        {
+          "slot": 149,
+          "note": "Henry's alternative reading retained without harmonizing with another translation."
+        },
+        {
+          "slot": 345,
+          "note": "Classic 'put him in to' interpreted as 'put him into'; probable transcription spacing."
+        },
+        {
+          "slot": 453,
+          "note": "Latin maxim and Henry's interpretive English gloss retained."
+        },
+        {
+          "slots": [
+            266,
+            344,
+            387,
+            411
+          ],
+          "note": "Authorial historical conjectures and moral/typological interpretation retained, without editorial harmonization."
+        },
+        {
+          "slot": 98,
+          "note": "Psalm 113:6 supports the condescension argument; the adjacent wording also alludes to Psalm 8:4. Existing reference retained."
+        },
+        {
+          "slot": 44,
+          "note": "The reference to verse 12 follows Hebrews 8:10 and quotes Hebrews 8:12. Source destination retained; repair proposed separately."
+        },
+        {
+          "slot": 354,
+          "note": "Henry's baptismal and covenant terminology retained."
+        },
+        {
+          "slot": 366,
+          "note": "God identified as the antecedent of 'him' in the account of Moses' conversation."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -442,6 +541,14 @@
       "source_destination": "Exod.7.10",
       "proposed_destination": "Josh.7.10",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.34",
+      "slot": 44,
+      "label": "v. 12",
+      "source_destination": "Exod.34.12",
+      "proposed_destination": "Heb.8.12",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [
@@ -469,14 +576,14 @@
     "slots": 0,
     "links": 0,
     "corrected_slots": 0,
-    "reference_repairs": 4,
+    "reference_repairs": 5,
     "open_source_references": 2
   },
   "draft_totals": {
-    "chapters": 5,
-    "source_words": 29002,
-    "slots": 2112,
-    "links": 325
+    "chapters": 6,
+    "source_words": 36317,
+    "slots": 2581,
+    "links": 388
   },
   "integration_pending": true
 }
