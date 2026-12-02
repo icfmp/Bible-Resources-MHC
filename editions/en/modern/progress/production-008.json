@@ -4,16 +4,36 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "In progress; fixed word-budgeted cohort, no editorial acceptance yet.",
+  "status": "Fixed cohort 008; Exodus 29 first-pass manuscript saved; comparison pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "source_words_translated": 0,
-  "partial_chapters": [],
+  "source_words_translated": 4398,
+  "partial_chapters": [
+    {
+      "chapter": "Exod.29",
+      "path": "editions/en/modern/partials/Exod.29.md",
+      "source_words": 4398,
+      "slots": 447,
+      "references": 63,
+      "phase": "first_pass_complete",
+      "chapter_complete": false,
+      "source_notes": [
+        {
+          "slot": 301,
+          "note": "Classic reads 'taking the mat of his altar'; provisionally interpreted as food (possibly 'meat'); historical witness required."
+        },
+        {
+          "slot": 391,
+          "note": "Traditional measure 'tenth deal' rendered 'tenth measure'; avoid inferring a unit not given by the classic."
+        }
+      ]
+    }
+  ],
   "next": {
     "chapter": "Exod.29",
     "slot": 1,
-    "phase": "first_pass"
+    "phase": "second_pass"
   },
   "publication": false,
   "planned_scope": {
