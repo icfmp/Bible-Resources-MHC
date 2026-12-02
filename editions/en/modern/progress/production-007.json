@@ -4,18 +4,44 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "reopened: both complete drafts compared again in continuous original Markdown blocks; contextual revisions saved; new acceptance gates not yet met",
+  "status": "partial cohort; Exodus 16–17 complete reworked drafts; Exodus 18 first pass complete, separate review pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "partial_chapters": [],
+  "partial_chapters": [
+    {
+      "chapter": "Exod.18",
+      "path": "editions/en/modern/partials/Exod.18.md",
+      "first_pass_slots": 338,
+      "total_slots": 338,
+      "source_words": 4444,
+      "reference_occurrences_preserved": 58,
+      "source_skeleton": "passed",
+      "comparative_review": "pending",
+      "chapter_complete": false,
+      "source_notes": [
+        {
+          "slot": 174,
+          "note": "Classic 'his faith great up' interpreted as 'his faith grew'; apparent transmission defect, witness check pending."
+        },
+        {
+          "slot": 249,
+          "note": "Classic 'the sabbath, the man' retained; possible reading 'the manna' requires witness evidence."
+        },
+        {
+          "slot": 270,
+          "note": "Classic 'take his case' understood as 'take his ease'; possible transmission defect."
+        }
+      ]
+    }
+  ],
   "next": {
-    "chapter": "Exod.16",
+    "chapter": "Exod.18",
     "slot": 1,
-    "phase": "renewed_full_comparison_and_source_variant_resolution"
+    "phase": "second_pass"
   },
   "publication": false,
-  "source_words_translated": 9333,
+  "source_words_translated": 13777,
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
     "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
