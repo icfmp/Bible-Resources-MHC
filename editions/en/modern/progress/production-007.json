@@ -4,18 +4,36 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 18–19 complete two-pass production; Exodus 20 two-pass draft with one unresolved source clause; Exodus 16–17 reworked drafts remain separately flagged; final integration, source collation and independent review pending",
+  "status": "partial cohort; Exodus 21 first pass saved; earlier statuses retained",
   "target_source_words": 60000,
   "completed_chapters": 2,
   "source_words_final_reviewed": 9128,
-  "partial_chapters": [],
+  "partial_chapters": [
+    {
+      "chapter": "Exod.21",
+      "source_words": 3910,
+      "slots": 302,
+      "references": 61,
+      "first_pass_complete": true,
+      "source_notes": [
+        {
+          "slot": 61,
+          "note": "Classic reads 'according to the people'; questionable wording retained pending collation."
+        },
+        {
+          "slot": 188,
+          "note": "Author's comparison to racialized plantation slavery retained with historically explicit, non-slur wording; historical claim is not an editorial endorsement."
+        }
+      ]
+    }
+  ],
   "next": {
     "chapter": "Exod.21",
     "slot": 1,
-    "phase": "first_pass"
+    "phase": "second_pass"
   },
   "publication": false,
-  "source_words_translated": 26206,
+  "source_words_translated": 30116,
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
     "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
