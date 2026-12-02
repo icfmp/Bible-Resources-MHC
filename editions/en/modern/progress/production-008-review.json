@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "production-008",
-  "status": "Cohort 008 in progress; Exodus 29–32 two-pass drafts retained; remaining ten articles pending",
+  "status": "Cohort 008 in progress; Exodus 29–33 two-pass drafts retained; remaining nine articles pending",
   "articles": [
     {
       "chapter": "Exod.29",
@@ -307,6 +307,107 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.33",
+      "source_words": 5783,
+      "slots": 394,
+      "links": 57,
+      "corrected_slots": [
+        9,
+        27,
+        39,
+        44,
+        53,
+        57,
+        58,
+        65,
+        67,
+        72,
+        74,
+        78,
+        90,
+        94,
+        101,
+        113,
+        134,
+        145,
+        146,
+        156,
+        158,
+        168,
+        170,
+        173,
+        178,
+        191,
+        219,
+        220,
+        228,
+        243,
+        247,
+        251,
+        253,
+        260,
+        268,
+        278,
+        289,
+        290,
+        305,
+        307,
+        320,
+        322,
+        324,
+        332,
+        341,
+        356,
+        369,
+        385,
+        391
+      ],
+      "source_notes": [
+        {
+          "slot": 146,
+          "note": "Classic 'Many encouragements give them' provisionally read 'were given them'; historical collation pending."
+        },
+        {
+          "slot": 251,
+          "note": "Classic 'to through with it' provisionally read 'to go through with it'."
+        },
+        {
+          "slot": 373,
+          "note": "Classic 'Save in a' provisionally read 'Safe in a'; witness collation pending."
+        },
+        {
+          "slot": 385,
+          "note": "Classic idiom 'a blush of him' rendered 'a glimpse of him'."
+        },
+        {
+          "slots": [
+            39,
+            131,
+            179,
+            248,
+            293,
+            319,
+            329,
+            376
+          ],
+          "note": "Henry's conjectures, typology, doctrine of grace and arguments retained; no harmonization with modern theological positions."
+        },
+        {
+          "slot": 134,
+          "note": "The historical civic analogy 'guild-hall' is retained as 'guildhall', rather than substituting a modern institution."
+        },
+        {
+          "slot": 14,
+          "note": "The source's verse-18 label followed by etc. legitimately points to the range 18–23; preserved."
+        },
+        {
+          "slot": 369,
+          "note": "Retained the explicitly theological term 'damns' and the contrast between justice and sovereign grace."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -372,10 +473,10 @@
     "open_source_references": 2
   },
   "draft_totals": {
-    "chapters": 4,
-    "source_words": 23219,
-    "slots": 1718,
-    "links": 268
+    "chapters": 5,
+    "source_words": 29002,
+    "slots": 2112,
+    "links": 325
   },
   "integration_pending": true
 }

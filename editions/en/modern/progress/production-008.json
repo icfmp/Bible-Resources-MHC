@@ -4,57 +4,16 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Cohort 008 in progress; Exodus 33 first-pass manuscript saved; second comparison pending",
+  "status": "Cohort 008 in progress; Exodus 29–33 two-pass drafts retained; remaining nine articles pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
   "source_words_translated": 29002,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.33",
-      "path": "editions/en/modern/partials/Exod.33.md",
-      "source_words": 5783,
-      "slots": 394,
-      "references": 57,
-      "phase": "first_pass_complete",
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 146,
-          "note": "Classic 'Many encouragements give them' provisionally read 'were given them'; historical collation pending."
-        },
-        {
-          "slot": 251,
-          "note": "Classic 'to through with it' provisionally read 'to go through with it'."
-        },
-        {
-          "slot": 373,
-          "note": "Classic 'Save in a' provisionally read 'Safe in a'; witness collation pending."
-        },
-        {
-          "slot": 385,
-          "note": "Classic idiom 'a blush of him' rendered 'a glimpse of him'."
-        },
-        {
-          "slots": [
-            39,
-            131,
-            179,
-            248,
-            293,
-            319,
-            329,
-            376
-          ],
-          "note": "Henry's conjectures, typology, doctrine of grace and arguments retained; no harmonization with modern theological positions."
-        }
-      ]
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.33",
+    "chapter": "Exod.34",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "planned_scope": {
@@ -414,6 +373,77 @@
       ],
       "reference_discrepancies": 3,
       "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
+    },
+    {
+      "chapter": "Exod.33",
+      "source_blob": "3d08eb000fbb409ff45ba43fcce3808ddc5ef035",
+      "target_blob": "bbcc8bc8309b64e5d0936de1f86874c02285346f",
+      "review_blob": "acab0841aac9861df67b543e0fa3cbab7878b14d",
+      "layout_blob": "9f8e4d44e190196067803befdea2bc8dd1868c3b",
+      "source_words": 5783,
+      "slots": 394,
+      "references": 57,
+      "translation": "complete draft",
+      "same_editor_review": "full contextual comparison performed against classic manuscript; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "57 linked occurrences compared; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        9,
+        27,
+        39,
+        44,
+        53,
+        57,
+        58,
+        65,
+        67,
+        72,
+        74,
+        78,
+        90,
+        94,
+        101,
+        113,
+        134,
+        145,
+        146,
+        156,
+        158,
+        168,
+        170,
+        173,
+        178,
+        191,
+        219,
+        220,
+        228,
+        243,
+        247,
+        251,
+        253,
+        260,
+        268,
+        278,
+        289,
+        290,
+        305,
+        307,
+        320,
+        322,
+        324,
+        332,
+        341,
+        356,
+        369,
+        385,
+        391
+      ],
+      "reference_discrepancies": 0,
+      "validation_status": "two-pass draft; source collation and final cohort acceptance pending"
     }
   ],
   "validation": {
@@ -422,9 +452,9 @@
     "previous_cohort_acceptance_pending": true
   },
   "draft_totals": {
-    "chapters": 4,
-    "source_words": 23219,
-    "slots": 1718,
-    "links": 268
+    "chapters": 5,
+    "source_words": 29002,
+    "slots": 2112,
+    "links": 325
   }
 }
