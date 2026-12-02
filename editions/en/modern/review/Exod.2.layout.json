@@ -1,0 +1,136 @@
+{
+  "chapter": "Exod.2",
+  "headings": [
+    {
+      "slot": 31,
+      "level": 3,
+      "title": "Moses and the tribe of Levi"
+    },
+    {
+      "slot": 34,
+      "level": 3,
+      "title": "A child hidden by faith"
+    },
+    {
+      "slot": 63,
+      "level": 3,
+      "title": "Trusting God's providence"
+    },
+    {
+      "slot": 102,
+      "level": 3,
+      "title": "The princess's compassion"
+    },
+    {
+      "slot": 112,
+      "level": 3,
+      "title": "Moses restored to his mother"
+    },
+    {
+      "slot": 117,
+      "level": 3,
+      "title": "Moses prepared for future service"
+    },
+    {
+      "slot": 130,
+      "level": 3,
+      "title": "The name of Moses"
+    },
+    {
+      "slot": 157,
+      "level": 3,
+      "title": "Moses identifies with God's people"
+    },
+    {
+      "slot": 169,
+      "level": 3,
+      "title": "Foretastes of his future work"
+    },
+    {
+      "slot": 176,
+      "level": 4,
+      "title": "Delivering an oppressed Hebrew"
+    },
+    {
+      "slot": 181,
+      "level": 4,
+      "title": "Reconciliation rejected"
+    },
+    {
+      "slot": 225,
+      "level": 4,
+      "title": "Flight to Midian"
+    },
+    {
+      "slot": 266,
+      "level": 3,
+      "title": "A home in Midian"
+    },
+    {
+      "slot": 269,
+      "level": 4,
+      "title": "Reuel's daughters"
+    },
+    {
+      "slot": 273,
+      "level": 4,
+      "title": "Moses's kindness and preparation"
+    },
+    {
+      "slot": 298,
+      "level": 3,
+      "title": "The continuing oppression"
+    },
+    {
+      "slot": 301,
+      "level": 4,
+      "title": "Israel cries out to God"
+    },
+    {
+      "slot": 311,
+      "level": 4,
+      "title": "God hears and remembers"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        1,
+        34,
+        41,
+        44,
+        54,
+        62,
+        69,
+        102,
+        114,
+        121,
+        130,
+        134,
+        176,
+        178,
+        180,
+        214,
+        234,
+        269,
+        272,
+        287,
+        300
+      ],
+      "note": "Henry's conjectures, historical claims, cultural judgments, traditional interpretations and theology are retained as authorial content, not independently established claims. The racially disparaging aside at slot 114 remains in the modern text for fidelity; it is Henry's historical prejudice, not an endorsement. The interpretation of the killing in slots 176–180 is Henry's expressly exceptional theological reading, not an ordinary precedent."
+    },
+    {
+      "slot": 53,
+      "note": "The classic links 1 Tim. 3:15 in the reference to Timothy's youth; retained as source, possible mismatch with 2 Tim. 3:15 pending collation."
+    },
+    {
+      "slot": 207,
+      "note": "Classic reads 'speak a work for God'; interpreted as 'speak a word for God', recorded as apparent transcription error."
+    },
+    {
+      "slot": 188,
+      "note": "Both printed Luke references retained in the single protected source link; audit of whether both are independently clickable remains pending."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comprehensive explicit-reference audit pending."
+}

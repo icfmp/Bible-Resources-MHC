@@ -4,16 +4,16 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "in_progress",
+  "status": "full cohort modernization complete and all structural checks passed; separate exhaustive comparative editorial review and comprehensive reference audit remain pending",
   "target_source_words": 60000,
-  "source_words_translated": 52824,
+  "source_words_translated": 59213,
   "source_words_final_reviewed": 0,
-  "completed_chapters": 13,
+  "completed_chapters": 14,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.2",
+    "chapter": "Exod.3",
     "slot": 1,
-    "after": "Continue within the fixed cohort 005 through Exod.2."
+    "after": "All planned modernization for cohort 005 is recorded. Exhaustive comparative review and comprehensive reference audit remain pending; do not treat as editorial certification."
   },
   "publication": false,
   "planned_scope": {
@@ -148,7 +148,7 @@
     "next_cohort_start": "Exod.3"
   },
   "completion_rule": "Complete all planned articles and comparative editorial and reference checks before certifying the cohort; partial checkpoint is not a completed cohort.",
-  "target_words": 50236,
+  "target_words": 56556,
   "articles": [
     {
       "chapter": "Gen.39",
@@ -396,15 +396,34 @@
       "all_explicit_references_audit": "pending",
       "osis_reinjection": "deferred until complete corpus",
       "chapter_complete": true
+    },
+    {
+      "chapter": "Exod.2",
+      "source_blob": "93f34431dfbc86287c091bf22a628a43b70c60b1",
+      "target_blob": "4b5b7af1c92f9603e3b833962b26610e8345cdfd",
+      "review_blob": "2dca7d4b27b8c62580c0edf0141558b72c249753",
+      "layout_blob": "c93e7bece262db352112bfb3fc74a6f29158618a",
+      "source_words": 6389,
+      "target_words": 6320,
+      "slots": 327,
+      "references": 60,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting and assembly; separate exhaustive editorial pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
     }
   ],
   "validation": {
-    "source_words": 52824,
-    "target_words": 50236,
-    "slots": 3603,
-    "references": 538,
-    "source_skeleton": "unchanged in thirteen aligned manuscripts",
-    "review_rendering": "thirteen generated reading previews",
+    "source_words": 59213,
+    "target_words": 56556,
+    "slots": 3930,
+    "references": 598,
+    "source_skeleton": "unchanged in fourteen aligned manuscripts",
+    "review_rendering": "fourteen generated reading previews",
     "semantic_review_limit": "Separate exhaustive comparative review and comprehensive reference audit pending",
     "publication": false
   }
