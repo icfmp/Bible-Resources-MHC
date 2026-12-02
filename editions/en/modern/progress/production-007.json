@@ -4,41 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 16–17 complete reworked drafts; Exodus 18 first pass complete, separate review pending",
+  "status": "partial cohort; Exodus 18 complete two-pass production; Exodus 16–17 reworked drafts remain separately flagged; final integration, source collation and independent review pending",
   "target_source_words": 60000,
-  "completed_chapters": 0,
-  "source_words_final_reviewed": 0,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.18",
-      "path": "editions/en/modern/partials/Exod.18.md",
-      "first_pass_slots": 338,
-      "total_slots": 338,
-      "source_words": 4444,
-      "reference_occurrences_preserved": 58,
-      "source_skeleton": "passed",
-      "comparative_review": "pending",
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slot": 174,
-          "note": "Classic 'his faith great up' interpreted as 'his faith grew'; apparent transmission defect, witness check pending."
-        },
-        {
-          "slot": 249,
-          "note": "Classic 'the sabbath, the man' retained; possible reading 'the manna' requires witness evidence."
-        },
-        {
-          "slot": 270,
-          "note": "Classic 'take his case' understood as 'take his ease'; possible transmission defect."
-        }
-      ]
-    }
-  ],
+  "completed_chapters": 1,
+  "source_words_final_reviewed": 4444,
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.18",
+    "chapter": "Exod.19",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "source_words_translated": 13777,
@@ -230,20 +204,54 @@
       "reference_discrepancies": 1,
       "validation_status": "not accepted",
       "rework_receipt": "editions/en/modern/progress/production-007-rework-Exod.17.json"
+    },
+    {
+      "chapter": "Exod.18",
+      "source_blob": "3257ea9683a69dc9760ce7fda7afe34e079adeda",
+      "target_blob": "ee3fd50ab3d87bb48c6d0beba3cc92532a4a6a45",
+      "review_blob": "e9c9a49e8bfc9ee6034d4bb59d2e008f5dc2a5cf",
+      "layout_blob": "99f1371097e53427e031664815bb827fe06771fc",
+      "source_words": 4444,
+      "slots": 338,
+      "references": 58,
+      "translation": "complete",
+      "same_editor_review": "complete; separate full comparison in original Markdown blocks",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "58 linked occurrences reviewed; 1 incomplete destination recorded; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": true,
+      "review_corrected_slots": [
+        39,
+        58,
+        67,
+        148,
+        176,
+        190,
+        194,
+        213,
+        272,
+        273,
+        291,
+        315,
+        316
+      ],
+      "reference_discrepancies": 1
     }
   ],
   "validation": {
-    "source_words": 0,
-    "slots": 680,
-    "references": 115,
+    "source_words": 4444,
+    "slots": 338,
+    "references": 58,
     "source_skeleton": "both revised manuscripts preserve original structural skeleton and existing reference destinations",
     "review_rendering": "two reading previews",
     "publication": false,
     "review_receipt": "editions/en/modern/progress/production-007-review.json",
-    "reviewed_chapters": 0,
-    "reference_repairs_recorded": 1,
+    "reviewed_chapters": 1,
+    "reference_repairs_recorded": 2,
     "reference_repairs_applied": false,
     "open_source_references": 0,
-    "semantic_review_limit": "Both contextual rework drafts saved. No new complete two-pass acceptance, exhaustive semantic reference audit or visual witness collation claimed."
+    "semantic_review_limit": "Exodus 18 complete separate same-editor comparison. Exodus 16–17 completion status remains withdrawn. No independent review claimed."
   }
 }

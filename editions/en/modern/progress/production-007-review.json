@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "superseded as completion evidence; contextual rework receipts retained separately",
+  "status": "Exodus 18 two-pass receipt; prior Exodus 16–17 completion claims superseded, rework receipts retained",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -117,6 +117,61 @@
           "note": "Authorial historical conjectures, providential judgments, typology and alternate biblical reading retained as authorial content; not silently harmonized."
         }
       ]
+    },
+    {
+      "chapter": "Exod.18",
+      "source_words": 4444,
+      "slots": 338,
+      "links": 58,
+      "changed_slots_reviewed": 184,
+      "corrected_slots": [
+        39,
+        58,
+        67,
+        148,
+        176,
+        190,
+        194,
+        213,
+        272,
+        273,
+        291,
+        315,
+        316
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 174,
+          "note": "Classic 'his faith great up' interpreted as 'his faith grew'; apparent transmission defect, witness check pending."
+        },
+        {
+          "slot": 249,
+          "note": "Classic 'the sabbath, the man' retained; possible reading 'the manna' requires witness evidence."
+        },
+        {
+          "slot": 270,
+          "note": "Classic 'take his case' understood as 'take his ease'; possible transmission defect."
+        },
+        {
+          "slot": 292,
+          "note": "Classic label 1 Pet. ii. 13, 14 links only to 1Pet.2.13. Proposed range 1Pet.2.13-1Pet.2.14; destination retained pending final integration."
+        },
+        {
+          "slots": [
+            39,
+            64,
+            96,
+            132,
+            174,
+            184,
+            283,
+            323,
+            332
+          ],
+          "note": "Authorial chronology, conjectural identification, ecclesiology and political interpretation preserved."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -127,18 +182,26 @@
       "source_destination": "Exod.17.19",
       "proposed_destination": "Isa.43.19",
       "status": "recorded for modern OSIS integration; not applied to source or aligned manuscript"
+    },
+    {
+      "chapter": "Exod.18",
+      "slot": 292,
+      "label": "1 Pet. 2:13–14",
+      "source_destination": "1Pet.2.13",
+      "proposed_destination": "1Pet.2.13-1Pet.2.14",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
   "independent_review": false,
   "totals": {
-    "chapters": 0,
-    "source_words": 0,
-    "slots": 680,
-    "links": 115,
-    "corrected_slots": 18,
-    "reference_repairs": 1,
+    "chapters": 1,
+    "source_words": 4444,
+    "slots": 338,
+    "links": 58,
+    "corrected_slots": 13,
+    "reference_repairs": 2,
     "open_source_references": 0
   },
   "integration_pending": true,

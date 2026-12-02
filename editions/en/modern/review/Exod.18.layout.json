@@ -1,0 +1,103 @@
+{
+  "chapter": "Exod.18",
+  "headings": [
+    {
+      "slot": 39,
+      "level": 3,
+      "title": "The timing of Jethro's visit"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "Jethro rejoices with Israel"
+    },
+    {
+      "slot": 64,
+      "level": 3,
+      "title": "Moses reunited with his family"
+    },
+    {
+      "slot": 132,
+      "level": 3,
+      "title": "Moses welcomes Jethro"
+    },
+    {
+      "slot": 139,
+      "level": 3,
+      "title": "Recounting God's works"
+    },
+    {
+      "slot": 149,
+      "level": 3,
+      "title": "Jethro's faith and thanksgiving"
+    },
+    {
+      "slot": 184,
+      "level": 3,
+      "title": "Worship and fellowship"
+    },
+    {
+      "slot": 248,
+      "level": 3,
+      "title": "Moses' diligence as a judge"
+    },
+    {
+      "slot": 273,
+      "level": 3,
+      "title": "Jethro's counsel"
+    },
+    {
+      "slot": 323,
+      "level": 3,
+      "title": "Moses accepts the advice"
+    },
+    {
+      "slot": 332,
+      "level": 3,
+      "title": "Jethro returns home"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 174,
+      "note": "Classic 'his faith great up' interpreted as 'his faith grew'; apparent transmission defect, witness check pending."
+    },
+    {
+      "slot": 249,
+      "note": "Classic 'the sabbath, the man' retained; possible reading 'the manna' requires witness evidence."
+    },
+    {
+      "slot": 270,
+      "note": "Classic 'take his case' understood as 'take his ease'; possible transmission defect."
+    },
+    {
+      "slot": 292,
+      "note": "Classic label 1 Pet. ii. 13, 14 links only to 1Pet.2.13. Proposed range 1Pet.2.13-1Pet.2.14; destination retained pending final integration."
+    },
+    {
+      "slots": [
+        39,
+        64,
+        96,
+        132,
+        174,
+        184,
+        283,
+        323,
+        332
+      ],
+      "note": "Authorial chronology, conjectural identification, ecclesiology and political interpretation preserved."
+    }
+  ],
+  "source_reference_policy": "Existing 58 link destinations unchanged; one proposed range repair recorded. Implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.18",
+      "slot": 292,
+      "label": "1 Pet. 2:13–14",
+      "source_destination": "1Pet.2.13",
+      "proposed_destination": "1Pet.2.13-1Pet.2.14",
+      "status": "proposed; not applied"
+    }
+  ]
+}
