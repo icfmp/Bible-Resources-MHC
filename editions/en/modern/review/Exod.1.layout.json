@@ -1,0 +1,74 @@
+{
+  "chapter": "Exod.1",
+  "headings": [
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "Israel's extraordinary growth"
+    },
+    {
+      "slot": 113,
+      "level": 3,
+      "title": "Egypt becomes a house of slavery"
+    },
+    {
+      "slot": 118,
+      "level": 4,
+      "title": "Joseph forgotten"
+    },
+    {
+      "slot": 137,
+      "level": 4,
+      "title": "The pretext for oppression"
+    },
+    {
+      "slot": 150,
+      "level": 4,
+      "title": "Forced labor"
+    },
+    {
+      "slot": 174,
+      "level": 4,
+      "title": "God's people continue to multiply"
+    },
+    {
+      "slot": 209,
+      "level": 3,
+      "title": "The persecution of the children"
+    },
+    {
+      "slot": 217,
+      "level": 4,
+      "title": "The midwives fear God"
+    },
+    {
+      "slot": 253,
+      "level": 4,
+      "title": "Pharaoh's public decree"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        79,
+        89,
+        91,
+        120,
+        139,
+        158,
+        168,
+        223,
+        227,
+        239,
+        252,
+        255
+      ],
+      "note": "Henry's chronology, conjectures, historical and theological judgments retained as authorial interpretation; the classic's Deut.32:8 reading is retained, not replaced with a different textual tradition."
+    },
+    {
+      "slot": 221,
+      "note": "The account of the king's inferred murderous intent is retained in general terms without operational detail; source remains intact and must be consulted for exact historical wording."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comprehensive explicit-reference audit pending."
+}
