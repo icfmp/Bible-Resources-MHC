@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "Exodus 18–19 two-pass receipts; prior Exodus 16–17 completion claims superseded, rework receipts retained",
+  "status": "Exodus 18–19 two-pass complete; Exodus 20 two-pass draft, source collation pending; prior Exodus 16–17 completion claims superseded, rework receipts retained",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -249,6 +249,95 @@
           "note": "Authorial chronology, historical and geographical claims, natural-history illustration, typology, doctrinal distinctions and conjectures preserved."
         }
       ]
+    },
+    {
+      "chapter": "Exod.20",
+      "source_words": 7745,
+      "slots": 450,
+      "links": 72,
+      "changed_slots_reviewed": 256,
+      "corrected_slots": [
+        36,
+        56,
+        81,
+        88,
+        92,
+        111,
+        115,
+        140,
+        147,
+        199,
+        221,
+        277,
+        290,
+        310,
+        320,
+        338,
+        351,
+        358,
+        371,
+        381,
+        414,
+        417
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slots": [
+            92,
+            140,
+            153,
+            157
+          ],
+          "note": "Author's baptismal covenant and ecclesiological views, anti-Roman polemic and interpretation of generational judgment retained; no harmonization with modern theology."
+        },
+        {
+          "slot": 281,
+          "note": "Classic 'has bringing' read as 'his bringing'; probable transcription defect."
+        },
+        {
+          "slot": 314,
+          "note": "Classic 'guilty of both' and 'sixth of eighth' read as 'guilt of both' and 'sixth or eighth'; historical collation pending."
+        },
+        {
+          "slot": 428,
+          "note": "Classic sentence 'now that the people of Israel were, with this glorious discovery' appears incomplete; unresolved syntax retained without supplying missing content. 'alter' read as 'altar'."
+        },
+        {
+          "slots": [
+            260,
+            286,
+            297,
+            314,
+            437
+          ],
+          "note": "Authorial family, political, ethical and historical interpretation retained."
+        },
+        {
+          "slots": [
+            131,
+            133
+          ],
+          "note": "Isaiah 40:18 and 40:15 labels have swapped destination verses in source: propose correcting each occurrence separately."
+        },
+        {
+          "slot": 406,
+          "note": "Label refers to the end of chapter 23; existing range ends at verse 32, whereas Exodus 23 has verse 33. Proposed full chapter destination."
+        },
+        {
+          "slot": 6,
+          "note": "Label ver. 22 followed by &c.; existing range 22–26 preserved."
+        },
+        {
+          "slot": 343,
+          "note": "Heb.12:18 followed by &c.; preserve existing first-verse link, do not infer unspecified end."
+        },
+        {
+          "slot": 428,
+          "note": "Apparent omission in classic. Full comparison complete; the uncertain clause remains as found and must be investigated in the witness before editorial acceptance."
+        }
+      ],
+      "editorial_blocker": "slot 428 apparent source lacuna"
     }
   ],
   "reference_repairs": [
@@ -286,6 +375,30 @@
         "Ps.114.7"
       ],
       "status": "proposed; verify supported noncontiguous representation; not applied"
+    },
+    {
+      "chapter": "Exod.20",
+      "slot": 131,
+      "label": "Isa. 40:18",
+      "source_destination": "Isa.40.15",
+      "proposed_destination": "Isa.40.18",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.20",
+      "slot": 133,
+      "label": "15",
+      "source_destination": "Isa.40.18",
+      "proposed_destination": "Isa.40.15",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.20",
+      "slot": 406,
+      "label": "ch. 23",
+      "source_destination": "Exod.23.1-Exod.23.32",
+      "proposed_destination": "Exod.23.1-Exod.23.33",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [
@@ -306,7 +419,7 @@
     "slots": 778,
     "links": 136,
     "corrected_slots": 30,
-    "reference_repairs": 4,
+    "reference_repairs": 7,
     "open_source_references": 1
   },
   "integration_pending": true,
@@ -315,5 +428,14 @@
     "source_words": 9333,
     "commit": "656a2a5d26f394bec500c0c993d9ec7a36f4e7df",
     "reason": "Owner challenged the method; prior slot-focused review insufficient to establish editorial completion."
-  }
+  },
+  "blocked_reviewed_drafts": [
+    {
+      "chapter": "Exod.20",
+      "source_words": 7745,
+      "slots": 450,
+      "links": 72,
+      "corrected_slots": 22
+    }
+  ]
 }

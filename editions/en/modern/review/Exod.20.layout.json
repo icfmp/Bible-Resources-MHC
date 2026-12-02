@@ -1,0 +1,194 @@
+{
+  "chapter": "Exod.20",
+  "headings": [
+    {
+      "slot": 69,
+      "level": 3,
+      "title": "The preface of Moses"
+    },
+    {
+      "slot": 85,
+      "level": 3,
+      "title": "The authority of the Lawmaker"
+    },
+    {
+      "slot": 99,
+      "level": 3,
+      "title": "Our duty to God"
+    },
+    {
+      "slot": 105,
+      "level": 4,
+      "title": "The first commandment"
+    },
+    {
+      "slot": 120,
+      "level": 4,
+      "title": "The second commandment"
+    },
+    {
+      "slot": 164,
+      "level": 4,
+      "title": "The third commandment"
+    },
+    {
+      "slot": 200,
+      "level": 4,
+      "title": "The fourth commandment"
+    },
+    {
+      "slot": 257,
+      "level": 3,
+      "title": "Our duty to one another"
+    },
+    {
+      "slot": 260,
+      "level": 4,
+      "title": "The fifth commandment"
+    },
+    {
+      "slot": 286,
+      "level": 4,
+      "title": "The sixth commandment"
+    },
+    {
+      "slot": 297,
+      "level": 4,
+      "title": "The seventh commandment"
+    },
+    {
+      "slot": 307,
+      "level": 4,
+      "title": "The eighth commandment"
+    },
+    {
+      "slot": 311,
+      "level": 4,
+      "title": "The ninth commandment"
+    },
+    {
+      "slot": 315,
+      "level": 4,
+      "title": "The tenth commandment"
+    },
+    {
+      "slot": 336,
+      "level": 3,
+      "title": "The terror of the law"
+    },
+    {
+      "slot": 345,
+      "level": 3,
+      "title": "The people's response"
+    },
+    {
+      "slot": 359,
+      "level": 3,
+      "title": "The purpose of holy fear"
+    },
+    {
+      "slot": 375,
+      "level": 3,
+      "title": "Moses as mediator"
+    },
+    {
+      "slot": 408,
+      "level": 3,
+      "title": "The prohibition of images"
+    },
+    {
+      "slot": 422,
+      "level": 3,
+      "title": "Instructions for altars"
+    },
+    {
+      "slot": 442,
+      "level": 3,
+      "title": "The promise of God's presence"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        92,
+        140,
+        153,
+        157
+      ],
+      "note": "Author's baptismal covenant and ecclesiological views, anti-Roman polemic and interpretation of generational judgment retained; no harmonization with modern theology."
+    },
+    {
+      "slot": 281,
+      "note": "Classic 'has bringing' read as 'his bringing'; probable transcription defect."
+    },
+    {
+      "slot": 314,
+      "note": "Classic 'guilty of both' and 'sixth of eighth' read as 'guilt of both' and 'sixth or eighth'; historical collation pending."
+    },
+    {
+      "slot": 428,
+      "note": "Classic sentence 'now that the people of Israel were, with this glorious discovery' appears incomplete; unresolved syntax retained without supplying missing content. 'alter' read as 'altar'."
+    },
+    {
+      "slots": [
+        260,
+        286,
+        297,
+        314,
+        437
+      ],
+      "note": "Authorial family, political, ethical and historical interpretation retained."
+    },
+    {
+      "slots": [
+        131,
+        133
+      ],
+      "note": "Isaiah 40:18 and 40:15 labels have swapped destination verses in source: propose correcting each occurrence separately."
+    },
+    {
+      "slot": 406,
+      "note": "Label refers to the end of chapter 23; existing range ends at verse 32, whereas Exodus 23 has verse 33. Proposed full chapter destination."
+    },
+    {
+      "slot": 6,
+      "note": "Label ver. 22 followed by &c.; existing range 22–26 preserved."
+    },
+    {
+      "slot": 343,
+      "note": "Heb.12:18 followed by &c.; preserve existing first-verse link, do not infer unspecified end."
+    },
+    {
+      "slot": 428,
+      "note": "Apparent omission in classic. Full comparison complete; the uncertain clause remains as found and must be investigated in the witness before editorial acceptance."
+    }
+  ],
+  "source_reference_policy": "Existing 72 link destinations unchanged; three proposed repairs recorded; implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.20",
+      "slot": 131,
+      "label": "Isa. 40:18",
+      "source_destination": "Isa.40.15",
+      "proposed_destination": "Isa.40.18",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.20",
+      "slot": 133,
+      "label": "15",
+      "source_destination": "Isa.40.18",
+      "proposed_destination": "Isa.40.15",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.20",
+      "slot": 406,
+      "label": "ch. 23",
+      "source_destination": "Exod.23.1-Exod.23.32",
+      "proposed_destination": "Exod.23.1-Exod.23.33",
+      "status": "proposed; not applied"
+    }
+  ],
+  "editorial_blocker": "Unresolved apparent missing text in slot 428; source collation required before editorial acceptance."
+}

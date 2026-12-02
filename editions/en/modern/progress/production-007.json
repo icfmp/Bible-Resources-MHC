@@ -4,60 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial cohort; Exodus 20 first pass complete, separate review pending",
+  "status": "partial cohort; Exodus 18–19 complete two-pass production; Exodus 20 two-pass draft with one unresolved source clause; Exodus 16–17 reworked drafts remain separately flagged; final integration, source collation and independent review pending",
   "target_source_words": 60000,
   "completed_chapters": 2,
   "source_words_final_reviewed": 9128,
-  "partial_chapters": [
-    {
-      "chapter": "Exod.20",
-      "path": "editions/en/modern/partials/Exod.20.md",
-      "first_pass_slots": 450,
-      "total_slots": 450,
-      "reference_occurrences_preserved": 72,
-      "source_skeleton": "passed",
-      "comparative_review": "pending",
-      "chapter_complete": false,
-      "source_notes": [
-        {
-          "slots": [
-            92,
-            140,
-            153,
-            157
-          ],
-          "note": "Author's baptismal covenant and ecclesiological views, anti-Roman polemic and interpretation of generational judgment retained; no harmonization with modern theology."
-        },
-        {
-          "slot": 281,
-          "note": "Classic 'has bringing' read as 'his bringing'; probable transcription defect."
-        },
-        {
-          "slot": 314,
-          "note": "Classic 'guilty of both' and 'sixth of eighth' read as 'guilt of both' and 'sixth or eighth'; historical collation pending."
-        },
-        {
-          "slot": 428,
-          "note": "Classic sentence 'now that the people of Israel were, with this glorious discovery' appears incomplete; unresolved syntax retained without supplying missing content. 'alter' read as 'altar'."
-        },
-        {
-          "slots": [
-            260,
-            286,
-            297,
-            314,
-            437
-          ],
-          "note": "Authorial family, political, ethical and historical interpretation retained."
-        }
-      ],
-      "source_words": 7745
-    }
-  ],
+  "partial_chapters": [],
   "next": {
-    "chapter": "Exod.20",
+    "chapter": "Exod.21",
     "slot": 1,
-    "phase": "second_pass"
+    "phase": "first_pass"
   },
   "publication": false,
   "source_words_translated": 26206,
@@ -321,6 +276,50 @@
         411
       ],
       "reference_discrepancies": 3
+    },
+    {
+      "chapter": "Exod.20",
+      "source_blob": "a3131c33904a7e8d75241ad06d10d531e9ff272d",
+      "target_blob": "49b82424832d8d40049cd7abdc0c5ec17457d997",
+      "review_blob": "3d86ce494c6fd9c9246d5a70a1dea779521eedc6",
+      "layout_blob": "cdc839b443bbaa676eed001e2ba0436938db34e6",
+      "source_words": 7745,
+      "slots": 450,
+      "references": 72,
+      "translation": "complete draft",
+      "same_editor_review": "complete; separate full comparison in original Markdown blocks; uncertain source reading remains",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview",
+      "all_explicit_references_audit": "72 linked occurrences reviewed; 3 proposed repairs recorded; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        36,
+        56,
+        81,
+        88,
+        92,
+        111,
+        115,
+        140,
+        147,
+        199,
+        221,
+        277,
+        290,
+        310,
+        320,
+        338,
+        351,
+        358,
+        371,
+        381,
+        414,
+        417
+      ],
+      "reference_discrepancies": 3,
+      "editorial_blocker": "slot 428 source lacuna unresolved"
     }
   ],
   "validation": {
@@ -332,9 +331,9 @@
     "publication": false,
     "review_receipt": "editions/en/modern/progress/production-007-review.json",
     "reviewed_chapters": 2,
-    "reference_repairs_recorded": 4,
+    "reference_repairs_recorded": 7,
     "reference_repairs_applied": false,
     "open_source_references": 1,
-    "semantic_review_limit": "Exodus 18–19 complete separate same-editor comparison. Exodus 16–17 completion status remains withdrawn. No independent review claimed."
+    "semantic_review_limit": "Exodus 18–19 complete separate same-editor comparison. Exodus 20 full comparison performed but editorial acceptance blocked by source slot 428. Exodus 16–17 completion status remains withdrawn. No independent review claimed."
   }
 }
