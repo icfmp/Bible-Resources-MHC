@@ -309,7 +309,7 @@
       "chapter": "Gen.36",
       "source_blob": "c51660c28304a3cf3df61de03b72a8216c60cbbf",
       "target_blob": "d575ca3d1f236e9c4105a67d6f3daeec677d086d",
-      "review_blob": "cf977d84c90ea56550cd8c3822e33d467779807c",
+      "review_blob": "cf977d84c90ea56550cd8c3822e33d467779907c",
       "layout_blob": "a69418892bb73ace70d486b8143da033f9d01861",
       "source_words": 2694,
       "target_words": 2491,
@@ -374,6 +374,7 @@
     "outline_check": "Legacy numeric and Roman-numeral outline markers checked across all chapters; Gen.33 corrected; remaining matches were ordinary pronouns in Bible quotations.",
     "semantic_review_limit": "same-editor comparison during drafting and targeted checks afterward; no separate exhaustive comparative pass or independent adjudication; no claim that all source errors or unlinked explicit references are resolved",
     "source_anomalies": "Recorded in per-chapter layout metadata. Source text remains unchanged; tentative reading at Gen.37 slot 296 requires collation.",
-    "publication": false
+    "publication": false,
+    "commit_verification_note": "Genesis 36 preview was regenerated from its committed manuscript and layout and verified byte-for-byte; corrected a transcription error in its blob identifier in this ledger."
   }
 }
