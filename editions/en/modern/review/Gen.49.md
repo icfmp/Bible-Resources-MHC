@@ -46,7 +46,7 @@ He foretells a mark of displeasure that will rest upon their descendants for thi
 
 ### Judah and the promised Messiah
 
-Glorious things are said here about Judah. The mention of the crimes of his three older sons had not so disturbed the dying patriarch that he did not have a blessing ready for Judah, to whom blessings belonged. Judah's name means *praise,* in allusion to which he says, *You are the one whom your brothers will praise,* [v. 8](osis:Gen.49.8). God was praised for him ([ch. 29:35](osis:Gen.29.35)), praised by him, and praised in him. Therefore his brothers will praise him. Those who are a praise to God will be the praise of their brothers.
+Glorious things are said here about Judah. The mention of the crimes of his three older sons had not so disturbed the dying patriarch that he did not have a blessing ready for Judah, to whom blessings belonged. Judah's name means *praise,* in allusion to which he says, *You are the one whom your brothers will praise,* [v. 8](osis:Gen.49.8). God was praised for him ([ch. 29:35](osis:Gen.29.35)), praised by him, and praised in him. Therefore his brothers will praise him. Those who bring praise to God will receive praise from their brothers.
 
 It is prophesied that the tribe of Judah will be victorious and successful in war: *Your hand will be on the neck of your enemies.* This was fulfilled in David, [Ps. 18:40](osis:Ps.18.40).
 
@@ -64,7 +64,7 @@ Judah will be a very fruitful tribe, especially abounding with milk for infants 
 
 Much of what is said here concerning Judah is to be applied to our Lord Jesus. He is the ruler of all his Father's children and the conqueror of all his Father's enemies, and he is the praise of all the saints.
 
-He is *the Lion of the tribe of Judah,* as he is called with reference to this prophecy ([Rev. 5:5](osis:Rev.5.5)). Having despoiled principalities and powers, he went up as a conqueror and lay down so that none could rouse him when he sat down at the right hand of the Father.
+He is *the Lion of the tribe of Judah,* as he is called with reference to this prophecy ([Rev. 5:5](osis:Rev.5.5)). Having disarmed principalities and powers, he went up as a conqueror and lay down so that none could rouse him when he sat down at the right hand of the Father.
 
 The scepter belongs to him. He is the *lawgiver,* and *to him will the gathering of the people be,* as the desire of all nations ([Hag. 2:7](osis:Gal.2.7)). Being lifted up from the earth, he will draw all people to himself ([John 12:32](osis:John.12.32)), and in him the scattered children of God will meet as the center of their unity, [John 11:52](osis:John.11.52).
 
@@ -116,7 +116,7 @@ He concludes with the blessings of his most beloved sons, Joseph and Benjamin. W
 
 ### Joseph's blessing
 
-Consider Joseph's blessing, which is very large and full. He is compared ([v. 22](osis:Gen.49.22)) to *a fruitful branch,* or young tree, for God had made him fruitful in the land of his affliction. He acknowledged this, [ch. 41:52](osis:Gen.41.52). His two sons were like the branches of a vine or another spreading plant, *running over the wall.* God can make fruitful and a great comfort to themselves and others those who have been regarded as dry and withered. More is recorded in the history concerning Joseph than concerning any other of Jacob's sons. Therefore what Jacob says about him is historical as well as prophetic.
+Consider Joseph's blessing, which is very large and full. He is compared ([v. 22](osis:Gen.49.22)) to *a fruitful branch,* or young tree, for God had made him fruitful in the land of his affliction. He acknowledged this, [ch. 41:52](osis:Gen.41.52). His two sons were like the branches of a vine or another spreading plant, *running over the wall.* God can make those who have been regarded as dry and withered fruitful, a great comfort to themselves and others. More is recorded in the history concerning Joseph than concerning any other of Jacob's sons. Therefore what Jacob says about him is historical as well as prophetic.
 
 #### God's providence through Joseph's trials
 

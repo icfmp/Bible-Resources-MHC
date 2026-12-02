@@ -148,7 +148,7 @@ Notice the great kindness Joseph showed them, while they little suspected it was
 
 
 <!--s:0229-->
-He kindly inquired about Jacob: <!--/s:0229-->*<!--s:0230-->Is he still alive?<!--/s:0230-->*<!--s:0231-->This is a very appropriate question to ask about anyone, especially elderly people, for we are dying daily. It is remarkable that we are <!--/s:0231-->*<!--s:0232-->still alive.<!--/s:0232-->*<!--s:0233--> Jacob had said many years before, <!--/s:0233-->*<!--s:0234-->I will go to the grave to my son,<!--/s:0234-->*<!--s:0235--> but <!--/s:0235-->*<!--s:0236-->he is still alive.<!--/s:0236-->*<!--s:0237--> We must not die whenever we wish.
+He kindly inquired about Jacob: <!--/s:0229-->*<!--s:0230-->Is he still alive?<!--/s:0230-->*<!--s:0231-->This is a very appropriate question to ask about anyone, especially elderly people, for we are dying daily. It is remarkable that we are <!--/s:0231-->*<!--s:0232-->still alive.<!--/s:0232-->*<!--s:0233--> Jacob had said many years before, <!--/s:0233-->*<!--s:0234-->I will go to the grave to my son,<!--/s:0234-->*<!--s:0235--> but <!--/s:0235-->*<!--s:0236-->he is still alive.<!--/s:0236-->*<!--s:0237--> We cannot choose when we will die.
 <!--/s:0237-->
 
 

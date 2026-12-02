@@ -72,7 +72,7 @@ Notice the great kindness Joseph showed them, while they little suspected it was
 
 #### Concern for his father
 
-He kindly inquired about Jacob: *Is he still alive?*This is a very appropriate question to ask about anyone, especially elderly people, for we are dying daily. It is remarkable that we are *still alive.* Jacob had said many years before, *I will go to the grave to my son,* but *he is still alive.* We must not die whenever we wish.
+He kindly inquired about Jacob: *Is he still alive?*This is a very appropriate question to ask about anyone, especially elderly people, for we are dying daily. It is remarkable that we are *still alive.* Jacob had said many years before, *I will go to the grave to my son,* but *he is still alive.* We cannot choose when we will die.
 
 #### Affection for Benjamin
 

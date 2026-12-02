@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "cohort": "production-005",
+  "reviewed_commit": "5abcd366b9e703b0b78129ba8f6ba6196310c12f",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "scope": {
+    "articles": [
+      "Gen.39",
+      "Gen.40",
+      "Gen.41",
+      "Gen.42",
+      "Gen.43",
+      "Gen.44",
+      "Gen.45",
+      "Gen.46",
+      "Gen.47",
+      "Gen.48",
+      "Gen.49",
+      "Gen.50",
+      "Exod.1",
+      "Exod.2"
+    ],
+    "source_words": 59213,
+    "slots": 3930,
+    "existing_reference_links": 598
+  },
+  "editorial_review": {
+    "method": "Separate same-editor source-to-target comparison of all changed slots; unchanged slots retained exactly. Targeted revisions checked against the protected source skeleton. Not an independent editorial review.",
+    "corrected_slots": {
+      "Gen.39": [
+        13,
+        115,
+        160
+      ],
+      "Gen.40": [
+        128,
+        184
+      ],
+      "Gen.41": [
+        39,
+        93,
+        177,
+        297
+      ],
+      "Gen.42": [
+        217,
+        309
+      ],
+      "Gen.43": [
+        237
+      ],
+      "Gen.44": [
+        204,
+        218
+      ],
+      "Gen.45": [
+        155,
+        187
+      ],
+      "Gen.46": [
+        43,
+        53
+      ],
+      "Gen.47": [
+        234
+      ],
+      "Gen.48": [
+        167,
+        216
+      ],
+      "Gen.49": [
+        133,
+        168,
+        329
+      ],
+      "Gen.50": [
+        27
+      ],
+      "Exod.1": [
+        221
+      ],
+      "Exod.2": [
+        114
+      ]
+    },
+    "corrections_total": 27,
+    "open_source_readings": [
+      {
+        "chapter": "Gen.42",
+        "slot": 151,
+        "reading": "and this was what they wanted",
+        "status": "source wording retained; collation needed"
+      },
+      {
+        "chapter": "Gen.45",
+        "slot": 187,
+        "reading": "not better stocked than any other land",
+        "status": "source negative retained; collation needed"
+      },
+      {
+        "chapter": "Exod.2",
+        "slot": 114,
+        "reading": "historically racially disparaging authorial aside",
+        "status": "retained and explicitly identified as authorial prejudice in layout notes; owner editorial decision required before publication"
+      },
+      {
+        "chapter": "Exod.2",
+        "slot": 207,
+        "reading": "speak a work for God",
+        "status": "rendered 'speak a word for God' as apparent transcription error; recorded in layout; collation needed"
+      }
+    ]
+  },
+  "references": {
+    "method": "Review all existing link labels, original OSIS destinations, and contextual abbreviated references. Scoped regex scan for unlinked explicit numeric book/chapter/verse labels and v./vv./ch./chs. labels found none in the reviewed manuscripts. Unnumbered quotations and allusions are not silently converted to explicit references.",
+    "existing_link_occurrences": 598,
+    "confirmed_discrepant_link_occurrences": 8,
+    "repairs": [
+      {
+        "chapter": "Gen.39",
+        "slot": 118,
+        "label": "Luke 8:27",
+        "source_destination": "Luke.7.27",
+        "proposed_destination": "Luke.8.27",
+        "status": "confirmed discrepancy; apply in modern edition at structural reinjection, not to immutable classic"
+      },
+      {
+        "chapter": "Gen.39",
+        "slot": 120,
+        "label": "29 (continuation of Luke 8)",
+        "source_destination": "Luke.7.29",
+        "proposed_destination": "Luke.8.29",
+        "status": "confirmed discrepancy; apply in modern edition at structural reinjection, not to immutable classic"
+      },
+      {
+        "chapter": "Gen.41",
+        "slot": 366,
+        "label": "v. 53",
+        "source_destination": "Gen.41.54",
+        "proposed_destination": "Gen.41.53",
+        "status": "confirmed discrepancy; apply in modern edition at structural reinjection, not to immutable classic"
+      },
+      {
+        "chapter": "Gen.44",
+        "slot": 218,
+        "label": "Heb. 7:22 (classic: v. 22)",
+        "source_destination": "Gen.44.22",
+        "proposed_destination": "Heb.7.22",
+        "status": "confirmed discrepancy; apply in modern edition at structural reinjection, not to immutable classic"
+      },
+      {
+        "chapter": "Gen.47",
+        "slot": 209,
+        "label": "9:4, 26 (continuation of Exodus)",
+        "source_destination": "Exod.9.4",
+        "proposed_destination": "Exod.9.4 Exod.9.26",
+        "status": "confirmed discrepancy; apply in modern edition at structural reinjection, not to immutable classic"
+      },
+      {
+        "chapter": "Gen.48",
+        "slot": 202,
+        "label": "Num. 1:32–33, 35",
+        "source_destination": "Num.1.32-Num.1.33 Num.1.35 Num.2.18",
+        "proposed_destination": "Num.1.32-Num.1.33 Num.1.35",
+        "status": "confirmed discrepancy; apply in modern edition at structural reinjection, not to immutable classic"
+      },
+      {
+        "chapter": "Gen.48",
+        "slot": 204,
+        "label": "2:18, 20 (continuation of Numbers)",
+        "source_destination": "Num.2.20",
+        "proposed_destination": "Num.2.18 Num.2.20",
+        "status": "confirmed discrepancy; apply in modern edition at structural reinjection, not to immutable classic"
+      },
+      {
+        "chapter": "Gen.49",
+        "slot": 173,
+        "label": "Hag. 2:7",
+        "source_destination": "Gal.2.7",
+        "proposed_destination": "Hag.2.7",
+        "status": "confirmed discrepancy; apply in modern edition at structural reinjection, not to immutable classic"
+      }
+    ],
+    "open_source_reference": [
+      {
+        "chapter": "Exod.2",
+        "slot": 53,
+        "printed_label": "1 Tim. 3:15",
+        "source_destination": "1Tim.3.15",
+        "possible_intended_destination": "2Tim.3.15",
+        "reason": "The context concerns Timothy's youth. Printed reference and source destination agree, so a textual-source collation is needed before changing either.",
+        "status": "pending"
+      }
+    ],
+    "multi_destination_note": "Exod.2 slot 188 already preserves both Luke ranges in a single link; actual application support for multi-target links and separately clickable addresses must be tested at OSIS/SWORD integration. The same applies to discontiguous verse lists.",
+    "source_skeleton_unchanged": true,
+    "corrections_not_yet_applied_to_links": true
+  },
+  "release_gates": [
+    "Apply reviewed link repairs to modern edition during final OSIS reinjection",
+    "Resolve open source readings and editorial questions",
+    "Independent review and actual application validation deferred",
+    "No OSIS, SWORD, PR, merge or publication in this cohort"
+  ]
+}
