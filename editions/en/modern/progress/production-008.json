@@ -4,15 +4,53 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Cohort 008 in progress; Exodus 29–31 two-pass drafts retained; remaining eleven articles pending",
+  "status": "Cohort 008 in progress; Exodus 32 first pass through slot 329 checkpointed; remaining slots retain classic text and are not counted as translated",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
   "source_words_translated": 11049,
-  "partial_chapters": [],
+  "partial_chapters": [
+    {
+      "chapter": "Exod.32",
+      "path": "editions/en/modern/partials/Exod.32.md",
+      "source_words": 12170,
+      "slots": 741,
+      "references": 116,
+      "phase": "first_pass_partial",
+      "processed_slots": 329,
+      "next_slot": 330,
+      "chapter_complete": false,
+      "source_notes": [
+        {
+          "slot": 89,
+          "note": "Classic 'presence of Gold' rendered 'presence of God'; apparent source typo."
+        },
+        {
+          "slot": 81,
+          "note": "Classic 'want to food' rendered 'lack of food'."
+        },
+        {
+          "slot": 171,
+          "note": "Classic 'what shall be think of it' rendered 'what are we to think of it'."
+        },
+        {
+          "slot": 147,
+          "note": "Henry's polemical claim about Roman Catholic image veneration preserved as authorial content, modernizing the historically pejorative label 'papists' to 'Roman Catholics'."
+        },
+        {
+          "slot": 249,
+          "note": "The reference is to Joshua 7:10 in context, not Exodus; check original destination."
+        },
+        {
+          "slot": 129,
+          "note": "Potential inversion in draft 'Did they not shrink ...' must be corrected against classic during comparison."
+        }
+      ]
+    }
+  ],
   "next": {
     "chapter": "Exod.32",
-    "slot": 1,
+    "slot": 330,
     "phase": "first_pass"
   },
   "publication": false,
