@@ -1,0 +1,109 @@
+{
+  "chapter": "Exod.9",
+  "headings": [
+    {
+      "slot": 51,
+      "level": 3,
+      "title": "The warning of disease among the livestock"
+    },
+    {
+      "slot": 84,
+      "level": 3,
+      "title": "The plague inflicted"
+    },
+    {
+      "slot": 99,
+      "level": 3,
+      "title": "God preserves Israel's livestock"
+    },
+    {
+      "slot": 124,
+      "level": 3,
+      "title": "The plague of boils"
+    },
+    {
+      "slot": 125,
+      "level": 4,
+      "title": "Judgment reaches the Egyptians themselves"
+    },
+    {
+      "slot": 126,
+      "level": 4,
+      "title": "The ashes of the furnace"
+    },
+    {
+      "slot": 133,
+      "level": 4,
+      "title": "The severity of the disease"
+    },
+    {
+      "slot": 138,
+      "level": 4,
+      "title": "The magicians put to shame"
+    },
+    {
+      "slot": 150,
+      "level": 4,
+      "title": "Judicial hardness"
+    },
+    {
+      "slot": 189,
+      "level": 3,
+      "title": "God's warning to Pharaoh"
+    },
+    {
+      "slot": 220,
+      "level": 3,
+      "title": "An opportunity to take shelter"
+    },
+    {
+      "slot": 305,
+      "level": 3,
+      "title": "The plague of hail"
+    },
+    {
+      "slot": 311,
+      "level": 4,
+      "title": "The devastation"
+    },
+    {
+      "slot": 338,
+      "level": 4,
+      "title": "Pharaoh's confession and Moses' intercession"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 204,
+      "note": "The classic repeats the phrase 'God can send plagues upon thy soul. Note,' apparently by transcription duplication. The modern text keeps the complete sentence once; verify against printed witness."
+    },
+    {
+      "slot": 333,
+      "note": "The classic reads 'a plan reference'; modern rendering 'a clear reference' follows the evident sense, pending collation."
+    },
+    {
+      "slot": 370,
+      "note": "The classic reads 'he Lord reigns'; modern rendering 'the Lord reigns' treats this as an evident typographical error."
+    },
+    {
+      "slots": [
+        51,
+        70,
+        72,
+        96,
+        107,
+        132,
+        137,
+        154,
+        189,
+        200,
+        210,
+        233,
+        337,
+        362
+      ],
+      "note": "Henry's conjectures, providential interpretations, historical and theological judgments are retained as authorial content, not independent factual or medical conclusions."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}

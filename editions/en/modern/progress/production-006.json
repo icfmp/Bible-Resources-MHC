@@ -6,13 +6,13 @@
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "status": "partial checkpoint; not a completed cohort",
   "target_source_words": 60000,
-  "source_words_translated": 25506,
+  "source_words_translated": 29880,
   "source_words_final_reviewed": 0,
-  "target_words": 24335,
-  "completed_chapters": 6,
+  "target_words": 28466,
+  "completed_chapters": 7,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.9",
+    "chapter": "Exod.10",
     "slot": 1
   },
   "publication": false,
@@ -254,15 +254,34 @@
       "all_explicit_references_audit": "pending",
       "osis_reinjection": "deferred until complete corpus",
       "chapter_complete": true
+    },
+    {
+      "chapter": "Exod.9",
+      "source_blob": "f52802c0389fc747547e365c28b4f6759f236bda",
+      "target_blob": "f8f7dce74a0f12e7ca7f95765f5f1227ba384217",
+      "review_blob": "4bd179d09226b75a2ea66819447eae0c872d6e79",
+      "layout_blob": "672775458380a8018ddb6a05b0b02c87d4023f6a",
+      "source_words": 4374,
+      "target_words": 4131,
+      "slots": 379,
+      "references": 59,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
     }
   ],
   "validation": {
-    "source_words": 25506,
-    "target_words": 24335,
-    "slots": 1796,
-    "references": 312,
-    "source_skeleton": "unchanged in six aligned manuscripts",
-    "review_rendering": "six generated reading previews",
+    "source_words": 29880,
+    "target_words": 28466,
+    "slots": 2175,
+    "references": 371,
+    "source_skeleton": "unchanged in seven aligned manuscripts",
+    "review_rendering": "seven generated reading previews",
     "publication": false
   }
 }
