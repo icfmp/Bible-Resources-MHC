@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "Exodus 18–19 two-pass complete; Exodus 20 two-pass draft, source collation pending; prior Exodus 16–17 completion claims superseded, rework receipts retained",
+  "status": "partial cohort; Exodus 18–19 and 21 complete two-pass production; Exodus 20 two-pass draft with one unresolved source clause; Exodus 16–17 reworked drafts remain separately flagged; final integration, source collation and independent review pending",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -338,6 +338,95 @@
         }
       ],
       "editorial_blocker": "slot 428 apparent source lacuna"
+    },
+    {
+      "chapter": "Exod.21",
+      "source_words": 3910,
+      "slots": 302,
+      "links": 61,
+      "changed_slots_reviewed": 150,
+      "corrected_slots": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        22,
+        24,
+        26,
+        28,
+        62,
+        65,
+        67,
+        69,
+        72,
+        74,
+        82,
+        84,
+        86,
+        88,
+        90,
+        93,
+        94,
+        98,
+        101,
+        106,
+        133,
+        135,
+        153,
+        175,
+        181,
+        186,
+        188,
+        192,
+        195,
+        198,
+        201,
+        203,
+        245,
+        247,
+        251,
+        253,
+        255,
+        257,
+        259,
+        260,
+        266,
+        268,
+        272,
+        275,
+        276,
+        281,
+        292,
+        295,
+        296,
+        297
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited.",
+      "source_notes": [
+        {
+          "slot": 61,
+          "note": "Classic reads 'according to the people'; questionable wording retained pending collation."
+        },
+        {
+          "slot": 188,
+          "note": "Author's comparison to racialized plantation slavery retained with historically explicit, non-slur wording; historical claim is not an editorial endorsement."
+        },
+        {
+          "slot": 22,
+          "note": "Label includes verses 26 and 27; existing destination includes only 26. Proposed repair recorded."
+        },
+        {
+          "slot": 201,
+          "note": "Preserve the ambiguity of the classic biblical quotation; the author's subsequent miscarriage interpretation is retained without harmonizing it to another Bible edition."
+        }
+      ]
     }
   ],
   "reference_repairs": [
@@ -399,6 +488,14 @@
       "source_destination": "Exod.23.1-Exod.23.32",
       "proposed_destination": "Exod.23.1-Exod.23.33",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.21",
+      "slot": 22,
+      "label": "vv. 26–27",
+      "source_destination": "Exod.21.26",
+      "proposed_destination": "Exod.21.26-Exod.21.27",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [
@@ -414,12 +511,12 @@
   "source_reference_policy": "Existing destinations preserved. Proposed repairs recorded for modern OSIS integration; historical collation pending.",
   "independent_review": false,
   "totals": {
-    "chapters": 2,
-    "source_words": 9128,
-    "slots": 778,
-    "links": 136,
-    "corrected_slots": 30,
-    "reference_repairs": 7,
+    "chapters": 3,
+    "source_words": 13038,
+    "slots": 1080,
+    "links": 197,
+    "corrected_slots": 91,
+    "reference_repairs": 8,
     "open_source_references": 1
   },
   "integration_pending": true,

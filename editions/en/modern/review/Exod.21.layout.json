@@ -1,0 +1,84 @@
+{
+  "chapter": "Exod.21",
+  "headings": [
+    {
+      "slot": 64,
+      "level": 3,
+      "title": "Laws concerning male servants"
+    },
+    {
+      "slot": 100,
+      "level": 3,
+      "title": "Laws concerning female servants"
+    },
+    {
+      "slot": 142,
+      "level": 3,
+      "title": "Murder and accidental killing"
+    },
+    {
+      "slot": 171,
+      "level": 3,
+      "title": "Rebellious children"
+    },
+    {
+      "slot": 176,
+      "level": 3,
+      "title": "Kidnapping"
+    },
+    {
+      "slot": 185,
+      "level": 3,
+      "title": "Compensation for injuries"
+    },
+    {
+      "slot": 188,
+      "level": 3,
+      "title": "Discipline of servants"
+    },
+    {
+      "slot": 244,
+      "level": 3,
+      "title": "Pregnant women and retaliation"
+    },
+    {
+      "slot": 274,
+      "level": 3,
+      "title": "Protection of servants"
+    },
+    {
+      "slot": 277,
+      "level": 3,
+      "title": "Damage involving animals"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 61,
+      "note": "Classic reads 'according to the people'; questionable wording retained pending collation."
+    },
+    {
+      "slot": 188,
+      "note": "Author's comparison to racialized plantation slavery retained with historically explicit, non-slur wording; historical claim is not an editorial endorsement."
+    },
+    {
+      "slot": 22,
+      "note": "Label includes verses 26 and 27; existing destination includes only 26. Proposed repair recorded."
+    },
+    {
+      "slot": 201,
+      "note": "Preserve the ambiguity of the classic biblical quotation; the author's subsequent miscarriage interpretation is retained without harmonizing it to another Bible edition."
+    }
+  ],
+  "source_reference_policy": "Existing 61 destinations unchanged; one proposed repair recorded; implicit allusions not exhaustively audited.",
+  "reference_repairs": [
+    {
+      "chapter": "Exod.21",
+      "slot": 22,
+      "label": "vv. 26–27",
+      "source_destination": "Exod.21.26",
+      "proposed_destination": "Exod.21.26-Exod.21.27",
+      "status": "proposed; not applied"
+    }
+  ]
+}
