@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "production-008",
-  "status": "Cohort 008 in progress; Exodus 29–34 two-pass drafts retained; remaining eight articles pending",
+  "status": "Cohort 008 production complete: all 14 Markdown manuscripts modernized, compared by same editor and structurally checked; final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Exod.29",
@@ -507,6 +507,210 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.35",
+      "source_words": 3630,
+      "slots": 284,
+      "links": 47,
+      "corrected_slots": [
+        3,
+        65,
+        86,
+        119,
+        228,
+        280
+      ],
+      "source_notes": [
+        {
+          "slot": 228,
+          "note": "Classic 'would not testify' conflicts with immediate argument; negative retained; possible 'would now testify' requires historical collation."
+        },
+        {
+          "slot": 275,
+          "note": "Classic 'The were appointed' rendered 'They were appointed'; apparent grammatical transcription defect."
+        },
+        {
+          "slot": 263,
+          "note": "Source links 'Dan. 35' to Dan.35, although Dan is the tribe name and 35 the verse number. Spurious source link retained pending source cleanup."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.36",
+      "source_words": 2577,
+      "slots": 233,
+      "links": 28,
+      "corrected_slots": [
+        49,
+        71,
+        95,
+        109,
+        138,
+        165,
+        208
+      ],
+      "source_notes": [
+        {
+          "slot": 78,
+          "note": "Label v. 6 and context indicate Exodus 36:6; source targets 36:5. Proposed repair only."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.37",
+      "source_words": 2166,
+      "slots": 164,
+      "links": 16,
+      "corrected_slots": [
+        40,
+        57,
+        128,
+        132
+      ],
+      "source_notes": [],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.38",
+      "source_words": 2251,
+      "slots": 206,
+      "links": 16,
+      "corrected_slots": [
+        194,
+        200
+      ],
+      "source_notes": [
+        {
+          "slot": 150,
+          "note": "Classic 'they well be' rendered 'they will be'; apparent transcription defect."
+        },
+        {
+          "slot": 63,
+          "note": "Repeated 'distinguished themselves' retained as in source."
+        },
+        {
+          "slot": 74,
+          "note": "Henry's identification of Mary Magdalene retained without harmonizing."
+        },
+        {
+          "slots": [
+            194,
+            195,
+            200,
+            201
+          ],
+          "note": "Historical monetary figures retained; l. expanded to pounds, not converted."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.39",
+      "source_words": 2743,
+      "slots": 263,
+      "links": 16,
+      "corrected_slots": [
+        78,
+        82,
+        84,
+        135,
+        149,
+        166,
+        185,
+        187,
+        251
+      ],
+      "source_notes": [
+        {
+          "slot": 187,
+          "note": "Duplicated sash clause in classic intentionally retained; historical collation pending."
+        },
+        {
+          "slot": 179,
+          "note": "Label Rev. 7:13, 15 points to 7:13 only. Proposed addition of 7:15; no destination changed."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Exod.40",
+      "source_words": 3400,
+      "slots": 265,
+      "links": 40,
+      "corrected_slots": [
+        53,
+        133,
+        134,
+        145,
+        188,
+        196,
+        217,
+        255
+      ],
+      "source_notes": [
+        {
+          "slot": 200,
+          "note": "v. 17 follows Exodus 24:16 and describes the devouring fire of Exodus 24:17; source destination Exodus 40:17 preserved, proposed correction recorded."
+        },
+        {
+          "slot": 241,
+          "note": "Henry's analogy of the creation light and completed scriptural canon retained as authorial interpretation."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Lev.1",
+      "source_words": 3337,
+      "slots": 205,
+      "links": 25,
+      "corrected_slots": [
+        15,
+        18,
+        20,
+        50,
+        81,
+        98,
+        104,
+        179,
+        183,
+        195
+      ],
+      "source_notes": [
+        {
+          "slot": 95,
+          "note": "Classic 'priests of Levites' retained literally; possible 'priests or Levites' requires historical collation."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Lev.2",
+      "source_words": 2572,
+      "slots": 242,
+      "links": 48,
+      "corrected_slots": [
+        17,
+        44,
+        48,
+        60,
+        101,
+        159,
+        163,
+        187,
+        221,
+        227
+      ],
+      "source_notes": [
+        {
+          "slot": 101,
+          "note": "Sarepta rendered Zarephath; historical food and rent analogies preserved."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -549,6 +753,30 @@
       "source_destination": "Exod.34.12",
       "proposed_destination": "Heb.8.12",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.36",
+      "slot": 78,
+      "label": "v. 6",
+      "source_destination": "Exod.36.5",
+      "proposed_destination": "Exod.36.6",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.39",
+      "slot": 179,
+      "label": "Rev. 7:13, 15",
+      "source_destination": "Rev.7.13",
+      "proposed_destination": "Rev.7.13 Rev.7.15",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Exod.40",
+      "slot": 200,
+      "label": "v. 17",
+      "source_destination": "Exod.40.17",
+      "proposed_destination": "Exod.24.17",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [
@@ -566,6 +794,13 @@
       "label": "Ezek. 14:14",
       "source_destination": "Eze.14.14",
       "status": "unresolved; verify alias mapping"
+    },
+    {
+      "chapter": "Exod.35",
+      "slot": 263,
+      "label": "Dan. 35",
+      "source_destination": "Dan.35",
+      "status": "spurious link combining tribe name and verse number; retain pending source cleanup"
     }
   ],
   "source_reference_policy": "Preserve all original destinations; proposals separately recorded.",
@@ -576,14 +811,20 @@
     "slots": 0,
     "links": 0,
     "corrected_slots": 0,
-    "reference_repairs": 5,
-    "open_source_references": 2
+    "reference_repairs": 8,
+    "open_source_references": 3
   },
   "draft_totals": {
-    "chapters": 6,
-    "source_words": 36317,
-    "slots": 2581,
-    "links": 388
+    "chapters": 14,
+    "source_words": 58993,
+    "slots": 4443,
+    "links": 624
   },
-  "integration_pending": true
+  "integration_pending": true,
+  "validation": {
+    "same_editor_comparison_complete": true,
+    "structural_checks": "passed",
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated for final eight manuscripts"
+  }
 }
