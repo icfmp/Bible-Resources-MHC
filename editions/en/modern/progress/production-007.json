@@ -4,7 +4,7 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "partial first-pass modernization; comparative review pending",
+  "status": "first pass of Exodus 16 complete; separate comparative review pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
@@ -12,19 +12,38 @@
     {
       "chapter": "Exod.16",
       "path": "editions/en/modern/partials/Exod.16.md",
-      "first_pass_slots": 150,
+      "first_pass_slots": 390,
       "total_slots": 390,
-      "source_words_partial_whitespace_count": 2335,
-      "reference_occurrences_preserved": 27,
-      "source_skeleton": "prefix comparison passed",
+      "source_words": 5189,
+      "reference_occurrences_preserved": 56,
+      "source_skeleton": "full chapter comparison passed",
       "comparative_review": "pending",
-      "chapter_complete": false
+      "chapter_complete": false,
+      "source_notes": [
+        {
+          "slot": 14,
+          "note": "Printed label v. 32; original destination Exod.16.32-Exod.16.36. Retained pending review."
+        },
+        {
+          "slot": 319,
+          "note": "Source reads 'kept of for'; translated as 'kept for'. Apparent transmission typo; historical collation pending."
+        },
+        {
+          "slot": 336,
+          "note": "Source reads 'on he seventh day'; rendered 'on the seventh day'. Apparent typo; historical collation pending."
+        },
+        {
+          "slot": 374,
+          "note": "Source reads 'gratefully to won God's goodness'; interpreted as 'gratefully to acknowledge God's goodness' (possibly 'own'). Collation and editorial approval pending."
+        }
+      ]
     }
   ],
   "next": {
     "chapter": "Exod.16",
-    "slot": 151,
-    "phase": "first_pass"
+    "slot": 1,
+    "phase": "second_pass"
   },
-  "publication": false
+  "publication": false,
+  "source_words_translated": 5189
 }
