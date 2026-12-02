@@ -1,0 +1,83 @@
+{
+  "chapter": "Exod.13",
+  "headings": [
+    {
+      "slot": 68,
+      "level": 3,
+      "title": "The firstborn belong to God"
+    },
+    {
+      "slot": 88,
+      "level": 3,
+      "title": "Remembering the deliverance"
+    },
+    {
+      "slot": 102,
+      "level": 4,
+      "title": "Observing the feast"
+    },
+    {
+      "slot": 112,
+      "level": 4,
+      "title": "Instructing the children"
+    },
+    {
+      "slot": 157,
+      "level": 3,
+      "title": "Redeeming the firstborn"
+    },
+    {
+      "slot": 173,
+      "level": 3,
+      "title": "Explaining God's claim"
+    },
+    {
+      "slot": 220,
+      "level": 3,
+      "title": "God chooses the route"
+    },
+    {
+      "slot": 287,
+      "level": 3,
+      "title": "God guides his people"
+    },
+    {
+      "slot": 312,
+      "level": 3,
+      "title": "The continuing presence of God"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 80,
+      "note": "The classic reads 'Christ it the'; modern renders 'Christ is the', apparent typo."
+    },
+    {
+      "slot": 199,
+      "note": "The classic heading reads 'The Pillar of Fire and Fire'; modern reads 'The pillar of cloud and fire', based on the passage and commentary. Verify printed witness."
+    },
+    {
+      "slot": 279,
+      "note": "The classic reads 'when God should visit the'; modern restores apparent intended pronoun 'them', pending collation."
+    },
+    {
+      "slots": [
+        97,
+        109,
+        173,
+        229,
+        233,
+        257,
+        269,
+        273,
+        277,
+        298,
+        309,
+        322,
+        326
+      ],
+      "note": "Henry's chronology, conjectures, typological arguments and theological judgments remain authorial interpretations."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}
