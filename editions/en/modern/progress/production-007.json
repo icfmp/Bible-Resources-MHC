@@ -4,15 +4,15 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "cohort 007 partial: six complete drafts retained; renewed contextual comparison of Exodus 16–19 saved; previous completion claims withdrawn",
+  "status": "six complete drafts retained; renewed contextual comparison of Exodus 16–21 saved; source questions and cohort acceptance pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.20",
+    "chapter": "Exod.22",
     "slot": 1,
-    "phase": "renewed_contextual_comparison"
+    "phase": "first_pass"
   },
   "publication": false,
   "source_words_translated": 30116,
@@ -295,14 +295,14 @@
     {
       "chapter": "Exod.20",
       "source_blob": "a3131c33904a7e8d75241ad06d10d531e9ff272d",
-      "target_blob": "49b82424832d8d40049cd7abdc0c5ec17457d997",
-      "review_blob": "3d86ce494c6fd9c9246d5a70a1dea779521eedc6",
+      "target_blob": "a16c23466da05780c488dfb9a53806569bbf4bed",
+      "review_blob": "27bd65103aeb1473e488a240fe4b708ba854cfec",
       "layout_blob": "cdc839b443bbaa676eed001e2ba0436938db34e6",
       "source_words": 7745,
       "slots": 450,
       "references": 72,
       "translation": "complete draft",
-      "same_editor_review": "complete; separate full comparison in original Markdown blocks; uncertain source reading remains",
+      "same_editor_review": "renewed contextual comparison performed against full classic manuscript; corrections saved",
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "existing_reference_targets": "all preserved in manuscript and preview",
@@ -331,22 +331,27 @@
         371,
         381,
         414,
-        417
+        417,
+        153,
+        281,
+        336,
+        402
       ],
       "reference_discrepancies": 3,
-      "editorial_blocker": "slot 428 source lacuna unresolved"
+      "editorial_blocker": "slot 428 source lacuna unresolved",
+      "validation_status": "revised draft; final cohort acceptance pending"
     },
     {
       "chapter": "Exod.21",
       "source_blob": "74eaa848a46d766b880bbd29815e7bdeecfbb85b",
-      "target_blob": "9597a610803622cdf21b698d60c89127300a5190",
-      "review_blob": "832cae6b55295e3b9fb6412ee351a8f39d6b5a02",
+      "target_blob": "0da2161dabdefa025df22518e6de9ce76b90ae23",
+      "review_blob": "271533c5736cf74b23ee2109cbfc1b8bf7092d1b",
       "layout_blob": "04028ec6bd056834621197a7af11c6fe254576a5",
       "source_words": 3910,
       "slots": 302,
       "references": 61,
       "translation": "complete",
-      "same_editor_review": "complete; separate full comparison in original Markdown blocks",
+      "same_editor_review": "renewed contextual comparison performed against full classic manuscript; corrections saved",
       "independent_review": false,
       "markdown_skeleton_check": "passed",
       "existing_reference_targets": "all preserved in manuscript and preview",
@@ -414,10 +419,22 @@
         292,
         295,
         296,
-        297
+        297,
+        115,
+        100,
+        193,
+        194,
+        64,
+        63,
+        144,
+        156,
+        246,
+        250,
+        287,
+        302
       ],
       "reference_discrepancies": 1,
-      "validation_status": "previous acceptance withdrawn; manuscript and historical review evidence retained for reassessment"
+      "validation_status": "revised draft; final cohort acceptance pending"
     }
   ],
   "validation": {
@@ -432,6 +449,6 @@
     "reference_repairs_recorded": 8,
     "reference_repairs_applied": false,
     "open_source_references": 1,
-    "semantic_review_limit": "Renewed contextual comparisons and recorded corrections for Exodus 16–19; no new final acceptance or independent review claimed."
+    "semantic_review_limit": "Renewed contextual comparisons and recorded corrections for Exodus 16–21; no final acceptance or independent review claimed."
   }
 }

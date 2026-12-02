@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "production-007",
   "reviewed_commit": "d3e27e04d5740619598d4a12f32c1ab4d2e0ad61",
-  "status": "cohort 007 partial: six complete drafts retained; renewed contextual comparison of Exodus 16–19 saved; previous completion claims withdrawn",
+  "status": "six complete drafts retained; renewed contextual comparison of Exodus 16–21 saved; source questions and cohort acceptance pending",
   "articles": [
     {
       "chapter": "Exod.16",
@@ -323,7 +323,11 @@
         371,
         381,
         414,
-        417
+        417,
+        153,
+        281,
+        336,
+        402
       ],
       "unlinked": "Implicit allusions not exhaustively audited.",
       "source_notes": [
@@ -382,7 +386,21 @@
           "note": "Apparent omission in classic. Full comparison complete; the uncertain clause remains as found and must be investigated in the witness before editorial acceptance."
         }
       ],
-      "editorial_blocker": "slot 428 apparent source lacuna"
+      "editorial_blocker": "slot 428 apparent source lacuna",
+      "renewed_contextual_comparison": {
+        "base_commit": "818e02e9a0684d3546e741df9787f47963d95438",
+        "corrected_slots": [
+          115,
+          140,
+          153,
+          281,
+          336,
+          351,
+          414,
+          402
+        ],
+        "independent": false
+      }
     },
     {
       "chapter": "Exod.21",
@@ -451,7 +469,19 @@
         292,
         295,
         296,
-        297
+        297,
+        115,
+        100,
+        193,
+        194,
+        64,
+        63,
+        144,
+        156,
+        246,
+        250,
+        287,
+        302
       ],
       "unlinked": "Implicit allusions not exhaustively audited.",
       "source_notes": [
@@ -471,7 +501,27 @@
           "slot": 201,
           "note": "Preserve the ambiguity of the classic biblical quotation; the author's subsequent miscarriage interpretation is retained without harmonizing it to another Bible edition."
         }
-      ]
+      ],
+      "renewed_contextual_comparison": {
+        "base_commit": "818e02e9a0684d3546e741df9787f47963d95438",
+        "corrected_slots": [
+          175,
+          115,
+          100,
+          193,
+          194,
+          64,
+          63,
+          144,
+          156,
+          246,
+          250,
+          287,
+          296,
+          302
+        ],
+        "independent": false
+      }
     }
   ],
   "reference_repairs": [
