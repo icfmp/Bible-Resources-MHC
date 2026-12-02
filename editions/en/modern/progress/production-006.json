@@ -6,13 +6,13 @@
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "status": "partial checkpoint; not a completed cohort",
   "target_source_words": 60000,
-  "source_words_translated": 29880,
+  "source_words_translated": 34619,
   "source_words_final_reviewed": 0,
-  "target_words": 28466,
-  "completed_chapters": 7,
+  "target_words": 32995,
+  "completed_chapters": 8,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.10",
+    "chapter": "Exod.11",
     "slot": 1
   },
   "publication": false,
@@ -273,15 +273,34 @@
       "all_explicit_references_audit": "pending",
       "osis_reinjection": "deferred until complete corpus",
       "chapter_complete": true
+    },
+    {
+      "chapter": "Exod.10",
+      "source_blob": "3bb25acd463ef8fc58e2bb90600ad7d6e77ad3dc",
+      "target_blob": "2f3a29537753f4be4ad64c3a55ac80116f39c01d",
+      "review_blob": "7d9231eec08a7a715bd47da7ba2ba39691963f78",
+      "layout_blob": "f36e60555a9bc370a698184cf8cf1e9c71014a3e",
+      "source_words": 4739,
+      "target_words": 4529,
+      "slots": 391,
+      "references": 61,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
     }
   ],
   "validation": {
-    "source_words": 29880,
-    "target_words": 28466,
-    "slots": 2175,
-    "references": 371,
-    "source_skeleton": "unchanged in seven aligned manuscripts",
-    "review_rendering": "seven generated reading previews",
+    "source_words": 34619,
+    "target_words": 32995,
+    "slots": 2566,
+    "references": 432,
+    "source_skeleton": "unchanged in eight aligned manuscripts",
+    "review_rendering": "eight generated reading previews",
     "publication": false
   }
 }

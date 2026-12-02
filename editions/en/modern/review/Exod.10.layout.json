@@ -1,0 +1,101 @@
+{
+  "chapter": "Exod.10",
+  "headings": [
+    {
+      "slot": 73,
+      "level": 3,
+      "title": "God explains his purpose"
+    },
+    {
+      "slot": 83,
+      "level": 3,
+      "title": "Pharaoh's refusal to humble himself"
+    },
+    {
+      "slot": 94,
+      "level": 3,
+      "title": "The warning of locusts"
+    },
+    {
+      "slot": 105,
+      "level": 3,
+      "title": "The advice of Pharaoh's servants"
+    },
+    {
+      "slot": 115,
+      "level": 3,
+      "title": "Negotiations break down"
+    },
+    {
+      "slot": 168,
+      "level": 3,
+      "title": "The invasion of locusts"
+    },
+    {
+      "slot": 187,
+      "level": 3,
+      "title": "The devastation"
+    },
+    {
+      "slot": 200,
+      "level": 3,
+      "title": "Pharaoh's confession"
+    },
+    {
+      "slot": 230,
+      "level": 3,
+      "title": "God removes the plague"
+    },
+    {
+      "slot": 242,
+      "level": 3,
+      "title": "Pharaoh hardens his heart again"
+    },
+    {
+      "slot": 279,
+      "level": 3,
+      "title": "The plague of darkness"
+    },
+    {
+      "slot": 368,
+      "level": 3,
+      "title": "Pharaoh's final refusal"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 96,
+      "note": "The classic reads 'calamities of that king'; the modern text reads 'of that kind' as an apparent typographical correction, pending collation."
+    },
+    {
+      "slot": 128,
+      "note": "The source's Latin wording is retained exactly; the conventional form of this maxim differs in spelling."
+    },
+    {
+      "slots": [
+        73,
+        78,
+        93,
+        105,
+        121,
+        123,
+        219,
+        223,
+        241,
+        286,
+        313,
+        323,
+        327,
+        330,
+        335,
+        343,
+        361,
+        363,
+        385,
+        391
+      ],
+      "note": "Henry's conjectures, traditional reports, historical and theological claims and typological readings retained as authorial content."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}
