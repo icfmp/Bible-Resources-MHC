@@ -1,0 +1,36 @@
+{
+  "chapter": "Exod.11",
+  "headings": [
+    {
+      "slot": 33,
+      "level": 3,
+      "title": "God's favor toward Moses and Israel"
+    },
+    {
+      "slot": 44,
+      "level": 3,
+      "title": "Favor among the Egyptians"
+    },
+    {
+      "slot": 81,
+      "level": 3,
+      "title": "The warning of the final plague"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 37,
+      "note": "The classic reads 'would not have defrauded them of their wages, and have sent them away empty'. The modern text follows the apparent intended sense 'would have cheated them'; verify the printed witness. This is a documented provisional editorial reading, not a change to the classic."
+    },
+    {
+      "slots": [
+        89,
+        98,
+        108,
+        127
+      ],
+      "note": "Henry's conjectural descriptions and theological applications remain authorial interpretations."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; comparative review and explicit-reference audit pending."
+}

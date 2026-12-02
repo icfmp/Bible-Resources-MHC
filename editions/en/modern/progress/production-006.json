@@ -6,13 +6,13 @@
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
   "status": "partial checkpoint; not a completed cohort",
   "target_source_words": 60000,
-  "source_words_translated": 34619,
+  "source_words_translated": 36634,
   "source_words_final_reviewed": 0,
-  "target_words": 32995,
-  "completed_chapters": 8,
+  "target_words": 34872,
+  "completed_chapters": 9,
   "partial_chapters": [],
   "next": {
-    "chapter": "Exod.11",
+    "chapter": "Exod.12",
     "slot": 1
   },
   "publication": false,
@@ -292,15 +292,34 @@
       "all_explicit_references_audit": "pending",
       "osis_reinjection": "deferred until complete corpus",
       "chapter_complete": true
+    },
+    {
+      "chapter": "Exod.11",
+      "source_blob": "ec6206fa99bedbc696e2c819c9da6c561de50fe4",
+      "target_blob": "1a69980256cbc243a5e4da7ec045d2b08fca887a",
+      "review_blob": "1f5530b4b65b18632fca982aee9a0a396ad8a3f5",
+      "layout_blob": "41fad72453de13662b0e43c35666748ff55100e4",
+      "source_words": 2015,
+      "target_words": 1877,
+      "slots": 130,
+      "references": 28,
+      "translation": "complete",
+      "same_editor_review": "comparison during drafting; separate comparative pass pending",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript and preview in original order",
+      "all_explicit_references_audit": "pending",
+      "osis_reinjection": "deferred until complete corpus",
+      "chapter_complete": true
     }
   ],
   "validation": {
-    "source_words": 34619,
-    "target_words": 32995,
-    "slots": 2566,
-    "references": 432,
-    "source_skeleton": "unchanged in eight aligned manuscripts",
-    "review_rendering": "eight generated reading previews",
+    "source_words": 36634,
+    "target_words": 34872,
+    "slots": 2696,
+    "references": 460,
+    "source_skeleton": "unchanged in nine aligned manuscripts",
+    "review_rendering": "nine generated reading previews",
     "publication": false
   }
 }
