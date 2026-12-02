@@ -1,0 +1,75 @@
+{
+  "chapter": "Gen.44",
+  "headings": [
+    {
+      "slot": 69,
+      "level": 3,
+      "title": "Joseph tests his brothers"
+    },
+    {
+      "slot": 70,
+      "level": 4,
+      "title": "The accusation"
+    },
+    {
+      "slot": 76,
+      "level": 4,
+      "title": "The brothers plead their innocence"
+    },
+    {
+      "slot": 83,
+      "level": 4,
+      "title": "The cup is found"
+    },
+    {
+      "slot": 84,
+      "level": 4,
+      "title": "Their submission"
+    },
+    {
+      "slot": 95,
+      "level": 4,
+      "title": "The purpose of the test"
+    },
+    {
+      "slot": 149,
+      "level": 3,
+      "title": "Judah's moving appeal"
+    },
+    {
+      "slot": 150,
+      "level": 4,
+      "title": "Judah's arguments"
+    },
+    {
+      "slot": 200,
+      "level": 4,
+      "title": "The power of the appeal"
+    },
+    {
+      "slot": 201,
+      "level": 3,
+      "title": "Lessons from Judah's intercession"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        70,
+        73,
+        75,
+        95,
+        99,
+        149,
+        162,
+        199
+      ],
+      "note": "Henry's alternative reading and conjectures retained as authorial interpretation."
+    },
+    {
+      "slot": 91,
+      "note": "The classic reads 'Shalt though'; rendered as 'Will you'."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

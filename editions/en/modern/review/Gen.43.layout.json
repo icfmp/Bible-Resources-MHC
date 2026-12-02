@@ -1,0 +1,84 @@
+{
+  "chapter": "Gen.43",
+  "headings": [
+    {
+      "slot": 45,
+      "level": 3,
+      "title": "Judah pleads for Benjamin"
+    },
+    {
+      "slot": 78,
+      "level": 3,
+      "title": "Jacob yields to reason"
+    },
+    {
+      "slot": 93,
+      "level": 3,
+      "title": "Jacob's prudence and honesty"
+    },
+    {
+      "slot": 109,
+      "level": 3,
+      "title": "Jacob's prayer"
+    },
+    {
+      "slot": 113,
+      "level": 3,
+      "title": "Jacob's submission to God"
+    },
+    {
+      "slot": 157,
+      "level": 3,
+      "title": "The steward welcomes the brothers"
+    },
+    {
+      "slot": 211,
+      "level": 3,
+      "title": "The brothers honor Joseph"
+    },
+    {
+      "slot": 228,
+      "level": 3,
+      "title": "Joseph's kindness"
+    },
+    {
+      "slot": 229,
+      "level": 4,
+      "title": "Concern for his father"
+    },
+    {
+      "slot": 238,
+      "level": 4,
+      "title": "Affection for Benjamin"
+    },
+    {
+      "slot": 252,
+      "level": 4,
+      "title": "Hospitality at Joseph's table"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        8,
+        63,
+        122
+      ],
+      "note": "The classic dates this chapter BC 1707, while Gen.42 is dated BC 1706; historical chronology left unchanged pending collation."
+    },
+    {
+      "slots": [
+        97,
+        157,
+        166,
+        168,
+        224,
+        253,
+        258,
+        269
+      ],
+      "note": "Henry's conjectures and historical judgments retained as authorial statements."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}

@@ -1,0 +1,96 @@
+{
+  "chapter": "Gen.42",
+  "headings": [
+    {
+      "slot": 34,
+      "level": 3,
+      "title": "Jacob sends his sons to Egypt"
+    },
+    {
+      "slot": 45,
+      "level": 3,
+      "title": "The brothers obey"
+    },
+    {
+      "slot": 114,
+      "level": 3,
+      "title": "Joseph recognizes his brothers"
+    },
+    {
+      "slot": 125,
+      "level": 3,
+      "title": "The purpose of Joseph's severity"
+    },
+    {
+      "slot": 141,
+      "level": 3,
+      "title": "Their submission"
+    },
+    {
+      "slot": 152,
+      "level": 3,
+      "title": "Imprisonment and testing"
+    },
+    {
+      "slot": 155,
+      "level": 3,
+      "title": "Joseph's fear of God"
+    },
+    {
+      "slot": 196,
+      "level": 3,
+      "title": "The brothers' awakened consciences"
+    },
+    {
+      "slot": 199,
+      "level": 4,
+      "title": "Remembering their sin"
+    },
+    {
+      "slot": 210,
+      "level": 4,
+      "title": "Reuben's conscience"
+    },
+    {
+      "slot": 215,
+      "level": 3,
+      "title": "Joseph's compassion"
+    },
+    {
+      "slot": 224,
+      "level": 3,
+      "title": "Simeon remains in Egypt"
+    },
+    {
+      "slot": 229,
+      "level": 3,
+      "title": "The returned money"
+    },
+    {
+      "slot": 299,
+      "level": 3,
+      "title": "Jacob's distress"
+    }
+  ],
+  "source_notes": [
+    {
+      "slots": [
+        38,
+        114,
+        118,
+        140,
+        151,
+        226,
+        228,
+        303,
+        319
+      ],
+      "note": "Henry's historical terminology, conjectures, and theological interpretation retained. Slot 151 retains the ambiguous classic reading 'what they wanted'; pending collation."
+    },
+    {
+      "slot": 304,
+      "note": "The historical English legal term praemunire retained with Henry's gloss."
+    }
+  ],
+  "source_reference_policy": "Existing destinations unchanged; independent explicit-reference audit pending."
+}
