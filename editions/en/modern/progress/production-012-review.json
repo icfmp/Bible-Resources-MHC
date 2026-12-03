@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "012",
-  "status": "Partial production: Num.15–19 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.15–20 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.15",
@@ -493,6 +493,124 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.20",
+      "source_words": 5892,
+      "slots": 391,
+      "links": 63,
+      "corrected_slots": [
+        1,
+        3,
+        7,
+        9,
+        20,
+        32,
+        40,
+        56,
+        65,
+        67,
+        69,
+        70,
+        73,
+        78,
+        82,
+        85,
+        95,
+        96,
+        104,
+        106,
+        109,
+        111,
+        112,
+        117,
+        120,
+        125,
+        129,
+        143,
+        145,
+        153,
+        163,
+        165,
+        167,
+        170,
+        172,
+        178,
+        197,
+        199,
+        201,
+        207,
+        213,
+        224,
+        232,
+        243,
+        260,
+        262,
+        268,
+        276,
+        281,
+        286,
+        294,
+        300,
+        304,
+        313,
+        315,
+        338,
+        351,
+        356,
+        360,
+        363,
+        364,
+        371,
+        372,
+        375,
+        382,
+        387,
+        391
+      ],
+      "source_notes": [
+        {
+          "slot": 72,
+          "note": "Henry's distinction between the two places called Kadesh retained as his historical interpretation."
+        },
+        {
+          "slot": 85,
+          "note": "Capitalized sentence-initial 'one'."
+        },
+        {
+          "slot": 143,
+          "note": "Read 'thought' as 'though'."
+        },
+        {
+          "slot": 145,
+          "note": "Read 'an' as 'and'."
+        },
+        {
+          "slot": 199,
+          "note": "Lightfoot's interpretation retained as an attributed conjecture."
+        },
+        {
+          "slot": 221,
+          "note": "Read 'But his was public' as 'But this was public'."
+        },
+        {
+          "slot": 243,
+          "note": "Read 'sanctified in the' as 'sanctified in them', in agreement with the immediate context."
+        },
+        {
+          "slot": 313,
+          "note": "Unclear source reading 'they feared they should receive promises' retained unchanged; historical collation needed."
+        },
+        {
+          "slot": 384,
+          "note": "Deuteronomy 10:6 names Moserah; retained Henry's citation and statement without geographical harmonization."
+        },
+        {
+          "slot": 391,
+          "note": "Read 'fitter from public service that Aaron' as 'fitter for public service than Aaron'."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -531,23 +649,32 @@
       "proposed_label": "v. 7",
       "proposed_destination": "Num.19.7",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.20",
+      "slot": 164,
+      "label": "v. 8, 11",
+      "source_destination": "Num.20.8",
+      "proposed_label": "v. 8, 11",
+      "proposed_destination": "Num.20.8-Num.20.11",
+      "status": "proposed range includes intervening verses; exact multi-reference encoding to be determined; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 5,
-    "source_words": 26022,
-    "slots": 1746,
-    "links": 227,
-    "corrected_slots": 312
+    "chapters": 6,
+    "source_words": 31914,
+    "slots": 2137,
+    "links": 290,
+    "corrected_slots": 379
   },
   "draft_totals": {
-    "chapters": 5,
-    "source_words": 26022,
-    "slots": 1746,
-    "links": 227
+    "chapters": 6,
+    "source_words": 31914,
+    "slots": 2137,
+    "links": 290
   },
   "integration_pending": true,
   "validation": {
@@ -555,7 +682,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.15–19: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 1746 nonempty slots, all 227 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.15–20: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2137 nonempty slots, all 290 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
