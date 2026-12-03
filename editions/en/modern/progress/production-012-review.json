@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "012",
-  "status": "Partial production: Num.15–21 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.15–22 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.15",
@@ -748,6 +748,158 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.22",
+      "source_words": 7190,
+      "slots": 488,
+      "links": 75,
+      "corrected_slots": [
+        1,
+        5,
+        36,
+        38,
+        48,
+        59,
+        63,
+        67,
+        69,
+        71,
+        77,
+        88,
+        89,
+        90,
+        93,
+        100,
+        104,
+        112,
+        118,
+        126,
+        128,
+        138,
+        145,
+        153,
+        157,
+        162,
+        170,
+        176,
+        180,
+        185,
+        191,
+        195,
+        196,
+        210,
+        218,
+        220,
+        224,
+        225,
+        228,
+        231,
+        240,
+        250,
+        256,
+        278,
+        286,
+        298,
+        302,
+        306,
+        307,
+        311,
+        312,
+        322,
+        326,
+        335,
+        340,
+        346,
+        348,
+        354,
+        357,
+        359,
+        364,
+        366,
+        368,
+        370,
+        373,
+        376,
+        380,
+        388,
+        399,
+        402,
+        406,
+        418,
+        420,
+        421,
+        427,
+        431,
+        433,
+        437,
+        440,
+        441,
+        442,
+        456,
+        460,
+        469,
+        477,
+        479,
+        483,
+        485,
+        487
+      ],
+      "source_notes": [
+        {
+          "slot": 89,
+          "note": "Unusual reading 'visible sovereign powers' retained without conjectural emendation; historical collation pending."
+        },
+        {
+          "slot": 90,
+          "note": "Omitted apparent duplicate article in 'The Balaam lived'."
+        },
+        {
+          "slot": 100,
+          "note": "Bishop Patrick's conjecture about Balaam's former prophetic status retained as attributed conjecture."
+        },
+        {
+          "slot": 223,
+          "note": "Read corrupt phrase 'probably by an anger' as 'probably in anger'; historical collation pending."
+        },
+        {
+          "slot": 231,
+          "note": "Read 'no further that he does permit them' as 'no farther than he permits'."
+        },
+        {
+          "slot": 359,
+          "note": "Read 'and the' as 'and then'."
+        },
+        {
+          "slot": 373,
+          "note": "Historical authorial claim about congenital deafness and speech acquisition retained as exposition; not a modern scientific claim."
+        },
+        {
+          "slot": 399,
+          "note": "Authorial alternative hypotheses for Balaam's reaction preserved."
+        },
+        {
+          "slot": 427,
+          "note": "Read 'breading' as 'breaking' in the expression 'breaking and bringing down the hard ... heart'."
+        },
+        {
+          "slot": 479,
+          "note": "Read 'depend to much' as 'depend too much'."
+        },
+        {
+          "slot": 485,
+          "note": "Read 'his is treated' as 'he is treated'."
+        },
+        {
+          "slot": 12,
+          "note": "Reference label 'v. 36' followed by etc. legitimately points to verses 36–41; retained."
+        },
+        {
+          "slot": 323,
+          "note": "Reference Zech. 1:18 followed by etc. points to 1:18–21; retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -819,17 +971,17 @@
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 7,
-    "source_words": 38381,
-    "slots": 2576,
-    "links": 364,
-    "corrected_slots": 461
+    "chapters": 8,
+    "source_words": 45571,
+    "slots": 3064,
+    "links": 439,
+    "corrected_slots": 550
   },
   "draft_totals": {
-    "chapters": 7,
-    "source_words": 38381,
-    "slots": 2576,
-    "links": 364
+    "chapters": 8,
+    "source_words": 45571,
+    "slots": 3064,
+    "links": 439
   },
   "integration_pending": true,
   "validation": {
@@ -837,7 +989,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.15–21: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2576 nonempty slots, all 364 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.15–22: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3064 nonempty slots, all 439 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
