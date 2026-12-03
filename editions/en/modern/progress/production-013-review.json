@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "013",
-  "status": "Partial production: Num.26 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.26–30 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.26",
@@ -90,6 +90,322 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.27",
+      "source_words": 3789,
+      "slots": 226,
+      "links": 34,
+      "corrected_slots": [
+        1,
+        5,
+        16,
+        28,
+        36,
+        38,
+        44,
+        47,
+        49,
+        53,
+        54,
+        56,
+        58,
+        61,
+        67,
+        69,
+        75,
+        77,
+        81,
+        85,
+        86,
+        90,
+        94,
+        96,
+        98,
+        105,
+        109,
+        112,
+        116,
+        117,
+        118,
+        120,
+        122,
+        126,
+        128,
+        130,
+        143,
+        149,
+        167,
+        172,
+        174,
+        176,
+        180,
+        182,
+        186,
+        190,
+        203,
+        207,
+        210,
+        212,
+        215,
+        219,
+        223,
+        226
+      ],
+      "source_notes": [
+        {
+          "slot": 8,
+          "note": "Reference followed by etc. legitimately spans verses 18–23."
+        },
+        {
+          "slot": 54,
+          "note": "Henry's analogy to the English constitution retained; source 'chose' read as 'chosen'."
+        },
+        {
+          "slot": 61,
+          "note": "Source 'the had' read as 'they had'."
+        },
+        {
+          "slot": 73,
+          "note": "Source 'and the' read as 'and then'."
+        },
+        {
+          "slot": 74,
+          "note": "Source 'mane' read as 'mine' in Psalm 60:7."
+        },
+        {
+          "slot": 81,
+          "note": "Technical legal term attainder retained with explanatory gloss."
+        },
+        {
+          "slot": 98,
+          "note": "Henry's account of English common law retained as historical exposition, not contemporary legal advice."
+        },
+        {
+          "slot": 149,
+          "note": "Capitalized Spirit following Henry's interpretation at slot 187; original lowercase remains in classic."
+        },
+        {
+          "slot": 226,
+          "note": "Bishop Patrick's judgment retained as attributed."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.28",
+      "source_words": 2539,
+      "slots": 271,
+      "links": 32,
+      "corrected_slots": [
+        1,
+        26,
+        32,
+        36,
+        45,
+        55,
+        67,
+        73,
+        81,
+        85,
+        89,
+        101,
+        106,
+        115,
+        131,
+        137,
+        142,
+        144,
+        146,
+        150,
+        152,
+        155,
+        168,
+        189,
+        195,
+        219,
+        223,
+        227,
+        228,
+        230,
+        242,
+        247,
+        249,
+        252,
+        261,
+        264,
+        266,
+        268
+      ],
+      "source_notes": [
+        {
+          "slot": 13,
+          "note": "Incomplete source phrase 'And the' retained; historical collation needed."
+        },
+        {
+          "slot": 40,
+          "note": "Meat offering modernized to grain offering; original measures retained."
+        },
+        {
+          "slot": 67,
+          "note": "Bishop Patrick's conjecture concerning worship in the wilderness retained."
+        },
+        {
+          "slot": 101,
+          "note": "Source 'riches' read as 'richest'."
+        },
+        {
+          "slot": 106,
+          "note": "Tenth deal rendered tenth of a measure, with quantities unchanged."
+        },
+        {
+          "slot": 152,
+          "note": "Historical supposition about lunar influences retained with its original qualification."
+        },
+        {
+          "slot": 156,
+          "note": "Reference followed by etc. legitimately spans verses 11–15."
+        },
+        {
+          "slot": 256,
+          "note": "Reference followed by etc. legitimately spans Acts 2:1–13."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.29",
+      "source_words": 2576,
+      "slots": 228,
+      "links": 15,
+      "corrected_slots": [
+        1,
+        16,
+        50,
+        63,
+        65,
+        67,
+        71,
+        72,
+        75,
+        78,
+        79,
+        83,
+        87,
+        105,
+        199,
+        210,
+        212,
+        215,
+        220,
+        228
+      ],
+      "source_notes": [
+        {
+          "slot": 63,
+          "note": "Author's calendar interpretation retained."
+        },
+        {
+          "slot": 72,
+          "note": "Archaic 'perfect' rendered 'complete' in the allusion to 2 Timothy 3:17."
+        },
+        {
+          "slot": 204,
+          "note": "Reference followed by etc. legitimately spans Leviticus 23:34–44."
+        },
+        {
+          "slot": 212,
+          "note": "The decreasing number of bulls and all other sacrificial quantities retained."
+        },
+        {
+          "slot": 215,
+          "note": "Henry's typological reading of diminishing sacrifices retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.30",
+      "source_words": 2173,
+      "slots": 145,
+      "links": 15,
+      "corrected_slots": [
+        1,
+        18,
+        19,
+        22,
+        26,
+        28,
+        34,
+        35,
+        52,
+        54,
+        56,
+        58,
+        62,
+        64,
+        66,
+        76,
+        78,
+        80,
+        86,
+        88,
+        90,
+        106,
+        109,
+        114,
+        116,
+        120,
+        125,
+        127,
+        129,
+        134,
+        142,
+        144
+      ],
+      "source_notes": [
+        {
+          "slot": 6,
+          "note": "Reference followed by etc. legitimately spans verses 6–16."
+        },
+        {
+          "slot": 19,
+          "note": "Source 'give then' read as 'give them'."
+        },
+        {
+          "slot": 28,
+          "note": "Henry's sacramental terminology and moral distinction preserved."
+        },
+        {
+          "slot": 105,
+          "note": "Latin legal phrase retained with its English gloss."
+        },
+        {
+          "slot": 107,
+          "note": "Henry's uncertainty concerning the extension to sons retained."
+        },
+        {
+          "slot": 114,
+          "note": "Source 'may by prejudicial' read as 'may be prejudicial'."
+        },
+        {
+          "slot": 116,
+          "note": "Source 'she shall be accounted better than sacrifice' interpreted as her goodwill being regarded as better than sacrifice; historical collation required."
+        },
+        {
+          "slot": 120,
+          "note": "Author's historical application concerning parental consent retained as his view."
+        },
+        {
+          "slot": 125,
+          "note": "Author's historical statement concerning married women's property retained as exposition, not modern law."
+        },
+        {
+          "slot": 144,
+          "note": "Source 'societiesd' read as 'societies'; author's household hierarchy retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -101,23 +417,41 @@
       "proposed_label": "Dan 1,700",
       "proposed_destination": null,
       "status": "false positive; propose removing link while preserving text; not applied"
+    },
+    {
+      "chapter": "Num.27",
+      "slot": 48,
+      "label": "v. 33",
+      "source_destination": "Num.27.33",
+      "proposed_label": "Num. 26:33",
+      "proposed_destination": "Num.26.33",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.29",
+      "slot": 209,
+      "label": "Lev. xxiii. 36",
+      "source_destination": "Lev.33.36",
+      "proposed_label": "Lev. 23:36",
+      "proposed_destination": "Lev.23.36",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 1,
-    "source_words": 3949,
-    "slots": 327,
-    "links": 26,
-    "corrected_slots": 41
+    "chapters": 5,
+    "source_words": 15026,
+    "slots": 1197,
+    "links": 122,
+    "corrected_slots": 185
   },
   "draft_totals": {
-    "chapters": 1,
-    "source_words": 3949,
-    "slots": 327,
-    "links": 26
+    "chapters": 5,
+    "source_words": 15026,
+    "slots": 1197,
+    "links": 122
   },
   "integration_pending": true,
   "validation": {
@@ -125,7 +459,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.26: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 327 nonempty slots, all 26 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.26–30: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 1197 nonempty slots, all 122 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
