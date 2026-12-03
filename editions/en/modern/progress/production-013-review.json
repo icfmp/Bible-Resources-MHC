@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "cohort": "013",
+  "status": "Partial production: Num.26 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "articles": [
+    {
+      "chapter": "Num.26",
+      "source_words": 3949,
+      "slots": 327,
+      "links": 26,
+      "corrected_slots": [
+        1,
+        13,
+        15,
+        24,
+        30,
+        34,
+        49,
+        52,
+        56,
+        58,
+        110,
+        202,
+        206,
+        208,
+        210,
+        214,
+        215,
+        216,
+        220,
+        222,
+        226,
+        229,
+        231,
+        234,
+        240,
+        242,
+        250,
+        255,
+        259,
+        263,
+        267,
+        269,
+        275,
+        286,
+        290,
+        297,
+        315,
+        319,
+        321,
+        325,
+        327
+      ],
+      "source_notes": [
+        {
+          "slot": 13,
+          "note": "Source unmatched closing parenthesis in the opening outline balanced by an opening parenthesis."
+        },
+        {
+          "slot": 34,
+          "note": "Henry's conjecture about Moses hearing Balaam's blessing retained."
+        },
+        {
+          "slot": 206,
+          "note": "Henry's family counts and interpretation retained without harmonizing them with other genealogies."
+        },
+        {
+          "slot": 214,
+          "note": "Author's numerical comparisons retained; no numerical values changed."
+        },
+        {
+          "slot": 215,
+          "note": "False automatic Scripture link: Dan is the tribe name and 1700 a census difference, not a reference to Daniel. Link retained pending approved structural repair."
+        },
+        {
+          "slot": 216,
+          "note": "Source 'it such to' read as 'it sank to'; all numerical values preserved."
+        },
+        {
+          "slot": 222,
+          "note": "Conjecture concerning the Simeonites and the plague retained as conjecture."
+        },
+        {
+          "slot": 297,
+          "note": "Author's interpretation of the Levites' exemption from the sentence retained."
+        },
+        {
+          "slot": 325,
+          "note": "Author's age range and interpretation retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "chapter": "Num.26",
+      "slot": 215,
+      "label": "Dan 1700",
+      "source_destination": "Dan.1700",
+      "proposed_label": "Dan 1,700",
+      "proposed_destination": null,
+      "status": "false positive; propose removing link while preserving text; not applied"
+    }
+  ],
+  "open_source_references": [],
+  "source_reference_policy": "Do not change source or existing reference destinations silently.",
+  "independent_review": false,
+  "totals": {
+    "chapters": 1,
+    "source_words": 3949,
+    "slots": 327,
+    "links": 26,
+    "corrected_slots": 41
+  },
+  "draft_totals": {
+    "chapters": 1,
+    "source_words": 3949,
+    "slots": 327,
+    "links": 26
+  },
+  "integration_pending": true,
+  "validation": {
+    "publication": false,
+    "independent_review": false,
+    "previous_cohort_acceptance_pending": true,
+    "production_complete": false,
+    "structural_checks": "Passed for Num.26: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 327 nonempty slots, all 26 ordered reference destinations and anchors unchanged.",
+    "same_editor_comparison_complete_for_saved_chapters": true,
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated",
+    "osis_reinjection": "deferred",
+    "historical_witness_collation": "not performed",
+    "same_editor_comparison_complete": false
+  }
+}

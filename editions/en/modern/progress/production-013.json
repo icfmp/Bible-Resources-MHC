@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "cohort": "013",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "Partial production: Num.26 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "target_source_words": 60000,
+  "completed_chapters": 0,
+  "source_words_final_reviewed": 0,
+  "source_words_translated": 3949,
+  "partial_chapters": [],
+  "next": {
+    "chapter": "Num.27",
+    "slot": 1,
+    "phase": "first_pass"
+  },
+  "publication": false,
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Num.26",
+        "words": 3949,
+        "slots": 327,
+        "paragraphs": 14,
+        "references": 26,
+        "markdown_sha256": "e304f901c51c4f15c75c1182e50f91c3d203a071402fb041c130d7e66d512cba"
+      },
+      {
+        "chapter": "Num.27",
+        "words": 3789,
+        "slots": 226,
+        "paragraphs": 14,
+        "references": 34,
+        "markdown_sha256": "d952d540485d0c17cacc091082511a5d3fadbd5c14edd24c32422fa57c6cfc15"
+      },
+      {
+        "chapter": "Num.28",
+        "words": 2539,
+        "slots": 271,
+        "paragraphs": 8,
+        "references": 32,
+        "markdown_sha256": "e58b63a2e462d88167a27ec4336361f3fdfcf564b73063c014ce85b8e70421b3"
+      },
+      {
+        "chapter": "Num.29",
+        "words": 2576,
+        "slots": 228,
+        "paragraphs": 5,
+        "references": 15,
+        "markdown_sha256": "60a98627d4a169012c11d8a47eb4fc0ba2381826c07a74681fda363a43f0ac04"
+      },
+      {
+        "chapter": "Num.30",
+        "words": 2173,
+        "slots": 145,
+        "paragraphs": 8,
+        "references": 15,
+        "markdown_sha256": "d547faf23c8cd4abbe235b9a255ca731ed9b59a1028ba3f1f04c16a7a2365fbb"
+      },
+      {
+        "chapter": "Num.31",
+        "words": 4913,
+        "slots": 422,
+        "paragraphs": 20,
+        "references": 51,
+        "markdown_sha256": "e09b82967f21bd4411aa64a02fda2a78c89dc6062ffb555835aa40d6ab9b0468"
+      },
+      {
+        "chapter": "Num.32",
+        "words": 4072,
+        "slots": 268,
+        "paragraphs": 15,
+        "references": 33,
+        "markdown_sha256": "1d0430cb96e213269886631e31819fcca9ead347b3b44f0c956c0d1b60747b8c"
+      },
+      {
+        "chapter": "Num.33",
+        "words": 2481,
+        "slots": 237,
+        "paragraphs": 9,
+        "references": 25,
+        "markdown_sha256": "e6a5735174bf1cef78c26b532eb82ea35780427282f5f1a1390ed2db6155642e"
+      },
+      {
+        "chapter": "Num.34",
+        "words": 2066,
+        "slots": 158,
+        "paragraphs": 8,
+        "references": 18,
+        "markdown_sha256": "715186cd2a247a4bd83a2f156119eac939f4a3bc2f2c11048a46e068b8e945cc"
+      },
+      {
+        "chapter": "Num.35",
+        "words": 3934,
+        "slots": 305,
+        "paragraphs": 12,
+        "references": 46,
+        "markdown_sha256": "002c9b80f7a6835f5fd74ba6a4910c7c11b720ac91120c306ed9c07ded3ad4c4"
+      },
+      {
+        "chapter": "Num.36",
+        "words": 1971,
+        "slots": 104,
+        "paragraphs": 8,
+        "references": 15,
+        "markdown_sha256": "e5bccb191ec1b8df4653bb8b2ce3acaf089ecad1c85e3e2345f93820d0471625"
+      },
+      {
+        "chapter": "Deut.1",
+        "words": 5801,
+        "slots": 490,
+        "paragraphs": 27,
+        "references": 78,
+        "markdown_sha256": "1d1f757185ab898f76d8a7b3e31440b095a8ec161b75a7d3f967b6496dd57c17"
+      },
+      {
+        "chapter": "Deut.2",
+        "words": 3634,
+        "slots": 292,
+        "paragraphs": 18,
+        "references": 50,
+        "markdown_sha256": "4386f92efda17952dcd8761f194b44a636b76b63c43516ba08bc552a36ea2cee"
+      },
+      {
+        "chapter": "Deut.3",
+        "words": 3707,
+        "slots": 273,
+        "paragraphs": 16,
+        "references": 35,
+        "markdown_sha256": "496661b6b78e3792a10e8835b7623e7f1f4081edbf1aff5233100868c372f47c"
+      },
+      {
+        "chapter": "Deut.4",
+        "words": 7185,
+        "slots": 626,
+        "paragraphs": 26,
+        "references": 81,
+        "markdown_sha256": "9977d9d6b0debd7f2a35177d1da740fc98d94a09af898aa2ff94c2411d99abcd"
+      },
+      {
+        "chapter": "Deut.5",
+        "words": 3100,
+        "slots": 286,
+        "paragraphs": 11,
+        "references": 32,
+        "markdown_sha256": "622f6f9f0dca99dddd4fb0db002a67dc96ae189d249f61f916ce7dceb69e81f5"
+      }
+    ],
+    "source_words": 57890,
+    "slots": 4658,
+    "paragraphs": 219,
+    "references": 586,
+    "first_excluded_article": {
+      "chapter": "Deut.6",
+      "words": 4343,
+      "slots": 307,
+      "paragraphs": 15,
+      "references": 45,
+      "markdown_sha256": "e2fa9090e27a534d57d9bcad05e9911ab3efab77cf9e26b1f068e3e71891062c"
+    },
+    "next_cohort_start": "Deut.6"
+  },
+  "completion_rule": "All planned articles modernized and separately comparatively reviewed; preserve source skeleton and reference audit; no intermediate OSIS or PR.",
+  "articles": [
+    {
+      "chapter": "Num.26",
+      "source_blob": "3710f72477f84b34abb0b6a6eedfec1749545594",
+      "target_blob": "ded7486dd2db579a836958e7be41523d2c99b007",
+      "source_words": 3949,
+      "slots": 327,
+      "references": 26,
+      "translation": "complete draft",
+      "same_editor_review": "contextual comparison against classic Markdown; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript",
+      "all_explicit_references_audit": "26 linked occurrences structurally preserved; identified semantic discrepancies recorded; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        1,
+        13,
+        15,
+        24,
+        30,
+        34,
+        49,
+        52,
+        56,
+        58,
+        110,
+        202,
+        206,
+        208,
+        210,
+        214,
+        215,
+        216,
+        220,
+        222,
+        226,
+        229,
+        231,
+        234,
+        240,
+        242,
+        250,
+        255,
+        259,
+        263,
+        267,
+        269,
+        275,
+        286,
+        290,
+        297,
+        315,
+        319,
+        321,
+        325,
+        327
+      ],
+      "reference_discrepancies": 1,
+      "validation_status": "two-pass draft; final editorial acceptance pending"
+    }
+  ],
+  "validation": {
+    "publication": false,
+    "independent_review": false,
+    "previous_cohort_acceptance_pending": true,
+    "production_complete": false,
+    "structural_checks": "Passed for Num.26: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 327 nonempty slots, all 26 ordered reference destinations and anchors unchanged.",
+    "same_editor_comparison_complete_for_saved_chapters": true,
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated",
+    "osis_reinjection": "deferred",
+    "historical_witness_collation": "not performed",
+    "same_editor_comparison_complete": false
+  },
+  "draft_totals": {
+    "chapters": 1,
+    "source_words": 3949,
+    "slots": 327,
+    "links": 26
+  }
+}
