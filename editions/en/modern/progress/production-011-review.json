@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "011",
-  "status": "Partial production: Num.3–8 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.3–11 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.3",
@@ -460,6 +460,319 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.9",
+      "source_words": 3769,
+      "slots": 261,
+      "links": 42,
+      "corrected_slots": [
+        1,
+        3,
+        16,
+        28,
+        52,
+        58,
+        60,
+        65,
+        67,
+        73,
+        74,
+        75,
+        79,
+        80,
+        89,
+        91,
+        94,
+        97,
+        100,
+        103,
+        109,
+        112,
+        116,
+        119,
+        121,
+        124,
+        126,
+        128,
+        132,
+        136,
+        138,
+        155,
+        163,
+        167,
+        183,
+        197,
+        203,
+        210,
+        211,
+        213,
+        217,
+        219,
+        223,
+        231,
+        235,
+        252,
+        255,
+        257
+      ],
+      "source_notes": [
+        {
+          "slot": 79,
+          "note": "Classic 'or stated services' and 'God’ Israel' interpreted as 'our stated services' and 'God’s Israel'; probable transcription errors."
+        },
+        {
+          "slot": 103,
+          "note": "Classic 'duly weighted' read as 'duly weighed'."
+        },
+        {
+          "slot": 126,
+          "note": "Classic 'would be no means' interpreted as 'would by no means'."
+        },
+        {
+          "slot": 65,
+          "note": "Author’s statement about early Christian observance retained, not independently verified."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.10",
+      "source_words": 4733,
+      "slots": 397,
+      "links": 62,
+      "corrected_slots": [
+        1,
+        18,
+        20,
+        30,
+        32,
+        34,
+        43,
+        46,
+        49,
+        58,
+        60,
+        62,
+        64,
+        66,
+        70,
+        77,
+        81,
+        87,
+        89,
+        93,
+        97,
+        99,
+        100,
+        103,
+        112,
+        116,
+        129,
+        147,
+        173,
+        187,
+        188,
+        196,
+        200,
+        206,
+        210,
+        213,
+        215,
+        217,
+        228,
+        246,
+        249,
+        264,
+        286,
+        298,
+        300,
+        302,
+        310,
+        312,
+        317,
+        318,
+        321,
+        322,
+        325,
+        331,
+        340,
+        355,
+        359,
+        365,
+        371,
+        382,
+        386,
+        396
+      ],
+      "source_notes": [
+        {
+          "slot": 43,
+          "note": "Author's conjecture about the trumpets’ form retained relative to his own time."
+        },
+        {
+          "slot": 60,
+          "note": "Classic 'benefit or ordinances' read as 'benefit of ordinances'."
+        },
+        {
+          "slot": 286,
+          "note": "Author's discussion of the relationship of Hobab and Jethro retained."
+        },
+        {
+          "slot": 318,
+          "note": "Calvin's alternative interpretation retained as attribution."
+        },
+        {
+          "slot": 396,
+          "note": "Arithmetic metaphor of ciphers and figure retained in modern terms."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.11",
+      "source_words": 7648,
+      "slots": 540,
+      "links": 80,
+      "corrected_slots": [
+        1,
+        7,
+        48,
+        52,
+        54,
+        55,
+        57,
+        61,
+        64,
+        68,
+        78,
+        79,
+        85,
+        86,
+        87,
+        99,
+        113,
+        136,
+        144,
+        145,
+        152,
+        154,
+        163,
+        168,
+        172,
+        178,
+        182,
+        190,
+        192,
+        197,
+        205,
+        206,
+        213,
+        216,
+        218,
+        225,
+        228,
+        230,
+        240,
+        244,
+        246,
+        248,
+        254,
+        266,
+        268,
+        272,
+        273,
+        274,
+        283,
+        287,
+        289,
+        291,
+        293,
+        303,
+        305,
+        307,
+        315,
+        319,
+        321,
+        322,
+        328,
+        330,
+        332,
+        340,
+        345,
+        348,
+        352,
+        385,
+        395,
+        397,
+        401,
+        405,
+        411,
+        421,
+        427,
+        434,
+        438,
+        440,
+        445,
+        447,
+        449,
+        454,
+        458,
+        460,
+        463,
+        464,
+        467,
+        468,
+        477,
+        483,
+        485,
+        487,
+        493,
+        496,
+        507,
+        509,
+        513,
+        517,
+        523,
+        527,
+        534,
+        537
+      ],
+      "source_notes": [
+        {
+          "slot": 57,
+          "note": "Classic 'What he took notice of his' interpreted as 'What he took notice of he'; probable transcription error."
+        },
+        {
+          "slot": 154,
+          "note": "Author's disparaging description of mixed multitude preserved as his interpretation, not added to the biblical text."
+        },
+        {
+          "slot": 278,
+          "note": "Classic 'lesson' interpreted as 'lessen'."
+        },
+        {
+          "slot": 289,
+          "note": "Author's historical claims about Sanhedrin and interpretation of seventy disciples retained."
+        },
+        {
+          "slot": 401,
+          "note": "Author's conjecture about duration and character of prophecy preserved."
+        },
+        {
+          "slot": 507,
+          "note": "Bishop Patrick's alternative identification as locusts retained as conjecture; not substituted for quails in the quoted text."
+        },
+        {
+          "slot": 513,
+          "note": "Historical measure ten ass-loads retained as ten donkey-loads."
+        },
+        {
+          "slot": 517,
+          "note": "Classic 'God often grants the desires of his own people in love' retained despite possible contextual corruption; historical comparison needed."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -498,6 +811,33 @@
       "proposed_label": "ch. 3:41",
       "proposed_destination": "Num.3.41",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.9",
+      "slot": 123,
+      "label": "v. 19, 20",
+      "source_destination": "Num.9.19-Num.9.20",
+      "proposed_label": "2 Chr. 30:19, 20",
+      "proposed_destination": "2Chr.30.19-2Chr.30.20",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.10",
+      "slot": 250,
+      "label": "John xvii. 11",
+      "source_destination": "John.17.11",
+      "proposed_label": "John 17:12",
+      "proposed_destination": "John.17.12",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.11",
+      "slot": 521,
+      "label": "Ps. xvi. 15",
+      "source_destination": "Ps.16.15",
+      "proposed_label": "Ps. 106:15",
+      "proposed_destination": "Ps.106.15",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [
@@ -506,22 +846,28 @@
       "slot": 67,
       "source_destination": "1Cor.5.8",
       "note": "Purging old leaven appears in preceding verse; check context and authorial reference before repair."
+    },
+    {
+      "chapter": "Num.11",
+      "slot": 181,
+      "source_destination": "Wis.16.20",
+      "note": "Reference to Wisdom preserved; availability depends on module versification. Do not remove."
     }
   ],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 6,
-    "source_words": 25242,
-    "slots": 2020,
-    "links": 269,
-    "corrected_slots": 304
+    "chapters": 9,
+    "source_words": 41392,
+    "slots": 3218,
+    "links": 453,
+    "corrected_slots": 516
   },
   "draft_totals": {
-    "chapters": 6,
-    "source_words": 25242,
-    "slots": 2020,
-    "links": 269
+    "chapters": 9,
+    "source_words": 41392,
+    "slots": 3218,
+    "links": 453
   },
   "integration_pending": true,
   "validation": {
@@ -529,7 +875,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.3–8: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2020 nonempty slots, all 269 ordered reference destinations and anchors unchanged. Num.7 repeated offering quantity-word comparison passed.",
+    "structural_checks": "Passed for Num.3–11: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3218 nonempty slots, all 453 ordered reference destinations and anchors unchanged. Num.7 repeated offering quantity-word comparison passed.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
