@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "013",
-  "status": "Partial production: Num.26–30 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.26–34 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.26",
@@ -406,6 +406,352 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.31",
+      "source_words": 4913,
+      "slots": 422,
+      "links": 51,
+      "corrected_slots": [
+        1,
+        9,
+        26,
+        30,
+        36,
+        37,
+        39,
+        42,
+        43,
+        44,
+        48,
+        54,
+        56,
+        58,
+        61,
+        63,
+        69,
+        71,
+        73,
+        77,
+        79,
+        83,
+        86,
+        94,
+        100,
+        109,
+        111,
+        118,
+        122,
+        132,
+        138,
+        144,
+        151,
+        157,
+        159,
+        167,
+        177,
+        193,
+        201,
+        202,
+        207,
+        209,
+        210,
+        213,
+        232,
+        234,
+        236,
+        238,
+        270,
+        306,
+        314,
+        325,
+        326,
+        328,
+        338,
+        342,
+        346,
+        358,
+        364,
+        383,
+        385,
+        387,
+        389,
+        401,
+        405,
+        407,
+        414,
+        418,
+        422
+      ],
+      "source_notes": [
+        {
+          "slot": 37,
+          "note": "Author's express limitation of the justification of this war to the particular divine commission retained."
+        },
+        {
+          "slot": 77,
+          "note": "Source 'who do we not' read as 'why do we not'; conjecture about the command of the forces preserved."
+        },
+        {
+          "slot": 79,
+          "note": "Source 'God might he consulted' read as 'God might be consulted'."
+        },
+        {
+          "slot": 109,
+          "note": "Henry's conjecture about a prior declaration preserved."
+        },
+        {
+          "slot": 138,
+          "note": "Henry's conjectures about Balaam's presence retained."
+        },
+        {
+          "slot": 202,
+          "note": "Author's historical-theological explanation of the judgment retained without endorsement or expansion."
+        },
+        {
+          "slot": 222,
+          "note": "Source 'had been use' read as 'had been used'."
+        },
+        {
+          "slot": 260,
+          "note": "All numerical values in the distribution retained, with archaic number syntax modernized."
+        },
+        {
+          "slot": 326,
+          "note": "'Plate' understood in its historical sense of precious-metal vessels."
+        },
+        {
+          "slot": 385,
+          "note": "Source 'address to them' read as 'address to him'."
+        },
+        {
+          "slot": 389,
+          "note": "Idiomatic 'lives ... in their hands' rendered 'lives ... at risk'."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.32",
+      "source_words": 4072,
+      "slots": 268,
+      "links": 33,
+      "corrected_slots": [
+        1,
+        5,
+        7,
+        14,
+        29,
+        33,
+        35,
+        39,
+        47,
+        49,
+        55,
+        59,
+        64,
+        67,
+        75,
+        77,
+        84,
+        88,
+        94,
+        96,
+        98,
+        102,
+        105,
+        106,
+        112,
+        116,
+        120,
+        122,
+        130,
+        136,
+        150,
+        159,
+        164,
+        172,
+        173,
+        179,
+        181,
+        188,
+        194,
+        195,
+        198,
+        246,
+        248,
+        256,
+        258,
+        260,
+        262,
+        268
+      ],
+      "source_notes": [
+        {
+          "slot": 8,
+          "note": "Reference followed by etc. legitimately spans verses 20–42."
+        },
+        {
+          "slot": 84,
+          "note": "Henry's conjecture about cattle husbandry preserved."
+        },
+        {
+          "slot": 88,
+          "note": "Calvin's criticism retained as attributed."
+        },
+        {
+          "slot": 106,
+          "note": "Source 'discharge the heart' read as 'discourage the heart' in light of verse 7."
+        },
+        {
+          "slot": 159,
+          "note": "Henry's uncertainty about the original intention of the request preserved."
+        },
+        {
+          "slot": 164,
+          "note": "Source 'foremost is all' read as 'foremost in all'."
+        },
+        {
+          "slot": 181,
+          "note": "Author's inference concerning the ark's presence retained with qualification."
+        },
+        {
+          "slot": 223,
+          "note": "Classic biblical quotation reads Ephraim in Numbers 32:33; the commentary at slot 256 reads Manasseh. Retained Ephraim pending historical collation; no silent harmonization."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.33",
+      "source_words": 2481,
+      "slots": 237,
+      "links": 25,
+      "corrected_slots": [
+        1,
+        12,
+        14,
+        34,
+        40,
+        98,
+        131,
+        135,
+        136,
+        139,
+        140,
+        146,
+        149,
+        151,
+        153,
+        155,
+        159,
+        163,
+        169,
+        173,
+        180,
+        183,
+        191,
+        204,
+        208,
+        212,
+        223,
+        225,
+        228,
+        230,
+        234,
+        237
+      ],
+      "source_notes": [
+        {
+          "slot": 3,
+          "note": "Classic 'which they were not going to conquer' interpreted as 'which they were now going to conquer' from immediate context; historical collation required."
+        },
+        {
+          "slot": 44,
+          "note": "All itinerary names and numbers retained; no harmonization."
+        },
+        {
+          "slot": 155,
+          "note": "Conjecture about destruction of Egyptian idols retained."
+        },
+        {
+          "slot": 180,
+          "note": "'Graves of lusts' modernized to 'graves of cravings'."
+        },
+        {
+          "slot": 191,
+          "note": "Henry's proposed etymology for Abel-shittim retained as conjecture."
+        },
+        {
+          "slot": 204,
+          "note": "'Pictures' rendered figured images in the biblical quotation; commentary preserves the category of representations."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.34",
+      "source_words": 2066,
+      "slots": 158,
+      "links": 18,
+      "corrected_slots": [
+        1,
+        20,
+        22,
+        30,
+        34,
+        40,
+        56,
+        57,
+        59,
+        65,
+        67,
+        71,
+        73,
+        74,
+        77,
+        78,
+        79,
+        85,
+        89,
+        95,
+        101,
+        103,
+        105,
+        111,
+        121,
+        148,
+        150,
+        154,
+        158
+      ],
+      "source_notes": [
+        {
+          "slot": 4,
+          "note": "Reference followed by etc. legitimately spans verses 16–29."
+        },
+        {
+          "slot": 74,
+          "note": "Henry's historical geographical estimates retained without conversion or updating."
+        },
+        {
+          "slot": 101,
+          "note": "Historical assertions regarding the Dead Sea retained as authorial content, not scientifically verified."
+        },
+        {
+          "slot": 105,
+          "note": "'Continues so to this day' refers to the author's historical context."
+        },
+        {
+          "slot": 111,
+          "note": "Conjectural maritime interpretation retained."
+        },
+        {
+          "slot": 158,
+          "note": "Source duplicate punctuation and missing auxiliary in 'they hitherto ... been named' normalized; Bishop Patrick's interpretation preserved."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -435,23 +781,32 @@
       "proposed_label": "Lev. 23:36",
       "proposed_destination": "Lev.23.36",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.34",
+      "slot": 58,
+      "label": "Deut. xi. 24",
+      "source_destination": "Dan.11.24",
+      "proposed_label": "Deut. 11:24",
+      "proposed_destination": "Deut.11.24",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 5,
-    "source_words": 15026,
-    "slots": 1197,
-    "links": 122,
-    "corrected_slots": 185
+    "chapters": 9,
+    "source_words": 28558,
+    "slots": 2282,
+    "links": 249,
+    "corrected_slots": 363
   },
   "draft_totals": {
-    "chapters": 5,
-    "source_words": 15026,
-    "slots": 1197,
-    "links": 122
+    "chapters": 9,
+    "source_words": 28558,
+    "slots": 2282,
+    "links": 249
   },
   "integration_pending": true,
   "validation": {
@@ -459,7 +814,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.26–30: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 1197 nonempty slots, all 122 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.26–34: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2282 nonempty slots, all 249 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
