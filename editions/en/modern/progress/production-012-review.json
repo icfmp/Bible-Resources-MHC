@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "012",
-  "status": "Partial production: Num.15–20 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.15–21 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.15",
@@ -611,6 +611,143 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.21",
+      "source_words": 6467,
+      "slots": 439,
+      "links": 74,
+      "corrected_slots": [
+        1,
+        3,
+        11,
+        18,
+        26,
+        29,
+        32,
+        34,
+        36,
+        38,
+        40,
+        52,
+        76,
+        78,
+        81,
+        87,
+        92,
+        94,
+        96,
+        98,
+        101,
+        102,
+        104,
+        109,
+        113,
+        115,
+        117,
+        119,
+        123,
+        129,
+        134,
+        137,
+        139,
+        142,
+        143,
+        144,
+        150,
+        167,
+        175,
+        177,
+        179,
+        194,
+        202,
+        227,
+        231,
+        236,
+        242,
+        244,
+        246,
+        252,
+        264,
+        279,
+        283,
+        285,
+        291,
+        293,
+        297,
+        312,
+        321,
+        325,
+        338,
+        340,
+        356,
+        366,
+        372,
+        373,
+        383,
+        387,
+        394,
+        396,
+        400,
+        404,
+        406,
+        408,
+        411,
+        413,
+        417,
+        421,
+        423,
+        427,
+        435,
+        439
+      ],
+      "source_notes": [
+        {
+          "slot": 41,
+          "note": "Latin reading 'prælie' retained; probable corruption of prælio, historical collation pending."
+        },
+        {
+          "slot": 42,
+          "note": "Classic 'tribe of God' interpreted as 'tribe of Gad' on the evidence of the allusion to Genesis 49:19; classic unchanged and historical collation pending."
+        },
+        {
+          "slot": 47,
+          "note": "Henry's etymological explanation of Armageddon retained as his interpretation."
+        },
+        {
+          "slot": 96,
+          "note": "Henry's historical descriptions of snakebite retained as exposition, not medical guidance."
+        },
+        {
+          "slot": 123,
+          "note": "Naturalists' conjecture about polished bronze retained with its original conditional qualification."
+        },
+        {
+          "slot": 158,
+          "note": "Read 'his was made' as 'he was made'."
+        },
+        {
+          "slot": 244,
+          "note": "Jephthah's name modernized consistently with conventional English spelling."
+        },
+        {
+          "slot": 325,
+          "note": "Read 'probable those' as 'probably those'."
+        },
+        {
+          "slot": 404,
+          "note": "Classic 'against the Amorites' retained; contextual discrepancy with Jephthah's address to the Ammonites recorded for historical collation."
+        },
+        {
+          "slot": 417,
+          "note": "Read 'that is would' as 'that it would'."
+        },
+        {
+          "slot": 421,
+          "note": "Henry's conjecture about Sihon retained as conjecture."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -658,23 +795,41 @@
       "proposed_label": "v. 8, 11",
       "proposed_destination": "Num.20.8-Num.20.11",
       "status": "proposed range includes intervening verses; exact multi-reference encoding to be determined; not applied"
+    },
+    {
+      "chapter": "Num.21",
+      "slot": 149,
+      "label": "John v. 4-6",
+      "source_destination": "John.5.4-John.5.6",
+      "proposed_label": "John 5:46",
+      "proposed_destination": "John.5.46",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.21",
+      "slot": 299,
+      "label": "Isa. xi. 3",
+      "source_destination": "Isa.11.3",
+      "proposed_label": "Isa. 12:3",
+      "proposed_destination": "Isa.12.3",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 6,
-    "source_words": 31914,
-    "slots": 2137,
-    "links": 290,
-    "corrected_slots": 379
+    "chapters": 7,
+    "source_words": 38381,
+    "slots": 2576,
+    "links": 364,
+    "corrected_slots": 461
   },
   "draft_totals": {
-    "chapters": 6,
-    "source_words": 31914,
-    "slots": 2137,
-    "links": 290
+    "chapters": 7,
+    "source_words": 38381,
+    "slots": 2576,
+    "links": 364
   },
   "integration_pending": true,
   "validation": {
@@ -682,7 +837,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.15–20: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2137 nonempty slots, all 290 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.15–21: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2576 nonempty slots, all 364 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
