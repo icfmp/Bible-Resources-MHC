@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "cohort": "012",
+  "status": "Partial production: Num.15–17 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "articles": [
+    {
+      "chapter": "Num.15",
+      "source_words": 4699,
+      "slots": 411,
+      "links": 57,
+      "corrected_slots": [
+        1,
+        7,
+        19,
+        30,
+        34,
+        38,
+        40,
+        46,
+        78,
+        80,
+        94,
+        106,
+        114,
+        122,
+        124,
+        126,
+        129,
+        135,
+        140,
+        144,
+        148,
+        156,
+        160,
+        164,
+        169,
+        180,
+        182,
+        184,
+        188,
+        194,
+        198,
+        207,
+        210,
+        218,
+        224,
+        234,
+        236,
+        256,
+        266,
+        278,
+        302,
+        306,
+        312,
+        317,
+        329,
+        332,
+        334,
+        340,
+        342,
+        346,
+        355,
+        366,
+        370,
+        381,
+        383,
+        385,
+        387,
+        393,
+        397,
+        411
+      ],
+      "source_notes": [
+        {
+          "slot": 120,
+          "note": "Classic 'they you shall' interpreted as 'then you shall'; probable transcription error."
+        },
+        {
+          "slot": 126,
+          "note": "Author's reference to suppliers for Solomon's temple retained, though the cited verse describes his household provision."
+        },
+        {
+          "slot": 129,
+          "note": "Historical volume equivalents retained without conversion or correction."
+        },
+        {
+          "slot": 224,
+          "note": "Author's comparison of Leviticus 4 and Numbers 15 retained as exposition."
+        },
+        {
+          "slot": 355,
+          "note": "Henry's civil-magistrate interpretation of Sabbath enforcement retained as his view."
+        },
+        {
+          "slot": 385,
+          "note": "Henry's account of phylacteries and contemporary Jewish practice retained, not historically verified."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.16",
+      "source_words": 10365,
+      "slots": 606,
+      "links": 79,
+      "corrected_slots": [
+        1,
+        9,
+        23,
+        31,
+        35,
+        58,
+        70,
+        73,
+        87,
+        90,
+        93,
+        95,
+        101,
+        109,
+        114,
+        116,
+        120,
+        122,
+        130,
+        135,
+        139,
+        146,
+        147,
+        154,
+        160,
+        164,
+        167,
+        168,
+        171,
+        176,
+        178,
+        183,
+        185,
+        187,
+        195,
+        208,
+        210,
+        215,
+        217,
+        219,
+        225,
+        226,
+        230,
+        233,
+        235,
+        236,
+        238,
+        240,
+        243,
+        249,
+        250,
+        252,
+        254,
+        260,
+        262,
+        266,
+        272,
+        274,
+        280,
+        285,
+        291,
+        304,
+        308,
+        314,
+        320,
+        327,
+        343,
+        353,
+        373,
+        378,
+        383,
+        389,
+        393,
+        406,
+        408,
+        410,
+        411,
+        413,
+        415,
+        429,
+        437,
+        452,
+        457,
+        469,
+        471,
+        481,
+        489,
+        506,
+        511,
+        512,
+        519,
+        521,
+        525,
+        528,
+        530,
+        532,
+        535,
+        547,
+        555,
+        559,
+        564,
+        565,
+        566,
+        577,
+        581,
+        591,
+        593,
+        595,
+        596,
+        602,
+        604,
+        606
+      ],
+      "source_notes": [
+        {
+          "slot": 19,
+          "note": "Classic 'God stayed in the insurrection' interpreted as 'God stopped the insurrection'; probable transcription error."
+        },
+        {
+          "slot": 101,
+          "note": "Author's alternative explanations of On's absence retained as conjectures."
+        },
+        {
+          "slot": 122,
+          "note": "Henry's historical polemic about levellers retained in descriptive English."
+        },
+        {
+          "slot": 389,
+          "note": "Classic 'attend Moses and his guard' interpreted as 'accompany Moses as his guard'; historical collation pending."
+        },
+        {
+          "slot": 432,
+          "note": "Literal double-encoded accent repaired in Latin expression, without changing its words."
+        },
+        {
+          "slot": 437,
+          "note": "Author's difficult interpretation of the fate of the children retained, not harmonized."
+        },
+        {
+          "slot": 511,
+          "note": "Author's conjecture about Korah's death retained without harmonizing with Num. 26:10."
+        },
+        {
+          "slot": 519,
+          "note": "Classic 'divine patience and submission' interpreted as patience and permission; possible corruption, historical collation pending."
+        },
+        {
+          "slot": 531,
+          "note": "Latin in terrorem retained; surrounding explanation retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.17",
+      "source_words": 2536,
+      "slots": 131,
+      "links": 22,
+      "corrected_slots": [
+        1,
+        3,
+        18,
+        20,
+        30,
+        32,
+        43,
+        44,
+        46,
+        48,
+        50,
+        51,
+        55,
+        57,
+        65,
+        77,
+        80,
+        81,
+        84,
+        87,
+        89,
+        108,
+        111,
+        119,
+        121,
+        125,
+        126,
+        130
+      ],
+      "source_notes": [
+        {
+          "slot": 48,
+          "note": "Author's conjectures about almond wood and tribal enumeration retained."
+        },
+        {
+          "slot": 108,
+          "note": "Author's conjecture about enduring freshness of rod retained."
+        },
+        {
+          "slot": 121,
+          "note": "Henry's interpretation of Bishop Hall and distinction between sacraments and relics retained."
+        },
+        {
+          "slot": 131,
+          "note": "Latin phrase retained; historical attribution not supplied."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "chapter": "Num.15",
+      "slot": 244,
+      "label": "v. 24",
+      "source_destination": "Num.15.24",
+      "proposed_label": "2 Chr. 29:24",
+      "proposed_destination": "2Chr.29.24",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.15",
+      "slot": 345,
+      "label": "ch. xxxv. 2",
+      "source_destination": "Num.35.2",
+      "proposed_label": "Exod. 35:2",
+      "proposed_destination": "Exod.35.2",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": [],
+  "source_reference_policy": "Do not change source or existing reference destinations silently.",
+  "independent_review": false,
+  "totals": {
+    "chapters": 3,
+    "source_words": 17600,
+    "slots": 1148,
+    "links": 158,
+    "corrected_slots": 200
+  },
+  "draft_totals": {
+    "chapters": 3,
+    "source_words": 17600,
+    "slots": 1148,
+    "links": 158
+  },
+  "integration_pending": true,
+  "validation": {
+    "publication": false,
+    "independent_review": false,
+    "previous_cohort_acceptance_pending": true,
+    "production_complete": false,
+    "structural_checks": "Passed for Num.15–17: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 1148 nonempty slots, all 158 ordered reference destinations and anchors unchanged.",
+    "same_editor_comparison_complete_for_saved_chapters": true,
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated",
+    "osis_reinjection": "deferred",
+    "historical_witness_collation": "not performed",
+    "same_editor_comparison_complete": false
+  }
+}
