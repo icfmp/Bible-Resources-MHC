@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "012",
-  "status": "Partial production: Num.15–17 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.15–19 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.15",
@@ -311,6 +311,188 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.18",
+      "source_words": 4494,
+      "slots": 346,
+      "links": 35,
+      "corrected_slots": [
+        1,
+        3,
+        5,
+        9,
+        18,
+        22,
+        28,
+        36,
+        38,
+        40,
+        41,
+        49,
+        51,
+        58,
+        63,
+        67,
+        74,
+        76,
+        80,
+        90,
+        91,
+        96,
+        100,
+        110,
+        129,
+        133,
+        145,
+        152,
+        166,
+        168,
+        170,
+        176,
+        188,
+        193,
+        200,
+        216,
+        220,
+        236,
+        246,
+        258,
+        262,
+        268,
+        281,
+        285,
+        289,
+        295,
+        300,
+        310,
+        314,
+        317,
+        319,
+        323,
+        333,
+        337,
+        340,
+        344,
+        346
+      ],
+      "source_notes": [
+        {
+          "slot": 1,
+          "note": "Supplied the apparently missing preposition 'from' in 'assistance ... from the Levites'."
+        },
+        {
+          "slot": 170,
+          "note": "Apparent transcription duplication ('that they might by faith leave their children, that they might by faith leave them') condensed; historical collation pending."
+        },
+        {
+          "slot": 186,
+          "note": "Read 'priest were' as plural."
+        },
+        {
+          "slot": 166,
+          "note": "Historical claims about priestly revenues retained without external verification."
+        },
+        {
+          "slot": 323,
+          "note": "Bishop Patrick's conjecture retained as such."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.19",
+      "source_words": 3928,
+      "slots": 252,
+      "links": 34,
+      "corrected_slots": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        24,
+        28,
+        32,
+        34,
+        38,
+        52,
+        56,
+        57,
+        58,
+        60,
+        64,
+        65,
+        69,
+        70,
+        78,
+        86,
+        93,
+        95,
+        97,
+        99,
+        102,
+        107,
+        110,
+        124,
+        129,
+        131,
+        153,
+        163,
+        165,
+        178,
+        179,
+        183,
+        185,
+        186,
+        188,
+        192,
+        195,
+        197,
+        200,
+        202,
+        207,
+        211,
+        219,
+        224,
+        227,
+        231,
+        233,
+        238,
+        246,
+        248
+      ],
+      "source_notes": [
+        {
+          "slot": 60,
+          "note": "Supplied missing 'be' in 'must a red heifer'."
+        },
+        {
+          "slot": 95,
+          "note": "Traditional chronology of the heifers and Henry's skepticism preserved."
+        },
+        {
+          "slot": 107,
+          "note": "Historical assertion about ashes retained as the author's assertion."
+        },
+        {
+          "slot": 178,
+          "note": "Capitalized sentence-initial 'they'."
+        },
+        {
+          "slot": 185,
+          "note": "Read 'much bear' as 'must bear'."
+        },
+        {
+          "slot": 186,
+          "note": "Read 'must unavoidable' as 'must unavoidably'."
+        },
+        {
+          "slot": 215,
+          "note": "Read 'were are' as 'we are'."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -331,23 +513,41 @@
       "proposed_label": "Exod. 35:2",
       "proposed_destination": "Exod.35.2",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.18",
+      "slot": 179,
+      "label": "Lev. xxi. 10",
+      "source_destination": "Lev.21.10-Lev.21.12",
+      "proposed_label": "Lev. 22:10–13",
+      "proposed_destination": "Lev.22.10-Lev.22.13",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.19",
+      "slot": 68,
+      "label": "v. 8",
+      "source_destination": "Num.19.8",
+      "proposed_label": "v. 7",
+      "proposed_destination": "Num.19.7",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 3,
-    "source_words": 17600,
-    "slots": 1148,
-    "links": 158,
-    "corrected_slots": 200
+    "chapters": 5,
+    "source_words": 26022,
+    "slots": 1746,
+    "links": 227,
+    "corrected_slots": 312
   },
   "draft_totals": {
-    "chapters": 3,
-    "source_words": 17600,
-    "slots": 1148,
-    "links": 158
+    "chapters": 5,
+    "source_words": 26022,
+    "slots": 1746,
+    "links": 227
   },
   "integration_pending": true,
   "validation": {
@@ -355,7 +555,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.15–17: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 1148 nonempty slots, all 158 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.15–19: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 1746 nonempty slots, all 227 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
