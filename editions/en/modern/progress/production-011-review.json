@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "cohort": "011",
+  "status": "Partial production: Num.3–6 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "articles": [
+    {
+      "chapter": "Num.3",
+      "source_words": 4095,
+      "slots": 347,
+      "links": 45,
+      "corrected_slots": [
+        1,
+        11,
+        19,
+        21,
+        30,
+        42,
+        46,
+        58,
+        64,
+        70,
+        77,
+        83,
+        86,
+        87,
+        90,
+        93,
+        99,
+        101,
+        103,
+        110,
+        118,
+        120,
+        124,
+        126,
+        133,
+        167,
+        185,
+        195,
+        209,
+        217,
+        221,
+        225,
+        232,
+        236,
+        238,
+        240,
+        246,
+        249,
+        252,
+        264,
+        270,
+        272,
+        279,
+        284,
+        314,
+        316,
+        322,
+        337,
+        339,
+        344
+      ],
+      "source_notes": [
+        {
+          "slot": 110,
+          "note": "Classic 'prices' read as 'princes'; 'Those whom God finds work for his will find help for' interpreted as 'Those for whom God finds work he will also find help'. Probable transcription errors, historical witness check pending."
+        },
+        {
+          "slot": 246,
+          "note": "Classic 'to out God' read as 'to our God'."
+        },
+        {
+          "slot": 279,
+          "note": "Classic 'Moses himself though it' read as 'thought it'."
+        },
+        {
+          "slot": 284,
+          "note": "Author's explanation for the 300 difference in Levite counts retained as a supposition, not corrected."
+        },
+        {
+          "slot": 337,
+          "note": "Bishop Patrick's conjecture about the firstborn retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.4",
+      "source_words": 3950,
+      "slots": 279,
+      "links": 42,
+      "corrected_slots": [
+        1,
+        20,
+        26,
+        32,
+        36,
+        56,
+        66,
+        74,
+        79,
+        80,
+        81,
+        87,
+        89,
+        93,
+        102,
+        105,
+        111,
+        113,
+        115,
+        117,
+        121,
+        123,
+        126,
+        132,
+        134,
+        139,
+        154,
+        155,
+        158,
+        160,
+        167,
+        191,
+        205,
+        210,
+        212,
+        218,
+        221,
+        229,
+        239,
+        251,
+        269,
+        276,
+        278
+      ],
+      "source_notes": [
+        {
+          "slot": 167,
+          "note": "Classic 'hands have handles' read as 'hands have handled'; compare 1 John 1:1. Historical collation pending."
+        },
+        {
+          "slot": 28,
+          "note": "The historical translation 'badgers’ skins' retained; no modern zoological identification imposed."
+        },
+        {
+          "slot": 87,
+          "note": "Author's interpretation of Levite training periods retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.5",
+      "source_words": 4395,
+      "slots": 343,
+      "links": 53,
+      "corrected_slots": [
+        1,
+        7,
+        18,
+        20,
+        28,
+        32,
+        40,
+        49,
+        54,
+        56,
+        64,
+        66,
+        72,
+        88,
+        90,
+        95,
+        97,
+        100,
+        101,
+        105,
+        116,
+        133,
+        143,
+        157,
+        163,
+        185,
+        189,
+        195,
+        199,
+        201,
+        203,
+        209,
+        218,
+        220,
+        224,
+        231,
+        232,
+        234,
+        237,
+        239,
+        242,
+        244,
+        248,
+        249,
+        251,
+        255,
+        265,
+        267,
+        281,
+        296,
+        303,
+        305,
+        307,
+        309,
+        312,
+        319,
+        320,
+        325,
+        328,
+        342
+      ],
+      "source_notes": [
+        {
+          "slot": 95,
+          "note": "Classic 'prayers not tears' read as 'prayers or tears'; probable transcription error."
+        },
+        {
+          "slot": 101,
+          "note": "Classic 'are conscience to themselves' read as 'are conscious'."
+        },
+        {
+          "slot": 312,
+          "note": "Classic 'he belly' read as 'his belly'. The author's historical medical and rabbinic claims are retained as attributed statements, not independently verified."
+        },
+        {
+          "slot": 319,
+          "note": "Author's reported claims about the innocent woman's health and childbirth retained as attribution."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.6",
+      "source_words": 4600,
+      "slots": 349,
+      "links": 61,
+      "corrected_slots": [
+        1,
+        5,
+        18,
+        20,
+        26,
+        28,
+        36,
+        42,
+        54,
+        58,
+        62,
+        70,
+        106,
+        116,
+        117,
+        119,
+        121,
+        122,
+        131,
+        133,
+        139,
+        142,
+        144,
+        148,
+        150,
+        154,
+        160,
+        169,
+        176,
+        181,
+        188,
+        190,
+        198,
+        199,
+        203,
+        205,
+        208,
+        210,
+        212,
+        214,
+        219,
+        223,
+        227,
+        229,
+        233,
+        237,
+        243,
+        244,
+        246,
+        251,
+        253,
+        282,
+        289,
+        293,
+        295,
+        296,
+        298,
+        300,
+        303,
+        305,
+        311,
+        313,
+        315,
+        340,
+        344
+      ],
+      "source_notes": [
+        {
+          "slot": 139,
+          "note": "Classic 'in his this type' read as 'in him this type'."
+        },
+        {
+          "slot": 148,
+          "note": "Classic 'string drink' read as 'strong drink'. Lightfoot's conjecture about the vine retained."
+        },
+        {
+          "slot": 289,
+          "note": "Classic 'priests of himself' read as 'priest of himself'."
+        },
+        {
+          "slot": 305,
+          "note": "Author's Trinitarian interpretation of priestly benediction retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "chapter": "Num.5",
+      "slot": 302,
+      "label": "ch. v. 4",
+      "source_destination": "Num.5.4",
+      "proposed_label": "ch. 5:4",
+      "proposed_destination": "Prov.5.4",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.6",
+      "slot": 294,
+      "label": "Num xxiv. 50, 51",
+      "source_destination": "Num.24.50-Num.24.51",
+      "proposed_label": "Luke 24:50, 51",
+      "proposed_destination": "Luke.24.50-Luke.24.51",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Num.5",
+      "slot": 67,
+      "source_destination": "1Cor.5.8",
+      "note": "Purging old leaven appears in preceding verse; check context and authorial reference before repair."
+    }
+  ],
+  "source_reference_policy": "Do not change source or existing reference destinations silently.",
+  "independent_review": false,
+  "totals": {
+    "chapters": 4,
+    "source_words": 17040,
+    "slots": 1318,
+    "links": 201,
+    "corrected_slots": 218
+  },
+  "draft_totals": {
+    "chapters": 4,
+    "source_words": 17040,
+    "slots": 1318,
+    "links": 201
+  },
+  "integration_pending": true,
+  "validation": {
+    "publication": false,
+    "independent_review": false,
+    "previous_cohort_acceptance_pending": true,
+    "production_complete": false,
+    "structural_checks": "Passed for Num.3–6: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 1318 nonempty slots, all 201 ordered reference destinations and anchors unchanged.",
+    "same_editor_comparison_complete_for_saved_chapters": true,
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated",
+    "osis_reinjection": "deferred",
+    "historical_witness_collation": "not performed"
+  }
+}
