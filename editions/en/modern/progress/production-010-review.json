@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "cohort": "010",
+  "status": "Partial production: Lev.18–19 drafted and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "articles": [
+    {
+      "chapter": "Lev.18",
+      "source_words": 3995,
+      "slots": 322,
+      "links": 45,
+      "corrected_slots": [
+        7,
+        48,
+        54,
+        56,
+        58,
+        61,
+        64,
+        68,
+        79,
+        110,
+        128,
+        168,
+        172,
+        177,
+        180,
+        184,
+        185,
+        188,
+        200,
+        207,
+        225,
+        246,
+        247,
+        248,
+        262,
+        279,
+        288,
+        292,
+        295,
+        301,
+        304,
+        311,
+        316,
+        317,
+        322
+      ],
+      "source_notes": [
+        {
+          "slot": 38,
+          "note": "The quoted formula 'I am the Lord your God' appears in Lev.18.2, not Lev.18.1; reference repair proposed only."
+        },
+        {
+          "slot": 269,
+          "note": "Historical theological terminology and author's judgments retained; no doctrinal revision."
+        },
+        {
+          "slot": 311,
+          "note": "Author's interpretation of Romans 11 preserved, not reinterpreted."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Lev.19",
+      "source_words": 7074,
+      "slots": 517,
+      "links": 104,
+      "corrected_slots": [
+        1,
+        17,
+        51,
+        70,
+        111,
+        127,
+        131,
+        136,
+        146,
+        153,
+        160,
+        180,
+        186,
+        202,
+        204,
+        215,
+        217,
+        219,
+        228,
+        235,
+        245,
+        248,
+        257,
+        258,
+        262,
+        274,
+        283,
+        285,
+        295,
+        308,
+        318,
+        328,
+        336,
+        343,
+        345,
+        394,
+        396,
+        403,
+        405,
+        411,
+        417,
+        423,
+        427,
+        442,
+        455,
+        472,
+        477,
+        485,
+        487,
+        498,
+        500,
+        502,
+        507,
+        515
+      ],
+      "source_notes": [
+        {
+          "slot": 267,
+          "note": "Label includes Jeremiah 9:4, 5, but existing OSIS link targets only Jer.9.4. Range extension proposed only."
+        },
+        {
+          "slot": 319,
+          "note": "Classic reads 'word devour for ever'; possible transcription error for 'sword' (compare 2 Sam.2.26). Preserved pending historical witness collation."
+        },
+        {
+          "slot": 396,
+          "note": "Historical author's interpretation of treatment of enslaved woman preserved; not an endorsement or legal revision."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "chapter": "Lev.18",
+      "slot": 38,
+      "label": "v. 1",
+      "source_destination": "Lev.18.1",
+      "proposed_label": "v. 2",
+      "proposed_destination": "Lev.18.2",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Lev.19",
+      "slot": 267,
+      "label": "Jer. 9:4, 5",
+      "source_destination": "Jer.9.4",
+      "proposed_label": "Jer. 9:4, 5",
+      "proposed_destination": "Jer.9.4-Jer.9.5",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": [],
+  "source_reference_policy": "Do not change source or existing reference destinations silently.",
+  "independent_review": false,
+  "totals": {
+    "chapters": 2,
+    "source_words": 11069,
+    "slots": 839,
+    "links": 149,
+    "corrected_slots": 89
+  },
+  "draft_totals": {
+    "chapters": 2,
+    "source_words": 11069,
+    "slots": 839,
+    "links": 149
+  },
+  "integration_pending": true,
+  "validation": {
+    "publication": false,
+    "independent_review": false,
+    "previous_cohort_acceptance_pending": true,
+    "production_complete": false,
+    "structural_checks": "Passed for Lev.18–19: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 839 nonempty slots, all 149 ordered reference destinations and anchors unchanged.",
+    "same_editor_comparison_complete_for_saved_chapters": true,
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated",
+    "osis_reinjection": "deferred",
+    "historical_witness_collation": "not performed"
+  }
+}
