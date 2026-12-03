@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "012",
-  "status": "Partial production: Num.15–22 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Cohort 012 production complete: all 11 Markdown drafts modernized, compared by same editor and structurally checked; final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.15",
@@ -900,6 +900,399 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.23",
+      "source_words": 6126,
+      "slots": 369,
+      "links": 62,
+      "corrected_slots": [
+        1,
+        3,
+        9,
+        18,
+        20,
+        22,
+        26,
+        28,
+        32,
+        34,
+        39,
+        43,
+        47,
+        48,
+        55,
+        57,
+        67,
+        68,
+        69,
+        81,
+        83,
+        85,
+        87,
+        96,
+        99,
+        100,
+        105,
+        106,
+        107,
+        110,
+        114,
+        117,
+        119,
+        121,
+        125,
+        127,
+        132,
+        135,
+        137,
+        140,
+        141,
+        149,
+        153,
+        157,
+        159,
+        163,
+        172,
+        174,
+        178,
+        180,
+        181,
+        182,
+        185,
+        187,
+        195,
+        206,
+        216,
+        220,
+        224,
+        227,
+        233,
+        235,
+        241,
+        243,
+        246,
+        252,
+        256,
+        262,
+        269,
+        281,
+        285,
+        290,
+        292,
+        294,
+        300,
+        303,
+        310,
+        314,
+        318,
+        320,
+        322,
+        327,
+        329,
+        333,
+        335,
+        343,
+        355,
+        357,
+        363,
+        367
+      ],
+      "source_notes": [
+        {
+          "slot": 1,
+          "note": "Source 'for ought' interpreted as 'for aught'."
+        },
+        {
+          "slot": 64,
+          "note": "Henry's marginal reading 'went solitary' retained with attribution."
+        },
+        {
+          "slot": 76,
+          "note": "Apparent sentence punctuation defect after 'intended' normalized."
+        },
+        {
+          "slot": 87,
+          "note": "Source 'thought' interpreted as 'though'."
+        },
+        {
+          "slot": 92,
+          "note": "Source 'if' interpreted as 'is'."
+        },
+        {
+          "slot": 127,
+          "note": "Source 'the serpent and this seed' interpreted as 'the serpent and his seed' in the context of Genesis 3:15; historical collation pending."
+        },
+        {
+          "slot": 135,
+          "note": "Source 'he was them' interpreted as 'he saw them'; 'person' understood as 'people'."
+        },
+        {
+          "slot": 216,
+          "note": "'Unicorn' modernized to 'wild ox', consistently with the corresponding commentary in Numbers 24; not a substitution of a modern Bible translation."
+        },
+        {
+          "slot": 233,
+          "note": "Source 'form which' interpreted as 'from which'."
+        },
+        {
+          "slot": 290,
+          "note": "Henry's assertion concerning idolatry since the golden calf retained as the author's interpretation."
+        },
+        {
+          "slot": 303,
+          "note": "'Unicorn' modernized to 'wild ox'."
+        },
+        {
+          "slot": 338,
+          "note": "Source 'canst no assist' interpreted as 'cannot assist'."
+        },
+        {
+          "slot": 348,
+          "note": "Source 'This sows' interpreted as 'This shows'."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.24",
+      "source_words": 4335,
+      "slots": 314,
+      "links": 55,
+      "corrected_slots": [
+        1,
+        14,
+        16,
+        18,
+        20,
+        24,
+        26,
+        34,
+        36,
+        38,
+        40,
+        44,
+        48,
+        50,
+        57,
+        63,
+        65,
+        67,
+        69,
+        92,
+        95,
+        100,
+        103,
+        107,
+        112,
+        115,
+        119,
+        121,
+        129,
+        142,
+        144,
+        150,
+        154,
+        159,
+        163,
+        167,
+        169,
+        171,
+        173,
+        181,
+        187,
+        189,
+        191,
+        195,
+        198,
+        199,
+        201,
+        213,
+        221,
+        222,
+        236,
+        238,
+        240,
+        248,
+        252,
+        259,
+        263,
+        264,
+        273,
+        281,
+        290,
+        291,
+        299,
+        301,
+        303,
+        305,
+        307,
+        308,
+        310
+      ],
+      "source_notes": [
+        {
+          "slot": 6,
+          "note": "Reference followed by 'etc.' intentionally spans verses 14–25."
+        },
+        {
+          "slot": 24,
+          "note": "'Unicorn' modernized to 'wild ox' in the passage and its commentary."
+        },
+        {
+          "slot": 51,
+          "note": "Alternative reading concerning Balaam's eyes preserved as Henry's discussion."
+        },
+        {
+          "slot": 53,
+          "note": "Source reference spans verses 3–9, including the relevant verse; retained."
+        },
+        {
+          "slot": 95,
+          "note": "Henry's conjecture about Agag retained."
+        },
+        {
+          "slot": 121,
+          "note": "Author's assertion concerning lion behavior retained, not independently verified."
+        },
+        {
+          "slot": 163,
+          "note": "Source 'madest be believe' interpreted as 'made me believe'."
+        },
+        {
+          "slot": 167,
+          "note": "Source 'made the best if it' interpreted as 'made the best of it'."
+        },
+        {
+          "slot": 174,
+          "note": "The distinction between 'inform' and 'counsel' retained."
+        },
+        {
+          "slot": 238,
+          "note": "Source 'That while' interpreted as 'That it would be a while'."
+        },
+        {
+          "slot": 240,
+          "note": "Henry's chronology of approximately 1,500 years retained."
+        },
+        {
+          "slot": 252,
+          "note": "Conjecture concerning the Magi's tradition retained as conjecture."
+        },
+        {
+          "slot": 259,
+          "note": "Alternative readings and the genealogy of Seth retained as the author's interpretation."
+        },
+        {
+          "slot": 275,
+          "note": "References to perpetual war against Amalek are apparently mislocated in Exodus 15; repair proposed separately."
+        },
+        {
+          "slot": 290,
+          "note": "Historical interpretation of the Kenites and Assyria retained."
+        },
+        {
+          "slot": 308,
+          "note": "Prophetic historical interpretations, including Lightfoot's interpretation of Rome, retained."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.25",
+      "source_words": 2909,
+      "slots": 212,
+      "links": 37,
+      "corrected_slots": [
+        1,
+        7,
+        12,
+        24,
+        26,
+        36,
+        40,
+        41,
+        44,
+        47,
+        51,
+        53,
+        55,
+        61,
+        63,
+        64,
+        66,
+        78,
+        85,
+        87,
+        91,
+        96,
+        112,
+        114,
+        124,
+        135,
+        136,
+        138,
+        141,
+        143,
+        145,
+        147,
+        151,
+        152,
+        154,
+        156,
+        160,
+        163,
+        167,
+        169,
+        173,
+        177,
+        181,
+        185,
+        189,
+        197,
+        201,
+        205,
+        208
+      ],
+      "source_notes": [
+        {
+          "slot": 12,
+          "note": "Duplicate comma within the reference label removed; destination and anchor retained."
+        },
+        {
+          "slot": 18,
+          "note": "Reference followed by 'etc.' intentionally spans verses 16–18."
+        },
+        {
+          "slot": 47,
+          "note": "Source 'this harlots' interpreted as 'his harlots'; author's historical generalization concerning women retained as authorial content."
+        },
+        {
+          "slot": 49,
+          "note": "Source 'shares' interpreted as 'snares'."
+        },
+        {
+          "slot": 61,
+          "note": "Historical Protestant polemic concerning canonization retained as authorial content."
+        },
+        {
+          "slot": 78,
+          "note": "Author's theological interpretation of epidemics retained, not presented as a modern medical explanation."
+        },
+        {
+          "slot": 141,
+          "note": "Author's interpretation of the tent retained."
+        },
+        {
+          "slot": 143,
+          "note": "Source 'as was' interpreted as 'and was'."
+        },
+        {
+          "slot": 152,
+          "note": "Henry's conjecture that Phinehas was an authorized judge retained together with his explicit denial of private persons' authority to execute offenders."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -965,36 +1358,72 @@
       "proposed_label": "Isa. 12:3",
       "proposed_destination": "Isa.12.3",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.24",
+      "slot": 237,
+      "label": "v. 14",
+      "source_destination": "Num.24.14",
+      "proposed_label": "2 Sam. 8:14",
+      "proposed_destination": "2Sam.8.14",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.24",
+      "slot": 243,
+      "label": "Job xix. 25, 27",
+      "source_destination": "Job.19.25",
+      "proposed_label": "Job 19:25, 27",
+      "proposed_destination": "Job.19.25-Job.19.27",
+      "status": "proposed range includes intervening verse; exact multi-reference encoding to be determined; not applied"
+    },
+    {
+      "chapter": "Num.24",
+      "slot": 276,
+      "label": "Exod. xv. 14",
+      "source_destination": "Exod.15.14",
+      "proposed_label": "Exod. 17:14",
+      "proposed_destination": "Exod.17.14",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Num.24",
+      "slot": 278,
+      "label": "16",
+      "source_destination": "Exod.15.16",
+      "proposed_label": "16",
+      "proposed_destination": "Exod.17.16",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 8,
-    "source_words": 45571,
-    "slots": 3064,
-    "links": 439,
-    "corrected_slots": 550
+    "chapters": 11,
+    "source_words": 58941,
+    "slots": 3959,
+    "links": 593,
+    "corrected_slots": 758
   },
   "draft_totals": {
-    "chapters": 8,
-    "source_words": 45571,
-    "slots": 3064,
-    "links": 439
+    "chapters": 11,
+    "source_words": 58941,
+    "slots": 3959,
+    "links": 593
   },
   "integration_pending": true,
   "validation": {
     "publication": false,
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
-    "production_complete": false,
-    "structural_checks": "Passed for Num.15–22: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3064 nonempty slots, all 439 ordered reference destinations and anchors unchanged.",
+    "production_complete": true,
+    "structural_checks": "Passed for Num.15–25: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3959 nonempty slots, all 593 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
     "osis_reinjection": "deferred",
     "historical_witness_collation": "not performed",
-    "same_editor_comparison_complete": false
+    "same_editor_comparison_complete": true
   }
 }
