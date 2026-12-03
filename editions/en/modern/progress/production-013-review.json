@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "013",
-  "status": "Partial production: Num.26–34 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.26–36 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.26",
@@ -752,6 +752,184 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.35",
+      "source_words": 3934,
+      "slots": 305,
+      "links": 46,
+      "corrected_slots": [
+        1,
+        22,
+        24,
+        26,
+        34,
+        36,
+        41,
+        51,
+        52,
+        57,
+        59,
+        61,
+        64,
+        66,
+        73,
+        74,
+        76,
+        79,
+        92,
+        94,
+        96,
+        110,
+        116,
+        124,
+        132,
+        146,
+        148,
+        154,
+        162,
+        171,
+        172,
+        184,
+        199,
+        205,
+        209,
+        216,
+        221,
+        229,
+        236,
+        237,
+        238,
+        243,
+        255,
+        257,
+        259,
+        262,
+        270,
+        273,
+        275,
+        276,
+        283,
+        291,
+        293,
+        296,
+        302,
+        304,
+        305
+      ],
+      "source_notes": [
+        {
+          "slot": 10,
+          "note": "Reference followed by etc. legitimately spans verses 25–34."
+        },
+        {
+          "slot": 24,
+          "note": "'Suburbs' modernized to 'surrounding grounds' in the historical sense; original units and quantities retained."
+        },
+        {
+          "slot": 59,
+          "note": "Henry's interpretation of the measurements preserved without harmonization."
+        },
+        {
+          "slot": 74,
+          "note": "Henry's distribution totals retained."
+        },
+        {
+          "slot": 76,
+          "note": "Glebe lands rendered lands assigned to the ministry."
+        },
+        {
+          "slot": 221,
+          "note": "Henry's comparison to contemporary English law retained as a historical legal assertion."
+        },
+        {
+          "slot": 237,
+          "note": "Author's interpretation of the avenger of blood, including the alternative interpretation requiring a magistrate's judgment, preserved as historical exposition; not contemporary legal or ethical guidance."
+        },
+        {
+          "slot": 255,
+          "note": "Historical legal term chance-medley retained with explanatory gloss."
+        },
+        {
+          "slot": 273,
+          "note": "Source 'cites' read as 'cities'."
+        },
+        {
+          "slot": 275,
+          "note": "Source 'Anisworth' read as 'Ainsworth'."
+        },
+        {
+          "slot": 277,
+          "note": "Source 'before is' read as 'before us' in the allusion to Hebrews 6:18."
+        },
+        {
+          "slot": 291,
+          "note": "Henry's estimate of travel distance retained as his assertion."
+        },
+        {
+          "slot": 298,
+          "note": "Source 'difference in made' read as 'difference is made'."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Num.36",
+      "source_words": 1971,
+      "slots": 104,
+      "links": 15,
+      "corrected_slots": [
+        1,
+        3,
+        5,
+        28,
+        30,
+        31,
+        35,
+        37,
+        39,
+        41,
+        51,
+        53,
+        55,
+        74,
+        80,
+        84,
+        86,
+        90,
+        91,
+        93,
+        95,
+        97,
+        104
+      ],
+      "source_notes": [
+        {
+          "slot": 31,
+          "note": "Source 'which we yet' read as 'which was yet' in context."
+        },
+        {
+          "slot": 37,
+          "note": "Henry's conjecture about suitors preserved."
+        },
+        {
+          "slot": 39,
+          "note": "Source 'the themselves' read as 'those concerned themselves'."
+        },
+        {
+          "slot": 86,
+          "note": "Henry's exposition of parental authority and consent preserved."
+        },
+        {
+          "slot": 97,
+          "note": "'Cousin-germans' rendered 'first cousins'; author's historical moral and legal interpretation retained."
+        },
+        {
+          "slot": 103,
+          "note": "Chapter-level reference label points to Num.26:1–3, which marks the beginning of the sequence described; kept as existing anchor."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -796,17 +974,17 @@
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 9,
-    "source_words": 28558,
-    "slots": 2282,
-    "links": 249,
-    "corrected_slots": 363
+    "chapters": 11,
+    "source_words": 34463,
+    "slots": 2691,
+    "links": 310,
+    "corrected_slots": 443
   },
   "draft_totals": {
-    "chapters": 9,
-    "source_words": 28558,
-    "slots": 2282,
-    "links": 249
+    "chapters": 11,
+    "source_words": 34463,
+    "slots": 2691,
+    "links": 310
   },
   "integration_pending": true,
   "validation": {
@@ -814,7 +992,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.26–34: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2282 nonempty slots, all 249 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.26–36: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2691 nonempty slots, all 310 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
