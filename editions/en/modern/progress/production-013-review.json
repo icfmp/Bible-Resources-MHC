@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "013",
-  "status": "Partial production: Num.26–36 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.26–Deut.1 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.26",
@@ -930,6 +930,107 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Deut.1",
+      "source_words": 5801,
+      "slots": 490,
+      "links": 78,
+      "corrected_slots": [
+        3,
+        15,
+        18,
+        19,
+        27,
+        34,
+        49,
+        58,
+        112,
+        118,
+        121,
+        124,
+        130,
+        139,
+        154,
+        155,
+        168,
+        176,
+        198,
+        205,
+        214,
+        216,
+        224,
+        225,
+        228,
+        236,
+        249,
+        251,
+        254,
+        260,
+        263,
+        281,
+        289,
+        305,
+        315,
+        341,
+        343,
+        351,
+        361,
+        369,
+        375,
+        382,
+        387,
+        399,
+        402,
+        404,
+        422,
+        425,
+        436,
+        439,
+        445,
+        448,
+        453,
+        457,
+        465,
+        473,
+        488,
+        490
+      ],
+      "source_notes": [
+        {
+          "slot": 28,
+          "note": "Source label and target cover Deuteronomy 17–19; immediate statement specifically concerns 17:18–19. Retained existing anchor and proposed precision."
+        },
+        {
+          "slot": 112,
+          "note": "Corrected obvious source typo 'place were' to 'place where'."
+        },
+        {
+          "slot": 148,
+          "note": "Source reads 'from the terrors of the spirit of adoption', likely a lacuna (compare Romans 8:15); wording retained pending collation."
+        },
+        {
+          "slot": 230,
+          "note": "Removed duplicate punctuation 'them,.' in modern manuscript only."
+        },
+        {
+          "slot": 259,
+          "note": "Corrected obvious 'any more that' to 'any more than'."
+        },
+        {
+          "slot": 266,
+          "note": "Source reads 'in such praise as Moses was', likely corrupt; retained pending collation."
+        },
+        {
+          "slot": 393,
+          "note": "Context explicitly refers to Numbers, not Deuteronomy; proposed target correction."
+        },
+        {
+          "slot": 429,
+          "note": "Retained Henry's two readings of Acts 13:18."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited."
     }
   ],
   "reference_repairs": [
@@ -968,23 +1069,41 @@
       "proposed_label": "Deut. 11:24",
       "proposed_destination": "Deut.11.24",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.1",
+      "slot": 28,
+      "label": "ch. xvii. xviii. xix.",
+      "source_destination": "Deut.17.1-Deut.19.21",
+      "proposed_label": "ch. 17:18–19",
+      "proposed_destination": "Deut.17.18-Deut.17.19",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.1",
+      "slot": 393,
+      "label": "ch. xiii. 1, 2",
+      "source_destination": "Deut.13.1-Deut.13.2",
+      "proposed_label": "Num. 13:1, 2",
+      "proposed_destination": "Num.13.1-Num.13.2",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 11,
-    "source_words": 34463,
-    "slots": 2691,
-    "links": 310,
-    "corrected_slots": 443
+    "chapters": 12,
+    "source_words": 40264,
+    "slots": 3181,
+    "links": 388,
+    "corrected_slots": 501
   },
   "draft_totals": {
-    "chapters": 11,
-    "source_words": 34463,
-    "slots": 2691,
-    "links": 310
+    "chapters": 12,
+    "source_words": 40264,
+    "slots": 3181,
+    "links": 388
   },
   "integration_pending": true,
   "validation": {
@@ -992,7 +1111,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.26–36: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 2691 nonempty slots, all 310 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.26–Deut.1: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3181 nonempty slots, all 388 ordered reference destinations and anchors unchanged.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
