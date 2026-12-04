@@ -1,0 +1,544 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.1",
+  "scope": "Complete exposition of Genesis 1:2–8 (unformed earth and first two days)",
+  "reviewed_slot_range": [
+    420,
+    612
+  ],
+  "source_words_whitespace_count": 2828,
+  "source_blob": "6a168f1b47313ab43133974535cfdc16b60bc08e",
+  "previous_modern_blob": "4f001689951de9deec87510742e1e39e8a840de1",
+  "modern_blob": "d6e2e8bcf30f24c354e6f13a4eaf37b9cce6c62a",
+  "previous_preview_blob": "182ed4aa44a1f4a4adedac035f1c546f0772b84b",
+  "preview_blob": "b72df3ec61a8d88d49b6d53b902d5a0a9cfd6df0",
+  "method": "Read all paired source/target passages through the end of day two and the full existing reading preview. Compare propositions, scriptural echoes, images, theology and idiomatic English. Retain adequate paragraphs, repair localized issues, and mirror changes in preview. Partial same-editor contextual re-audit, not independent review.",
+  "changes": [
+    {
+      "slot": 425,
+      "before": "what was afterwards called",
+      "after": "what was later called",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 429,
+      "before": "were subsequently produced",
+      "after": "were later brought into being",
+      "reason": "Natural wording of creation from original matter."
+    },
+    {
+      "slot": 429,
+      "before": "he intended to show us the usual method of his providence and grace",
+      "after": "he intended to show us how he usually works in providence and grace",
+      "reason": "Natural modern construction without removing theological terms."
+    },
+    {
+      "slot": 444,
+      "before": "this lower world still appears, in comparison with the world above, as nothing but confusion and emptiness.",
+      "after": "this lower world still seems, compared with the world above, to be nothing but confusion and emptiness.",
+      "reason": "Contemporary sentence rhythm."
+    },
+    {
+      "slot": 446,
+      "before": "thick darkness, ",
+      "after": " thick darkness, ",
+      "reason": "Restore missing separating space after italic quotation in prose."
+    },
+    {
+      "slot": 448,
+      "before": "God did not create this darkness, as he is said to create the darkness of affliction (",
+      "after": "God did not create this darkness (as he is said to create the darkness of affliction in ",
+      "reason": "Restore the source's parenthetical distinction and avoid misleading attachment."
+    },
+    {
+      "slot": 453,
+      "before": "The Spirit of God was the one who first set things in motion.",
+      "after": "It was the Spirit of God who first set things in motion.",
+      "reason": "Natural emphasis on agent."
+    },
+    {
+      "slot": 455,
+      "before": "Can these live? Can this confused mass of matter be formed into a beautiful world?",
+      "after": "Can these bones live? Can this chaotic mass of matter become a beautiful world?",
+      "reason": "Clarify demonstrative and contemporary phrasing."
+    },
+    {
+      "slot": 469,
+      "before": "This helps us believe that God can raise the dead.",
+      "after": "This makes it credible to us that God will raise the dead.",
+      "reason": "Restore expectation of resurrection rather than mere ability."
+    },
+    {
+      "slot": 480,
+      "before": "God saw the light, that ",
+      "after": "God saw the light and saw that ",
+      "reason": "Natural syntax while preserving separately marked supplied words."
+    },
+    {
+      "slot": 485,
+      "before": "carry out our own work while it is day",
+      "after": "do our own work while it is still day",
+      "reason": "Preserve biblical echo in idiomatic English."
+    },
+    {
+      "slot": 488,
+      "before": "brightness and kindness. It is closely akin to spirit and next to it in nature. Although by light we see other things and are sure that light exists, we do not know its nature or how to describe what it is or ",
+      "after": "brightness and the good it does. It is closely related to spirit and comes nearest to it in nature. Although light enables us to see other things and we know it exists, we do not know its nature or how to describe what it is or ",
+      "reason": "Retain beneficence and affinity/relative closeness; clarify syntax."
+    },
+    {
+      "slot": 493,
+      "before": "May the sight of light lead us to contemplate with faith",
+      "after": "May the sight of light lead us to and help us contemplate in faith",
+      "reason": "Restore both leading and assistance."
+    },
+    {
+      "slot": 501,
+      "before": "the first thing produced in the soul is",
+      "after": "the first work done in the soul is",
+      "reason": "Restore the work metaphor rather than object-production idiom."
+    },
+    {
+      "slot": 503,
+      "before": "the blessed Spirit takes captive the will and affections by enlightening the understanding.",
+      "after": "the blessed Spirit wins the will and affections by enlightening the mind.",
+      "reason": "Contemporary phrasing of the Spirit's effect on understanding and volition, without removing affections."
+    },
+    {
+      "slot": 505,
+      "before": "he willed and appointed it, and immediately it was done:",
+      "after": "he willed it and ordained it, and it was done immediately:",
+      "reason": "Preserve the two acts of willing and ordaining."
+    },
+    {
+      "slot": 512,
+      "before": "a word spoken and a world made.",
+      "after": "dictum, factum—a word spoken and a world made.",
+      "reason": "Restore omitted Latin and retain the author's word/world play."
+    },
+    {
+      "slot": 518,
+      "before": "The divine light that shines in sanctified souls is produced by God's power, through his word and the Spirit of wisdom and revelation. He opens the understanding, dispels the fog of ignorance and error, and gives us knowledge of God's glory in the face of Christ,",
+      "after": "The divine light shining in sanctified souls comes through God's power—the power of his word and of the Spirit of wisdom and revelation. This power opens the mind, dispels the fog of ignorance and error, and gives us knowledge of God's glory in the face of Christ,",
+      "reason": "Restore the explicit parallel powers and avoid unclear pronoun."
+    },
+    {
+      "slot": 533,
+      "before": "and all the service we perform by its aid!",
+      "after": "and all the service we perform with its help!",
+      "reason": "Modern idiom."
+    },
+    {
+      "slot": 535,
+      "before": "putting them apart so that they could never be joined or reconciled,",
+      "after": "keeping them apart so that they could never be joined or reconciled,",
+      "reason": "Modern construction preserving separation."
+    },
+    {
+      "slot": 540,
+      "before": "In the next world, a great gulf is fixed between the two. But here they alternate,",
+      "after": "In the world to come, a great gulf separates the two. But in this world they alternate,",
+      "reason": "Clarify author's contrast; retain his historically attested classic wording and gulf image."
+    },
+    {
+      "slot": 540,
+      "before": "We may thus learn to expect similar changes under God's providence—peace and trouble, joy and sorrow—and to set each against the other, adapting ourselves to both as we do to light and darkness, welcoming both and making the best of both.",
+      "after": "This teaches us to expect similar changes under God's providence—peace and trouble, joy and sorrow—and to set one against the other. We can adapt to both as we do to light and darkness, welcoming both and making the best of both.",
+      "reason": "Contemporary sentence rhythm while keeping each application."
+    },
+    {
+      "slot": 564,
+      "before": "like a sheet spread out or a curtain drawn.",
+      "after": "like a sheet spread out or a curtain stretched open.",
+      "reason": "Avoid ambiguous drawn curtain; preserve outstretched image."
+    },
+    {
+      "slot": 571,
+      "before": "This expanse is not a dividing wall but a means of communication.",
+      "after": "This expanse is not a dividing wall but a way for the two worlds to communicate.",
+      "reason": "Restore concrete route metaphor and avoid repetition."
+    },
+    {
+      "slot": 579,
+      "before": "Lest we think that God merely commanded it to be done and someone else did it,",
+      "after": "So that we do not imagine that God merely commanded it to be done and someone else did it,",
+      "reason": "Contemporary syntax."
+    },
+    {
+      "slot": 586,
+      "before": "the wonderful delicacy of its constitution",
+      "after": "the remarkable delicacy of its structure",
+      "reason": "Modern wording, retaining finely constructed creation."
+    },
+    {
+      "slot": 588,
+      "before": "the waters in the air from those on the earth.",
+      "after": "the waters in the air from those in the earth.",
+      "reason": "Restore original preposition; do not silently alter Henry's cosmology."
+    },
+    {
+      "slot": 590,
+      "before": "where Canaan is preferred to Egypt on this account.",
+      "after": "where Canaan is considered better than Egypt for this reason.",
+      "reason": "Current idiom; retain basis of preference."
+    },
+    {
+      "slot": 593,
+      "before": "God has chambers and storehouses from which he",
+      "after": "God has chambers used as storehouses from which he",
+      "reason": "Restore appositional relationship rather than two categories."
+    },
+    {
+      "slot": 601,
+      "before": "the defeat of all who hate him!",
+      "after": "the dismay and defeat of all who hate him!",
+      "reason": "Retain the sense of confusion as overthrow/discomfiture rather than defeat alone."
+    },
+    {
+      "slot": 605,
+      "before": "hence the heavens are said to rule,",
+      "after": "and so the heavens are said to rule,",
+      "reason": "Modern connective."
+    },
+    {
+      "slot": 608,
+      "before": "Is not God in the height of heaven?",
+      "after": "Isn't God high in heaven?",
+      "reason": "Modern rhetorical question, retain spatial image."
+    }
+  ],
+  "source_repairs": [],
+  "source_investigation": [
+    {
+      "slot": 503,
+      "reading": "light in the world",
+      "evidence": "BibleHub electronic MHC also reads 'light in the world'; possible intentional allusion rather than exact Eph.5.8 quotation.",
+      "url": "https://biblehub.com/commentaries/mhcw/genesis/1.htm",
+      "decision": "retain classic reading; do not replace with 'light in the Lord' without historical evidence"
+    },
+    {
+      "slot": 588,
+      "reading": "those that cover the sea",
+      "evidence": "CCEL electronic MHC agrees",
+      "url": "https://ccel.org/ccel/henry/mhc1/mhc1.Gen.ii.html",
+      "decision": "retain source"
+    },
+    {
+      "note": "1828 frames 56–57 requested, not accessible; no direct image collation. No source changes based on conjecture."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 421,
+        "label": "v. 2",
+        "destination": "Gen.1.2"
+      },
+      {
+        "slot": 424,
+        "label": "v. 10",
+        "destination": "Gen.1.10"
+      },
+      {
+        "slot": 436,
+        "label": "Isa. xxxiv. 11",
+        "destination": "Isa.34.11"
+      },
+      {
+        "slot": 439,
+        "label": "Heb. x. 1",
+        "destination": "Heb.10.1"
+      },
+      {
+        "slot": 441,
+        "label": "Jer. iv. 23",
+        "destination": "Jer.4.23"
+      },
+      {
+        "slot": 449,
+        "label": "Isa. xlv. 7",
+        "destination": "Isa.45.7"
+      },
+      {
+        "slot": 456,
+        "label": "Ezek. xxxvii. 9",
+        "destination": "Ezek.37.9"
+      },
+      {
+        "slot": 458,
+        "label": "Ps. xxxiii. 6",
+        "destination": "Ps.33.6"
+      },
+      {
+        "slot": 460,
+        "label": "Job xxvi. 13",
+        "destination": "Job.26.13"
+      },
+      {
+        "slot": 464,
+        "label": "Matt. xxiii. 37",
+        "destination": "Matt.23.37"
+      },
+      {
+        "slot": 468,
+        "label": "Deut. xxxii. 11",
+        "destination": "Deut.32.11"
+      },
+      {
+        "slot": 472,
+        "label": "Job x. 22",
+        "destination": "Job.10.22"
+      },
+      {
+        "slot": 487,
+        "label": "John iii. 21",
+        "destination": "John.3.21"
+      },
+      {
+        "slot": 490,
+        "label": "Job xxxviii. 19",
+        "destination": "Job.38.19"
+      },
+      {
+        "slot": 492,
+        "label": "24",
+        "destination": "Job.38.24"
+      },
+      {
+        "slot": 494,
+        "label": "1 John i. 5",
+        "destination": "1John.1.5"
+      },
+      {
+        "slot": 498,
+        "label": "Jam. i. 17",
+        "destination": "Jas.1.17"
+      },
+      {
+        "slot": 500,
+        "label": "1 Tim. vi. 16",
+        "destination": "1Tim.6.16"
+      },
+      {
+        "slot": 515,
+        "label": "John i. 9",
+        "destination": "John.1.9"
+      },
+      {
+        "slot": 517,
+        "label": "ix. 5.",
+        "destination": "John.9.5"
+      },
+      {
+        "slot": 520,
+        "label": "2 Cor. iv. 6",
+        "destination": "2Cor.4.6"
+      },
+      {
+        "slot": 523,
+        "label": "1 John v. 20",
+        "destination": "1John.5.20"
+      },
+      {
+        "slot": 529,
+        "label": "Eccl. xi. 7",
+        "destination": "Eccl.11.7"
+      },
+      {
+        "slot": 532,
+        "label": "Prov. xv. 30",
+        "destination": "Prov.15.30"
+      },
+      {
+        "slot": 537,
+        "label": "2 Cor. vi. 14",
+        "destination": "2Cor.6.14"
+      },
+      {
+        "slot": 539,
+        "label": "Job vii. 2",
+        "destination": "Job.7.2"
+      },
+      {
+        "slot": 544,
+        "label": "Ps. lxxiv. 16",
+        "destination": "Ps.74.16"
+      },
+      {
+        "slot": 567,
+        "label": "v. 14, 15",
+        "destination": "Gen.1.14-Gen.1.15"
+      },
+      {
+        "slot": 570,
+        "label": "v. 20",
+        "destination": "Gen.1.20"
+      },
+      {
+        "slot": 572,
+        "label": "Job xxvi. 7",
+        "destination": "Job.26.7"
+      },
+      {
+        "slot": 574,
+        "label": "xxxvii. 18",
+        "destination": "Job.37.18"
+      },
+      {
+        "slot": 576,
+        "label": "Ps. civ. 3",
+        "destination": "Ps.104.3"
+      },
+      {
+        "slot": 578,
+        "label": "Amos ix. 6",
+        "destination": "Amos.9.6"
+      },
+      {
+        "slot": 585,
+        "label": "Ps. viii. 3",
+        "destination": "Ps.8.3"
+      },
+      {
+        "slot": 589,
+        "label": "Deut. xi. 10, 11",
+        "destination": "Deut.11.10-Deut.11.11"
+      },
+      {
+        "slot": 592,
+        "label": "Mic. v. 7",
+        "destination": "Mic.5.7"
+      },
+      {
+        "slot": 595,
+        "label": "Ps. civ. 13",
+        "destination": "Ps.104.13"
+      },
+      {
+        "slot": 597,
+        "label": "lxv. 9, 10",
+        "destination": "Ps.65.9-Ps.65.10"
+      },
+      {
+        "slot": 600,
+        "label": "Job xxxviii. 22, 23",
+        "destination": "Job.38.22-Job.38.23"
+      },
+      {
+        "slot": 604,
+        "label": "Ezek. i. 26",
+        "destination": "Ezek.1.26"
+      },
+      {
+        "slot": 606,
+        "label": "Dan. iv. 26",
+        "destination": "Dan.4.26"
+      },
+      {
+        "slot": 609,
+        "label": "Job xxii. 12",
+        "destination": "Job.22.12"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 440,
+        "reference": "Rom.8.22"
+      },
+      {
+        "slot": 452,
+        "reference": "Jas.3.16"
+      },
+      {
+        "slot": 455,
+        "reference": "Ezek.37.3"
+      },
+      {
+        "slot": 461,
+        "reference": "1Kgs.17.21"
+      },
+      {
+        "slot": 473,
+        "reference": "Phil.3.21"
+      },
+      {
+        "slot": 485,
+        "reference": "Ps.139.12"
+      },
+      {
+        "slot": 485,
+        "reference": "John.9.4"
+      },
+      {
+        "slot": 503,
+        "reference": "John.10.1-John.10.3"
+      },
+      {
+        "slot": 503,
+        "reference": "Eph.5.8"
+      },
+      {
+        "slot": 508,
+        "reference": "Ps.33.9"
+      },
+      {
+        "slot": 513,
+        "reference": "Heb.4.12"
+      },
+      {
+        "slot": 518,
+        "reference": "Eph.1.17"
+      },
+      {
+        "slot": 533,
+        "reference": "1Sam.16.7"
+      },
+      {
+        "slot": 540,
+        "reference": "Luke.16.26"
+      },
+      {
+        "slot": 545,
+        "reference": "Ps.1.2"
+      },
+      {
+        "slot": 547,
+        "reference": "Luke.1.78"
+      },
+      {
+        "slot": 548,
+        "reference": "2Pet.1.19"
+      },
+      {
+        "slot": 564,
+        "reference": "2Cor.12.2"
+      },
+      {
+        "slot": 605,
+        "reference": "Ps.103.19"
+      },
+      {
+        "slot": 611,
+        "reference": "Matt.6.9"
+      }
+    ],
+    "action": "Existing explicit labels compared to destinations and context; unlinked candidates require separate editorial decision. No new links inserted."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 999,
+    "whole_chapter_reference_anchors_and_destinations": 186,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 613,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
