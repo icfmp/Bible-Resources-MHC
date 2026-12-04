@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Preface principles IV–VI (slots 61–148); two localized transmission defects only",
+  "status": "candidate clean corrections; direct scan inspection pending",
+  "before_blob": "9c2ad49c4b6b953c200372578aae89ab888dc1af",
+  "after_blob": "1eee2fbb5f181825e1249ba99734c449dea28e3f",
+  "source_baseline_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "witness": {
+    "edition": "Barrington & Haswell reprint of 1828 Towar & Hogan American edition",
+    "evidence": "Validated page transcriptions, frames 45 and 46, explicitly support the corrected readings; no direct raster inspection."
+  },
+  "changes": [
+    {
+      "slot": 67,
+      "before": "should unavoidable perish",
+      "after": "should unavoidably perish",
+      "witness_frame": 45,
+      "witness_url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/45"
+    },
+    {
+      "slot": 110,
+      "before": "the written work",
+      "after": "the written word",
+      "witness_frame": 46,
+      "witness_url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/46"
+    }
+  ],
+  "unresolved": [
+    {
+      "slots": [
+        76,
+        78,
+        79
+      ],
+      "note": "Frame 45 places Heb.12.5 after 'before peoples and nations', before Solomon's exhortation; current accepted text has Rev.10.11 correctly linked to the preceding words, but no explicit Heb.12.5 reference for the latter phrase. Distinct edition/reference-placement evidence; do not overwrite Rev.10.11 or add the other label silently."
+    }
+  ],
+  "checks": {
+    "exact_markdown_skeleton": true,
+    "slot_count": 999,
+    "existing_links_unchanged": true
+  },
+  "source_original_unchanged": true,
+  "osis_regeneration": false,
+  "publication": false
+}
