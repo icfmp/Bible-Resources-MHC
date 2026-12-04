@@ -10,9 +10,9 @@
   "source_words_whitespace_count": 7105,
   "source_blob": "1cffa8a2ccd600abca5e88a51bcca5a0ad38d9f3",
   "previous_modern_blob": "83d3dce43c8af02610a77299d0e51af59775731b",
-  "modern_blob": "d57d7285c0640ba72a9c21b0a26c7ac9f292d519",
+  "modern_blob": "df17e261f9cdbec57f4f6e92fb40d417ad84feac",
   "previous_preview_blob": "07399d2ca2d222b78ac9ff4d186aa814119fe6bf",
-  "preview_blob": "099e21ff5bb8c6649639fa846bf1a1c7f1f91030",
+  "preview_blob": "96e82473672d138df49a65fba367cca09f3cc07c",
   "method": "Read all paired source/target passages and complete reading preview; compare meaning, theology, rhetoric and idiomatic English. Retain adequate prose, revise identified departures. Two candidate classic transcription repairs committed first.",
   "changes": [
     {
@@ -362,16 +362,15 @@
       "before": "His obedience was also exact and persevering",
       "after": "His obedience was also precise and persevering",
       "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
-    }
-  ],
-  "unapplied_edits": [
+    },
     {
       "slot": 56,
-      "b": "married foreign wives",
-      "slotOccurrences": 1,
-      "previewOccurrences": 2
+      "before": "married foreign wives and were unequally yoked with unbelievers,",
+      "after": "married wives outside the faith and were unequally yoked with unbelievers,",
+      "reason": "Strange wives refers to unbelief in this exposition rather than nationality."
     }
   ],
+  "unapplied_edits": [],
   "source_repairs": [
     {
       "receipt": "sources/cleaned/editorial/GEN_006_TRANSCRIPTION_001.json",
@@ -806,5 +805,6 @@
     "slot": 1,
     "phase": "contextual review"
   },
-  "publication": false
+  "publication": false,
+  "followup_base_commit": "44a8c2783c4aff6aea04e1c2454780cd7d106c98"
 }

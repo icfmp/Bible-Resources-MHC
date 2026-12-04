@@ -249,18 +249,18 @@
       458
     ],
     "source_words_whitespace_count": 7105,
-    "modern_corrections": 58,
+    "modern_corrections": 59,
     "classic_corrections": 2,
     "references_contextually_checked": 73,
     "whole_chapter_slots": 458,
     "whole_chapter_reference_occurrences": 73,
     "source_blob": "1cffa8a2ccd600abca5e88a51bcca5a0ad38d9f3",
-    "target_blob": "d57d7285c0640ba72a9c21b0a26c7ac9f292d519",
-    "preview_blob": "099e21ff5bb8c6649639fa846bf1a1c7f1f91030",
+    "target_blob": "df17e261f9cdbec57f4f6e92fb40d417ad84feac",
+    "preview_blob": "96e82473672d138df49a65fba367cca09f3cc07c",
     "audit_receipts": [
       "editions/en/modern/progress/audit-Gen.6-complete-001.json"
     ],
-    "verified_at_commit": "39fd5d7f689d033c4e48d851d7707792a7c8f906",
+    "verified_at_commit": "44a8c2783c4aff6aea04e1c2454780cd7d106c98",
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
       "chapter": "Gen.7",
