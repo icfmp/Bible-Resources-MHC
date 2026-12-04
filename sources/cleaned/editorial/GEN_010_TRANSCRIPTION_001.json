@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "chapter": "Gen.10",
+  "slot": 7,
+  "before": "Is is the only certain account extant",
+  "after": "It is the only certain account extant",
+  "source_blob": "3bc60fdf7bf5aefcb67a8539d5abf1ec97e6e93f",
+  "repaired_blob": "63d85200cc07b89f838a25a16a09315b34abea6c",
+  "witness": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_10",
+  "verification": "1828 chapter transcription reads It is. Other edition variants (original/origin, range 21–31/21 and following) not adopted; retain baseline edition.",
+  "publication": false
+}
