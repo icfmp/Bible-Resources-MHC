@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Third day, three transcription defects",
+  "status": "candidate clean corrections; direct scan inspection pending",
+  "before_blob": "6a168f1b47313ab43133974535cfdc16b60bc08e",
+  "after_blob": "0f815b014fd9fbf788373cccef6fdc03a9b24a45",
+  "source_baseline_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "changes": [
+    {
+      "slot": 642,
+      "before": "upper part of the visible word",
+      "after": "upper part of the visible world"
+    },
+    {
+      "slot": 653,
+      "before": "same Almighty had that first confined them",
+      "after": "same Almighty hand that first confined them"
+    },
+    {
+      "slot": 690,
+      "before": "probable ripe fruit",
+      "after": "probably ripe fruit"
+    }
+  ],
+  "witnesses": [
+    {
+      "edition": "Barrington & Haswell reprint of the 1828 Towar & Hogan American edition",
+      "printed_page": 25,
+      "frame": 57,
+      "url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/57",
+      "evidence": "Search-indexed page transcription explicitly supports all three corrected readings; no image inspection."
+    },
+    {
+      "url": "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Genesis.pdf#page=5",
+      "evidence": "PDF text lines 112, 116 and 125 support all three readings; screenshot attempt failed; this may represent the same printed edition, not independent evidence."
+    }
+  ],
+  "checks": {
+    "exact_markdown_skeleton": true,
+    "slot_count": 999,
+    "existing_links_unchanged": true
+  },
+  "source_original_unchanged": true,
+  "osis_regeneration": false,
+  "publication": false
+}
