@@ -235,37 +235,38 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.14",
+    "chapter": "Gen.15",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue Genesis 14 within recovery cohort 002."
+    "note": "Continue Genesis 15 within recovery cohort 002."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.13",
-    "reviewed_scope": "Entire Genesis 13",
+    "chapter": "Gen.14",
+    "reviewed_scope": "Entire Genesis 14",
     "reviewed_slot_range": [
       1,
-      321
+      287
     ],
-    "source_words_whitespace_count": 4492,
-    "modern_corrections": 61,
-    "classic_corrections": 3,
-    "references_contextually_checked": 56,
-    "whole_chapter_slots": 321,
-    "whole_chapter_reference_occurrences": 56,
-    "source_blob": "43f3311faed98899eeabc442895990fcd98975d9",
-    "target_blob": "f295333f97edcbffbf54df5789e2297700c13060",
-    "preview_blob": "b964a6b6c9d4f5a84b3e625167a39cf89cfaf051",
+    "source_words_whitespace_count": 5289,
+    "modern_corrections": 59,
+    "classic_corrections": 1,
+    "references_contextually_checked": 52,
+    "whole_chapter_slots": 287,
+    "whole_chapter_reference_occurrences": 51,
+    "removed_false_positive_references": 1,
+    "source_blob": "76a4c1453dd35cc5bc93e4bb5be9a4db0f6a768f",
+    "target_blob": "dd7ab3c7dbfc9bd5513258b7bccb3f5e0ec15152",
+    "preview_blob": "d83f2544b80494b840d068a2fe7848df96210269",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.13-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.14-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.14",
+      "chapter": "Gen.15",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Continue Genesis 14 within recovery cohort 002."
+      "note": "Continue Genesis 15 within recovery cohort 002."
     }
   },
   "active_recovery_cohort": "recovery-002"

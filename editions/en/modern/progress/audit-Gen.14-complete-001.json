@@ -1,0 +1,764 @@
+{
+  "schema": 1,
+  "cohort": "recovery-002",
+  "chapter": "Gen.14",
+  "scope": "Entire Genesis 14",
+  "reviewed_slot_range": [
+    1,
+    287
+  ],
+  "source_words_whitespace_count": 5289,
+  "source_blob": "76a4c1453dd35cc5bc93e4bb5be9a4db0f6a768f",
+  "previous_modern_blob": "4f79eb18c89c561762c3b4981bb6aeda572eb700",
+  "modern_blob": "dd7ab3c7dbfc9bd5513258b7bccb3f5e0ec15152",
+  "previous_preview_blob": "e9e4351fdf3f554928ee490dcbe51ca288fdd4f2",
+  "preview_blob": "d83f2544b80494b840d068a2fe7848df96210269",
+  "method": "Compared every paired slot in contiguous expositions including all three historical opinions about Melchizedek; preserve author's uncertainty and distinct arguments. Remove documented false positive link in source before target, then map preview paragraphs exactly.",
+  "changes": [
+    {
+      "slot": 9,
+      "before": "what passed between him",
+      "after": "what took place between him",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 14,
+      "before": "(1913",
+      "after": "(",
+      "reason": "Restore date order"
+    },
+    {
+      "slot": 16,
+      "before": ")",
+      "after": " 1913)",
+      "reason": "Restore readable date"
+    },
+    {
+      "slot": 29,
+      "before": "came and struck the Rephaim",
+      "after": "came and defeated the Rephaim",
+      "reason": "Clarify smote in battle"
+    },
+    {
+      "slot": 50,
+      "before": "we would not have had the history of this war",
+      "after": "we would not have had an account of this war",
+      "reason": "Natural wording"
+    },
+    {
+      "slot": 51,
+      "before": "two of them no less than kings of",
+      "after": "two of them bearing no lesser titles than kings of",
+      "reason": "Preserve emphasis and distinction from sovereigns"
+    },
+    {
+      "slot": 52,
+      "before": "idle, luxurious countries",
+      "after": "idle countries given to luxury",
+      "reason": "Historical luxurious"
+    },
+    {
+      "slot": 52,
+      "before": "beginning to weary of their subjection",
+      "after": "beginning to tire of their subjection",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 52,
+      "before": "their ancient liberties",
+      "after": "their former liberties",
+      "reason": "Historical ancient"
+    },
+    {
+      "slot": 52,
+      "before": "are the desires from which wars and fighting arise",
+      "after": "are the sinful desires from which wars and fighting arise",
+      "reason": "Preserve lusts and James allusion"
+    },
+    {
+      "slot": 55,
+      "before": "risk the utmost extremity than yield, and the result was accordingly",
+      "after": "risk the worst than yield, and the outcome was what one would expect",
+      "reason": "Clarify archaic idiom"
+    },
+    {
+      "slot": 59,
+      "before": "surrounded by deaths of various kinds",
+      "after": "surrounded by dangers of death in many forms",
+      "reason": "Clarify deaths"
+    },
+    {
+      "slot": 61,
+      "before": "stores and provisions of food",
+      "after": "stores of food and provisions",
+      "reason": "Preserve sense"
+    },
+    {
+      "slot": 61,
+      "before": "it is just of God, and his usual way, by some judgment or another to strip them of what they have thus abused",
+      "after": "God is just in stripping them of what they have abused through some judgment or other, and this is his usual way",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 68,
+      "before": "when God's judgments are abroad",
+      "after": "when God's judgments are at work",
+      "reason": "Modern idiom"
+    },
+    {
+      "slot": 68,
+      "before": "It is therefore our wisdom to separate ourselves",
+      "after": "It is therefore wise for us to separate ourselves",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 74,
+      "before": "choices made by our desires to end in our comfort",
+      "after": "choices dictated by our sinful desires to bring us comfort",
+      "reason": "Preserve lusts"
+    },
+    {
+      "slot": 76,
+      "before": "those enjoyments by which we have allowed ourselves to be deprived of our enjoyment of him",
+      "after": "those things we enjoy which we have allowed to deprive us of our enjoyment of him",
+      "reason": "Clarify contrast"
+    },
+    {
+      "slot": 77,
+      "before": "(1913",
+      "after": "(",
+      "reason": "Restore date order"
+    },
+    {
+      "slot": 79,
+      "before": ")",
+      "after": " 1913)",
+      "reason": "Restore readable date"
+    },
+    {
+      "slot": 95,
+      "before": "so that he might be a very present help",
+      "after": "so that he might be readily available to help",
+      "reason": "Clarify idiom without suppressing Ps.46 echo in receipt"
+    },
+    {
+      "slot": 97,
+      "before": "the name and character of a person professing religion",
+      "after": "the name and character of one who professes faith",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 97,
+      "before": "escaped with his life as his spoil",
+      "after": "escaped with nothing but his life",
+      "reason": "Clarify biblical idiom"
+    },
+    {
+      "slot": 97,
+      "before": "he implores his help and hopes to succeed for Lot's sake",
+      "after": "he appeals for Abram's help, hoping his appeal will succeed for Lot's sake",
+      "reason": "Clarify referent"
+    },
+    {
+      "slot": 97,
+      "before": "gain their favor",
+      "after": "secure their goodwill",
+      "reason": "Clarify get an interest"
+    },
+    {
+      "slot": 110,
+      "before": "the perfection to which later and worse ages have brought it",
+      "after": "the degree of refinement to which later and worse ages have brought it",
+      "reason": "Preserve ironic qualification"
+    },
+    {
+      "slot": 110,
+      "before": "great estates",
+      "after": "great wealth",
+      "reason": "Historical estates"
+    },
+    {
+      "slot": 110,
+      "before": "their servants are instructed in the faith",
+      "after": "their servants are catechized in the faith",
+      "reason": "Preserve deliberate catechism terminology"
+    },
+    {
+      "slot": 113,
+      "before": "with their auxiliary forces",
+      "after": "with the troops they supplied",
+      "reason": "Contemporary wording"
+    },
+    {
+      "slot": 113,
+      "before": "It was prudent of him",
+      "after": "It was wise of him",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 114,
+      "before": "considering the disadvantages under which he labored",
+      "after": "considering the disadvantages he faced",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 114,
+      "before": "as great an instance of true courage as Alexander or Caesar was ever celebrated for",
+      "after": "as great an example of true courage as any for which Alexander or Caesar was ever celebrated",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 121,
+      "before": "His success was very considerable",
+      "after": "His success was remarkable",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 123,
+      "before": "it is all the same to the Lord",
+      "after": "it makes no difference to the Lord",
+      "reason": "Clarify all one"
+    },
+    {
+      "slot": 129,
+      "before": "in the charitable heart of godly Abram",
+      "after": "in the loving heart of godly Abram",
+      "reason": "Modern sense of charity"
+    },
+    {
+      "slot": 138,
+      "before": "Our love must be extensive as opportunity presents itself.",
+      "after": "Our love must reach far and wide as opportunities arise.",
+      "reason": "Clarify extensive"
+    },
+    {
+      "slot": 145,
+      "before": "(1913",
+      "after": "(",
+      "reason": "Restore date order"
+    },
+    {
+      "slot": 147,
+      "before": ")",
+      "after": " 1913)",
+      "reason": "Restore readable date"
+    },
+    {
+      "slot": 171,
+      "before": "most of our rabbinical writers",
+      "after": "most of our writers on rabbinic matters",
+      "reason": "Distinguish rabbis and writers"
+    },
+    {
+      "slot": 173,
+      "before": "acknowledging a righteous cause",
+      "after": "upholding a righteous cause",
+      "reason": "Clarify owning"
+    },
+    {
+      "slot": 182,
+      "before": "makes the one of whom these things are spoken to be our Lord",
+      "after": "identifies the one of whom these things are spoken as our Lord",
+      "reason": "Natural syntax, preserve Henry's interpretation"
+    },
+    {
+      "slot": 182,
+      "before": "it seems difficult to account for why",
+      "after": "it seems difficult to explain why",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 187,
+      "before": "It also represents",
+      "after": "In doing so he also represents",
+      "reason": "Clarify subject"
+    },
+    {
+      "slot": 192,
+      "before": "He blessed Abram from God",
+      "after": "He pronounced God's blessing on Abram",
+      "reason": "Clarify priestly agency"
+    },
+    {
+      "slot": 201,
+      "before": "and those who share in his favor and love to be a happy people",
+      "after": "and shows that those who share in his favor and love are a happy people",
+      "reason": "Repair awkward syntax"
+    },
+    {
+      "slot": 209,
+      "before": "rejoicing in triumph with those who triumph",
+      "after": "triumphing with those who triumph",
+      "reason": "Preserve authorial wording"
+    },
+    {
+      "slot": 216,
+      "before": "some special act of godly charity",
+      "after": "some special act of godly generosity",
+      "reason": "Clarify pious charity in financial context"
+    },
+    {
+      "slot": 217,
+      "before": "(1913",
+      "after": "(",
+      "reason": "Restore date order"
+    },
+    {
+      "slot": 219,
+      "before": ")",
+      "after": " 1913)",
+      "reason": "Restore readable date"
+    },
+    {
+      "slot": 241,
+      "before": "it is wisdom to settle the matter",
+      "after": "it is wise to settle the matter",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 241,
+      "before": "repay to the utmost of our power",
+      "after": "repay as fully as we can",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 249,
+      "before": "He makes his resolution extend even to",
+      "after": "His resolution extends even to",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 257,
+      "before": "We should benefit in this way from the conversation of devout, good people",
+      "after": "We should benefit in this way from the speech of devout, good people",
+      "reason": "Clarify context of conversation"
+    },
+    {
+      "slot": 259,
+      "before": "In religious swearing",
+      "after": "When taking a religious oath",
+      "reason": "Avoid modern swearing ambiguity"
+    },
+    {
+      "slot": 261,
+      "before": "God's glory and the credit of his profession",
+      "after": "God's glory and the reputation of the faith he professed",
+      "reason": "Clarify profession"
+    },
+    {
+      "slot": 275,
+      "before": "or that savors of covetousness and self-seeking",
+      "after": "or that suggests covetousness and self-seeking",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 275,
+      "before": "likely afterward to turn such a thing as this to his reproach",
+      "after": "likely afterward to use such a thing to discredit Abram",
+      "reason": "Clarify referent"
+    },
+    {
+      "slot": 281,
+      "before": "they were worthy of their food while they trod out the grain",
+      "after": "they deserved their food while they trod out the grain",
+      "reason": "Preserve biblical metaphor"
+    },
+    {
+      "slot": 285,
+      "before": "They did not make the profession he made",
+      "after": "They did not profess the faith he professed",
+      "reason": "Clarify profession"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_014_REFERENCE_001.json",
+      "slot": 90
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 56,
+      "reading": "Quos Deus destruet eos dementat",
+      "status": "Retain Latin wording, no conjectural correction."
+    },
+    {
+      "slot": 68,
+      "reading": "neither from our own piety",
+      "status": "1828 transcription omits from and has other variants. Retain baseline until exact edition collation; modern expresses evident sense."
+    },
+    {
+      "slot": 182,
+      "reading": "Mr. Gregory of Oxford",
+      "status": "Preserve all proposed identifications of Melchizedek and author's objections without theological harmonization."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-11",
+        "destination": "Gen.14.1-Gen.14.11"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 12",
+        "destination": "Gen.14.12"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 13-16",
+        "destination": "Gen.14.13-Gen.14.16"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 17",
+        "destination": "Gen.14.17"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 18-20",
+        "destination": "Gen.14.18-Gen.14.20"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 21-24",
+        "destination": "Gen.14.21-Gen.14.24"
+      },
+      {
+        "slot": 54,
+        "label": "v. 5-7",
+        "destination": "Gen.14.5-Gen.14.7"
+      },
+      {
+        "slot": 58,
+        "label": "v. 10",
+        "destination": "Gen.14.10"
+      },
+      {
+        "slot": 60,
+        "label": "v. 11",
+        "destination": "Gen.14.11"
+      },
+      {
+        "slot": 62,
+        "label": "Hos. ii. 8, 9",
+        "destination": "Hos.2.8-Hos.2.9"
+      },
+      {
+        "slot": 64,
+        "label": "v. 12",
+        "destination": "Gen.14.12"
+      },
+      {
+        "slot": 67,
+        "label": "Eccl. ix. 2",
+        "destination": "Eccl.9.2"
+      },
+      {
+        "slot": 69,
+        "label": "2 Cor. vi. 17",
+        "destination": "2Cor.6.17"
+      },
+      {
+        "slot": 71,
+        "label": "Rev. xviii. 4",
+        "destination": "Rev.18.4"
+      },
+      {
+        "slot": 90,
+        "label": "Dan. 15",
+        "destination": "Dan.15"
+      },
+      {
+        "slot": 105,
+        "label": "Judg. vii. 7",
+        "destination": "Judg.7.7"
+      },
+      {
+        "slot": 117,
+        "label": "Judg. vii. 16",
+        "destination": "Judg.7.16"
+      },
+      {
+        "slot": 119,
+        "label": "Matt. x. 16",
+        "destination": "Matt.10.16"
+      },
+      {
+        "slot": 122,
+        "label": "v. 15, 16",
+        "destination": "Gen.14.15-Gen.14.16"
+      },
+      {
+        "slot": 125,
+        "label": "1 Sam. xiv. 6",
+        "destination": "1Sam.14.6"
+      },
+      {
+        "slot": 131,
+        "label": "Prov. xvii. 17",
+        "destination": "Prov.17.17"
+      },
+      {
+        "slot": 134,
+        "label": "Mic. vii. 18",
+        "destination": "Mic.7.18"
+      },
+      {
+        "slot": 137,
+        "label": "v. 16",
+        "destination": "Gen.14.16"
+      },
+      {
+        "slot": 139,
+        "label": "Matt. v. 45",
+        "destination": "Matt.5.45"
+      },
+      {
+        "slot": 141,
+        "label": "Isa. xli. 2",
+        "destination": "Isa.41.2"
+      },
+      {
+        "slot": 170,
+        "label": "Heb. vii. 1",
+        "destination": "Heb.7.1-Heb.7.10"
+      },
+      {
+        "slot": 172,
+        "label": "ch. xvi. 13",
+        "destination": "Gen.16.13"
+      },
+      {
+        "slot": 175,
+        "label": "Heb. vii. 3",
+        "destination": "Heb.7.3"
+      },
+      {
+        "slot": 177,
+        "label": "v. 3",
+        "destination": "Heb.7.3"
+      },
+      {
+        "slot": 179,
+        "label": "8",
+        "destination": "Heb.7.8"
+      },
+      {
+        "slot": 181,
+        "label": "v. 13, 14",
+        "destination": "Heb.7.13-Heb.7.14"
+      },
+      {
+        "slot": 188,
+        "label": "Luke xxiv. 51",
+        "destination": "Luke.24.51"
+      },
+      {
+        "slot": 191,
+        "label": "v. 19, 20",
+        "destination": "Gen.14.19-Gen.14.20"
+      },
+      {
+        "slot": 194,
+        "label": "v. 19",
+        "destination": "Gen.14.19"
+      },
+      {
+        "slot": 200,
+        "label": "Ps. xxiv. 1",
+        "destination": "Ps.24.1"
+      },
+      {
+        "slot": 202,
+        "label": "v. 20",
+        "destination": "Gen.14.20"
+      },
+      {
+        "slot": 206,
+        "label": "Exod. xvii. 15; 1 Sam. vii. 10, 12; Judg. v. 1, 2; 2 Chron. xx. 21",
+        "destination": "Exod.17.15 1Sam.7.10 1Sam.7.12 Judg.5.1-Judg.5.2 2Chr.20.21"
+      },
+      {
+        "slot": 208,
+        "label": "Exod. xviii. 11",
+        "destination": "Exod.18.11"
+      },
+      {
+        "slot": 210,
+        "label": "Luke x. 21",
+        "destination": "Luke.10.21"
+      },
+      {
+        "slot": 215,
+        "label": "Heb. vii. 4",
+        "destination": "Heb.7.4"
+      },
+      {
+        "slot": 235,
+        "label": "v. 10",
+        "destination": "Gen.14.10"
+      },
+      {
+        "slot": 238,
+        "label": "v. 21",
+        "destination": "Gen.14.21"
+      },
+      {
+        "slot": 243,
+        "label": "1 Cor. ix. 7",
+        "destination": "1Cor.9.7"
+      },
+      {
+        "slot": 248,
+        "label": "1 John v. 4",
+        "destination": "1John.5.4"
+      },
+      {
+        "slot": 252,
+        "label": "v. 22",
+        "destination": "Gen.14.22"
+      },
+      {
+        "slot": 256,
+        "label": "v. 19",
+        "destination": "Gen.14.19"
+      },
+      {
+        "slot": 263,
+        "label": "Ps. xv. 4",
+        "destination": "Ps.15.4"
+      },
+      {
+        "slot": 267,
+        "label": "1 Cor. viii. 13",
+        "destination": "1Cor.8.13"
+      },
+      {
+        "slot": 269,
+        "label": "ix. 12",
+        "destination": "1Cor.9.12"
+      },
+      {
+        "slot": 277,
+        "label": "v. 24",
+        "destination": "Gen.14.24"
+      },
+      {
+        "slot": 280,
+        "label": "Eccl. v. 6",
+        "destination": "Eccl.5.6"
+      },
+      {
+        "slot": 284,
+        "label": "Matt. xxiii. 4",
+        "destination": "Matt.23.4"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_false_positive": true,
+    "removed": [
+      {
+        "slot": 90,
+        "label": "Dan. 15",
+        "destination": "Dan.15",
+        "receipt": "sources/cleaned/editorial/GEN_014_REFERENCE_001.json"
+      }
+    ],
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 52,
+        "destination": "Gen.9.26"
+      },
+      {
+        "slot": 52,
+        "destination": "Jas.4.1"
+      },
+      {
+        "slot": 95,
+        "destination": "Ps.46.1"
+      },
+      {
+        "slot": 97,
+        "destination": "Jer.45.5"
+      },
+      {
+        "slot": 98,
+        "destination": "Luke.16.24"
+      },
+      {
+        "slot": 99,
+        "destination": "Matt.25.8"
+      },
+      {
+        "slot": 110,
+        "destination": "Gen.18.19"
+      },
+      {
+        "slot": 114,
+        "destination": "Prov.28.1"
+      },
+      {
+        "slot": 132,
+        "destination": "Rom.5.10"
+      },
+      {
+        "slot": 138,
+        "destination": "Gal.6.10"
+      },
+      {
+        "slot": 187,
+        "destination": "Heb.13.2"
+      },
+      {
+        "slot": 187,
+        "destination": "Heb.13.16"
+      },
+      {
+        "slot": 187,
+        "destination": "Acts.3.26"
+      },
+      {
+        "slot": 197,
+        "destination": "Rev.19.16"
+      },
+      {
+        "slot": 199,
+        "destination": "Ps.145.3"
+      },
+      {
+        "slot": 209,
+        "destination": "John.15.5"
+      },
+      {
+        "slot": 209,
+        "destination": "Rom.12.15"
+      },
+      {
+        "slot": 261,
+        "destination": "Ps.15.4"
+      },
+      {
+        "slot": 281,
+        "destination": "Deut.25.4"
+      },
+      {
+        "slot": 281,
+        "destination": "1Cor.9.9"
+      }
+    ],
+    "action": "Reviewed 52 original occurrences; removed one demonstrably invalid link; preserve ordered remaining 51 anchors and destinations. Unlinked quotation/allusion candidates recorded only."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_unlink": true,
+    "nonempty_slots": 287,
+    "original_reference_occurrences_checked": 52,
+    "whole_chapter_reference_anchors_and_destinations": 51,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact paragraph mapping; all 19 editorial headings retained. Repository renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

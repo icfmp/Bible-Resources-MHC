@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Gen.14",
+  "slot": 90,
+  "source_blob": "cc33cf50f12cb589f8df7f830970556fb8585817",
+  "repaired_blob": "76a4c1453dd35cc5bc93e4bb5be9a4db0f6a768f",
+  "before": "[<!--s:0090-->Dan. 15<!--/s:0090-->](osis:Dan.15)",
+  "after": "<!--s:0090-->Dan. 15<!--/s:0090-->",
+  "removed_destination": "Dan.15",
+  "reason": "False positive reference: Dan is the geographical destination in Genesis 14:14; 15 is the next verse number, not a chapter of Daniel. Preserve exact text slot and verse number; remove only spurious hyperlink wrapper in both editions and preview.",
+  "witnesses": [
+    "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_14",
+    "https://www.biblegateway.com/passage/?search=Genesis+14%3A14-15&version=KJV"
+  ],
+  "verification": "Independent biblical text and historical edition transcription corroborate the interpretation. No visual facsimile verification. Rebuilding the corrected clean OSIS structural template must account for the removed reference; no silent repinning.",
+  "publication": false
+}
