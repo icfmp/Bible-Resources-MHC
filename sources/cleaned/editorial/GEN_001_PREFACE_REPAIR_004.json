@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Preface closing paragraphs (slots 149–255)",
+  "status": "candidate clean corrections; direct scan inspection pending",
+  "before_blob": "1eee2fbb5f181825e1249ba99734c449dea28e3f",
+  "after_blob": "c6b9ecf48c3aa3bfcd11c6cdb2dd06808c8f5ed3",
+  "source_baseline_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "changes": [
+    {
+      "slot": 151,
+      "before": "things to high for me",
+      "after": "things too high for me",
+      "witness_url": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Preface",
+      "evidence": "1828 preface transcription"
+    },
+    {
+      "slot": 153,
+      "before": "knew not now to employ",
+      "after": "knew not how to employ",
+      "witness_url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/47",
+      "evidence": "1828 frame 47 validated transcription"
+    },
+    {
+      "slot": 155,
+      "before": "of the Act and the Epistles",
+      "after": "of the Acts and the Epistles",
+      "witness_url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/47",
+      "evidence": "1828 frame 47 and canonical title of Acts"
+    },
+    {
+      "slot": 238,
+      "before": "&amp;#224; qu&amp;#226;",
+      "after": "à quâ",
+      "witness_url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/48",
+      "evidence": "Literal numeric character references 224 and 226 unambiguously decode to à and â; 1828 page transcription confirms Latin words a qua. Accents are retained as encoded in accepted source."
+    }
+  ],
+  "retained_variants": [
+    {
+      "slot": 172,
+      "accepted": "philology of the critics",
+      "witness": "philosophy of the critics",
+      "decision": "retain accepted reading; coherent edition variant, not established transcription defect"
+    },
+    {
+      "slots": [
+        185,
+        213
+      ],
+      "accepted": "Pool's",
+      "witness": "Pool's",
+      "decision": "historical spelling retained; modern edition uses standard bibliographic spelling Poole, explicitly documented"
+    },
+    {
+      "slot": 255,
+      "note": "1828 closes with signature M. H., Chester, October 2, 1706; absent before next section in accepted source. Possible omission or separate edition feature; investigate additional historical witnesses before restoring, including exact structural ownership."
+    }
+  ],
+  "checks": {
+    "exact_markdown_skeleton": true,
+    "slot_count": 999,
+    "existing_links_unchanged": true
+  },
+  "source_original_unchanged": true,
+  "osis_regeneration": false,
+  "publication": false
+}
