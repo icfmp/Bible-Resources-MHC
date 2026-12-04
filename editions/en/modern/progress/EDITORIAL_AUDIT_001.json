@@ -25,7 +25,7 @@
         "range": "Gen.6–15",
         "chapters": 10,
         "source_words": 56265,
-        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+        "editorial_status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending"
       },
       {
         "cohort": 3,
@@ -235,10 +235,10 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.15",
-    "slot": 500,
-    "phase": "cohort remote consistency verification",
-    "note": "Verify all ten recovery-002 chapters and cumulative receipts before preparing cohort 003 from Genesis 16."
+    "chapter": "Gen.16",
+    "slot": 1,
+    "phase": "next cohort preparation",
+    "note": "Prepare recovery cohort 003 using the pinned consecutive complete article rule. Cohort 002 acceptance remains pending."
   },
   "publication": false,
   "recovery_checkpoint": {
@@ -263,10 +263,10 @@
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.15",
-      "slot": 500,
-      "phase": "cohort remote consistency verification",
-      "note": "Verify all ten recovery-002 chapters and cumulative receipts before preparing cohort 003 from Genesis 16."
+      "chapter": "Gen.16",
+      "slot": 1,
+      "phase": "next cohort preparation",
+      "note": "Prepare recovery cohort 003 using the pinned consecutive complete article rule. Cohort 002 acceptance remains pending."
     }
   },
   "active_recovery_cohort": "recovery-002"
