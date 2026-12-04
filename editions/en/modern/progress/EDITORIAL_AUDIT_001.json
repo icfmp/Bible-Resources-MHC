@@ -235,37 +235,38 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.2",
-    "slot": 289,
+    "chapter": "Gen.3",
+    "slot": 1,
     "phase": "contextual review",
-    "note": "Continue Genesis 2:16–17 covenant exposition."
+    "note": "Continue Genesis 3 within cohort recovery-001. Genesis 1–2 complete contextual comparison, no accepted chapter yet."
   },
   "publication": false,
   "recovery_checkpoint": {
     "chapter": "Gen.2",
-    "reviewed_scope": "Outline and Genesis 2:1–15, including introductory covenant paragraph",
+    "reviewed_scope": "Entire Genesis 2 manuscript including all 25 verses",
     "reviewed_slot_range": [
       1,
-      288
+      483
     ],
-    "source_words_whitespace_count": 5060,
-    "modern_corrections": 47,
-    "classic_corrections": 2,
-    "references_contextually_checked": 56,
+    "source_words_whitespace_count": 9073,
+    "modern_corrections": 85,
+    "classic_corrections": 3,
+    "references_contextually_checked": 85,
     "whole_chapter_slots": 483,
-    "whole_chapter_reference_occurrences": 86,
-    "source_blob": "a797e0390d3bb5092fed5c2aa96f7586ec30550f",
-    "target_blob": "0e20a76a800378f5f3e0eda8de537ea00f4a9e34",
-    "preview_blob": "80203ffc62a73036a2ffd75635c91ea01130c47a",
+    "whole_chapter_reference_occurrences": 85,
+    "source_blob": "76e2ed06fffbe0ec190577398e573effd237fb16",
+    "target_blob": "b1cd1762850e05214167c97f1f9fd52fb7052084",
+    "preview_blob": "8baed902365bcc3a0d35b5fa490bb1e67f25d438",
     "audit_receipts": [
       "editions/en/modern/progress/audit-Gen.2-opening-001.json",
-      "editions/en/modern/progress/audit-Gen.2-eden-002.json"
+      "editions/en/modern/progress/audit-Gen.2-eden-002.json",
+      "editions/en/modern/progress/audit-Gen.2-conclusion-003.json"
     ],
-    "verified_at_commit": "25bd25b9b9f90cc3f8fc2cb60d5fda8d4ccfc622",
-    "status": "Partial contextual re-audit; historical image inspection, unresolved reference candidates, full chapter review, OSIS regeneration and repository suite pending",
+    "verified_at_commit": "b7035c272f36c211edec9417d8c57db9b6d745f2",
+    "status": "Full contiguous same-editor contextual comparison of chapter complete; acceptance pending source/reference/technical gates",
     "next": {
-      "chapter": "Gen.2",
-      "slot": 289,
+      "chapter": "Gen.3",
+      "slot": 1,
       "phase": "contextual review"
     }
   },

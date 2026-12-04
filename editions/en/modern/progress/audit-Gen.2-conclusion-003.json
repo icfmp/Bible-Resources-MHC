@@ -1,0 +1,457 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.2",
+  "scope": "Genesis 2:16–25, covenant, companionship, naming of creatures, formation of Eve, marriage and innocence",
+  "reviewed_slot_range": [
+    289,
+    483
+  ],
+  "source_words_whitespace_count": 4013,
+  "source_blob": "76e2ed06fffbe0ec190577398e573effd237fb16",
+  "source_repair_commit": "b7035c272f36c211edec9417d8c57db9b6d745f2",
+  "previous_modern_blob": "0e20a76a800378f5f3e0eda8de537ea00f4a9e34",
+  "modern_blob": "b1cd1762850e05214167c97f1f9fd52fb7052084",
+  "previous_preview_blob": "80203ffc62a73036a2ffd75635c91ea01130c47a",
+  "preview_blob": "8baed902365bcc3a0d35b5fa490bb1e67f25d438",
+  "method": "Read all paired source and target content in contiguous exposition units and inspected reading preview. Preserve adequate modern prose and revise departures in meaning, theology, metaphor, syntax and fluency. Reviewed references; spurious link removed first in classic. No independent review.",
+  "changes": [
+    {
+      "slot": 427,
+      "before": "PrMan.1.24",
+      "after": null,
+      "reason": "Remove spurious reference wrapper, not biblical text."
+    },
+    {
+      "slot": 298,
+      "before": "who now stood as a public person, the father and representative of all humanity, to receive a law for himself and all his descendants, just as he had recently received a human nature for them all.",
+      "after": "who now stood as the father and public representative of all humanity, to receive a law for himself and all his descendants, just as he had recently received human nature for them all.",
+      "reason": "Clarify representative capacity."
+    },
+    {
+      "slot": 302,
+      "before": "their respective instincts",
+      "after": "their own instincts",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 302,
+      "before": "rendering reasonable service",
+      "after": "serving God in a manner consistent with reason",
+      "reason": "Rational/instinctive contrast."
+    },
+    {
+      "slot": 303,
+      "before": "the terms on which he should stand before his Creator",
+      "after": "the terms of his relationship with his Creator",
+      "reason": "Covenantal standing."
+    },
+    {
+      "slot": 325,
+      "before": "Be watchful and obedient",
+      "after": "Be attentive and obedient",
+      "reason": "Attention to command."
+    },
+    {
+      "slot": 330,
+      "before": "Fear is one of the ways by which the soul can be grasped and held.",
+      "after": "Fear is one of the handles by which the soul can be grasped and held.",
+      "reason": "Restore metaphor."
+    },
+    {
+      "slot": 341,
+      "before": "his ambition for curious knowledge",
+      "after": "his ambition to acquire knowledge out of curiosity",
+      "reason": "Older sense of curious."
+    },
+    {
+      "slot": 342,
+      "before": "did not understand its own good",
+      "after": "did not understand what was in its own interest",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 358,
+      "before": "Whatever Adam called each living creature, ",
+      "after": "Whatever Adam called each living creature, that ",
+      "reason": "Restore missing demonstrative."
+    },
+    {
+      "slot": 367,
+      "before": "whose satisfaction matters to him",
+      "after": "whose happiness he tenderly cares about",
+      "reason": "Tender concern."
+    },
+    {
+      "slot": 370,
+      "before": "rank of being and no one was available for familiar conversation",
+      "after": "rank of existence, and there was no one with whom he could speak intimately",
+      "reason": "Preserve both distinctions."
+    },
+    {
+      "slot": 378,
+      "before": "Those who are selfish and would have themselves alone in the world are therefore foolish.",
+      "after": "Those who are selfish and wish to have the world to themselves are therefore foolish.",
+      "reason": "Isa.5.8 echo."
+    },
+    {
+      "slot": 378,
+      "before": "the increase and continuance of the human race",
+      "after": "the growth and continuation of the human race",
+      "reason": "Current vocabulary."
+    },
+    {
+      "slot": 392,
+      "before": "when suitability guides and determines the choice, and mutual helpfulness is the continual concern and endeavor of both",
+      "after": "when compatibility guides and determines the choice, and both partners continually take care and make an effort to help one another",
+      "reason": "Preserve care and endeavor."
+    },
+    {
+      "slot": 394,
+      "before": "a good wife with whom to converse",
+      "after": "a good wife to commune with",
+      "reason": "Communion, not merely casual conversation."
+    },
+    {
+      "slot": 401,
+      "before": "teaching the ox early to know its owner",
+      "after": "teaching the ox from the outset to recognize its owner",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 401,
+      "before": "formally gave Adam possession of the beautiful estate he had granted him and placed him in possession of his dominion over the creatures",
+      "after": "formally delivered possession of the fine estate he had granted Adam and established his dominion over the creatures",
+      "reason": "Legal property metaphor."
+    },
+    {
+      "slot": 413,
+      "before": "the emptiness of this world and its things",
+      "after": "the futility of this world and the things in it",
+      "reason": "Vanity in context."
+    },
+    {
+      "slot": 437,
+      "before": "Eve's being made after Adam and from him places an honor upon women",
+      "after": "the fact that Eve was made after Adam and from him confers honor on women",
+      "reason": "Current syntax."
+    },
+    {
+      "slot": 439,
+      "before": "the woman was dust refined a second time",
+      "after": "the woman was dust refined twice",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 442,
+      "before": "If we rest in God through grace, God will graciously work for us and work everything for good.",
+      "after": "If by grace we rest in God, God will graciously work for us and bring everything about for good.",
+      "reason": "Preserve grace and providence."
+    },
+    {
+      "slot": 444,
+      "before": "he not only has their eventual happiness in view",
+      "after": "he not only considers their happiness in the outcome",
+      "reason": "Preserve outcome."
+    },
+    {
+      "slot": 446,
+      "before": "restore with increase",
+      "after": "restore to their greater benefit",
+      "reason": "Advantage rather than necessarily quantity."
+    },
+    {
+      "slot": 446,
+      "before": "he slept the deep sleep of death on the cross",
+      "after": "he slept the sleep—the deep sleep—of death on the cross",
+      "reason": "Restore repetition."
+    },
+    {
+      "slot": 455,
+      "before": "are likely to establish a marriage to their comfort",
+      "after": "are likely to find a marriage that brings them comfort",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 455,
+      "before": "is likely to prove a suitable helper to her husband",
+      "after": "is likely to be a suitable helper for her husband",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 459,
+      "before": "):",
+      "after": "): \"",
+      "reason": "Restore opening quote"
+    },
+    {
+      "slot": 460,
+      "before": "This is now bone of my bones.",
+      "after": "This is now bone of my bone.",
+      "reason": "Restore attested classic wording, not harmonization with biblical verse."
+    },
+    {
+      "slot": 461,
+      "before": " \"Now I have what I wanted",
+      "after": " Now I have what I needed",
+      "reason": "Restore continuous quote and historical sense of wanted."
+    },
+    {
+      "slot": 461,
+      "before": "not peculiar to her but common to her sex",
+      "after": "not unique to her but common to her sex",
+      "reason": "Current vocabulary."
+    },
+    {
+      "slot": 466,
+      "before": "Here the institution of marriage was established and its law settled",
+      "after": "Here we see the institution of marriage and the establishment of its law",
+      "reason": "Avoid redundancy."
+    },
+    {
+      "slot": 470,
+      "before": "that God himself said here",
+      "after": " that God himself said here",
+      "reason": "Restore whitespace."
+    },
+    {
+      "slot": 472,
+      "before": "the fathers who begot us and the mothers who bore us",
+      "after": "the fathers who fathered us and the mothers who gave birth to us",
+      "reason": "Contemporary phrasing."
+    },
+    {
+      "slot": 474,
+      "before": "and their interest in them, transferring it to another",
+      "after": "and their stake in their lives, transferring that right and interest to another",
+      "reason": "Historical legal meaning."
+    },
+    {
+      "slot": 474,
+      "before": "What is done for life must be done well.",
+      "after": "What is to be done for life needs to be done well.",
+      "reason": "Care before commitment."
+    },
+    {
+      "slot": 476,
+      "before": "or voluntary desertion",
+      "after": "or willful abandonment",
+      "reason": "Retain intentionality."
+    },
+    {
+      "slot": 483,
+      "before": "could well have no shame on their faces",
+      "after": "could rightly be without shame on their faces",
+      "reason": "Logical relationship."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 427,
+      "status": "Spurious PrMan.1.24 reference wrapper removed without altering classic prose."
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 460,
+      "reading": "bone of my bone",
+      "decision": "Retain classic quotation singular in modern; electronic witnesses including BibleHub and Bible History attest the singular, no silent harmonization.",
+      "witnesses": [
+        "https://biblehub.com/commentaries/mhcw/genesis/2.htm",
+        "https://www.bible-history.com/books/about/Genesis/Chapter%2B2/"
+      ]
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 299,
+        "label": "Ps. cxlviii. 6",
+        "destination": "Ps.148.6"
+      },
+      {
+        "slot": 301,
+        "label": "civ. 9",
+        "destination": "Ps.104.9"
+      },
+      {
+        "slot": 307,
+        "label": "1 Cor. ix. 7",
+        "destination": "1Cor.9.7"
+      },
+      {
+        "slot": 309,
+        "label": "10",
+        "destination": "1Cor.9.10"
+      },
+      {
+        "slot": 313,
+        "label": "v. 9",
+        "destination": "Gen.2.9"
+      },
+      {
+        "slot": 315,
+        "label": "ch. iii. 22",
+        "destination": "Gen.3.22"
+      },
+      {
+        "slot": 364,
+        "label": "v. 18",
+        "destination": "Gen.2.18"
+      },
+      {
+        "slot": 366,
+        "label": "v. 16, 17",
+        "destination": "Gen.2.16-Gen.2.17"
+      },
+      {
+        "slot": 373,
+        "label": "Eccl. iv. 9",
+        "destination": "Eccl.4.9-Eccl.4.10"
+      },
+      {
+        "slot": 389,
+        "label": "1 Cor. xii. 21",
+        "destination": "1Cor.12.21"
+      },
+      {
+        "slot": 391,
+        "label": "Phil. iv. 19",
+        "destination": "Phil.4.19"
+      },
+      {
+        "slot": 393,
+        "label": "1 Cor. vii. 33, 34",
+        "destination": "1Cor.7.33-1Cor.7.34"
+      },
+      {
+        "slot": 398,
+        "label": "v. 19, 20",
+        "destination": "Gen.2.19-Gen.2.20"
+      },
+      {
+        "slot": 403,
+        "label": "Job xxxv. 11",
+        "destination": "Job.35.11"
+      },
+      {
+        "slot": 405,
+        "label": "Dan. i. 7",
+        "destination": "Dan.1.7"
+      },
+      {
+        "slot": 432,
+        "label": "ch. i. 27",
+        "destination": "Gen.1.27"
+      },
+      {
+        "slot": 434,
+        "label": "1 Tim. ii. 13",
+        "destination": "1Tim.2.13"
+      },
+      {
+        "slot": 436,
+        "label": "1 Cor. xi. 8, 9",
+        "destination": "1Cor.11.8-1Cor.11.9"
+      },
+      {
+        "slot": 438,
+        "label": "1 Cor. xi. 7",
+        "destination": "1Cor.11.7"
+      },
+      {
+        "slot": 441,
+        "label": "Isa. xl. 13",
+        "destination": "Isa.40.13"
+      },
+      {
+        "slot": 447,
+        "label": "Eph. v. 25, 26",
+        "destination": "Eph.5.25-Eph.5.26"
+      },
+      {
+        "slot": 458,
+        "label": "v. 23",
+        "destination": "Gen.2.23"
+      },
+      {
+        "slot": 467,
+        "label": "v. 24",
+        "destination": "Gen.2.24"
+      },
+      {
+        "slot": 469,
+        "label": "Matt. xix. 4, 5",
+        "destination": "Matt.19.4-Matt.19.5"
+      },
+      {
+        "slot": 471,
+        "label": "v. 23",
+        "destination": "Gen.2.23"
+      },
+      {
+        "slot": 473,
+        "label": "Ps. xlv. 10, 11",
+        "destination": "Ps.45.10-Ps.45.11"
+      },
+      {
+        "slot": 475,
+        "label": "Mal. ii. 15",
+        "destination": "Mal.2.15"
+      },
+      {
+        "slot": 477,
+        "label": "Eph. v. 28",
+        "destination": "Eph.5.28"
+      },
+      {
+        "slot": 480,
+        "label": "v. 25",
+        "destination": "Gen.2.25"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "removed_false_link": {
+      "slot": 427,
+      "destination": "PrMan.1.24"
+    },
+    "unlinked_quotation_candidates": [
+      "Rom.12.1 reasonable service",
+      "Ezek.18.4/20 soul that sins",
+      "Eph.2.3 desires of flesh and mind",
+      "Ps.49.20 man in honor",
+      "Isa.5.8 alone in the earth",
+      "Rom.12.5 members of one another",
+      "Prov.19.14 prudent wife",
+      "John.16.32 Father with him",
+      "Isa.1.3 ox knows owner",
+      "Ps.147.4 stars named",
+      "Gen.22.14 Jehovah-jireh",
+      "1Pet.5.7 casting care",
+      "Rom.8.28 all for good",
+      "Rom.5.14 figure of him to come",
+      "John.19.34 blood and water",
+      "Heb.13.4 marriage honorable",
+      "Mal.2.14 wife of covenant",
+      "Matt.19.9 exception",
+      "1Cor.7.15 desertion",
+      "Matt.6.29 Solomon"
+    ],
+    "action": "No new links inserted. Existing explicit references checked in context; record further candidates separately."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_source_repair": true,
+    "nonempty_slots": 483,
+    "whole_chapter_reference_anchors_and_destinations": 85,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "Full contiguous same-editor contextual comparison of chapter complete; acceptance pending source/reference/technical gates",
+  "next": {
+    "chapter": "Gen.3",
+    "slot": 1,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
