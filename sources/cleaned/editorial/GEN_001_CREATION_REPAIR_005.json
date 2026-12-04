@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Creation summary, slot 380",
+  "status": "candidate correction corroborated by printed-edition text extraction; direct image and edition identity pending",
+  "before_blob": "c6b9ecf48c3aa3bfcd11c6cdb2dd06808c8f5ed3",
+  "after_blob": "6a168f1b47313ab43133974535cfdc16b60bc08e",
+  "changes": [
+    {
+      "slot": 380,
+      "before": "which partake more of its solid nature and more valuable",
+      "after": "which partake more of its solid nature and are more valuable",
+      "reason": "Missing finite verb in accepted digital reading; external printed-edition text layer contains 'are'. Several electronic witnesses repeat the accepted omission."
+    }
+  ],
+  "witnesses": [
+    {
+      "url": "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Genesis.pdf#page=2",
+      "printed_page": 22,
+      "kind": "PDF text extraction; screenshot attempted and unavailable; edition identity unverified"
+    },
+    {
+      "url": "https://www.biblegateway.com/resources/matthew-henry/Gen.1.1-Gen.1.2",
+      "kind": "Electronic witness repeats omission"
+    }
+  ],
+  "checks": {
+    "exact_markdown_skeleton": true,
+    "slot_count": 999,
+    "existing_links_unchanged": true
+  },
+  "osis_regeneration": false,
+  "publication": false
+}

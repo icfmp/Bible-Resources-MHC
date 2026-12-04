@@ -270,5 +270,18 @@
       "slot": 329,
       "phase": "contextual review"
     }
+  },
+  "active_recovery_cohort": {
+    "id": "recovery-001",
+    "path": "editions/en/modern/progress/recovery-001.json",
+    "planned_source_words": 58856,
+    "chapters": [
+      "Gen.1",
+      "Gen.2",
+      "Gen.3",
+      "Gen.4",
+      "Gen.5"
+    ],
+    "next_cohort_start": "Gen.6"
   }
 }

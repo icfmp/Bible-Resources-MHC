@@ -1,0 +1,114 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "edition": "en/modern",
+  "status": "in progress; no full chapter accepted",
+  "target_source_words": 60000,
+  "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
+  "word_count_basis": "Pinned original source word counts for cohort boundaries; candidate corrections may change final counts. Partial reviewed words use whitespace counting, not directly interchangeable with pinned operational tokens.",
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Gen.1",
+        "words": 18223,
+        "slots": 999,
+        "paragraphs": 65,
+        "references": 186,
+        "markdown_sha256": "5e7c20190229a2363cdae4816ceabc44233ecea78e1b68ab1cd35634f5135c98"
+      },
+      {
+        "chapter": "Gen.2",
+        "words": 8954,
+        "slots": 483,
+        "paragraphs": 41,
+        "references": 86,
+        "markdown_sha256": "0ac259c08be0d7b154e013bb0cd124f67821c57fbfaed2c3ddf138412a7233d2"
+      },
+      {
+        "chapter": "Gen.3",
+        "words": 16017,
+        "slots": 726,
+        "paragraphs": 67,
+        "references": 124,
+        "markdown_sha256": "b0aa338fc04afbf5282fb68e226d4b1576ab9ea8141d5a00a8fafd6f3ead9904"
+      },
+      {
+        "chapter": "Gen.4",
+        "words": 11125,
+        "slots": 635,
+        "paragraphs": 55,
+        "references": 100,
+        "markdown_sha256": "e1b0b08b60b673a83ae04857b000583b59b3da30951b497ce6c85995b3f71cbf"
+      },
+      {
+        "chapter": "Gen.5",
+        "words": 4537,
+        "slots": 269,
+        "paragraphs": 27,
+        "references": 40,
+        "markdown_sha256": "e7fb4fc4918234ab41b855bf90ad56ed83afd9b57074b67d8a725ed947fd654c"
+      }
+    ],
+    "source_words": 58856,
+    "slots": 3112,
+    "paragraphs": 255,
+    "references": 536,
+    "first_excluded_article": {
+      "chapter": "Gen.6",
+      "words": 7006,
+      "slots": 458,
+      "paragraphs": 31,
+      "references": 73,
+      "markdown_sha256": "57d55f5d346950308bb2dc52555a572835ccce0ddeec98e41623b3bd9c7eb770"
+    },
+    "next_cohort_start": "Gen.6"
+  },
+  "base_audit_commit": "2c73dbc5556fba344ad0438da6b942967ff90cce",
+  "partial_checkpoint": {
+    "chapter": "Gen.1",
+    "reviewed_scope": "Preface and four introduction paragraphs, not Genesis 1 exposition",
+    "reviewed_slot_range": [
+      1,
+      328
+    ],
+    "source_words_whitespace_count": 6761,
+    "modern_corrections": 88,
+    "classic_corrections": 8,
+    "references_contextually_checked": 47,
+    "whole_chapter_slots": 999,
+    "whole_chapter_reference_occurrences": 186,
+    "source_blob": "c6b9ecf48c3aa3bfcd11c6cdb2dd06808c8f5ed3",
+    "target_blob": "f5e360e34bf3825cd5f5dd8998871d11f940c64b",
+    "preview_blob": "eb5144458118695aa2a7a363480212d7c37163c1",
+    "audit_receipts": [
+      "editions/en/modern/progress/audit-Gen.1-preface-001.json",
+      "editions/en/modern/progress/audit-Gen.1-preface-002.json",
+      "editions/en/modern/progress/audit-Gen.1-preface-003.json",
+      "editions/en/modern/progress/audit-Gen.1-introduction-004.json"
+    ],
+    "verified_at_commit": "2744fbd608c05a2b3a4a54fd8931bcbfaa907904",
+    "status": "Partial contextual re-audit; direct witness images, unresolved variants/reference additions, full chapter review, OSIS regeneration and repository suite pending",
+    "next": {
+      "chapter": "Gen.1",
+      "slot": 329,
+      "phase": "contextual review"
+    }
+  },
+  "completed_chapters": [],
+  "requirements": [
+    "Review full contiguous paragraphs for faithful, idiomatic contemporary English, not lexical substitutions; preserve authorial content and theology.",
+    "Verify suspected source defects with historical witnesses; record exact source repair first; distinguish textual corroboration from raster verification and keep unresolved variants open.",
+    "Compare complete revised units against repaired classic source; review explicit references, meaningful headings and readable paragraphs; retain reference candidates separately.",
+    "Retain reproducible evidence, structural checks and checkpoint receipts; do not mark a chapter or cohort accepted while gates are outstanding.",
+    "Rebuild and validate corrected clean OSIS baseline and repin downstream inputs before integration; no publication."
+  ],
+  "publication": false,
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 329,
+    "phase": "contextual review",
+    "note": "Continue at the opening of the exposition, not the preface. Preserve the existing candidate corrections; unresolved source variants and reference candidates remain separate. Do not count as fully accepted."
+  }
+}
