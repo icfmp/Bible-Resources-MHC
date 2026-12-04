@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "013",
-  "status": "Partial production: Num.26–Deut.4 modernized and compared by same editor; remaining chapter and final editorial acceptance pending",
+  "status": "Cohort 013 production complete: all 16 Markdown drafts modernized, compared by same editor and structurally checked; final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.26",
@@ -1028,6 +1028,10 @@
         {
           "slot": 429,
           "note": "Retained Henry's two readings of Acts 13:18."
+        },
+        {
+          "slot": 18,
+          "note": "Final cohort checkpoint: removed accidental duplicate word 'their' from modern draft ('their they were expected'); checked against classic wording. Slot already counted among second-pass corrections; totals unchanged."
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
@@ -1329,6 +1333,86 @@
         }
       ],
       "unlinked": "Identified unlinked biblical quotation/allusion candidates (not added): slots 249–250 Mic.6.8; 258–260 Ps.62.11; 303 Prov.4.23 and Eph.5.15; 309–312 Rom.1.25, Hos.4.7; 326 Rom.10.17; 327 Rom.10.8 and 1John.3.2; 354 Job.31.7; 458 Phil.4.6; 469 Gen.32.28; 445 Rom.3.2; 497 2Thess.1.7–8; 511 Isa.40.3; 514 Isa.33.14, Job.38.1; 521 Heb.12.21; 556 Zeph.1.12; 580 Luke.16.26; 619 Jas.1.23–25. Not exhaustive."
+    },
+    {
+      "chapter": "Deut.5",
+      "source_words": 3100,
+      "slots": 286,
+      "links": 32,
+      "corrected_slots": [
+        7,
+        20,
+        36,
+        41,
+        43,
+        49,
+        55,
+        67,
+        73,
+        95,
+        97,
+        121,
+        156,
+        164,
+        169,
+        181,
+        184,
+        202,
+        206,
+        212,
+        215,
+        233,
+        256,
+        261,
+        266,
+        268,
+        273,
+        280,
+        283
+      ],
+      "source_notes": [
+        {
+          "slot": 53,
+          "note": "Retained Henry's attribution of 'word to word' to the Chaldee (Chaldean version); no independent witness collation."
+        },
+        {
+          "slot": 63,
+          "note": "Interpreted 'changing of the ratifications' in context as exchanging ratifications; historical witness not collated."
+        },
+        {
+          "slot": 67,
+          "note": "Modernized 'days-man' as mediator; retained hand-upon-both image and typology."
+        },
+        {
+          "slot": 139,
+          "note": "Retained the source quotation 'kill', not substituted with a different Bible translation's 'murder'."
+        },
+        {
+          "slot": 164,
+          "note": "Retained author's distinction between substance and wording of the parallel records; not adopted as permission to alter the source."
+        },
+        {
+          "slot": 166,
+          "note": "Retained Henry's Christian Sabbath terminology, Exodus/Deuteronomy comparison, and typology."
+        },
+        {
+          "slot": 171,
+          "note": "Retained Henry's explicit first-day-of-week application and gospel-edition-of-law terminology."
+        },
+        {
+          "slot": 179,
+          "note": "Retained author's count and comparison of the last five commandments."
+        },
+        {
+          "slot": 276,
+          "note": "Preserved the full general offer of pardon and life, divine desire for sinners' salvation, and promised Spirit without theological harmonization."
+        },
+        {
+          "slot": 277,
+          "note": "Retained exclamation and rhetorical force of the author's observation."
+        }
+      ],
+      "unlinked": "Implicit allusions not exhaustively audited. Candidates: Job 9:33 (67); Isaiah 28:10 (156); Romans 8:21 (169); Psalm 19:7 (194); Hebrews 4:16 (263); Psalm 139:4 (271); Isaiah 30:18, Luke 11:13, Ezekiel 33:11 (276); Luke 16:29–31 (280); Isaiah 3:10 (286). No new anchors inserted."
     }
   ],
   "reference_repairs": [
@@ -1400,30 +1484,30 @@
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 15,
-    "source_words": 54790,
-    "slots": 4372,
-    "links": 554,
-    "corrected_slots": 626
+    "chapters": 16,
+    "source_words": 57890,
+    "slots": 4658,
+    "links": 586,
+    "corrected_slots": 655
   },
   "draft_totals": {
-    "chapters": 15,
-    "source_words": 54790,
-    "slots": 4372,
-    "links": 554
+    "chapters": 16,
+    "source_words": 57890,
+    "slots": 4658,
+    "links": 586
   },
   "integration_pending": true,
   "validation": {
     "publication": false,
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
-    "production_complete": false,
-    "structural_checks": "Passed for Num.26–Deut.4: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 4372 nonempty slots, all 554 ordered reference destinations and anchors preserved. Deut.2–4 checks executed with JS against repository-pinned files; repository Python suite not run.",
+    "production_complete": true,
+    "structural_checks": "Passed for Num.26–Deut.5: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 4658 nonempty slots, all 586 ordered reference destinations and anchors preserved. Deut.2–5 checks executed with JS against repository-pinned files; Deut.1 typo fix structurally rechecked; repository Python suite not run.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
     "osis_reinjection": "deferred",
     "historical_witness_collation": "not performed",
-    "same_editor_comparison_complete": false
+    "same_editor_comparison_complete": true
   }
 }
