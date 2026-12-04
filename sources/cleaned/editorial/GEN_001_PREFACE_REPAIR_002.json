@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Preface through principle III (slots 1–60); two localized transmission defects only",
+  "status": "candidate clean corrections; direct scan inspection pending",
+  "before_blob": "dffdfc412ef7e4dd7907c0e999439d6d92b10199",
+  "after_blob": "9c2ad49c4b6b953c200372578aae89ab888dc1af",
+  "source_baseline_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "witness": {
+    "edition": "Barrington & Haswell reprint of 1828 Towar & Hogan American edition",
+    "page_frame": 44,
+    "url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/44",
+    "evidence": "Page transcription explicitly reads both 'but in several ways of writing' and 'womb of her that is with child'; no direct raster inspection. The latter is also corroborated by the wording of Ecclesiastes 11:5."
+  },
+  "changes": [
+    {
+      "slot": 35,
+      "before": "but several ways of writing",
+      "after": "but in several ways of writing"
+    },
+    {
+      "slot": 46,
+      "before": "womb or her",
+      "after": "womb of her"
+    }
+  ],
+  "checks": {
+    "exact_markdown_skeleton": true,
+    "slot_count": 999,
+    "existing_links_unchanged": true
+  },
+  "source_original_unchanged": true,
+  "osis_regeneration": false,
+  "publication": false
+}
