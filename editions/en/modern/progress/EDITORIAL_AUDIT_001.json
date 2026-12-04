@@ -237,8 +237,7 @@
   "next": {
     "chapter": "Gen.6",
     "slot": 1,
-    "phase": "next cohort preparation",
-    "note": "Prepare cohort 002 from Genesis 6 using consecutive complete chapter articles below the 60,000-word limit. Cohort 001 acceptance still pending."
+    "phase": "contextual review"
   },
   "publication": false,
   "recovery_checkpoint": {
@@ -268,17 +267,5 @@
       "phase": "next cohort preparation"
     }
   },
-  "active_recovery_cohort": {
-    "id": "recovery-001",
-    "path": "editions/en/modern/progress/recovery-001.json",
-    "planned_source_words": 58856,
-    "chapters": [
-      "Gen.1",
-      "Gen.2",
-      "Gen.3",
-      "Gen.4",
-      "Gen.5"
-    ],
-    "next_cohort_start": "Gen.6"
-  }
+  "active_recovery_cohort": "recovery-002"
 }
