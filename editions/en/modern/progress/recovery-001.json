@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "recovery-001",
   "edition": "en/modern",
-  "status": "in progress; no full chapter accepted",
+  "status": "same-editor contextual comparison complete; verification and independent acceptance pending",
   "target_source_words": 60000,
   "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
   "word_count_basis": "Pinned original source word counts for cohort boundaries; candidate corrections may change final counts. Partial reviewed words use whitespace counting, not directly interchangeable with pinned operational tokens.",
@@ -67,30 +67,30 @@
   },
   "base_audit_commit": "2c73dbc5556fba344ad0438da6b942967ff90cce",
   "partial_checkpoint": {
-    "chapter": "Gen.4",
-    "reviewed_scope": "Entire Genesis 4",
+    "chapter": "Gen.5",
+    "reviewed_scope": "Entire Genesis 5",
     "reviewed_slot_range": [
       1,
-      635
+      269
     ],
-    "source_words_whitespace_count": 11275,
-    "modern_corrections": 84,
-    "classic_corrections": 3,
-    "references_contextually_checked": 100,
-    "whole_chapter_slots": 635,
-    "whole_chapter_reference_occurrences": 100,
-    "source_blob": "9feb9c48c0bbf7b4f0d369eab0609f91df7375bd",
-    "target_blob": "761d72ed4001224a53a9e30de8fd215c5611b8f6",
-    "preview_blob": "e366c32d34cdcc4adae3e7fb36ae36bbb5e5962a",
+    "source_words_whitespace_count": 4598,
+    "modern_corrections": 44,
+    "classic_corrections": 0,
+    "references_contextually_checked": 40,
+    "whole_chapter_slots": 269,
+    "whole_chapter_reference_occurrences": 40,
+    "source_blob": "5bb6efc5662907f76bf414dc7678a3df24e53a7e",
+    "target_blob": "b8583559921c9b89f1229cf29bf659ad5324e2ee",
+    "preview_blob": "d54c104c5cf725aa1d07dfe1c984721bf2b4f5d0",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.4-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.5-complete-001.json"
     ],
-    "verified_at_commit": "0a07b86873f1c9c84ca0851fe1c8921462925da6",
+    "verified_at_commit": "ee61506e9cf1583ff1abf06de9f5fe83d82633af",
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.5",
+      "chapter": "Gen.6",
       "slot": 1,
-      "phase": "contextual review"
+      "phase": "next cohort preparation"
     }
   },
   "completed_chapters": [],
@@ -103,10 +103,10 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.5",
+    "chapter": "Gen.6",
     "slot": 1,
-    "phase": "contextual review",
-    "note": "Continue Genesis 5 to complete cohort 001."
+    "phase": "next cohort preparation",
+    "note": "Cohort 001 complete for same-editor contextual comparison; run cohort consistency verification and retain independent review and source/technical gates before acceptance."
   },
   "contextually_reviewed_chapters": [
     {
@@ -160,14 +160,27 @@
       "modern_corrections": 84,
       "classic_corrections": 3,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Gen.5",
+      "source_words_whitespace_count": 4598,
+      "pinned_operational_words": 4537,
+      "source_blob": "5bb6efc5662907f76bf414dc7678a3df24e53a7e",
+      "target_blob": "b8583559921c9b89f1229cf29bf659ad5324e2ee",
+      "preview_blob": "d54c104c5cf725aa1d07dfe1c984721bf2b4f5d0",
+      "slots": 269,
+      "references": 40,
+      "modern_corrections": 44,
+      "classic_corrections": 0,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 54963,
-    "modern_corrections": 531,
+    "source_words_whitespace_count": 59561,
+    "modern_corrections": 575,
     "classic_corrections": 28,
-    "references_contextually_checked": 495,
-    "contextually_reviewed_chapters": 4,
+    "references_contextually_checked": 535,
+    "contextually_reviewed_chapters": 5,
     "accepted_chapters": 0
   }
 }

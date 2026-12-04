@@ -1,0 +1,532 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.5",
+  "scope": "Entire Genesis 5",
+  "reviewed_slot_range": [
+    1,
+    269
+  ],
+  "source_words_whitespace_count": 4598,
+  "source_blob": "5bb6efc5662907f76bf414dc7678a3df24e53a7e",
+  "previous_modern_blob": "3f758340501822b8d64be30d28cba07fed3eca4c",
+  "modern_blob": "b8583559921c9b89f1229cf29bf659ad5324e2ee",
+  "previous_preview_blob": "b6ff64821128537462b964aa9ac19eea2232e0a5",
+  "preview_blob": "d54c104c5cf725aa1d07dfe1c984721bf2b4f5d0",
+  "method": "Read all paired source/target passages and complete reading preview; compare meaning, theology, rhetoric and idiomatic English. Retain adequate prose and revise identified departures. No new source transcription defect established. Preserve Henry's chronological calculations and speculative historical statements.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "according to the truth of the Hebrew text",
+      "after": "according to the accurate account in the Hebrew text",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 3,
+      "before": "They looked toward him and centered in him.",
+      "after": "They pointed toward him and centered on him.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 3,
+      "before": "our Savior's pedigree",
+      "after": "our Savior's genealogy",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 5,
+      "before": "the promised “offspring of the woman.”",
+      "after": "the promised “seed of the woman.”",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 42,
+      "before": "holy offspring who were its substance",
+      "after": "holy seed who were its substance",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 49,
+      "before": "in keeping the promise",
+      "after": "as custodians of the promise",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 52,
+      "before": "We need frequently to hear of this and carefully acquaint ourselves with it.",
+      "after": "We need to hear of this often and become thoroughly familiar with it.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 54,
+      "before": "The Author of his being must direct his movements and be their center.",
+      "after": "The Author of his existence must direct his actions and be their center.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 54,
+      "before": "He was not from eternity but of yesterday; he was not the firstborn but the youngest of creation.",
+      "after": "He has not existed from eternity but is of yesterday; he was not the firstborn but the youngest of creation.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 69,
+      "before": "because honorable mention must be made only of the name of him in whose loins Christ and the church were.",
+      "after": "because honorable mention was to be made only of the one from whom Christ and the church would descend.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 78,
+      "before": "having lost it himself, he could not convey it to his offspring.",
+      "after": "having lost it himself, he could not pass it on to his descendants.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 78,
+      "before": "A sinner fathers a sinner, but a saint does not father a saint.",
+      "after": "A sinner begets a sinner, but a saint does not beget a saint.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 81,
+      "before": "His entire subsequent life was only a reprieve, a forfeited, condemned life; indeed, it was a wasting, dying life.",
+      "after": "All his life after that was only a reprieve, a forfeited and condemned life; indeed, a life wasting away toward death.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 109,
+      "before": "there is certainly not one idle word in God's books, whatever there may be in men's.",
+      "after": "there is certainly not one useless word in God's books, however many there may be in human books.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 109,
+      "before": "to even the least capable.",
+      "after": "to those with the least ability to understand.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 111,
+      "before": "this account of the holy offspring",
+      "after": "this account of the holy seed",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 126,
+      "before": "otherwise they would have been impatient to depart to it.",
+      "after": "otherwise they would have been eager to go to it.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 126,
+      "before": "Some natural causes may be assigned for their long lives",
+      "after": "Some natural causes may be suggested for their long lives",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 128,
+      "before": "they could have recourse to him while he lived, as to an oracle, to correct it,",
+      "after": "they could turn to him while he lived, as to an oracle, to correct it,",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 151,
+      "before": "The nature of his religion and the aim and course of his conduct",
+      "after": "The nature of his religion and the purpose and general course of his conduct",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 157,
+      "before": "It is to make it our constant care and endeavor in everything to please God and in nothing to offend him.",
+      "after": "It is to take constant care and make every effort to please God in everything and offend him in nothing.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 157,
+      "before": "concur with his designs",
+      "after": "agree with his purposes",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 159,
+      "before": "It denotes eminent religion.",
+      "after": "It denotes outstanding godliness.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 159,
+      "before": "He lived above the standard not only of other men but of other saints",
+      "after": "He lived at a higher level not only than other people but than other saints",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 174,
+      "before": "This was the business of Enoch's life, his constant care and work.",
+      "after": "This was Enoch's life's work, his constant care and occupation.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 186,
+      "before": "Great saints attain their eminence by degrees.",
+      "after": "Great saints attain their eminence gradually.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 196,
+      "before": "as explained in",
+      "after": "as explained in ",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 201,
+      "before": "in the midst of his days, for none of the patriarchs before the flood lived less than twice that age.",
+      "after": "in the middle of his lifespan, for every other patriarch before the flood lived to more than twice that age.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 201,
+      "before": "a speedy removal from it",
+      "after": "to be taken from it soon",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 201,
+      "before": "to their unspeakable advantage.",
+      "after": "to their indescribable benefit.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 201,
+      "before": "perceptible confirmations of their faith in other ways",
+      "after": "tangible confirmations of their faith in other ways",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 210,
+      "before": "God takes him, fetches him from here, and receives him to himself.",
+      "after": "God takes him, brings him away from here, and receives him to himself.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 212,
+      "before": "Those who do not have this testimony before their removal will have it afterward.",
+      "after": "Those who do not have this testimony before they leave this world will have it afterward.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 227,
+      "before": "that the longest-lived man who ever was carried death in his name",
+      "after": "that the man who lived longer than anyone else carried death in his name",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 227,
+      "before": "No one can claim life by long possession or make that a plea against death's arrests.",
+      "after": "No one can claim a right to life merely by possessing it for a long time, or plead that right when death comes to arrest him.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 252,
+      "before": "with the prospect of his being a more than ordinary blessing to his generation",
+      "after": "in the hope that he would be an extraordinary blessing to his generation",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 254,
+      "before": "some can scarcely, with the utmost care and pains, obtain a hard livelihood from it.",
+      "after": "some can barely eke out a living from it, even with the greatest care and effort.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 254,
+      "before": "He speaks as one fatigued with the business of this life",
+      "after": "He speaks as someone worn out by the work of this life",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 256,
+      "before": "Very probably some prophecies had gone before concerning him as a person who would be wonderfully useful to his generation",
+      "after": "Very probably prophecies had already been given about him as someone who would be wonderfully useful to his generation",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 256,
+      "before": "he was the promised offspring, the Messiah who was to come.",
+      "after": "he was the promised seed, the Messiah who was to come.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 256,
+      "before": "a covenant interest in Christ as ours and the believing expectation of his coming furnish us with the best and surest comforts",
+      "after": "our share in Christ through the covenant, and our faithful expectation of his coming, provide us with the best and surest comforts",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 259,
+      "before": "Noah fathered these (the eldest of these) when he was 500 years old.",
+      "after": "Noah fathered these sons (that is, the eldest of them) when he was 500 years old.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 261,
+      "before": "because the covenant was entailed upon him",
+      "after": "because the covenant was settled upon him and his descendants",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    },
+    {
+      "slot": 269,
+      "before": "until he should come from his loins whose name is above every name.",
+      "after": "until the one whose name is above every name should descend from him.",
+      "reason": "Contextual restoration of meaning, theological terminology or contemporary idiom."
+    }
+  ],
+  "source_repairs": [],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "1 Tim. i. 4",
+        "destination": "1Tim.1.4"
+      },
+      {
+        "slot": 4,
+        "label": "Luke iii. 36-38",
+        "destination": "Luke.3.36-Luke.3.38"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 1-5",
+        "destination": "Gen.5.1-Gen.5.5"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 6-8",
+        "destination": "Gen.5.6-Gen.5.8"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 9-11",
+        "destination": "Gen.5.9-Gen.5.11"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 12-14",
+        "destination": "Gen.5.12-Gen.5.14"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 15-17",
+        "destination": "Gen.5.15-Gen.5.17"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 18-20",
+        "destination": "Gen.5.18-Gen.5.20"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 21-24",
+        "destination": "Gen.5.21-Gen.5.24"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 25-27",
+        "destination": "Gen.5.25-Gen.5.27"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 28-32",
+        "destination": "Gen.5.28-Gen.5.32"
+      },
+      {
+        "slot": 44,
+        "label": "Isa. vi. 13",
+        "destination": "Isa.6.13"
+      },
+      {
+        "slot": 48,
+        "label": "Rom. ix. 5",
+        "destination": "Rom.9.5"
+      },
+      {
+        "slot": 51,
+        "label": "v. 1, 2",
+        "destination": "Gen.5.1-Gen.5.2"
+      },
+      {
+        "slot": 55,
+        "label": "v. 2",
+        "destination": "Gen.5.2"
+      },
+      {
+        "slot": 62,
+        "label": "Isa. li. 1",
+        "destination": "Isa.51.1"
+      },
+      {
+        "slot": 68,
+        "label": "v. 3",
+        "destination": "Gen.5.3"
+      },
+      {
+        "slot": 77,
+        "label": "Ps. li. 5",
+        "destination": "Ps.51.5"
+      },
+      {
+        "slot": 110,
+        "label": "ch. iv. 18",
+        "destination": "Gen.4.18"
+      },
+      {
+        "slot": 114,
+        "label": "v. 8",
+        "destination": "Gen.5.8"
+      },
+      {
+        "slot": 118,
+        "label": "Ps. xc. 12",
+        "destination": "Ps.90.12"
+      },
+      {
+        "slot": 127,
+        "label": "Luke xvii. 27",
+        "destination": "Luke.17.27"
+      },
+      {
+        "slot": 146,
+        "label": "v. 22",
+        "destination": "Gen.5.22"
+      },
+      {
+        "slot": 149,
+        "label": "v. 24",
+        "destination": "Gen.5.24"
+      },
+      {
+        "slot": 156,
+        "label": "Amos iii. 3",
+        "destination": "Amos.3.3"
+      },
+      {
+        "slot": 161,
+        "label": "1 Sam. ii. 30",
+        "destination": "1Sam.2.30"
+      },
+      {
+        "slot": 163,
+        "label": "35",
+        "destination": "1Sam.2.35"
+      },
+      {
+        "slot": 165,
+        "label": "Zech. iii. 7",
+        "destination": "Zech.3.7"
+      },
+      {
+        "slot": 167,
+        "label": "Jude 14",
+        "destination": "Jude.1.14"
+      },
+      {
+        "slot": 176,
+        "label": "Phil. i. 21",
+        "destination": "Phil.1.21"
+      },
+      {
+        "slot": 179,
+        "label": "v. 21",
+        "destination": "Gen.5.21"
+      },
+      {
+        "slot": 183,
+        "label": "v. 22",
+        "destination": "Gen.5.22"
+      },
+      {
+        "slot": 190,
+        "label": "Ps. civ. 33",
+        "destination": "Ps.104.33"
+      },
+      {
+        "slot": 193,
+        "label": "v. 24",
+        "destination": "Gen.5.24"
+      },
+      {
+        "slot": 197,
+        "label": "Heb. xi. 5",
+        "destination": "Heb.11.5"
+      },
+      {
+        "slot": 207,
+        "label": "2 Kings ii. 17",
+        "destination": "2Kgs.2.17"
+      },
+      {
+        "slot": 209,
+        "label": "Jude 15",
+        "destination": "Jude.1.15"
+      },
+      {
+        "slot": 228,
+        "label": "ch. vii. 10",
+        "destination": "Gen.7.10"
+      },
+      {
+        "slot": 260,
+        "label": "ch. x. 21",
+        "destination": "Gen.10.21"
+      },
+      {
+        "slot": 262,
+        "label": "ch. ix. 26",
+        "destination": "Gen.9.26"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      "Rom.10.4",
+      "Gen.3.15",
+      "2Tim.3.16",
+      "1Cor.15.47",
+      "Eph.4.24",
+      "Gen.3.19",
+      "Prov.10.7",
+      "Rom.5.12",
+      "Eph.2.12",
+      "2Cor.6.1",
+      "Eph.5.1",
+      "2Pet.2.5",
+      "Phil.1.21",
+      "Job.27.10",
+      "Heb.11.38",
+      "1Cor.15.51-1Cor.15.52",
+      "1Thess.4.17",
+      "Heb.11.2",
+      "Heb.11.6",
+      "Matt.10.32",
+      "Eccl.8.8",
+      "Eccl.7.2",
+      "Isa.57.1",
+      "Phil.2.9",
+      "Col.1.18"
+    ],
+    "action": "No new links inserted; explicit references checked in context."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 269,
+    "whole_chapter_reference_anchors_and_destinations": 40,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "contextual comparison complete; independent acceptance pending",
+  "next": {
+    "chapter": "Gen.6",
+    "slot": 1,
+    "phase": "next cohort preparation"
+  },
+  "publication": false
+}
