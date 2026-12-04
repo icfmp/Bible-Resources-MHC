@@ -107,28 +107,28 @@
   },
   "base_audit_commit": "12d49fdc73ad4a9634e27c576b36c1b0295a7855",
   "partial_checkpoint": {
-    "chapter": "Gen.8",
-    "reviewed_scope": "Entire Genesis 8",
+    "chapter": "Gen.9",
+    "reviewed_scope": "Entire Genesis 9",
     "reviewed_slot_range": [
       1,
-      315
+      468
     ],
-    "source_words_whitespace_count": 5199,
-    "modern_corrections": 49,
-    "classic_corrections": 1,
-    "references_contextually_checked": 59,
-    "whole_chapter_slots": 315,
-    "whole_chapter_reference_occurrences": 59,
-    "source_blob": "e89e9daff1b9d3591a27febeafe2449ce310d8d7",
-    "target_blob": "8c0bfc5cbddf55fc2f0d558ed88e779a2839c8fd",
-    "preview_blob": "55610f15751a18c0b45af006ee131cb13ee72c69",
+    "source_words_whitespace_count": 7046,
+    "modern_corrections": 55,
+    "classic_corrections": 3,
+    "references_contextually_checked": 86,
+    "whole_chapter_slots": 468,
+    "whole_chapter_reference_occurrences": 86,
+    "source_blob": "f67c433f93ad1411879b849e64b319b213058f37",
+    "target_blob": "462730e6514a288d4601617b1d7d5d4ef2503b9a",
+    "preview_blob": "993a6b3d249249442cdb89f534a72ffc317b29fb",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.8-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.9-complete-001.json"
     ],
-    "verified_at_commit": "469f6cee2271a9e937487a8d1a75538d6430e4b5",
+    "verified_at_commit": "66672761a3ec99e3a28f6269e2adc270b6bf80cf",
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.9",
+      "chapter": "Gen.10",
       "slot": 1,
       "phase": "contextual review"
     }
@@ -143,10 +143,10 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.9",
+    "chapter": "Gen.10",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue Genesis 9 within recovery cohort 002."
+    "note": "Continue Genesis 10 within recovery cohort 002."
   },
   "contextually_reviewed_chapters": [
     {
@@ -187,14 +187,27 @@
       "modern_corrections": 49,
       "classic_corrections": 1,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Gen.9",
+      "source_words_whitespace_count": 7046,
+      "pinned_operational_words": 6926,
+      "source_blob": "f67c433f93ad1411879b849e64b319b213058f37",
+      "target_blob": "462730e6514a288d4601617b1d7d5d4ef2503b9a",
+      "preview_blob": "993a6b3d249249442cdb89f534a72ffc317b29fb",
+      "slots": 468,
+      "references": 86,
+      "modern_corrections": 55,
+      "classic_corrections": 3,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 18802,
-    "modern_corrections": 151,
-    "classic_corrections": 4,
-    "references_contextually_checked": 213,
-    "contextually_reviewed_chapters": 3,
+    "source_words_whitespace_count": 25848,
+    "modern_corrections": 206,
+    "classic_corrections": 7,
+    "references_contextually_checked": 299,
+    "contextually_reviewed_chapters": 4,
     "accepted_chapters": 0
   }
 }

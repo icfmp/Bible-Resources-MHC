@@ -1,0 +1,845 @@
+{
+  "schema": 1,
+  "cohort": "recovery-002",
+  "chapter": "Gen.9",
+  "scope": "Entire Genesis 9",
+  "reviewed_slot_range": [
+    1,
+    468
+  ],
+  "source_words_whitespace_count": 7046,
+  "source_blob": "f67c433f93ad1411879b849e64b319b213058f37",
+  "previous_modern_blob": "0c1d98436cbd8ee4e7eaf0e87648ebea602506ab",
+  "modern_blob": "462730e6514a288d4601617b1d7d5d4ef2503b9a",
+  "previous_preview_blob": "b1a60b042e0600603e24e2b7fe565a504e5b24fc",
+  "preview_blob": "993a6b3d249249442cdb89f534a72ffc317b29fb",
+  "method": "Compared all source and target passages and read complete preview; revise identified departures in meaning, theology, rhetoric and natural modern English. Three candidate source corrections committed first. Preserve author's historical views and theological arguments without editorial harmonization.",
+  "changes": [
+    {
+      "slot": 94,
+      "before": "Jas.9.7",
+      "after": "Jas.3.7",
+      "reason": "Propagate explicit source destination repair."
+    },
+    {
+      "slot": 339,
+      "before": "Gen.5.23",
+      "after": "Gen.9.23",
+      "reason": "Propagate explicit source destination repair."
+    },
+    {
+      "slot": 1,
+      "before": "We have all the more reason to take notice of them",
+      "after": "We have all the more reason to pay attention to their history",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 19,
+      "before": "Ham's impudence and impiety",
+      "after": "Ham's insolence and ungodliness",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 36,
+      "before": "Just as the green plants, I have given you all things.",
+      "after": "As I gave you the green plants, I have given you all things.",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 65,
+      "before": "take the surest way",
+      "after": "take the most direct way",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 80,
+      "before": "by whose power and virtue humanity will both multiply and continue",
+      "after": "by whose power and efficacy humanity will both multiply and continue",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 80,
+      "before": "the stream of the human race will be supplied by a constant succession",
+      "after": "the stream of the human race will be fed by a constant succession of generations",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 87,
+      "before": "without which the claim would avail little",
+      "after": "without which the claim would be of little use",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 101,
+      "before": "much of the earth's goodness",
+      "after": "much of the earth's nourishing power",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 101,
+      "before": "nor had any more desire to do so than a sheep has to suck blood like a wolf",
+      "after": "and had no more desire to do so than a sheep has to suck blood like a wolf",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 109,
+      "before": "Man must not harm his own life by eating food that is unhealthy and injurious to his health",
+      "after": "A person must not endanger his own life by eating unwholesome food that damages his health",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 113,
+      "before": "They must not be greedy and hasty in taking their food",
+      "after": "They must not be greedy and impatient in eating their food",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 126,
+      "before": "the obligation of the law ceases with its reason",
+      "after": "the obligation of that law ends now that its reason no longer applies",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 133,
+      "before": "To show how tender God was toward human life",
+      "after": "To show how much care God had for human life",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 142,
+      "before": "The righteous God will certainly investigate bloodshed, though people cannot or do not.",
+      "after": "The righteous God will certainly call people to account for bloodshed, even when human beings cannot or do not.",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 159,
+      "before": "Man is a creature dear to his Creator and therefore ought to be so to us.",
+      "after": "Human beings are creatures dear to their Creator and therefore ought to be dear to us.",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 159,
+      "before": "God put honor upon him; let us not put contempt upon him.",
+      "after": "God honored humanity; let us not treat human beings with contempt.",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 159,
+      "before": "Such remains of God's image are still upon fallen humanity",
+      "after": "Enough of God's image still remains in fallen humanity",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 161,
+      "before": "incur a double guilt",
+      "after": "incur double guilt",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 177,
+      "before": "his condescending favor",
+      "after": "his gracious willingness to stoop to humanity",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 179,
+      "before": "though God is high, he has this regard for man",
+      "after": "though God is exalted, he shows this regard for humanity",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 183,
+      "before": "as filthy and provoking as ever",
+      "after": "as corrupt and offensive to God as ever",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 188,
+      "before": "If the sea should flow for only a few days as it does twice every day for a few hours",
+      "after": "If the tide should keep rising for even a few days as it does twice a day for a few hours",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 221,
+      "before": "until it was now made so by divine institution",
+      "after": "until God now established it as such",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 229,
+      "before": "so that the eye may affect the heart and confirm faith",
+      "after": "so that what the eye sees may touch the heart and strengthen faith",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 239,
+      "before": "when the clouds are most disposed to rain",
+      "after": "when the clouds are most likely to bring rain",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 281,
+      "before": "greatly increase the latter end of those whose beginning was small",
+      "after": "greatly increase the prosperity of those whose beginning was small",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 281,
+      "before": "The business to which Noah applied himself was that of",
+      "after": "The occupation Noah took up was that of",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 285,
+      "before": "a man dealing with the earth, who held land and occupied it",
+      "after": "a man who worked the soil, who held land and cultivated it",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 285,
+      "before": "Noah was led by his calling to deal in the fruits of the earth.",
+      "after": "Noah's occupation led him to work with the produce of the earth.",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 287,
+      "before": "in the calling in which we are called faithfully to",
+      "after": "in the calling to which we have been called faithfully to",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 293,
+      "before": "he probably appointed a day of rejoicing and feasting in his family",
+      "after": "he probably arranged a day of rejoicing and feasting for his family",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 306,
+      "before": "the finest example any mere human being has written since the fall has had its blots and false strokes.",
+      "after": "the finest example set by any mere human being since the fall has still had its blots and faulty strokes.",
+      "reason": "Retain writing metaphor without awkward literal syntax."
+    },
+    {
+      "slot": 307,
+      "before": "blameless in his generations",
+      "after": "perfect in his generations",
+      "reason": "Restore wording explained as sincerity, not sinless perfection."
+    },
+    {
+      "slot": 310,
+      "before": "been surprised into sin",
+      "after": "been caught off guard and fallen into sin",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 320,
+      "before": "Ham's impudence and impiety",
+      "after": "Ham's insolence and ungodliness",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 327,
+      "before": "pleased and insulting",
+      "after": "taking pleasure in it and mocking him",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 327,
+      "before": "true penitents who are sorry for their own sins",
+      "after": "those who have truly repented and grieve over their own sins",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 333,
+      "before": "to be puffed up over what we should rather mourn",
+      "after": "to be proud of what we should instead mourn",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 335,
+      "before": "a most base and insincere return for his tenderness",
+      "after": "a most shameful and dishonorable way to repay his tenderness",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 342,
+      "before": "doing as we would be done by",
+      "after": "treating others as we would want to be treated",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 383,
+      "before": "do nothing to break the transmission of the curse",
+      "after": "do nothing to break the inherited curse",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 397,
+      "before": " are the people whose God is the ",
+      "after": "are the people whose God is the",
+      "reason": "Repair whitespace within emphasis."
+    },
+    {
+      "slot": 401,
+      "before": "Abraham and his offspring",
+      "after": "Abraham and his seed",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 404,
+      "before": "Shem is sufficiently rewarded for his respect toward his father by this, that the Lord himself places upon him the honor",
+      "after": "Shem is amply rewarded for his respect for his father when the Lord himself grants him the honor",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 406,
+      "before": "must be humbly and thankfully passed on to God",
+      "after": "must be humbly and thankfully given to God",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 415,
+      "before": "the only professing people God had in the world",
+      "after": "the only people in the world who openly professed faith in God",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 415,
+      "before": "from him, as concerning the flesh, Christ came",
+      "after": "from him Christ came according to the flesh",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 431,
+      "before": "united in the gospel fold",
+      "after": "united together in the flock of the gospel",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 435,
+      "before": "the gospel of Christ effective for salvation",
+      "after": "the gospel of Christ effectual for salvation",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 439,
+      "before": "drawn with the cords of a man",
+      "after": "drawn with human cords",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 451,
+      "before": "From his loins",
+      "after": "From his descendants",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    },
+    {
+      "slot": 455,
+      "before": "The birthright was now to be divided",
+      "after": " The birthright was now to be divided",
+      "reason": "Restore spacing after quotation."
+    },
+    {
+      "slot": 468,
+      "before": "all those to whom he preached were his own children",
+      "after": "all those to whom he preached were his own descendants",
+      "reason": "Restore contextual meaning or contemporary idiom."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_009_CHARTER_REFERENCES_001.json",
+      "slots": [
+        94,
+        106,
+        339
+      ]
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 324,
+      "reading": "looked up on",
+      "status": "Spacing variant; historical witness not verified, retain classic"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-11",
+        "destination": "Gen.9.1-Gen.9.11"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1",
+        "destination": "Gen.9.1"
+      },
+      {
+        "slot": 6,
+        "label": "7",
+        "destination": "Gen.9.7"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 2",
+        "destination": "Gen.9.2"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 3, 4",
+        "destination": "Gen.9.3-Gen.9.4"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 8-11",
+        "destination": "Gen.9.8-Gen.9.11"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 5, 6",
+        "destination": "Gen.9.5-Gen.9.6"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 12-17",
+        "destination": "Gen.9.12-Gen.9.17"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 20, 21",
+        "destination": "Gen.9.20-Gen.9.21"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 22",
+        "destination": "Gen.9.22"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 23",
+        "destination": "Gen.9.23"
+      },
+      {
+        "slot": 24,
+        "label": "ver. 21-27",
+        "destination": "Gen.9.21-Gen.9.27"
+      },
+      {
+        "slot": 26,
+        "label": "ver. 28, 29",
+        "destination": "Gen.9.28-Gen.9.29"
+      },
+      {
+        "slot": 52,
+        "label": "v. 1",
+        "destination": "Gen.9.1"
+      },
+      {
+        "slot": 54,
+        "label": "Eph. i. 11",
+        "destination": "Eph.1.11"
+      },
+      {
+        "slot": 56,
+        "label": "iii. 11",
+        "destination": "Eph.3.11"
+      },
+      {
+        "slot": 58,
+        "label": "Jer. xxix. 11",
+        "destination": "Jer.29.11"
+      },
+      {
+        "slot": 62,
+        "label": "ch. viii. 20",
+        "destination": "Gen.8.20"
+      },
+      {
+        "slot": 73,
+        "label": "v. 1",
+        "destination": "Gen.9.1"
+      },
+      {
+        "slot": 75,
+        "label": "v. 7",
+        "destination": "Gen.9.7"
+      },
+      {
+        "slot": 79,
+        "label": "Ps. cxv. 16",
+        "destination": "Ps.115.16"
+      },
+      {
+        "slot": 81,
+        "label": "Acts xvii. 24-26",
+        "destination": "Acts.17.24-Acts.17.26"
+      },
+      {
+        "slot": 84,
+        "label": "v. 2",
+        "destination": "Gen.9.2"
+      },
+      {
+        "slot": 90,
+        "label": "ch. i. 28",
+        "destination": "Gen.1.28"
+      },
+      {
+        "slot": 92,
+        "label": "Ezek. xiv. 21",
+        "destination": "Ezek.14.21"
+      },
+      {
+        "slot": 94,
+        "label": "Jas. iii. 7",
+        "destination": "Jas.3.7"
+      },
+      {
+        "slot": 98,
+        "label": "v. 3",
+        "destination": "Gen.9.3"
+      },
+      {
+        "slot": 100,
+        "label": "ch. i. 29",
+        "destination": "Gen.1.29"
+      },
+      {
+        "slot": 104,
+        "label": "1 Tim. iv. 4",
+        "destination": "1Tim.4.4"
+      },
+      {
+        "slot": 110,
+        "label": "v. 4",
+        "destination": "Gen.9.4"
+      },
+      {
+        "slot": 114,
+        "label": "1 Sam. xiv. 32",
+        "destination": "1Sam.14.32"
+      },
+      {
+        "slot": 117,
+        "label": "Prov. xxiii. 20",
+        "destination": "Prov.23.20"
+      },
+      {
+        "slot": 121,
+        "label": "Lev. xvii. 11",
+        "destination": "Lev.17.11"
+      },
+      {
+        "slot": 125,
+        "label": "2 Sam. xxiii. 16",
+        "destination": "2Sam.23.16"
+      },
+      {
+        "slot": 129,
+        "label": "v. 5",
+        "destination": "Gen.9.5"
+      },
+      {
+        "slot": 134,
+        "label": "Exod. xxi. 28",
+        "destination": "Exod.21.28"
+      },
+      {
+        "slot": 136,
+        "label": "Job v. 23",
+        "destination": "Job.5.23"
+      },
+      {
+        "slot": 141,
+        "label": "2 Chron. xxiv. 22",
+        "destination": "2Chr.24.22"
+      },
+      {
+        "slot": 143,
+        "label": "v. 6",
+        "destination": "Gen.9.6"
+      },
+      {
+        "slot": 147,
+        "label": "Matt. v. 21, 22",
+        "destination": "Matt.5.21-Matt.5.22"
+      },
+      {
+        "slot": 152,
+        "label": "Rom. xiii. 4",
+        "destination": "Rom.13.4"
+      },
+      {
+        "slot": 156,
+        "label": "2 Kings xxiv. 3, 4",
+        "destination": "2Kgs.24.3-2Kgs.24.4"
+      },
+      {
+        "slot": 160,
+        "label": "Jam. iii. 9",
+        "destination": "Jas.3.9"
+      },
+      {
+        "slot": 176,
+        "label": "v. 9, 10",
+        "destination": "Gen.9.9-Gen.9.10"
+      },
+      {
+        "slot": 184,
+        "label": "Isa. liv. 9",
+        "destination": "Isa.54.9"
+      },
+      {
+        "slot": 187,
+        "label": "Job xxxviii. 10, 11",
+        "destination": "Job.38.10-Job.38.11"
+      },
+      {
+        "slot": 216,
+        "label": "Heb. vi. 17",
+        "destination": "Heb.6.17"
+      },
+      {
+        "slot": 218,
+        "label": "2 Tim. ii. 19",
+        "destination": "2Tim.2.19"
+      },
+      {
+        "slot": 224,
+        "label": "v. 13",
+        "destination": "Gen.9.13"
+      },
+      {
+        "slot": 228,
+        "label": "v. 14",
+        "destination": "Gen.9.14"
+      },
+      {
+        "slot": 232,
+        "label": "v. 12, 13",
+        "destination": "Gen.9.12-Gen.9.13"
+      },
+      {
+        "slot": 235,
+        "label": "v. 15",
+        "destination": "Gen.9.15"
+      },
+      {
+        "slot": 238,
+        "label": "v. 16",
+        "destination": "Gen.9.16"
+      },
+      {
+        "slot": 240,
+        "label": "2 Cor. i. 5",
+        "destination": "2Cor.1.5"
+      },
+      {
+        "slot": 244,
+        "label": "Rev. iv. 3",
+        "destination": "Rev.4.3"
+      },
+      {
+        "slot": 248,
+        "label": "Rev. x. 1",
+        "destination": "Rev.10.1"
+      },
+      {
+        "slot": 250,
+        "label": "Ps. vii. 12, 13",
+        "destination": "Ps.7.12-Ps.7.13"
+      },
+      {
+        "slot": 278,
+        "label": "v. 18, 19",
+        "destination": "Gen.9.18-Gen.9.19"
+      },
+      {
+        "slot": 289,
+        "label": "1 Cor. vii. 24",
+        "destination": "1Cor.7.24"
+      },
+      {
+        "slot": 295,
+        "label": "ch. xxvii. 3, 4",
+        "destination": "Gen.27.3-Gen.27.4"
+      },
+      {
+        "slot": 305,
+        "label": "2 Chron. xxxii. 31",
+        "destination": "2Chr.32.31"
+      },
+      {
+        "slot": 309,
+        "label": "ch. vi. 9",
+        "destination": "Gen.6.9"
+      },
+      {
+        "slot": 314,
+        "label": "Luke xxi. 34",
+        "destination": "Luke.21.34"
+      },
+      {
+        "slot": 318,
+        "label": "Hab. ii. 15, 16",
+        "destination": "Hab.2.15-Hab.2.16"
+      },
+      {
+        "slot": 322,
+        "label": "v. 22",
+        "destination": "Gen.9.22"
+      },
+      {
+        "slot": 326,
+        "label": "Obad. 12",
+        "destination": "Obad.1.12"
+      },
+      {
+        "slot": 332,
+        "label": "Prov. xiv. 9",
+        "destination": "Prov.14.9"
+      },
+      {
+        "slot": 334,
+        "label": "1 Cor. v. 2",
+        "destination": "1Cor.5.2"
+      },
+      {
+        "slot": 339,
+        "label": "v. 23",
+        "destination": "Gen.9.23"
+      },
+      {
+        "slot": 343,
+        "label": "1 Pet. iv. 8",
+        "destination": "1Pet.4.8"
+      },
+      {
+        "slot": 365,
+        "label": "Prov. xxiii. 35",
+        "destination": "Prov.23.35"
+      },
+      {
+        "slot": 369,
+        "label": "ch. xlix. 1",
+        "destination": "Gen.49.1"
+      },
+      {
+        "slot": 372,
+        "label": "v. 25",
+        "destination": "Gen.9.25"
+      },
+      {
+        "slot": 380,
+        "label": "Josh. ix. 23",
+        "destination": "Josh.9.23"
+      },
+      {
+        "slot": 382,
+        "label": "Judg. i. 28, 30, 33, 35",
+        "destination": "Judg.1.28 Judg.1.30 Judg.1.33 Judg.1.35"
+      },
+      {
+        "slot": 393,
+        "label": "v. 26",
+        "destination": "Gen.9.26"
+      },
+      {
+        "slot": 400,
+        "label": "Ps. cxliv. 15",
+        "destination": "Ps.144.15"
+      },
+      {
+        "slot": 403,
+        "label": "Heb. xi. 16",
+        "destination": "Heb.11.16"
+      },
+      {
+        "slot": 408,
+        "label": "Matt. v. 16",
+        "destination": "Matt.5.16"
+      },
+      {
+        "slot": 412,
+        "label": "1 Sam. xxv. 32, 33",
+        "destination": "1Sam.25.32-1Sam.25.33"
+      },
+      {
+        "slot": 422,
+        "label": "v. 27",
+        "destination": "Gen.9.27"
+      },
+      {
+        "slot": 432,
+        "label": "Eph. ii. 14, 15",
+        "destination": "Eph.2.14-Eph.2.15"
+      },
+      {
+        "slot": 434,
+        "label": "Rom. xi. 11",
+        "destination": "Rom.11.11-Rom.11.24"
+      },
+      {
+        "slot": 436,
+        "label": "Rom. i. 16",
+        "destination": "Rom.1.16"
+      },
+      {
+        "slot": 438,
+        "label": "Ps. cx. 3",
+        "destination": "Ps.110.3"
+      },
+      {
+        "slot": 440,
+        "label": "v. 26",
+        "destination": "Gen.9.26"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_recorded_repairs": true,
+    "unlinked_quotation_candidates": [
+      "Gen.1.28",
+      "Eccl.1.4",
+      "Isa.53.7",
+      "Rom.12.19",
+      "Ps.9.12",
+      "Acts.2.39",
+      "Heb.6.18",
+      "Isa.28.10",
+      "Hab.3.2",
+      "Mal.4.2",
+      "Rev.10.7",
+      "Isa.60.22",
+      "Job.8.7",
+      "1Cor.9.7",
+      "1Cor.10.12",
+      "1Cor.13.6",
+      "Isa.8.12",
+      "Luke.15.19",
+      "Gen.15.16",
+      "Prov.23.17",
+      "Rom.9.5",
+      "Hos.11.4",
+      "Ps.4.1",
+      "Ps.76.2",
+      "2Pet.2.5",
+      "Heb.11.7"
+    ],
+    "action": "No new links inserted; explicit references checked in context, allusions remain candidates."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 468,
+    "whole_chapter_reference_anchors_and_destinations": 86,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "contextual comparison complete; independent acceptance pending",
+  "next": {
+    "chapter": "Gen.10",
+    "slot": 1,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
