@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "verified_commit": "009eae0f8bcfa14940adb3c4e17f4ba6659a2916",
+  "scope": "Genesis 1–5",
+  "checks": {
+    "remote_blob_ids": "pass",
+    "classic_modern_exact_skeleton": "pass",
+    "ordered_slot_ids_and_nonempty_target_slots": "pass",
+    "ordered_reference_anchor_destination_pairs": "pass",
+    "preview_ordered_reference_destinations": "pass",
+    "source_word_counts": "pass",
+    "ledger_checkpoint_agreement": "pass"
+  },
+  "chapters": [
+    {
+      "chapter": "Gen.1",
+      "source_blob": "08f5ac009985bdc92d6cc4005516131074df215c",
+      "target_blob": "49bb43f69d0ef4d72cf1c817d3fed5a02246c30b",
+      "preview_blob": "3a4c23689afdec5f1656f8518709d34acdcbcc4b",
+      "slots": 999,
+      "references": 186,
+      "source_words_whitespace_count": 18437,
+      "pinned_operational_words": 18223
+    },
+    {
+      "chapter": "Gen.2",
+      "source_blob": "76e2ed06fffbe0ec190577398e573effd237fb16",
+      "target_blob": "b1cd1762850e05214167c97f1f9fd52fb7052084",
+      "preview_blob": "8baed902365bcc3a0d35b5fa490bb1e67f25d438",
+      "slots": 483,
+      "references": 85,
+      "source_words_whitespace_count": 9073,
+      "pinned_operational_words": 8954
+    },
+    {
+      "chapter": "Gen.3",
+      "source_blob": "324b7250d90b9094595e73e83a09a4a5f48b1777",
+      "target_blob": "4e870b4518bc32f9fb9e901b91f5f7365fd29a3d",
+      "preview_blob": "30663222b39dcdb8e48f1cb8aa024fb7d5fb43fb",
+      "slots": 726,
+      "references": 124,
+      "source_words_whitespace_count": 16178,
+      "pinned_operational_words": 16017
+    },
+    {
+      "chapter": "Gen.4",
+      "source_blob": "9feb9c48c0bbf7b4f0d369eab0609f91df7375bd",
+      "target_blob": "761d72ed4001224a53a9e30de8fd215c5611b8f6",
+      "preview_blob": "e366c32d34cdcc4adae3e7fb36ae36bbb5e5962a",
+      "slots": 635,
+      "references": 100,
+      "source_words_whitespace_count": 11275,
+      "pinned_operational_words": 11125
+    },
+    {
+      "chapter": "Gen.5",
+      "source_blob": "5bb6efc5662907f76bf414dc7678a3df24e53a7e",
+      "target_blob": "b8583559921c9b89f1229cf29bf659ad5324e2ee",
+      "preview_blob": "d54c104c5cf725aa1d07dfe1c984721bf2b4f5d0",
+      "slots": 269,
+      "references": 40,
+      "source_words_whitespace_count": 4598,
+      "pinned_operational_words": 4537
+    }
+  ],
+  "totals": {
+    "source_words_whitespace_count": 59561,
+    "modern_corrections": 575,
+    "classic_corrections": 28,
+    "references_contextually_checked": 535,
+    "contextually_reviewed_chapters": 5,
+    "accepted_chapters": 0
+  },
+  "limitations": [
+    "Same-editor contextual comparison, not independent review.",
+    "Historical transcriptions consulted, direct facsimile inspection pending.",
+    "Candidate classic Markdown repaired; clean OSIS not regenerated.",
+    "Preview corrections mirrored locally; full renderer and repository Python suite not run.",
+    "Unresolved reference candidates and textual variants require adjudication.",
+    "No editorial acceptance, merge or publication."
+  ],
+  "publication": false
+}

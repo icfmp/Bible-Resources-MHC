@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "recovery-001",
   "edition": "en/modern",
-  "status": "same-editor contextual comparison complete; verification and independent acceptance pending",
+  "status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending",
   "target_source_words": 60000,
   "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
   "word_count_basis": "Pinned original source word counts for cohort boundaries; candidate corrections may change final counts. Partial reviewed words use whitespace counting, not directly interchangeable with pinned operational tokens.",
@@ -106,7 +106,7 @@
     "chapter": "Gen.6",
     "slot": 1,
     "phase": "next cohort preparation",
-    "note": "Cohort 001 complete for same-editor contextual comparison; run cohort consistency verification and retain independent review and source/technical gates before acceptance."
+    "note": "Prepare cohort 002 from Genesis 6 using consecutive complete chapter articles below the 60,000-word limit. Cohort 001 acceptance still pending."
   },
   "contextually_reviewed_chapters": [
     {
@@ -182,5 +182,6 @@
     "references_contextually_checked": 535,
     "contextually_reviewed_chapters": 5,
     "accepted_chapters": 0
-  }
+  },
+  "verification_receipt": "editions/en/modern/progress/recovery-001-verification.json"
 }
