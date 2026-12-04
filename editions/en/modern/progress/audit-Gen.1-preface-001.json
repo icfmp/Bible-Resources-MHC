@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Preface opening and principles I–III, complete source paragraphs ending before principle IV",
+  "reviewed_slot_range": [
+    1,
+    60
+  ],
+  "source_words_whitespace_count": 1849,
+  "source_blob": "9c2ad49c4b6b953c200372578aae89ab888dc1af",
+  "source_repair_commit": "a117e9199d1a7ebabeaac4f61a48ac88b7826cb8",
+  "previous_modern_blob": "561fdf326917658bc630763c1d5c20c5f2ccd1e2",
+  "modern_blob": "4d9d6f9189dcf2074017259b5a6d64f097d315c8",
+  "previous_preview_blob": "e795adb671d71cd9c3167f5e8776f9541cccb9d6",
+  "preview_blob": "738938cbfac69e6b5c79c3e3b2c8f6457a8e1ba1",
+  "method": "Read all source and existing target content in context from opening to principle III. Retain fluent faithful paragraphs; revise specific meaning, qualification, and language issues. Compare revised phrases and their paragraph context; preserve structure and anchors. This checkpoint is partial and not independent editorial acceptance.",
+  "changes": [
+    {
+      "slot": 5,
+      "before": "the world may also expect me to explain why I have undertaken such a bold project. I will try to do so as plainly as I can, remembering that if people must answer on the great day for every empty and idle word they speak, how much more must they answer for every empty and idle line they write!",
+      "after": "perhaps the world will also expect me to give some account of this bold undertaking. I will try to do so as plainly as I can, as someone who believes that if people must answer on the great day of judgment for every empty and idle word they speak, how much more must they answer for every empty and idle line they write!",
+      "reason": "Restore perhaps and the author's explicit belief; natural English."
+    },
+    {
+      "slot": 7,
+      "before": "religion is the one thing that truly matters;",
+      "after": "religion is the one thing of real value;",
+      "reason": "Retain the sense of benefit/usefulness, not simply importance."
+    },
+    {
+      "slot": 8,
+      "before": "in every expression of devout affection and godly conduct",
+      "after": "in every expression of our devotion and in all our conduct",
+      "reason": "Modernize the parallel expressions for religious affections and conduct."
+    },
+    {
+      "slot": 17,
+      "before": "the very point he set out to prove",
+      "after": "quod erat demonstrandum—the very point he set out to prove",
+      "reason": "Retain the Latin expression with its meaning."
+    },
+    {
+      "slot": 18,
+      "before": "I may therefore be allowed to take it as a",
+      "after": "I trust I may therefore take it as a",
+      "reason": "Natural contemporary expression of the author's modest request."
+    },
+    {
+      "slot": 19,
+      "before": "fundamental premise,",
+      "after": "postulate,",
+      "reason": "Retain the mathematical/logical term in the original analogy; 'postulate' remains current."
+    },
+    {
+      "slot": 25,
+      "before": "both for its existence and for its continuance.",
+      "after": "both for its existence and for its survival.",
+      "reason": "Remove antiquated 'continuance' without losing both conditions."
+    },
+    {
+      "slot": 30,
+      "before": "the proper regard for the great author of our being, the devotion to him and the expectations from him that are both our duty and our happiness, unless he supernaturally reveals himself, his thoughts, and his will to us.",
+      "after": "the proper regard for the great Author of our being, the devotion to him and the expectations we place in him that are both our duty and our happiness, unless he reveals himself, his mind, and his will to us by supernatural means.",
+      "reason": "Keep the theological expression 'Author of our being', expectation from God, and mind/will distinction."
+    },
+    {
+      "slot": 30,
+      "before": "Those without God's word soon lost their knowledge of God himself.",
+      "after": "Those without God's word soon lost God himself.",
+      "reason": "Restore the direct theological claim; the old modernization supplied 'knowledge of'."
+    },
+    {
+      "slot": 33,
+      "before": "the world could do perfectly well without the sun",
+      "after": "the world could do well enough without the sun",
+      "reason": "Restore the qualified degree."
+    },
+    {
+      "slot": 34,
+      "before": "according to the established rules of the discipline,",
+      "after": "secundum artem—according to the established rules of the discipline,",
+      "reason": "Retain the Latin phrase with its explanation."
+    },
+    {
+      "slot": 48,
+      "before": "not only continually prepared and equipped the writers of Scripture for that work and moved them to write",
+      "after": "not only gave the writers of Scripture the lasting readiness and ability they needed for that work and moved them to write",
+      "reason": "Habitually describes settled preparation/fitness, not necessarily repeated acts of preparation."
+    },
+    {
+      "slot": 52,
+      "before": "that same blessed Spirit made clear to them and explained satisfactorily.",
+      "after": "the same blessed Spirit made known to them clearly and satisfactorily.",
+      "reason": "Avoid implying that the Spirit merely explained existing knowledge."
+    },
+    {
+      "slot": 59,
+      "before": "Even to people who are uneducated or give little thought to such matters,",
+      "after": "Even to the unwise and those who give the least thought to such matters,",
+      "reason": "Unwise is not equivalent to uneducated; restore distinction."
+    },
+    {
+      "slot": 59,
+      "before": "For the wise and thoughtful, for those who reflect and contemplate more deeply, Scripture also recommends itself by its inherent excellences, which are self-evident marks of its divine origin.",
+      "after": "To the wiser and more thoughtful, to those who reflect and contemplate more deeply, Scripture also commends itself through its inherent qualities of excellence, which are self-evident marks of its divine origin.",
+      "reason": "Retain comparative degrees and distinguish intrinsic excellence from generic quality."
+    },
+    {
+      "slot": 59,
+      "before": "Look carefully and you will soon recognize God's image and inscription upon it.",
+      "after": "If we look carefully, we will soon recognize God's image and inscription upon it.",
+      "reason": "Preserve the inclusive first-person conditional rather than introduce an imperative."
+    },
+    {
+      "slot": 59,
+      "before": "In short, the work itself reveals its author.",
+      "after": "In short, the work itself bears witness to its divine Author.",
+      "reason": "Retain authorial metaphor and explicit divine context."
+    },
+    {
+      "slot": 59,
+      "before": "Such a conclusion cannot possibly be reconciled with our understanding of God's goodness.",
+      "after": "Such a consequence cannot possibly be reconciled with our understanding of God's goodness.",
+      "reason": "The consequence is perishing in ignorance, not merely an argumentative conclusion."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 35,
+      "status": "corrected in classic before modern review"
+    },
+    {
+      "slot": 46,
+      "status": "corrected in classic before modern review"
+    }
+  ],
+  "references": {
+    "existing": 9,
+    "existing_destinations_and_anchors_preserved": true,
+    "explicit_numeric_labels": "Reviewed nine existing labels in scope; no additional explicit numerical label observed.",
+    "unlinked_quotation_candidates": [
+      {
+        "slots": [
+          5
+        ],
+        "reference": "Matt.12.36",
+        "note": "Allusion to accounting for idle words"
+      },
+      {
+        "slots": [
+          21
+        ],
+        "reference": "Eph.2.12",
+        "note": "Quoted phrase"
+      },
+      {
+        "slots": [
+          26
+        ],
+        "reference": "Heb.11.6",
+        "note": "Quoted phrase"
+      },
+      {
+        "slots": [
+          59
+        ],
+        "reference": "Matt.12.26",
+        "note": "Allusion to Satan casting out Satan"
+      },
+      {
+        "slots": [
+          60
+        ],
+        "reference": "John.10.21",
+        "note": "Direct quotation; no printed numerical reference"
+      }
+    ],
+    "action": "Record candidates, do not insert unverified new reference markup in this audit checkpoint."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 999,
+    "whole_chapter_reference_anchors_and_destinations": 186,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 61,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
