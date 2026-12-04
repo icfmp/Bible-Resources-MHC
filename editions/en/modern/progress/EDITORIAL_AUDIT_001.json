@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "status": "production suspended; partial recovery only",
+  "previous_production_head": "bcdbe48cfee115ec90b9f13e5048847146f9f84e",
+  "original_source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "original_source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "source_repair_commit": "32ed5d3264aac3c9d2125ac2fdfc55a92a469d8c",
+  "source_repair_receipt": "sources/cleaned/editorial/SOURCE_REPAIR_AUDIT_001.json",
+  "method": "Methode_generique_traduction_ressources_v3: contextual units, clean source before translation, distinct complete comparative review, reference verification, reversible source repairs and impact assessment",
+  "scope": {
+    "production_chapters": 161,
+    "production_source_words": 771072,
+    "style_pilot_chapters": 2,
+    "style_pilot_source_words": 2298,
+    "cohorts": [
+      {
+        "cohort": 1,
+        "range": "Gen.1–5",
+        "chapters": 5,
+        "source_words": 58856,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 2,
+        "range": "Gen.6–15",
+        "chapters": 10,
+        "source_words": 56265,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 3,
+        "range": "Gen.16–26",
+        "chapters": 11,
+        "source_words": 57304,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 4,
+        "range": "Gen.27–38",
+        "chapters": 12,
+        "source_words": 58503,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 5,
+        "range": "Gen.39–Exod.2",
+        "chapters": 14,
+        "source_words": 59213,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 6,
+        "range": "Exod.3–15",
+        "chapters": 13,
+        "source_words": 59576,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 7,
+        "range": "Exod.16–28",
+        "chapters": 13,
+        "source_words": 56012,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 8,
+        "range": "Exod.29–Lev.2",
+        "chapters": 14,
+        "source_words": 58993,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 9,
+        "range": "Lev.3–17",
+        "chapters": 15,
+        "source_words": 59577,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 10,
+        "range": "Lev.18–Num.2",
+        "chapters": 12,
+        "source_words": 57572,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 11,
+        "range": "Num.3–14",
+        "chapters": 12,
+        "source_words": 59534,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 12,
+        "range": "Num.15–25",
+        "chapters": 11,
+        "source_words": 58941,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 13,
+        "range": "Num.26–Deut.5",
+        "chapters": 16,
+        "source_words": 57890,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      },
+      {
+        "cohort": 14,
+        "range": "Deut.6–8",
+        "chapters": 3,
+        "source_words": 12836,
+        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+      }
+    ]
+  },
+  "findings": [
+    {
+      "scope": "Ps.133–134 style pilot",
+      "evidence": [
+        {
+          "chapter": "Ps.133",
+          "slot": 34,
+          "source": "to engage them to love another",
+          "modern": "Perhaps he wrote this psalm to teach them to love one another."
+        },
+        {
+          "chapter": "Ps.134",
+          "slot": 43,
+          "source": "surely it is a very modest and reasonable to converse with God",
+          "modern": "Surely it is a modest and reasonable thing to speak with God"
+        }
+      ],
+      "finding": "Contextual readings already present before production; source variants unresolved pending historical collation. Pilot style approval is not source certification."
+    },
+    {
+      "scope": "cohort 001, Gen.1",
+      "finding": "Source defects interpreted in modern draft without source-first repair. Existing layout notes attest the practice. Slot 540 is historically attested and not a proven source defect; retain classic reading."
+    },
+    {
+      "scope": "cohorts 001–002",
+      "finding": "115121 words recorded as final reviewed despite review during assembly and pending exhaustive explicit reference audit."
+    },
+    {
+      "scope": "cohorts 003–004",
+      "finding": "Separate exhaustive comparative pass not performed, production continued."
+    },
+    {
+      "scope": "cohorts 005–006",
+      "finding": "Review describes every changed slot, not a complete contextual comparison; recorded final-reviewed words are not certification."
+    },
+    {
+      "scope": "cohort 007",
+      "finding": "Rework of Exod.16 and Exod.17 remains incomplete."
+    },
+    {
+      "scope": "cohorts 008–014",
+      "finding": "Reading previews ceased partway through 008 (6 of 14 generated), none for 009–014. Recent connector-only structural checks are not a full validation."
+    }
+  ],
+  "modern_repairs": [
+    {
+      "chapter": "Gen.1",
+      "before_blob": "6771ae50d7b4792b3febd8cec122560fcd44f989",
+      "after_blob": "561fdf326917658bc630763c1d5c20c5f2ccd1e2",
+      "reference_slots": [
+        "0105",
+        "0742"
+      ],
+      "semantic_slots": [
+        "0048"
+      ]
+    },
+    {
+      "chapter": "Deut.6",
+      "before_blob": "c45b4af3a6ae60588fecb6b9d96135433c2a7d10",
+      "after_blob": "7a631b28ec4352c43d24a91df3bbf773aeb21a6d",
+      "reference_slots": [
+        "0012"
+      ],
+      "semantic_slots": []
+    },
+    {
+      "chapter": "Deut.7",
+      "before_blob": "1b60fcc4fcdbacb38e79804d64e3cccab6fbda22",
+      "after_blob": "4cb37ab4bb10880ec1d04fa8af58ec3c1adf85cf",
+      "reference_slots": [
+        "0002",
+        "0004",
+        "0006",
+        "0008",
+        "0010",
+        "0012",
+        "0014",
+        "0016",
+        "0018",
+        "0020",
+        "0022",
+        "0024",
+        "0026"
+      ],
+      "semantic_slots": []
+    },
+    {
+      "chapter": "Deut.8",
+      "before_blob": "30b6c2f51924f8b04998256060f10ba28ed45715",
+      "after_blob": "7a83cf25b52d3e085ef17f95eb35d02bf034c0e3",
+      "reference_slots": [
+        "0160"
+      ],
+      "semantic_slots": []
+    }
+  ],
+  "already_consistent": [
+    {
+      "chapter": "Exod.16",
+      "slots": [
+        319,
+        336,
+        374
+      ],
+      "note": "Modern wording already reflects verified candidate source repairs."
+    }
+  ],
+  "preview": {
+    "path": "editions/en/modern/review/Gen.1.md",
+    "before_blob": "a5b45dd8c10afeeea234af70aa073d55ebb5040b",
+    "after_blob": "e795adb671d71cd9c3167f5e8776f9541cccb9d6",
+    "method": "Three exact localized substitutions; renderer not rerun. Layout metadata and old receipts remain historical evidence, not current validation."
+  },
+  "unresolved": [
+    "Full semantic audit of all 161 production manuscripts and two pilot manuscripts not performed.",
+    "Historical scan image inspection unavailable; source repair text evidence documented in receipt.",
+    "Unverified suspected transcription defects must not be changed before collation.",
+    "Candidate classic Markdown differs from old pinned OSIS: generate and validate a new clean OSIS baseline, repin source hashes and packet cache, assess downstream impact before integration. No old baseline mutation.",
+    "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
+  ],
+  "next": {
+    "phase": "source-first contextual recovery",
+    "chapter": "Gen.1",
+    "note": "Audit pilot source anomalies separately. Do not resume at Deut.9. Preserve existing drafts where verified; do not assume all drafts are wrong."
+  },
+  "publication": false
+}
