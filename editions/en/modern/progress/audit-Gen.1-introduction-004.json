@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Four complete introductory paragraphs (Bible, Old Testament, Pentateuch, Genesis); two follow-up corrections to preface included separately",
+  "reviewed_slot_range": [
+    256,
+    328
+  ],
+  "source_words_whitespace_count": 947,
+  "source_blob": "c6b9ecf48c3aa3bfcd11c6cdb2dd06808c8f5ed3",
+  "source_repair_commit": "ba2cf33d20478e1e8c583bb6ce0ebddf9c4e250a",
+  "previous_modern_blob": "614fbafeb4965b2c492328b45a6fc75759cc2634",
+  "modern_blob": "f5e360e34bf3825cd5f5dd8998871d11f940c64b",
+  "previous_preview_blob": "493e96b34ba63bd22bf7852cf3815d0ce4161b28",
+  "preview_blob": "eb5144458118695aa2a7a363480212d7c37163c1",
+  "method": "Read all source and target content in complete paragraphs; check claim, distinction, degree, quotations and readability; revise where required. Compare revised phrases within their paragraph. Partial same-editor re-audit, not independent review.",
+  "changes": [
+    {
+      "slot": 8,
+      "before": "in every expression of our devotion and in all our conduct",
+      "after": "in every expression of our devotion and in all our godly conduct",
+      "reason": "Follow-up check of previous preface block: restore 'good' in good conversation."
+    },
+    {
+      "slot": 20,
+      "before": "It is also essential to each of us personally.",
+      "after": "It is also essential that each of us be religious.",
+      "reason": "Follow-up: restore explicit predicate rather than leave it implied."
+    },
+    {
+      "slot": 263,
+      "before": "The great truths of God's law and gospel are",
+      "after": "The great matters of God's law and gospel are",
+      "reason": "Avoid narrowing 'things' to propositions only; retain acts and precepts too."
+    },
+    {
+      "slot": 265,
+      "before": "so that they may be established more certainly, spread farther, endure longer",
+      "after": "so that they may be established with greater certainty, spread farther, and endure longer",
+      "reason": "Contemporary idiom and parallelism; subsequent list continues."
+    },
+    {
+      "slot": 267,
+      "before": "from Moses down to John",
+      "after": "from Moses down to St. John",
+      "reason": "Retain author's designation."
+    },
+    {
+      "slot": 267,
+      "before": "Each part was good, but all together they are very good.",
+      "after": "Each part was good, but all together they were very good.",
+      "reason": "Restore Genesis 1 allusion and tense."
+    },
+    {
+      "slot": 274,
+      "before": "the deeds and memorials of the church",
+      "after": "the deeds and records of the church",
+      "reason": "Use current sense of historical monuments."
+    },
+    {
+      "slot": 274,
+      "before": "the events concerning that distinct community",
+      "after": "the events concerning that community set apart",
+      "reason": "Retain the sense of distinction and special status."
+    },
+    {
+      "slot": 282,
+      "before": "in a covenantal relationship and derived its force from the intended death of the great testator",
+      "after": "in terms of a covenant and derived its force from the planned death of the great testator",
+      "reason": "Clarify federal language without losing testament/covenant wordplay."
+    },
+    {
+      "slot": 302,
+      "before": "Sacred Writings,",
+      "after": "Hagiographa (Sacred Writings),",
+      "reason": "Restore technical term used by the author, with its gloss."
+    },
+    {
+      "slot": 303,
+      "before": "these books were the ",
+      "after": "these books are the ",
+      "reason": "Restore authorial present tense."
+    },
+    {
+      "slot": 309,
+      "before": "the most ancient writings now in existence",
+      "after": "the oldest writings still in existence",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 309,
+      "before": "a satisfying account of the earliest events.",
+      "after": "a satisfactory account of the most ancient things.",
+      "reason": "Preserve the broader scope, not events alone."
+    },
+    {
+      "slot": 312,
+      "before": "so he fashioned the far more excellent and enduring structure of this book",
+      "after": "so he fashioned the more excellent and enduring structure of this book",
+      "reason": "Remove unsupported intensifier."
+    },
+    {
+      "slot": 312,
+      "before": "our certainty about the events recorded here",
+      "after": "our certainty about what is recorded here",
+      "reason": "Preserve the broader scope of authorial claim."
+    },
+    {
+      "slot": 318,
+      "before": "the founding of the church and its condition in its earliest days",
+      "after": "the planting of the church and its condition in its earliest days",
+      "reason": "Retain the author's image and theological idiom."
+    }
+  ],
+  "source_repairs": [],
+  "source_witness": {
+    "url": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis",
+    "status": "Textual comparison of four introduction paragraphs. No new confirmed transmission errors; 1828 edition prints Greek in Greek script, whereas accepted digital edition uses transliteration. Retained accepted reading and restored the technical term Hagiographa in modern manuscript. 1828 also prints enumerated introduction and distinct title, not automatically restored in classic."
+  },
+  "references": {
+    "existing": [
+      {
+        "slot": 266,
+        "label": "Hos. viii. 12",
+        "destination": "Hos.8.12"
+      },
+      {
+        "slot": 270,
+        "label": "2 Pet. i. 19",
+        "destination": "2Pet.1.19"
+      },
+      {
+        "slot": 285,
+        "label": "Rev. xiii. 8",
+        "destination": "Rev.13.8"
+      },
+      {
+        "slot": 291,
+        "label": "2 Cor. iii. 9",
+        "destination": "2Cor.3.9"
+      },
+      {
+        "slot": 308,
+        "label": "Exod. xvii. 14",
+        "destination": "Exod.17.14"
+      },
+      {
+        "slot": 321,
+        "label": "Matt. i. 1",
+        "destination": "Matt.1.1"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "explicit_numeric_labels": "Reviewed existing labels in scope; no additional explicit numerical label observed in accepted source.",
+    "unlinked_quotation_candidates": [
+      {
+        "slots": [
+          265
+        ],
+        "reference": "Luke.19.42",
+        "note": "Things belonging to our peace"
+      },
+      {
+        "slots": [
+          267
+        ],
+        "reference": "Gen.1.31",
+        "note": "All creation very good"
+      },
+      {
+        "slots": [
+          290
+        ],
+        "reference": "Heb.7.19",
+        "note": "Better hope"
+      },
+      {
+        "slots": [
+          295
+        ],
+        "reference": "Deut.18.15",
+        "note": "Great Prophet; possible Acts.3.22 allusion"
+      },
+      {
+        "slots": [
+          295,
+          296,
+          298,
+          300
+        ],
+        "reference": "Luke.24.44",
+        "note": "Law, prophets and psalms"
+      },
+      {
+        "slots": [
+          309
+        ],
+        "reference": "Exod.31.18",
+        "note": "Writing the tablets; other parallel references possible"
+      },
+      {
+        "slots": [
+          312
+        ],
+        "reference": "Exod.25.40",
+        "note": "Pattern shown on mountain; cf. Heb.8.5"
+      },
+      {
+        "slots": [
+          318
+        ],
+        "reference": "1Tim.1.4",
+        "note": "Endless genealogies"
+      },
+      {
+        "slots": [
+          328
+        ],
+        "reference": "Ps.119.18",
+        "note": "Open our eyes; author adapts to law and gospel"
+      }
+    ],
+    "action": "Retain existing reference identities; record unlinked candidates for separate reference decisions."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 999,
+    "whole_chapter_reference_anchors_and_destinations": 186,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 329,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
