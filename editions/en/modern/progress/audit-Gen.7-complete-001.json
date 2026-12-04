@@ -1,0 +1,747 @@
+{
+  "schema": 1,
+  "cohort": "recovery-002",
+  "chapter": "Gen.7",
+  "scope": "Entire Genesis 7",
+  "reviewed_slot_range": [
+    1,
+    396
+  ],
+  "source_words_whitespace_count": 6498,
+  "source_blob": "9913adc892e821608f8e44358eefe264f8c2089c",
+  "previous_modern_blob": "e14a39b4b4ea126a77469f956bc0422b4955fee3",
+  "modern_blob": "3db2d173494bf1b18b8f896501aad4c1dc0b10c8",
+  "previous_preview_blob": "5fff573fcc65f0abe1e1a98707a9ba040923779b",
+  "preview_blob": "b44005073603a3a672ce1685328f2f3d5987da9d",
+  "method": "Compared all source and target passages from previous review, reread complete preview, corrected specific semantic, theological and idiomatic departures. One classic repair corroborated by 1828 page transcription before revising modern.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "laughed at him for his pains",
+      "after": "laughed at him for all his trouble",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 1,
+      "before": "Here we see what the outcome was, the outcome of his concern and their carelessness.",
+      "after": "Here we see the outcome of his concern and of their carelessness.",
+      "reason": "Clarify contrasting outcomes."
+    },
+    {
+      "slot": 15,
+      "before": "an account repeated in",
+      "after": "an account repeated in ",
+      "reason": "Restore reference spacing."
+    },
+    {
+      "slot": 40,
+      "before": "to preserve their offspring alive",
+      "after": "to keep their offspring alive",
+      "reason": "Idiomatic rendering of preserve alive."
+    },
+    {
+      "slot": 54,
+      "before": "for this is everything to the comfort of every condition.",
+      "after": "for his presence is what makes any situation comforting.",
+      "reason": "Retain decisive role of divine presence."
+    },
+    {
+      "slot": 54,
+      "before": "Whatever we do in obedience to God's command and in faith, we ourselves will certainly have the comfort of, sooner or later.",
+      "after": "Whatever we do in obedience to God's command and in faith will certainly bring us comfort sooner or later.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 54,
+      "before": "a mixture of bad and good in the best societies on earth",
+      "after": "a mixture of bad and good people in the best communities on earth",
+      "reason": "Clarify society in context."
+    },
+    {
+      "slot": 57,
+      "before": "but its power by which they show themselves approved by God",
+      "after": "but its power by which they demonstrate their integrity before God",
+      "reason": "Avoid implying mere appearance before God."
+    },
+    {
+      "slot": 66,
+      "before": "God considers our happiness more than we do ourselves",
+      "after": "God takes more thought for our happiness than we do ourselves",
+      "reason": "Historical sense of consults."
+    },
+    {
+      "slot": 66,
+      "before": "the old world was very provoking",
+      "after": "the old world had greatly provoked him",
+      "reason": "Clarify object of offense."
+    },
+    {
+      "slot": 69,
+      "before": "are still propagated",
+      "after": "continue to reproduce",
+      "reason": "Modern idiom."
+    },
+    {
+      "slot": 77,
+      "before": "that punishment is his unusual work",
+      "after": "that punishment is his strange work",
+      "reason": "Preserve Isaiah 28:21 allusion."
+    },
+    {
+      "slot": 77,
+      "before": "these seven days were wasted after all the rest",
+      "after": "they squandered these seven days just as they had squandered all the rest",
+      "reason": "Restore frivolous agency."
+    },
+    {
+      "slot": 101,
+      "before": "he walked by faith and not by sight",
+      "after": "he walked by faith and not by his senses",
+      "reason": "Preserve Henry's wording rather than harmonize with 2 Cor. 5:7."
+    },
+    {
+      "slot": 101,
+      "before": "for from the beginning of this new world it was not so",
+      "after": "for it was not so at the beginning of this new world",
+      "reason": "Natural phrasing."
+    },
+    {
+      "slot": 105,
+      "before": "man had become more brutish than the animals themselves",
+      "after": "human beings had become more beastlike than the animals themselves",
+      "reason": "Retain rhetorical contrast."
+    },
+    {
+      "slot": 113,
+      "before": "Saints are of greater account with God than princes.",
+      "after": "God values saints more highly than princes.",
+      "reason": "Historical sense of account."
+    },
+    {
+      "slot": 119,
+      "before": "Sometimes God exercises his old servants with extraordinary trials of obedient patience.",
+      "after": "Sometimes God puts his aged servants through extraordinary trials that test their patient obedience.",
+      "reason": "Contemporary phrasing."
+    },
+    {
+      "slot": 139,
+      "before": "What had already been made to be, in the ordinary course of providence, blessings to the earth were now, by an extraordinary act of divine power, made its ruin.",
+      "after": "The waters already created to bless the earth in the ordinary course of providence now became its ruin through an extraordinary act of divine power.",
+      "reason": "Clarify sentence subject."
+    },
+    {
+      "slot": 141,
+      "before": "the earth contained within it those waters",
+      "after": "the earth held those waters in its depths",
+      "reason": "Preserve interior image, corrected classic possessive."
+    },
+    {
+      "slot": 161,
+      "before": "waterspouts,",
+      "after": "torrents,",
+      "reason": "Context describes streams of rain, not rotating columns of water."
+    },
+    {
+      "slot": 172,
+      "before": "divine power brought in fresh supplies",
+      "after": "divine power brought in fresh reinforcements",
+      "reason": "Restore military metaphor."
+    },
+    {
+      "slot": 178,
+      "before": "it came effectively.",
+      "after": "it accomplished its purpose.",
+      "reason": "Natural expression."
+    },
+    {
+      "slot": 186,
+      "before": "when they come against sinners with his commission",
+      "after": "when he commissions them to come against sinners",
+      "reason": "Clarify agency."
+    },
+    {
+      "slot": 205,
+      "before": "whose faith and obedience shone so brightly in this, by which he obtained a good report, and who in this appeared so great a favorite of heaven and so great a blessing to this earth.",
+      "after": "whose faith and obedience shone so brightly in this. Through them he received a good testimony, and here he was shown to be so highly favored by heaven and such a great blessing to the earth.",
+      "reason": "Natural syntax and Hebrews 11:2 echo."
+    },
+    {
+      "slot": 210,
+      "before": "A life remarkably protected",
+      "after": "A life preserved in a remarkable way",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 221,
+      "before": "a very distinguishing care",
+      "after": "a very special care that set him apart",
+      "reason": "Clarify distinguishing grace."
+    },
+    {
+      "slot": 232,
+      "before": "both in sufferings and in services",
+      "after": "both in suffering and in serving",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 239,
+      "before": "it is not in our own keeping but in the Mediator's hand.",
+      "after": "our salvation is not in our own keeping but in the Mediator's hand.",
+      "reason": "Clarify antecedent."
+    },
+    {
+      "slot": 258,
+      "before": "The profane world, which did not believe it would come, probably flattered themselves when it came with hopes that it would soon decrease and never reach an extreme.",
+      "after": "The ungodly people of the world, who did not believe it would come, probably reassured themselves when it came with the hope that it would soon subside and never become overwhelming.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 259,
+      "before": "but to make sure of the work, so that none might escape",
+      "after": "but, to ensure the destruction was complete and no one escaped",
+      "reason": "Clarify idiom."
+    },
+    {
+      "slot": 264,
+      "before": "in whatever they deal proudly, he is above them",
+      "after": "however proudly they act, he is above them",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 272,
+      "before": "nothing was of avail to a man but the ",
+      "after": "nothing could help anyone except the ",
+      "reason": "Contemporary phrasing."
+    },
+    {
+      "slot": 295,
+      "before": "sanctified afflictions advance us spiritually",
+      "after": "afflictions sanctified by God raise us spiritually",
+      "reason": "Preserve upward metaphor."
+    },
+    {
+      "slot": 336,
+      "before": "so they multiplied for humanity when it multiplied",
+      "after": "so they were multiplied for humanity as humanity multiplied",
+      "reason": "Restore passive agency."
+    },
+    {
+      "slot": 354,
+      "before": "what they had so long made their amusement may be their safety",
+      "after": "what they had mocked for so long might now be their refuge",
+      "reason": "Restore derision."
+    },
+    {
+      "slot": 354,
+      "before": "hope to manage there for themselves",
+      "after": "hope to fend for themselves there",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 356,
+      "before": "I have, many times, to little purpose.",
+      "after": "I have, many times, with little effect.",
+      "reason": "Contemporary sense of purpose."
+    },
+    {
+      "slot": 360,
+      "before": "Neither rising high in outward profession nor claiming a relationship with good people",
+      "after": "Neither attaining a high standing in outward religious profession nor claiming a relationship with good people",
+      "reason": "Clarify religious profession."
+    },
+    {
+      "slot": 390,
+      "before": "his prayers return into his own bosom",
+      "after": "his prayers return to him",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 394,
+      "before": "A mark of honor will be set upon intercessors.",
+      "after": "Intercessors will receive a mark of honor.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 394,
+      "before": "Yet he only lives. Noah remains alive, and this is all.",
+      "after": "Yet he merely survives. Noah remains alive, and that is all.",
+      "reason": "Restore distinction between survival and comfort."
+    },
+    {
+      "slot": 396,
+      "before": "when devastating judgments are abroad",
+      "after": "when devastating judgments are sweeping through the land",
+      "reason": "Current meaning of abroad."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_007_TRANSCRIPTION_001.json",
+      "slot": 141
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 384,
+      "reading": "thousands falling on his right hand and ten thousands on his left",
+      "status": "1828 transcription attests reading; retain, do not harmonize"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "2 Pet. iii. 6, 7",
+        "destination": "2Pet.3.6-2Pet.3.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1",
+        "destination": "Gen.7.1"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 2, 3",
+        "destination": "Gen.7.2-Gen.7.3"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 4",
+        "destination": "Gen.7.4"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 5",
+        "destination": "Gen.7.5"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 6, 7",
+        "destination": "Gen.7.6-Gen.7.7"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 8, 9",
+        "destination": "Gen.7.8-Gen.7.9"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 13-16",
+        "destination": "Gen.7.13-Gen.7.16"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 10",
+        "destination": "Gen.7.10"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 11, 12",
+        "destination": "Gen.7.11-Gen.7.12"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 17-20",
+        "destination": "Gen.7.17-Gen.7.20"
+      },
+      {
+        "slot": 24,
+        "label": "ver. 21-23",
+        "destination": "Gen.7.21-Gen.7.23"
+      },
+      {
+        "slot": 26,
+        "label": "ver. 24",
+        "destination": "Gen.7.24"
+      },
+      {
+        "slot": 44,
+        "label": "v. 1",
+        "destination": "Gen.7.1"
+      },
+      {
+        "slot": 63,
+        "label": "v. 2, 3",
+        "destination": "Gen.7.2-Gen.7.3"
+      },
+      {
+        "slot": 68,
+        "label": "1 Cor. ix. 9",
+        "destination": "1Cor.9.9"
+      },
+      {
+        "slot": 70,
+        "label": "ch. viii. 20",
+        "destination": "Gen.8.20"
+      },
+      {
+        "slot": 74,
+        "label": "v. 4",
+        "destination": "Gen.7.4"
+      },
+      {
+        "slot": 102,
+        "label": "Matt. xix. 4",
+        "destination": "Matt.19.4"
+      },
+      {
+        "slot": 104,
+        "label": "8",
+        "destination": "Matt.19.8"
+      },
+      {
+        "slot": 106,
+        "label": "Isa. i. 3",
+        "destination": "Isa.1.3"
+      },
+      {
+        "slot": 118,
+        "label": "2 Kings xxii. 20",
+        "destination": "2Kgs.22.20"
+      },
+      {
+        "slot": 125,
+        "label": "ch. xix. 22",
+        "destination": "Gen.19.22"
+      },
+      {
+        "slot": 129,
+        "label": "Rev. vii. 3",
+        "destination": "Rev.7.3"
+      },
+      {
+        "slot": 132,
+        "label": "Isa. lvii. 1",
+        "destination": "Isa.57.1"
+      },
+      {
+        "slot": 135,
+        "label": "Isa. xxvi. 20, 21",
+        "destination": "Isa.26.20-Isa.26.21"
+      },
+      {
+        "slot": 140,
+        "label": "Ps. xxxiii. 7",
+        "destination": "Ps.33.7"
+      },
+      {
+        "slot": 148,
+        "label": "Ps. civ. 9",
+        "destination": "Ps.104.9"
+      },
+      {
+        "slot": 150,
+        "label": "Job xxxviii. 9-11",
+        "destination": "Job.38.9-Job.38.11"
+      },
+      {
+        "slot": 152,
+        "label": "ch. i. 9",
+        "destination": "Gen.1.9"
+      },
+      {
+        "slot": 159,
+        "label": "Job xxxviii. 22, 23",
+        "destination": "Job.38.22-Job.38.23"
+      },
+      {
+        "slot": 165,
+        "label": "Job xxvi. 8",
+        "destination": "Job.26.8"
+      },
+      {
+        "slot": 171,
+        "label": "Job xxxvii. 11",
+        "destination": "Job.37.11"
+      },
+      {
+        "slot": 175,
+        "label": "v. 12",
+        "destination": "Gen.7.12"
+      },
+      {
+        "slot": 182,
+        "label": "Job xxxvii. 12, 13",
+        "destination": "Job.37.12-Job.37.13"
+      },
+      {
+        "slot": 185,
+        "label": "Ps. lxix. 22",
+        "destination": "Ps.69.22"
+      },
+      {
+        "slot": 187,
+        "label": "Job xx. 27",
+        "destination": "Job.20.27"
+      },
+      {
+        "slot": 190,
+        "label": "Isa. viii. 21, 22",
+        "destination": "Isa.8.21-Isa.8.22"
+      },
+      {
+        "slot": 192,
+        "label": "2 Pet. iii. 6, 7",
+        "destination": "2Pet.3.6-2Pet.3.7"
+      },
+      {
+        "slot": 209,
+        "label": "ch. i. 21-25",
+        "destination": "Gen.1.21-Gen.1.25"
+      },
+      {
+        "slot": 216,
+        "label": "Isa. xi. 6, 7",
+        "destination": "Isa.11.6-Isa.11.7"
+      },
+      {
+        "slot": 220,
+        "label": "v. 16",
+        "destination": "Gen.7.16"
+      },
+      {
+        "slot": 227,
+        "label": "Mal. iii. 17",
+        "destination": "Mal.3.17"
+      },
+      {
+        "slot": 231,
+        "label": "1 Pet. iii. 20, 21",
+        "destination": "1Pet.3.20-1Pet.3.21"
+      },
+      {
+        "slot": 235,
+        "label": "1 Cor. vii. 16",
+        "destination": "1Cor.7.16"
+      },
+      {
+        "slot": 238,
+        "label": "1 Pet. i. 5",
+        "destination": "1Pet.1.5"
+      },
+      {
+        "slot": 242,
+        "label": "Luke xiii. 25",
+        "destination": "Luke.13.25"
+      },
+      {
+        "slot": 257,
+        "label": "v. 17",
+        "destination": "Gen.7.17"
+      },
+      {
+        "slot": 263,
+        "label": "Jer. iii. 23",
+        "destination": "Jer.3.23"
+      },
+      {
+        "slot": 265,
+        "label": "Job xii. 15",
+        "destination": "Job.12.15"
+      },
+      {
+        "slot": 269,
+        "label": "Isa. xxviii. 17",
+        "destination": "Isa.28.17"
+      },
+      {
+        "slot": 271,
+        "label": "Rev. vi. 16",
+        "destination": "Rev.6.16"
+      },
+      {
+        "slot": 274,
+        "label": "Isa. liv. 10",
+        "destination": "Isa.54.10"
+      },
+      {
+        "slot": 276,
+        "label": "Jer. xlix. 16",
+        "destination": "Jer.49.16"
+      },
+      {
+        "slot": 278,
+        "label": "Obad. 3, 4",
+        "destination": "Obad.1.3-Obad.1.4"
+      },
+      {
+        "slot": 281,
+        "label": "Ps. xxi. 8",
+        "destination": "Ps.21.8"
+      },
+      {
+        "slot": 286,
+        "label": "Job xxviii. 25",
+        "destination": "Job.28.25"
+      },
+      {
+        "slot": 291,
+        "label": "v. 17",
+        "destination": "Gen.7.17"
+      },
+      {
+        "slot": 294,
+        "label": "v. 18",
+        "destination": "Gen.7.18"
+      },
+      {
+        "slot": 317,
+        "label": "Ps. xlvi. 8",
+        "destination": "Ps.46.8"
+      },
+      {
+        "slot": 319,
+        "label": "Rev. vi. 7, 8",
+        "destination": "Rev.6.7-Rev.6.8"
+      },
+      {
+        "slot": 323,
+        "label": "v. 21",
+        "destination": "Gen.7.21"
+      },
+      {
+        "slot": 326,
+        "label": "v. 22",
+        "destination": "Gen.7.22"
+      },
+      {
+        "slot": 329,
+        "label": "v. 23",
+        "destination": "Gen.7.23"
+      },
+      {
+        "slot": 335,
+        "label": "Rom. viii. 21, 22",
+        "destination": "Rom.8.21-Rom.8.22"
+      },
+      {
+        "slot": 337,
+        "label": "Exod. xxiii. 29",
+        "destination": "Exod.23.29"
+      },
+      {
+        "slot": 343,
+        "label": "v. 21",
+        "destination": "Gen.7.21"
+      },
+      {
+        "slot": 345,
+        "label": "v. 23",
+        "destination": "Gen.7.23"
+      },
+      {
+        "slot": 349,
+        "label": "Luke xvii. 26, 27",
+        "destination": "Luke.17.26-Luke.17.27"
+      },
+      {
+        "slot": 353,
+        "label": "1 Sam. xxx. 16, 17",
+        "destination": "1Sam.30.16-1Sam.30.17"
+      },
+      {
+        "slot": 359,
+        "label": "Prov. i. 24, 25",
+        "destination": "Prov.1.24-Prov.1.25"
+      },
+      {
+        "slot": 361,
+        "label": "Matt. vii. 22",
+        "destination": "Matt.7.22"
+      },
+      {
+        "slot": 363,
+        "label": "xxv. 8, 9",
+        "destination": "Matt.25.8-Matt.25.9"
+      },
+      {
+        "slot": 365,
+        "label": "Isa. x. 3",
+        "destination": "Isa.10.3"
+      },
+      {
+        "slot": 374,
+        "label": "2 Pet. ii. 5",
+        "destination": "2Pet.2.5"
+      },
+      {
+        "slot": 376,
+        "label": "Job xxii. 15, 16",
+        "destination": "Job.22.15-Job.22.16"
+      },
+      {
+        "slot": 383,
+        "label": "v. 23",
+        "destination": "Gen.7.23"
+      },
+      {
+        "slot": 386,
+        "label": "Ps. xci. 7, 8",
+        "destination": "Ps.91.7-Ps.91.8"
+      },
+      {
+        "slot": 389,
+        "label": "Ps. xxxii. 6",
+        "destination": "Ps.32.6"
+      },
+      {
+        "slot": 391,
+        "label": "Ezek. xiv. 14",
+        "destination": "Ezek.14.14"
+      },
+      {
+        "slot": 395,
+        "label": "Jer. xlv. 4, 5",
+        "destination": "Jer.45.4-Jer.45.5"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      "2Tim.2.19",
+      "2Tim.3.5",
+      "Heb.11.2",
+      "Rev.18.4",
+      "Job.35.11",
+      "Ps.145.9",
+      "Isa.28.21",
+      "Ezek.12.27",
+      "Luke.19.42",
+      "Heb.3.13",
+      "2Cor.5.7",
+      "Acts.18.6",
+      "Ps.112.6",
+      "1Kgs.20.11",
+      "Rev.3.7",
+      "Matt.7.7",
+      "Exod.18.11",
+      "2Cor.2.16",
+      "2Cor.1.5",
+      "2Sam.24.17",
+      "Rev.4.11",
+      "Jer.6.14",
+      "Heb.12.17",
+      "Luke.13.26",
+      "Heb.10.31",
+      "Nah.1.6",
+      "Jer.2.19",
+      "Prov.11.21",
+      "Ps.35.13"
+    ],
+    "action": "No new links inserted; explicit references checked in context, allusions remain candidates."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 396,
+    "whole_chapter_reference_anchors_and_destinations": 81,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "contextual comparison complete; independent acceptance pending",
+  "next": {
+    "chapter": "Gen.8",
+    "slot": 1,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
