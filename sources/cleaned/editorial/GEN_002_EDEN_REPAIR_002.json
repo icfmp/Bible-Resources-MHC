@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "chapter": "Gen.2",
+  "slot": 207,
+  "before": "We may well suppose to have been",
+  "after": "We may well suppose it to have been",
+  "reason": "Restore omitted object pronoun attested by the validated historical page transcription (1828, printed p.32).",
+  "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/64",
+  "verification": "historical transcription; direct facsimile inspection pending",
+  "previous_source_blob": "a7c422ed78f08d653228d70f23180bb8894b273a",
+  "source_blob": "a797e0390d3bb5092fed5c2aa96f7586ec30550f",
+  "publication": false
+}
