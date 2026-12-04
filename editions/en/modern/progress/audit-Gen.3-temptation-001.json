@@ -1,0 +1,442 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.3",
+  "scope": "Chapter outline and complete exposition of Genesis 3:1–5",
+  "reviewed_slot_range": [
+    1,
+    143
+  ],
+  "source_words_whitespace_count": 3542,
+  "source_blob": "57755bb639bcd6ef8c89d33bd05faff7c20b7ded",
+  "source_repair_commit": "24f938916167c82fa88629227e0bf205abda39ee",
+  "previous_modern_blob": "fc7168ac500f602e1a0b7e2ceb6e158932253ccc",
+  "modern_blob": "3f2a2e74ad6a7b9fa741d3d2e790adde51f8fef1",
+  "previous_preview_blob": "45205b19acb23f09c617d112d72ce065f2371d78",
+  "preview_blob": "d077e8186d16428041cc4c90c64727ddfd54dde6",
+  "method": "Read all paired source/target passages through the temptation exposition and inspected the full current preview for that scope. Revise departures from authorial meaning and idiomatic contemporary English; preserve adequate existing paragraphs. Three candidate source corrections committed first, supported by 1828 page transcriptions.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "its beauty stained.",
+      "after": "its beauty stained and tarnished.",
+      "reason": "Restore paired descriptions of creation."
+    },
+    {
+      "slot": 1,
+      "before": "We are all intimately concerned in it; let us not hear it merely as a story. The substance of the chapter is given in",
+      "after": "It concerns all of us very closely; let us not treat it as just another story. The substance of the chapter is given in ",
+      "reason": "Natural modern wording and space before reference."
+    },
+    {
+      "slot": 17,
+      "before": "they and all their fallen, guilty descendants",
+      "after": "they and all their fallen and guilty offspring",
+      "reason": "Keep the lineage and both qualities."
+    },
+    {
+      "slot": 24,
+      "before": "Has God really said that you must not eat from every tree in the garden?",
+      "after": "So, has God really said that you must not eat from every tree in the garden?",
+      "reason": "Retain discourse particle explained by Henry below."
+    },
+    {
+      "slot": 33,
+      "before": "Here is the account of the temptation with which Satan attacked our first parents to draw them into sin, and which proved fatal to them.",
+      "after": "Here is the account of the temptation by which Satan attacked our first parents to draw them into sin. It proved fatal to them.",
+      "reason": "Natural sentence rhythm."
+    },
+    {
+      "slot": 37,
+      "before": "a malignant spirit, created as an angel of light and a close attendant upon God's throne, but through sin fallen from his original state and in rebellion against God's royal authority and dignity.",
+      "after": "a malicious spirit, created as an angel of light and an attendant in the immediate presence of God's throne, but fallen through sin from his original state and now in rebellion against God's royal authority and dignity.",
+      "reason": "Preserve malignity and immediate attendance."
+    },
+    {
+      "slot": 37,
+      "before": "he became an adversary;",
+      "after": "he became a Satan, an adversary;",
+      "reason": "Restore author's name wordplay."
+    },
+    {
+      "slot": 39,
+      "before": "the great author of mischief",
+      "after": "the great maker of trouble",
+      "reason": "Historical sense of mischief."
+    },
+    {
+      "slot": 40,
+      "before": "(as some think the serpents were that we read about in",
+      "after": "(as some think was the case with the serpents we read about in",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 42,
+      "before": "a spotted, variegated skin, and at that time it went upright.",
+      "after": "a mottled skin, and at that time it moved upright.",
+      "reason": "Contemporary terms preserving appearance."
+    },
+    {
+      "slot": 44,
+      "before": "in securing itself after doing it",
+      "after": "in protecting itself afterward",
+      "reason": "Natural idiom."
+    },
+    {
+      "slot": 44,
+      "before": "he retains an angel's intelligence and is wise in doing evil.",
+      "after": "he retains an angel's shrewdness and is wise in doing evil.",
+      "reason": "Sagacity means practical shrewdness."
+    },
+    {
+      "slot": 44,
+      "before": "Nothing serves the devil and his interests more than intelligence without holiness.",
+      "after": "Nothing serves the devil and his interests more than cunning that has not been sanctified.",
+      "reason": "Restore subtlety and sanctification."
+    },
+    {
+      "slot": 44,
+      "before": "though afterwards she may have suspected something was wrong.",
+      "after": "though later she may have suspected something was wrong.",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 45,
+      "before": "Though perfect in her kind, we may suppose her inferior to Adam",
+      "after": "Though perfect as a woman, we may suppose that she was inferior to Adam",
+      "reason": "Make qualification explicit without changing authorial view."
+    },
+    {
+      "slot": 45,
+      "before": "therefore might more easily be persuaded to disbelieve it.",
+      "after": "therefore might more easily be persuaded to doubt its authority.",
+      "reason": "Discredit in context concerns credibility of command."
+    },
+    {
+      "slot": 45,
+      "before": "while the fellowship of believers contributes much to their strength and safety.",
+      "after": "while the communion of saints contributes greatly to their strength and safety.",
+      "reason": "Restore established theological term."
+    },
+    {
+      "slot": 48,
+      "before": "those who have the greatest interest in us and influence over us.",
+      "after": "those who have the closest ties to us and the most influence over us.",
+      "reason": "Clarify relational interest."
+    },
+    {
+      "slot": 66,
+      "before": "their worldly reasoning",
+      "after": "their reasoning according to the flesh",
+      "reason": "Retain carnal contrast."
+    },
+    {
+      "slot": 75,
+      "before": "Has God really said that you must not eat?",
+      "after": "So, has God really said that you must not eat?",
+      "reason": "Preserve discourse particle under discussion."
+    },
+    {
+      "slot": 76,
+      "before": "The first word suggests something previously said to which this question was connected,",
+      "after": "The opening word suggests that something had been said before, and that this question was connected to it,",
+      "reason": "Clearer explanation."
+    },
+    {
+      "slot": 76,
+      "before": "Those who would be safe need to be on their guard and reluctant to converse with the tempter.",
+      "after": "Those who want to be safe need to be on their guard and wary of talking with the tempter.",
+      "reason": "Natural modern syntax."
+    },
+    {
+      "slot": 80,
+      "before": "Has God said, \"You must not lie, misuse his name, or get drunk,\" and so on? Yes, I am sure he has, and it is well said. By his grace I will abide by it, whatever the tempter suggests to the contrary.",
+      "after": "Has God said, \"You must not lie, take his name in vain, or get drunk,\" and so on? \"Yes, I am sure he has, and it is well said. By his grace I will abide by it, whatever the tempter suggests to the contrary.\"",
+      "reason": "Restore quoted response and recognizable biblical expression."
+    },
+    {
+      "slot": 89,
+      "before": "She was wise to notice the freedom God had granted them",
+      "after": "She was wise to recognize the freedom God had granted them",
+      "reason": "Natural contemporary expression."
+    },
+    {
+      "slot": 105,
+      "before": "in direct contradiction to what God had said.",
+      "after": " in direct contradiction to what God had said.",
+      "reason": "Restore boundary space after quotation."
+    },
+    {
+      "slot": 105,
+      "before": "by degrees makes them atheists.",
+      "after": "gradually makes them atheists.",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 113,
+      "before": "He had broken the law of his creation",
+      "after": "He had broken the law under which he was created",
+      "reason": "Clarify relation to created state."
+    },
+    {
+      "slot": 115,
+      "before": "The hope of escaping punishment is a great support to all wickedness and persistence in it without repentance.",
+      "after": "The hope of escaping punishment greatly encourages all kinds of wickedness and persistence in them without repentance.",
+      "reason": "Natural English retaining impenitence."
+    },
+    {
+      "slot": 121,
+      "before": "He not only undertakes that they will lose nothing, thus binding himself to save them from harm; he also promises that, if they are foolish enough to rely on the guarantee of one who has himself become bankrupt, they will gain beyond all description.",
+      "after": "He not only guarantees that they will lose nothing, binding himself to save them from harm; he also promises that, if they are foolish enough to rely on the guarantee of someone who has himself become bankrupt, they will gain beyond all description.",
+      "reason": "Clarify guarantee and bankruptcy metaphor."
+    },
+    {
+      "slot": 124,
+      "before": "their present sight were dim and short",
+      "after": "they were now dim-sighted and short-sighted",
+      "reason": "Preserve two visual descriptions."
+    },
+    {
+      "slot": 130,
+      "before": "It would also give an experiential knowledge of good and evil",
+      "after": "It would also give a firsthand knowledge of good and evil",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 130,
+      "before": "the natures, kinds, and origins of good and evil",
+      "after": "the nature, kinds, and origins of good and evil",
+      "reason": "Natural phrasing."
+    },
+    {
+      "slot": 134,
+      "before": "No circumstances will of themselves bring contentment unless the mind is brought to be content.",
+      "after": "No circumstances can bring contentment by themselves unless the mind is brought to be content.",
+      "reason": "Current syntax."
+    },
+    {
+      "slot": 137,
+      "before": "ambition",
+      "after": "ambition to rise higher",
+      "reason": "Restore preferment."
+    },
+    {
+      "slot": 143,
+      "before": "as though he hated the work of his own hands and would not have those he made be happy.",
+      "after": "as though he hated the work of his own hands and did not want those he made to be happy.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 143,
+      "before": "suggesting harsh thoughts about God and false hopes of benefit and advantage through sin.",
+      "after": "suggesting unfavorable thoughts about God and false hopes of benefit and advantage through sin.",
+      "reason": "Clarify hard thoughts."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 66,
+      "status": "historical transcription corroborates candidate classic repair; modern already conveyed corrected reading"
+    },
+    {
+      "slot": 80,
+      "status": "historical transcription corroborates candidate classic repair; modern already conveyed corrected reading"
+    },
+    {
+      "slot": 89,
+      "status": "historical transcription corroborates candidate classic repair; modern already conveyed corrected reading"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "Rom. v. 12",
+        "destination": "Rom.5.12"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1-5",
+        "destination": "Gen.3.1-Gen.3.5"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 6-8",
+        "destination": "Gen.3.6-Gen.3.8"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 9, 10",
+        "destination": "Gen.3.9-Gen.3.10"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 11-13",
+        "destination": "Gen.3.11-Gen.3.13"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 14-19",
+        "destination": "Gen.3.14-Gen.3.19"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 20, 21",
+        "destination": "Gen.3.20-Gen.3.21"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 22-24",
+        "destination": "Gen.3.22-Gen.3.24"
+      },
+      {
+        "slot": 36,
+        "label": "Rev. xii. 9",
+        "destination": "Rev.12.9"
+      },
+      {
+        "slot": 38,
+        "label": "Rev. ii. 14",
+        "destination": "Rev.2.14"
+      },
+      {
+        "slot": 41,
+        "label": "Exod. vii. 12",
+        "destination": "Exod.7.12"
+      },
+      {
+        "slot": 43,
+        "label": "Isa. xiv. 29",
+        "destination": "Isa.14.29"
+      },
+      {
+        "slot": 47,
+        "label": "Prov. iv. 15",
+        "destination": "Prov.4.15"
+      },
+      {
+        "slot": 52,
+        "label": "2 Cor. ii. 11",
+        "destination": "2Cor.2.11"
+      },
+      {
+        "slot": 56,
+        "label": "Rev. ii. 24",
+        "destination": "Rev.2.24"
+      },
+      {
+        "slot": 59,
+        "label": "Eph. vi. 11",
+        "destination": "Eph.6.11"
+      },
+      {
+        "slot": 61,
+        "label": "Matt. iv",
+        "destination": "Matt.4.1-Matt.4.11"
+      },
+      {
+        "slot": 67,
+        "label": "v. 1",
+        "destination": "Gen.3.1"
+      },
+      {
+        "slot": 69,
+        "label": "v. 4",
+        "destination": "Gen.3.4"
+      },
+      {
+        "slot": 71,
+        "label": "v. 5",
+        "destination": "Gen.3.5"
+      },
+      {
+        "slot": 82,
+        "label": "v. 2, 3",
+        "destination": "Gen.3.2-Gen.3.3"
+      },
+      {
+        "slot": 86,
+        "label": "Prov. xiv. 7",
+        "destination": "Prov.14.7"
+      },
+      {
+        "slot": 88,
+        "label": "xix. 27",
+        "destination": "Prov.19.27"
+      },
+      {
+        "slot": 102,
+        "label": "v. 4",
+        "destination": "Gen.3.4"
+      },
+      {
+        "slot": 106,
+        "label": "v. 1",
+        "destination": "Gen.3.1"
+      },
+      {
+        "slot": 110,
+        "label": "1 John ii. 21",
+        "destination": "1John.2.21"
+      },
+      {
+        "slot": 112,
+        "label": "27",
+        "destination": "1John.2.27"
+      },
+      {
+        "slot": 117,
+        "label": "Deut. xxix. 19",
+        "destination": "Deut.29.19"
+      },
+      {
+        "slot": 120,
+        "label": "v. 5",
+        "destination": "Gen.3.5"
+      },
+      {
+        "slot": 135,
+        "label": "Jude 6",
+        "destination": "Jude.1.6"
+      },
+      {
+        "slot": 139,
+        "label": "Isa. xiv. 14",
+        "destination": "Isa.14.14"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      "Lam.4.1 gold dimmed",
+      "2Cor.11.14 angel of light",
+      "John.8.44 murderer",
+      "Matt.13.39 enemy",
+      "Matt.10.16 wise as serpents",
+      "Jer.4.22 wise to do evil",
+      "1Pet.3.7 weaker vessel",
+      "Job.2.9 wife",
+      "Matt.16.23 Peter",
+      "Col.2.21 touch/taste/handle",
+      "2Pet.3.3 scoffers",
+      "Rom.6.23 wages of sin",
+      "Rev.12.10 accuser",
+      "Jas.4.7 resist devil"
+    ],
+    "action": "No new links inserted. Explicit existing labels and destinations reviewed; allusions are candidates only."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 726,
+    "whole_chapter_reference_anchors_and_destinations": 124,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.3",
+    "slot": 144,
+    "phase": "contextual review"
+  },
+  "publication": false
+}

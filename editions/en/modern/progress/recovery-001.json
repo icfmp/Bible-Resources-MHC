@@ -67,31 +67,29 @@
   },
   "base_audit_commit": "2c73dbc5556fba344ad0438da6b942967ff90cce",
   "partial_checkpoint": {
-    "chapter": "Gen.2",
-    "reviewed_scope": "Entire Genesis 2 manuscript including all 25 verses",
+    "chapter": "Gen.3",
+    "reviewed_scope": "Chapter outline and complete exposition of Genesis 3:1–5",
     "reviewed_slot_range": [
       1,
-      483
+      143
     ],
-    "source_words_whitespace_count": 9073,
-    "modern_corrections": 85,
+    "source_words_whitespace_count": 3542,
+    "modern_corrections": 36,
     "classic_corrections": 3,
-    "references_contextually_checked": 85,
-    "whole_chapter_slots": 483,
-    "whole_chapter_reference_occurrences": 85,
-    "source_blob": "76e2ed06fffbe0ec190577398e573effd237fb16",
-    "target_blob": "b1cd1762850e05214167c97f1f9fd52fb7052084",
-    "preview_blob": "8baed902365bcc3a0d35b5fa490bb1e67f25d438",
+    "references_contextually_checked": 31,
+    "whole_chapter_slots": 726,
+    "whole_chapter_reference_occurrences": 124,
+    "source_blob": "57755bb639bcd6ef8c89d33bd05faff7c20b7ded",
+    "target_blob": "3f2a2e74ad6a7b9fa741d3d2e790adde51f8fef1",
+    "preview_blob": "d077e8186d16428041cc4c90c64727ddfd54dde6",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.2-opening-001.json",
-      "editions/en/modern/progress/audit-Gen.2-eden-002.json",
-      "editions/en/modern/progress/audit-Gen.2-conclusion-003.json"
+      "editions/en/modern/progress/audit-Gen.3-temptation-001.json"
     ],
-    "verified_at_commit": "b7035c272f36c211edec9417d8c57db9b6d745f2",
-    "status": "Full contiguous same-editor contextual comparison of chapter complete; acceptance pending source/reference/technical gates",
+    "verified_at_commit": "24f938916167c82fa88629227e0bf205abda39ee",
+    "status": "partial contextual comparison; further review required",
     "next": {
       "chapter": "Gen.3",
-      "slot": 1,
+      "slot": 144,
       "phase": "contextual review"
     }
   },
@@ -106,9 +104,9 @@
   "publication": false,
   "next": {
     "chapter": "Gen.3",
-    "slot": 1,
+    "slot": 144,
     "phase": "contextual review",
-    "note": "Continue Genesis 3 within cohort recovery-001. Genesis 1–2 complete contextual comparison, no accepted chapter yet."
+    "note": "Continue Genesis 3:6–8; cohort remains Genesis 1–5."
   },
   "contextually_reviewed_chapters": [
     {
@@ -139,10 +137,10 @@
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 27510,
-    "modern_corrections": 290,
-    "classic_corrections": 18,
-    "references_contextually_checked": 271,
+    "source_words_whitespace_count": 31052,
+    "modern_corrections": 326,
+    "classic_corrections": 21,
+    "references_contextually_checked": 302,
     "contextually_reviewed_chapters": 2,
     "accepted_chapters": 0
   }
