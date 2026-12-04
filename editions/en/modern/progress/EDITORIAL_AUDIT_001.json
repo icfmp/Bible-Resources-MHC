@@ -236,35 +236,36 @@
   ],
   "next": {
     "chapter": "Gen.2",
-    "slot": 155,
+    "slot": 289,
     "phase": "contextual review",
-    "note": "Continue Genesis 2:8–14. Gen.1 complete contextual comparison, no chapter/cohort editorial acceptance yet."
+    "note": "Continue Genesis 2:16–17 covenant exposition."
   },
   "publication": false,
   "recovery_checkpoint": {
     "chapter": "Gen.2",
-    "reviewed_scope": "Entire chapter outline and complete exposition of Genesis 2:1–7",
+    "reviewed_scope": "Outline and Genesis 2:1–15, including introductory covenant paragraph",
     "reviewed_slot_range": [
       1,
-      154
+      288
     ],
-    "source_words_whitespace_count": 2382,
-    "modern_corrections": 26,
-    "classic_corrections": 1,
-    "references_contextually_checked": 34,
+    "source_words_whitespace_count": 5060,
+    "modern_corrections": 47,
+    "classic_corrections": 2,
+    "references_contextually_checked": 56,
     "whole_chapter_slots": 483,
     "whole_chapter_reference_occurrences": 86,
-    "source_blob": "a7c422ed78f08d653228d70f23180bb8894b273a",
-    "target_blob": "b863a65efcb6f3afef5008e50a1c739c171b4d82",
-    "preview_blob": "863f1110dd28408433977e49576554da8e676301",
+    "source_blob": "a797e0390d3bb5092fed5c2aa96f7586ec30550f",
+    "target_blob": "0e20a76a800378f5f3e0eda8de537ea00f4a9e34",
+    "preview_blob": "80203ffc62a73036a2ffd75635c91ea01130c47a",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.2-opening-001.json"
+      "editions/en/modern/progress/audit-Gen.2-opening-001.json",
+      "editions/en/modern/progress/audit-Gen.2-eden-002.json"
     ],
-    "verified_at_commit": "af8aba80161a4f8e8f7676900ccaf372b6e51e93",
+    "verified_at_commit": "25bd25b9b9f90cc3f8fc2cb60d5fda8d4ccfc622",
     "status": "Partial contextual re-audit; historical image inspection, unresolved reference candidates, full chapter review, OSIS regeneration and repository suite pending",
     "next": {
       "chapter": "Gen.2",
-      "slot": 155,
+      "slot": 289,
       "phase": "contextual review"
     }
   },
