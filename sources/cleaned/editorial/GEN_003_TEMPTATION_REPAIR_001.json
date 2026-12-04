@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "chapter": "Gen.3",
+  "scope": "Temptation exposition",
+  "status": "candidate clean corrections corroborated by 1828 page transcriptions; no direct image collation",
+  "before_blob": "377bb28713e41e10476020975ff55d5dcdc89743",
+  "after_blob": "57755bb639bcd6ef8c89d33bd05faff7c20b7ded",
+  "changes": [
+    {
+      "slot": 66,
+      "before": "cut forbidden fruit",
+      "after": "eat forbidden fruit",
+      "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/69"
+    },
+    {
+      "slot": 80,
+      "before": "keep up a a firm belief",
+      "after": "keep up a firm belief",
+      "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/70"
+    },
+    {
+      "slot": 89,
+      "before": "as if God has put them into paradise",
+      "after": "as if God had put them into paradise",
+      "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/70"
+    }
+  ],
+  "checks": {
+    "exact_markdown_skeleton": true,
+    "slot_count": 726,
+    "existing_links_unchanged": true
+  },
+  "source_original_unchanged": true,
+  "osis_regeneration": false,
+  "publication": false
+}
