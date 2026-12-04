@@ -89,7 +89,7 @@ I. The occasion of their quarrel was their riches. We read (<!--/s:0108-->[<!--s
 
 
 <!--s:0130-->
-II. The immediate instruments of the quarrel were their servants. The strife began between <!--/s:0130-->*<!--s:0131-->the herdsmen of Abram's cattle and the herdsmen of Lot's cattle,<!--/s:0131-->* [<!--s:0132-->v. 7<!--/s:0132-->](osis:Gen.13.7)<!--s:0133-->. They strove, it is probable, which should have the better pasture or the better water; and both interested their masters in the quarrel. Note, Bad servants often make a great deal of mischief in families, by the pride and passion, their lying slandering, and tale-bearing. It is a very wicked thing for servants to do ill offices between relations and neighbours, and to sow discord; those that do so are the devil's agents and their masters' worst enemies.
+II. The immediate instruments of the quarrel were their servants. The strife began between <!--/s:0130-->*<!--s:0131-->the herdsmen of Abram's cattle and the herdsmen of Lot's cattle,<!--/s:0131-->* [<!--s:0132-->v. 7<!--/s:0132-->](osis:Gen.13.7)<!--s:0133-->. They strove, it is probable, which should have the better pasture or the better water; and both interested their masters in the quarrel. Note, Bad servants often make a great deal of mischief in families, by their pride and passion, their lying, slandering, and tale-bearing. It is a very wicked thing for servants to do ill offices between relations and neighbours, and to sow discord; those that do so are the devil's agents and their masters' worst enemies.
 <!--/s:0133-->
 
 
@@ -110,7 +110,7 @@ IV. The making up of this quarrel was very happy. It is best to preserve the pea
 
 
 <!--s:0140-->
-1. His petition for peace was very affectionate: <!--/s:0140-->*<!--s:0141-->Let there be not strife, I pray thee.<!--/s:0141-->*<!--s:0142--> Abram here shows himself to be a man, (1.) Of a cool spirit, that had the command of his passion, and knew how to turn away wrath with a soft answer. Those that would keep the peace must never render railing for railing. (2.) Of a condescending spirit; he was willing to beseech even his inferior to be at peace, and made the first overture of reconciliation. Conquerors reckon it their glory to give peace by power; and it is no less so to give peace by the meekness of wisdom. Note, The people of God should always approve themselves a peaceable people; whatever others are for, they must be for peace.
+1. His petition for peace was very affectionate: <!--/s:0140-->*<!--s:0141-->Let there be no strife, I pray thee.<!--/s:0141-->*<!--s:0142--> Abram here shows himself to be a man, (1.) Of a cool spirit, that had the command of his passion, and knew how to turn away wrath with a soft answer. Those that would keep the peace must never render railing for railing. (2.) Of a condescending spirit; he was willing to beseech even his inferior to be at peace, and made the first overture of reconciliation. Conquerors reckon it their glory to give peace by power; and it is no less so to give peace by the meekness of wisdom. Note, The people of God should always approve themselves a peaceable people; whatever others are for, they must be for peace.
 <!--/s:0142-->
 
 
@@ -215,6 +215,6 @@ II. The promises themselves with which God now comforted and enriched Abram. Two
 
 
 
-*<!--s:0310-->Lastly,<!--/s:0310-->*<!--s:0311--> We are told what Abram did when God had thus confirmed the promise to him, <!--/s:0311-->[<!--s:0312-->v. 18<!--/s:0312-->](osis:Gen.13.18)<!--s:0313-->. 1. He <!--/s:0313-->*<!--s:0314-->removed his tent.<!--/s:0314-->*<!--s:0315--> God bade him <!--/s:0315-->*<!--s:0316-->walk through the land,<!--/s:0316-->*<!--s:0317--> that is, "Do not think of fixing in it, but expect to be always unsettled, and walking through it to a better Canaan:" in compliance with God's will herein, <!--/s:0317-->*<!--s:0318-->he removes his tent,<!--/s:0318-->*<!--s:0319--> confirming himself to the condition of a pilgrim. 2. He <!--/s:0319-->*<!--s:0320-->built there an altar,<!--/s:0320-->*<!--s:0321--> in token of his thankfulness to God for the kind visit he had paid him. Note, When God meets us with gracious promises, he expects that we should attend him with our humble praises.
+*<!--s:0310-->Lastly,<!--/s:0310-->*<!--s:0311--> We are told what Abram did when God had thus confirmed the promise to him, <!--/s:0311-->[<!--s:0312-->v. 18<!--/s:0312-->](osis:Gen.13.18)<!--s:0313-->. 1. He <!--/s:0313-->*<!--s:0314-->removed his tent.<!--/s:0314-->*<!--s:0315--> God bade him <!--/s:0315-->*<!--s:0316-->walk through the land,<!--/s:0316-->*<!--s:0317--> that is, "Do not think of fixing in it, but expect to be always unsettled, and walking through it to a better Canaan:" in compliance with God's will herein, <!--/s:0317-->*<!--s:0318-->he removes his tent,<!--/s:0318-->*<!--s:0319--> conforming himself to the condition of a pilgrim. 2. He <!--/s:0319-->*<!--s:0320-->built there an altar,<!--/s:0320-->*<!--s:0321--> in token of his thankfulness to God for the kind visit he had paid him. Note, When God meets us with gracious promises, he expects that we should attend him with our humble praises.
 <!--/s:0321-->
 

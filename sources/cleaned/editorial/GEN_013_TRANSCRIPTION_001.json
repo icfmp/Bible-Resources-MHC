@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "chapter": "Gen.13",
+  "source_blob": "cf912a226e7a47e598e332d581106987d2d60db2",
+  "repaired_blob": "43f3311faed98899eeabc442895990fcd98975d9",
+  "repairs": [
+    {
+      "slot": 133,
+      "before": "by the pride and passion, their lying slandering",
+      "after": "by their pride and passion, their lying, slandering",
+      "witnesses": [
+        "https://literature.my-french.com/an-exposition-of-the-old-and-new-testament-1828/19",
+        "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Genesis.pdf#page=70"
+      ]
+    },
+    {
+      "slot": 141,
+      "before": "Let there be not strife",
+      "after": "Let there be no strife",
+      "witnesses": [
+        "https://literature.my-french.com/an-exposition-of-the-old-and-new-testament-1828/19"
+      ]
+    },
+    {
+      "slot": 319,
+      "before": "confirming himself",
+      "after": "conforming himself",
+      "witnesses": [
+        "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Genesis.pdf#page=73"
+      ]
+    }
+  ],
+  "verification": "Search-visible 1828 transcription and historical printed PDF text layer corroborate candidate repairs as listed. Direct PDF screenshot requests for physical pages 70 and 73 failed; edition identity and raster collation not established. Candidate Markdown only.",
+  "publication": false
+}

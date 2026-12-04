@@ -107,30 +107,30 @@
   },
   "base_audit_commit": "12d49fdc73ad4a9634e27c576b36c1b0295a7855",
   "partial_checkpoint": {
-    "chapter": "Gen.12",
-    "reviewed_scope": "Entire Genesis 12",
+    "chapter": "Gen.13",
+    "reviewed_scope": "Entire Genesis 13",
     "reviewed_slot_range": [
       1,
-      370
+      321
     ],
-    "source_words_whitespace_count": 6476,
-    "modern_corrections": 69,
-    "classic_corrections": 1,
-    "references_contextually_checked": 57,
-    "whole_chapter_slots": 370,
-    "whole_chapter_reference_occurrences": 57,
-    "source_blob": "7f03a2fb9ffa8a73b5c4c5190208f78ed0246225",
-    "target_blob": "8b5b2222c040246ce6e885c516b240574852b4f0",
-    "preview_blob": "48c78c39f95acce0ab8ffa1ab13537690d8b12df",
+    "source_words_whitespace_count": 4492,
+    "modern_corrections": 61,
+    "classic_corrections": 3,
+    "references_contextually_checked": 56,
+    "whole_chapter_slots": 321,
+    "whole_chapter_reference_occurrences": 56,
+    "source_blob": "43f3311faed98899eeabc442895990fcd98975d9",
+    "target_blob": "f295333f97edcbffbf54df5789e2297700c13060",
+    "preview_blob": "b964a6b6c9d4f5a84b3e625167a39cf89cfaf051",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.12-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.13-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.13",
+      "chapter": "Gen.14",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Continue Genesis 13 within recovery cohort 002."
+      "note": "Continue Genesis 14 within recovery cohort 002."
     }
   },
   "completed_chapters": [],
@@ -143,10 +143,10 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.13",
+    "chapter": "Gen.14",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue Genesis 13 within recovery cohort 002."
+    "note": "Continue Genesis 14 within recovery cohort 002."
   },
   "contextually_reviewed_chapters": [
     {
@@ -239,14 +239,27 @@
       "modern_corrections": 69,
       "classic_corrections": 1,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Gen.13",
+      "source_words_whitespace_count": 4492,
+      "pinned_operational_words": 4417,
+      "source_blob": "43f3311faed98899eeabc442895990fcd98975d9",
+      "target_blob": "f295333f97edcbffbf54df5789e2297700c13060",
+      "preview_blob": "b964a6b6c9d4f5a84b3e625167a39cf89cfaf051",
+      "slots": 321,
+      "references": 56,
+      "modern_corrections": 61,
+      "classic_corrections": 3,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 40393,
-    "modern_corrections": 349,
-    "classic_corrections": 10,
-    "references_contextually_checked": 432,
-    "contextually_reviewed_chapters": 7,
+    "source_words_whitespace_count": 44885,
+    "modern_corrections": 410,
+    "classic_corrections": 13,
+    "references_contextually_checked": 488,
+    "contextually_reviewed_chapters": 8,
     "accepted_chapters": 0
   }
 }

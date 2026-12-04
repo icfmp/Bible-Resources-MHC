@@ -1,0 +1,803 @@
+{
+  "schema": 1,
+  "cohort": "recovery-002",
+  "chapter": "Gen.13",
+  "scope": "Entire Genesis 13",
+  "reviewed_slot_range": [
+    1,
+    321
+  ],
+  "source_words_whitespace_count": 4492,
+  "source_blob": "43f3311faed98899eeabc442895990fcd98975d9",
+  "previous_modern_blob": "cd59569cb9bde7de3476c918b51e0ecf15e57bb8",
+  "modern_blob": "f295333f97edcbffbf54df5789e2297700c13060",
+  "previous_preview_blob": "9d3341b442adf435372b21b20ba99ec3f1085dac",
+  "preview_blob": "b964a6b6c9d4f5a84b3e625167a39cf89cfaf051",
+  "method": "Compared every paired slot in contiguous expositions; preserve biblical citations, doctrine, pilgrim imagery and covenant terminology. Candidate classic repairs documented before modern changes. Correct isolated preview emphasis marker, then map paragraphs exactly.",
+  "changes": [
+    {
+      "slot": 26,
+      "before": "(1918",
+      "after": "(",
+      "reason": "Restore date order"
+    },
+    {
+      "slot": 28,
+      "before": ")",
+      "after": " 1918)",
+      "reason": "Restore date"
+    },
+    {
+      "slot": 52,
+      "before": "want to be rich",
+      "after": "are determined to be rich",
+      "reason": "Deliberate pursuit"
+    },
+    {
+      "slot": 54,
+      "before": "a burden of accounting for them",
+      "after": "the burden of having to give an account of them",
+      "reason": "Final accountability"
+    },
+    {
+      "slot": 56,
+      "before": "how to suffer need",
+      "after": "how to endure want",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 60,
+      "before": "True piety can coexist very well with great prosperity.",
+      "after": "True godliness is quite compatible with great prosperity.",
+      "reason": "Natural wording"
+    },
+    {
+      "slot": 73,
+      "before": "bring them freshly to mind",
+      "after": "bring them back to mind",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 78,
+      "before": "constant and persevering in the services of religion",
+      "after": "steadfast and persevering in their religious duties",
+      "reason": "Clarify worship duties"
+    },
+    {
+      "slot": 83,
+      "before": "(1917",
+      "after": "(",
+      "reason": "Restore date order"
+    },
+    {
+      "slot": 85,
+      "before": ")",
+      "after": " 1917)",
+      "reason": "Restore date"
+    },
+    {
+      "slot": 120,
+      "before": "Business is a comfort",
+      "after": "Our occupations can be a comfort",
+      "reason": "Historical sense of business"
+    },
+    {
+      "slot": 120,
+      "before": "an occasion of strife and contention",
+      "after": "a cause of strife and contention",
+      "reason": "Clarify occasion"
+    },
+    {
+      "slot": 123,
+      "before": "furnish material for contention",
+      "after": "provide grounds for quarrels",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 129,
+      "before": "the great instigators of quarrels",
+      "after": "great causes of quarrels",
+      "reason": "Clarify make-bates"
+    },
+    {
+      "slot": 130,
+      "before": "The immediate agents of the quarrel",
+      "after": "Those directly responsible for the quarrel",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 133,
+      "before": "through pride and passion, lying, slander, and gossip",
+      "after": "through their pride and temper, their lying, slander, and gossip",
+      "reason": "Restore possessive parallel"
+    },
+    {
+      "slot": 136,
+      "before": "use it to bring reproach upon them",
+      "after": "use it to discredit them",
+      "reason": "Modern idiom"
+    },
+    {
+      "slot": 136,
+      "before": "the quarrels of those who profess religion bring reproach upon their profession",
+      "after": "quarrels among those who profess faith bring their profession into disrepute",
+      "reason": "Public witness"
+    },
+    {
+      "slot": 137,
+      "before": "The settlement of this quarrel was very happy.",
+      "after": "The quarrel was settled in a very fortunate way.",
+      "reason": "Historical happy"
+    },
+    {
+      "slot": 137,
+      "before": "the older and senior relative",
+      "after": "the older relative with greater authority",
+      "reason": "Restore distinct senior and superior"
+    },
+    {
+      "slot": 142,
+      "before": "a man of a condescending spirit",
+      "after": "a man willing to humble himself",
+      "reason": "Positive historical condescension"
+    },
+    {
+      "slot": 142,
+      "before": "with his inferior",
+      "after": "with someone of lower standing",
+      "reason": "Clarify relationship"
+    },
+    {
+      "slot": 142,
+      "before": "made the first overture of reconciliation",
+      "after": "took the first step toward reconciliation",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 145,
+      "before": "let not you and me fall out",
+      "after": "let us not quarrel",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 157,
+      "before": "should always prevail to moderate our passions",
+      "after": "should always help restrain our passions",
+      "reason": "Clarify force"
+    },
+    {
+      "slot": 168,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 170,
+      "before": "offers an equal share to one who had no equal right",
+      "after": "offers an equal share to someone who had no equal claim to it",
+      "reason": "Clarify entitlement"
+    },
+    {
+      "slot": 174,
+      "before": "the finer points of honor",
+      "after": "scruples about personal honor",
+      "reason": "Clarify punctilios"
+    },
+    {
+      "slot": 175,
+      "before": "(1917",
+      "after": "(",
+      "reason": "Restore date order"
+    },
+    {
+      "slot": 177,
+      "before": ")",
+      "after": " 1917)",
+      "reason": "Restore date"
+    },
+    {
+      "slot": 200,
+      "before": "leave the choice to Abram again",
+      "after": "offer the choice back to Abram",
+      "reason": "Clarify gesture"
+    },
+    {
+      "slot": 201,
+      "before": "How much attention he paid to the goodness of the land.",
+      "after": "How much he considered the quality of the land.",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 208,
+      "before": "beautiful in situation",
+      "after": "beautifully situated",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 208,
+      "before": "he tormented his righteous soul by their conduct",
+      "after": "his righteous soul was tormented by their conduct",
+      "reason": "Clarify vexed"
+    },
+    {
+      "slot": 208,
+      "before": "choices governed by sensual desires",
+      "after": "choices governed by bodily and worldly appetites",
+      "reason": "Historical sensual"
+    },
+    {
+      "slot": 208,
+      "before": "In all our choices this principle should govern us",
+      "after": "In all our choices this principle should take precedence",
+      "reason": "Restore overrule"
+    },
+    {
+      "slot": 212,
+      "before": "sinners of the greatest magnitude",
+      "after": "sinners of the worst kind",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 223,
+      "before": "Abounding sins are sure signs",
+      "after": "Abundant sins are sure signs",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 228,
+      "before": "sojourn in Meshech",
+      "after": "live as a stranger in Meshech",
+      "reason": "Modernize sojourn"
+    },
+    {
+      "slot": 232,
+      "before": "(1917",
+      "after": "(",
+      "reason": "Restore date order"
+    },
+    {
+      "slot": 234,
+      "before": ")",
+      "after": " 1917)",
+      "reason": "Restore date"
+    },
+    {
+      "slot": 240,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif (two occurrences)"
+    },
+    {
+      "slot": 242,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 256,
+      "before": "make up for the lack of conversation with our friends",
+      "after": "make up for the loss of fellowship with our friends",
+      "reason": "Historical conversation"
+    },
+    {
+      "slot": 272,
+      "before": "“Come,” says God to Abram,",
+      "after": "“Come,” says God to Abram, “",
+      "reason": "Opening quote"
+    },
+    {
+      "slot": 274,
+      "before": "Note that what God",
+      "after": "” Note that what God",
+      "reason": "Closing quote"
+    },
+    {
+      "slot": 276,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 285,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 286,
+      "before": "not to Lot and his offspring",
+      "after": "not to Lot and his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 286,
+      "before": "Abram and his offspring",
+      "after": "Abram and his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 287,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 288,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 291,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 292,
+      "before": "Abram's spiritual offspring",
+      "after": "Abram's spiritual seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 294,
+      "before": "a formal right of possession, though it was a future inheritance:",
+      "after": "a formal act of granting possession, though it was a future inheritance: “",
+      "reason": "Clarify livery and seisin"
+    },
+    {
+      "slot": 297,
+      "before": ". “Enter and take possession",
+      "after": ". Enter and take possession",
+      "reason": "Continuous quote"
+    },
+    {
+      "slot": 301,
+      "before": "lost for want of heirs",
+      "after": "lost for lack of heirs",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 304,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 309,
+      "before": "God here gives him the promise of this.",
+      "after": "This is what God promises him here.",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 309,
+      "before": "holy offspring",
+      "after": "holy seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 321,
+      "before": "attend him with our humble praises",
+      "after": "respond to him with our humble praises",
+      "reason": "Clarify attend"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_013_TRANSCRIPTION_001.json",
+      "slot": 133
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_013_TRANSCRIPTION_001.json",
+      "slot": 141
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_013_TRANSCRIPTION_001.json",
+      "slot": 319
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 6,
+      "reading": "4,",
+      "status": "Source duplicate punctuation retained; modern display normalization already present."
+    },
+    {
+      "slot": 72,
+      "reading": "Go up to Beth-el, where thou vowedst the vow",
+      "status": "Paraphrase combines Gen.35.1 and Gen.31.13; retain authorial wording and original link."
+    },
+    {
+      "slot": 305,
+      "reading": "Solomon's time",
+      "status": "Printed PDF text layer gives Sodom's time but 1 Kings 4:20 corroborates Solomon; preserve baseline, do not adopt unverified OCR/edition variant."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1",
+        "destination": "Gen.13.1"
+      },
+      {
+        "slot": 4,
+        "label": "3",
+        "destination": "Gen.13.3"
+      },
+      {
+        "slot": 6,
+        "label": "4,",
+        "destination": "Gen.13.4"
+      },
+      {
+        "slot": 8,
+        "label": "18",
+        "destination": "Gen.13.18"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 2",
+        "destination": "Gen.13.2"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 4",
+        "destination": "Gen.13.4"
+      },
+      {
+        "slot": 14,
+        "label": "18",
+        "destination": "Gen.13.18"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 5, 6",
+        "destination": "Gen.13.5-Gen.13.6"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 7",
+        "destination": "Gen.13.7"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 8, 9",
+        "destination": "Gen.13.8-Gen.13.9"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 10-13",
+        "destination": "Gen.13.10-Gen.13.13"
+      },
+      {
+        "slot": 24,
+        "label": "ver. 14",
+        "destination": "Gen.13.14-Gen.13.18"
+      },
+      {
+        "slot": 40,
+        "label": "v. 1",
+        "destination": "Gen.13.1"
+      },
+      {
+        "slot": 42,
+        "label": "Ruth i. 6",
+        "destination": "Ruth.1.6"
+      },
+      {
+        "slot": 46,
+        "label": "v. 2",
+        "destination": "Gen.13.2"
+      },
+      {
+        "slot": 53,
+        "label": "Hab. ii. 6",
+        "destination": "Hab.2.6"
+      },
+      {
+        "slot": 59,
+        "label": "Prov. x. 22",
+        "destination": "Prov.10.22"
+      },
+      {
+        "slot": 61,
+        "label": "Mark x. 23, 24",
+        "destination": "Mark.10.23-Mark.10.24"
+      },
+      {
+        "slot": 63,
+        "label": "1 Tim. iv. 8",
+        "destination": "1Tim.4.8"
+      },
+      {
+        "slot": 66,
+        "label": "v. 3, 4",
+        "destination": "Gen.13.3-Gen.13.4"
+      },
+      {
+        "slot": 70,
+        "label": "ch. xxxv. 1",
+        "destination": "Gen.35.1"
+      },
+      {
+        "slot": 77,
+        "label": "ch. xii. 8",
+        "destination": "Gen.12.8"
+      },
+      {
+        "slot": 104,
+        "label": "v. 1",
+        "destination": "Gen.13.1"
+      },
+      {
+        "slot": 106,
+        "label": "ch. xii. 4",
+        "destination": "Gen.12.4"
+      },
+      {
+        "slot": 109,
+        "label": "v. 2",
+        "destination": "Gen.13.2"
+      },
+      {
+        "slot": 111,
+        "label": "v. 5",
+        "destination": "Gen.13.5"
+      },
+      {
+        "slot": 115,
+        "label": "Zech. viii. 23",
+        "destination": "Zech.8.23"
+      },
+      {
+        "slot": 117,
+        "label": "Isa. lxvi. 10",
+        "destination": "Isa.66.10"
+      },
+      {
+        "slot": 122,
+        "label": "1 Tim. vi. 9",
+        "destination": "1Tim.6.9"
+      },
+      {
+        "slot": 132,
+        "label": "v. 7",
+        "destination": "Gen.13.7"
+      },
+      {
+        "slot": 138,
+        "label": "v. 8",
+        "destination": "Gen.13.8"
+      },
+      {
+        "slot": 147,
+        "label": "Luke xxii. 26",
+        "destination": "Luke.22.26"
+      },
+      {
+        "slot": 150,
+        "label": "1 Cor. xi. 16",
+        "destination": "1Cor.11.16"
+      },
+      {
+        "slot": 160,
+        "label": "v. 9",
+        "destination": "Gen.13.9"
+      },
+      {
+        "slot": 164,
+        "label": "v. 8, 9",
+        "destination": "Phlm.1.8-Phlm.1.9"
+      },
+      {
+        "slot": 167,
+        "label": "2 Cor. v. 20",
+        "destination": "2Cor.5.20"
+      },
+      {
+        "slot": 169,
+        "label": "ch. xii. 7",
+        "destination": "Gen.12.7"
+      },
+      {
+        "slot": 173,
+        "label": "Matt. v. 39, 40",
+        "destination": "Matt.5.39-Matt.5.40"
+      },
+      {
+        "slot": 207,
+        "label": "v. 10, 11",
+        "destination": "Gen.13.10-Gen.13.11"
+      },
+      {
+        "slot": 211,
+        "label": "v. 13",
+        "destination": "Gen.13.13"
+      },
+      {
+        "slot": 216,
+        "label": "Isa. iii. 9",
+        "destination": "Isa.3.9"
+      },
+      {
+        "slot": 220,
+        "label": "Ezek. xvi. 49",
+        "destination": "Ezek.16.49"
+      },
+      {
+        "slot": 226,
+        "label": "2 Pet. ii. 7, 8",
+        "destination": "2Pet.2.7-2Pet.2.8"
+      },
+      {
+        "slot": 230,
+        "label": "Ps. cxx. 5",
+        "destination": "Ps.120.5"
+      },
+      {
+        "slot": 261,
+        "label": "Job xxii. 20",
+        "destination": "Job.22.20"
+      },
+      {
+        "slot": 263,
+        "label": "Acts xv. 39, 40",
+        "destination": "Acts.15.39-Acts.15.40"
+      },
+      {
+        "slot": 267,
+        "label": "ch. xii. 1",
+        "destination": "Gen.12.1"
+      },
+      {
+        "slot": 271,
+        "label": "v. 10",
+        "destination": "Gen.13.10"
+      },
+      {
+        "slot": 277,
+        "label": "v. 15",
+        "destination": "Gen.13.15"
+      },
+      {
+        "slot": 281,
+        "label": "v. 17",
+        "destination": "Gen.13.17"
+      },
+      {
+        "slot": 293,
+        "label": "Heb. xi. 14",
+        "destination": "Heb.11.14"
+      },
+      {
+        "slot": 296,
+        "label": "v. 17",
+        "destination": "Gen.13.17"
+      },
+      {
+        "slot": 299,
+        "label": "Ps. xlviii. 12",
+        "destination": "Ps.48.12"
+      },
+      {
+        "slot": 302,
+        "label": "v. 16",
+        "destination": "Gen.13.16"
+      },
+      {
+        "slot": 306,
+        "label": "1 Kings iv. 20",
+        "destination": "1Kgs.4.20"
+      },
+      {
+        "slot": 312,
+        "label": "v. 18",
+        "destination": "Gen.13.18"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 52,
+        "destination": "1Tim.6.9"
+      },
+      {
+        "slot": 56,
+        "destination": "Phil.4.12"
+      },
+      {
+        "slot": 57,
+        "destination": "Gen.12.2"
+      },
+      {
+        "slot": 72,
+        "destination": "Gen.31.13"
+      },
+      {
+        "slot": 129,
+        "destination": "Rom.8.38-Rom.8.39"
+      },
+      {
+        "slot": 136,
+        "destination": "2Sam.12.14"
+      },
+      {
+        "slot": 142,
+        "destination": "Prov.15.1"
+      },
+      {
+        "slot": 142,
+        "destination": "1Pet.3.9"
+      },
+      {
+        "slot": 142,
+        "destination": "Jas.3.13"
+      },
+      {
+        "slot": 142,
+        "destination": "Ps.120.7"
+      },
+      {
+        "slot": 145,
+        "destination": "Heb.11.16"
+      },
+      {
+        "slot": 157,
+        "destination": "1Pet.3.8"
+      },
+      {
+        "slot": 208,
+        "destination": "Ps.48.2"
+      },
+      {
+        "slot": 208,
+        "destination": "Gen.14.12"
+      },
+      {
+        "slot": 208,
+        "destination": "1John.2.16"
+      },
+      {
+        "slot": 222,
+        "destination": "Prov.1.32"
+      },
+      {
+        "slot": 223,
+        "destination": "2Pet.2.5"
+      },
+      {
+        "slot": 224,
+        "destination": "2Pet.3.9"
+      },
+      {
+        "slot": 268,
+        "destination": "Deut.34.1"
+      },
+      {
+        "slot": 275,
+        "destination": "2Cor.4.18"
+      },
+      {
+        "slot": 297,
+        "destination": "Heb.6.17"
+      },
+      {
+        "slot": 309,
+        "destination": "Col.1.12"
+      }
+    ],
+    "action": "Preserve all 56 existing anchors and destinations; unlinked quotation/allusion candidates recorded only."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 321,
+    "whole_chapter_reference_anchors_and_destinations": 56,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Corrected stray asterisk before Finally and exact paragraph mapping; all 18 editorial headings retained. Repository renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
