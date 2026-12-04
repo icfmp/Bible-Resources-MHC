@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "014",
-  "status": "Partial production: Deut.6 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Deut.6–7 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Deut.6",
@@ -98,6 +98,110 @@
         }
       ],
       "unlinked": "Candidate unlinked allusions, not added: 127 Jer.2.13; 133 Prov.23.26; 136 1John.3.18; 138 Rom.5.5; 148 2Tim.1.14, Luke.19.42; 154 Isa.49.16; 181 Isa.51.1; 182 Job.8.7; 219 Heb.3.12; 284 Rom.12.1; 285 Mal.1.8; 287–289 Hos.6.3; 298 1Tim.4.8, Gal.3.10; 307 Ps.19.11. Not exhaustive."
+    },
+    {
+      "chapter": "Deut.7",
+      "source_words": 4290,
+      "slots": 350,
+      "links": 67,
+      "corrected_slots": [
+        11,
+        17,
+        34,
+        40,
+        64,
+        74,
+        79,
+        83,
+        90,
+        94,
+        101,
+        114,
+        123,
+        136,
+        140,
+        145,
+        148,
+        151,
+        155,
+        157,
+        159,
+        160,
+        166,
+        170,
+        183,
+        186,
+        214,
+        234,
+        245,
+        247,
+        249,
+        268,
+        275,
+        276,
+        280,
+        285,
+        286,
+        315,
+        327,
+        328,
+        341
+      ],
+      "source_notes": [
+        {
+          "slot": 2,
+          "note": "All thirteen existing introductory reference occurrences (slots 2–26) point to Deuteronomy 8 rather than Deuteronomy 7, including nonexistent verse numbers in chapter 8. All destinations retained and individual repairs proposed."
+        },
+        {
+          "slot": 90,
+          "note": "Preserved the author's explicit restriction of the exceptional commission to the specified peoples, rejection of its use as a later precedent, and qualified argument based on Christ's atonement."
+        },
+        {
+          "slot": 94,
+          "note": "Source reads 'Not covenant' and 'lusts that was against our souls'; interpreted grammatically as 'No covenant' and 'sinful desires that war against our souls' (compare 1 Pet.2.11). Classic source unchanged. The author's spiritual application remains distinct from the historical commission."
+        },
+        {
+          "slot": 96,
+          "note": "Source 'let not us them make' interpreted as 'let us not then make'; historical witness not collated."
+        },
+        {
+          "slot": 114,
+          "note": "Preserved Henry's stated criterion for marriage partners and Chaldean paraphrase; no doctrinal adaptation."
+        },
+        {
+          "slot": 143,
+          "note": "Jerusalem Targum attribution and Henry's critical response preserved as authorial statements."
+        },
+        {
+          "slot": 151,
+          "note": "Henry's contrast between deserved perdition and salvation by prerogative retained."
+        },
+        {
+          "slot": 169,
+          "note": "Jerusalem Targum's reading concerning a future state preserved with attribution."
+        },
+        {
+          "slot": 256,
+          "note": "Source 'like the' interpreted as 'like them'; classic unchanged."
+        },
+        {
+          "slot": 280,
+          "note": "Author's conjecture about Egyptian disease and theological application retained as his own statements, not independently verified medical or historical claims."
+        },
+        {
+          "slot": 310,
+          "note": "Preserved 'trials' and the alternate Chaldean reading 'miracles'."
+        },
+        {
+          "slot": 327,
+          "note": "Hornets/wasps and Henry's conjectures about their size and effect retained as conjectures."
+        },
+        {
+          "slot": 337,
+          "note": "Gradual sanctification analogy and eventual victory retained."
+        }
+      ],
+      "unlinked": "Candidate unlinked allusions, not added: 79 Eph.5.11; 90 Job.38.11; 94 Gen.15.16, 1Pet.2.11; 95 Rom.6.14; 96 Gal.5.24; 107 1Kgs.11.1–8; 114 Gen.2.18; 140 Gen.46.27; 149 Matt.11.26; 159 Rom.8.7; 241 Eph.5.11; 246 Jer.44.4; 249 Josh.7; 256 Ps.115.8; 299 Rom.8.37; 330 Rom.8.31; 337 Matt.12.20; 341 Ps.115.16. Not exhaustive."
     }
   ],
   "reference_repairs": [
@@ -109,23 +213,140 @@
       "proposed_label": "v. 10–12",
       "proposed_destination": "Deut.6.10-Deut.6.12",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 2,
+      "label": "ver. 11, 12",
+      "source_destination": "Deut.8.11-Deut.8.12",
+      "proposed_label": "v. 11, 12",
+      "proposed_destination": "Deut.7.11-Deut.7.12",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 4,
+      "label": "ver. 1, 2",
+      "source_destination": "Deut.8.1-Deut.8.2",
+      "proposed_label": "v. 1, 2",
+      "proposed_destination": "Deut.7.1-Deut.7.2",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 6,
+      "label": "16",
+      "source_destination": "Deut.8.16",
+      "proposed_label": "16",
+      "proposed_destination": "Deut.7.16",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 8,
+      "label": "24",
+      "source_destination": "Deut.8.24",
+      "proposed_label": "24",
+      "proposed_destination": "Deut.7.24",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 10,
+      "label": "ver. 3, 4",
+      "source_destination": "Deut.8.3-Deut.8.4",
+      "proposed_label": "v. 3, 4",
+      "proposed_destination": "Deut.7.3-Deut.7.4",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 12,
+      "label": "ver. 5",
+      "source_destination": "Deut.8.5",
+      "proposed_label": "v. 5",
+      "proposed_destination": "Deut.7.5",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 14,
+      "label": "25",
+      "source_destination": "Deut.8.25",
+      "proposed_label": "25",
+      "proposed_destination": "Deut.7.25",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 16,
+      "label": "26",
+      "source_destination": "Deut.8.26",
+      "proposed_label": "26",
+      "proposed_destination": "Deut.7.26",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 18,
+      "label": "ver. 6",
+      "source_destination": "Deut.8.6",
+      "proposed_label": "v. 6",
+      "proposed_destination": "Deut.7.6",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 20,
+      "label": "ver. 7, 8",
+      "source_destination": "Deut.8.7-Deut.8.8",
+      "proposed_label": "v. 7, 8",
+      "proposed_destination": "Deut.7.7-Deut.7.8",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 22,
+      "label": "ver. 9, 10",
+      "source_destination": "Deut.8.9-Deut.8.10",
+      "proposed_label": "v. 9, 10",
+      "proposed_destination": "Deut.7.9-Deut.7.10",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 24,
+      "label": "ver. 12-15",
+      "source_destination": "Deut.8.12-Deut.8.15",
+      "proposed_label": "v. 12–15",
+      "proposed_destination": "Deut.7.12-Deut.7.15",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.7",
+      "slot": 26,
+      "label": "ver. 17",
+      "source_destination": "Deut.8.17-Deut.8.26",
+      "proposed_label": "v. 17",
+      "proposed_destination": "Deut.7.17-Deut.7.26",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 1,
-    "source_words": 4343,
-    "slots": 307,
-    "links": 45,
-    "corrected_slots": 33
+    "chapters": 2,
+    "source_words": 8633,
+    "slots": 657,
+    "links": 112,
+    "corrected_slots": 74
   },
   "draft_totals": {
-    "chapters": 1,
-    "source_words": 4343,
-    "slots": 307,
-    "links": 45
+    "chapters": 2,
+    "source_words": 8633,
+    "slots": 657,
+    "links": 112
   },
   "integration_pending": true,
   "validation": {
@@ -133,7 +354,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Deut.6: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 307 nonempty slots, all 45 ordered reference destinations and anchors preserved; JavaScript connector checks, repository Python suite not run.",
+    "structural_checks": "Deut.6–7: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 657 nonempty slots, all 112 ordered reference destinations and anchors preserved; JavaScript connector checks, repository Python suite not run.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
