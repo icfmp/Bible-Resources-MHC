@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "013",
-  "status": "Partial production: Num.26–Deut.3 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.26–Deut.4 modernized and compared by same editor; remaining chapter and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.26",
@@ -1183,6 +1183,152 @@
         }
       ],
       "unlinked": "Identified unlinked biblical quotations/allusions (candidate targets; not added): slot 79 Mal.3.6; 89–91 Eph.1.14; 145 Gen.48.19; 147 Gen.16.12 and Ezek.32.27; 152 Rom.12.5; 199–200 Isa.59.1 and Deut.32.4; 202 Ps.56.4; 206 Rom.8.31; 211 Jas.4.2; 214 Ps.68.24; 215–217 Ps.111.2; 228 2Kgs.20.1–6 and 2Sam.12.15–23; 243 Ps.101.1; 252 Luke.23.31; 253 John.11.42; 254 Matt.27.42; 255 Isa.45.19. Not exhaustive."
+    },
+    {
+      "chapter": "Deut.4",
+      "source_words": 7185,
+      "slots": 626,
+      "links": 81,
+      "corrected_slots": [
+        1,
+        12,
+        67,
+        76,
+        80,
+        92,
+        110,
+        120,
+        130,
+        164,
+        196,
+        198,
+        200,
+        210,
+        221,
+        232,
+        243,
+        247,
+        257,
+        266,
+        294,
+        298,
+        302,
+        303,
+        304,
+        317,
+        321,
+        325,
+        327,
+        344,
+        347,
+        352,
+        361,
+        365,
+        375,
+        378,
+        379,
+        384,
+        388,
+        392,
+        399,
+        401,
+        403,
+        421,
+        436,
+        442,
+        445,
+        448,
+        452,
+        460,
+        470,
+        474,
+        488,
+        496,
+        507,
+        510,
+        514,
+        521,
+        526,
+        536,
+        539,
+        544,
+        553,
+        571,
+        582,
+        584,
+        591,
+        593,
+        610,
+        619,
+        624
+      ],
+      "source_notes": [
+        {
+          "slot": 6,
+          "note": "The reference followed by etc. legitimately spans Deuteronomy 4:44–49."
+        },
+        {
+          "slot": 124,
+          "note": "Deut. 4:21 says God swore Moses would not cross the Jordan; Henry's preceding exposition at Deut.3 slot 228 asserts the threat was not ratified with an oath. Both readings preserved without harmonization; editorial question noted."
+        },
+        {
+          "slot": 243,
+          "note": "Henry explicitly says the discourse cannot be divided into paragraphs for his exposition; retained his editorial reasoning."
+        },
+        {
+          "slot": 264,
+          "note": "Author's alternative practical and doctrinal interpretations of the prohibition on adding to or diminishing the law retained."
+        },
+        {
+          "slot": 266,
+          "note": "Henry's assessment of Jewish textual preservation retained."
+        },
+        {
+          "slot": 318,
+          "note": "Source reads 'male of female'; rendered 'male or female' on the evidence of the same expression at slot 100; classic unchanged."
+        },
+        {
+          "slot": 341,
+          "note": "Source 'God an infinite wisdom' interpreted grammatically as 'God in infinite wisdom'; classic unchanged."
+        },
+        {
+          "slot": 347,
+          "note": "Bishop Patrick's attributed interpretation and Henry's contrast between Moses and Israel preserved."
+        },
+        {
+          "slot": 349,
+          "note": "Henry's historical characterization of astral worship as earliest retained as his assertion."
+        },
+        {
+          "slot": 362,
+          "note": "Henry's etymological assertion that shemesh signifies servant retained as authorial claim; not independently certified."
+        },
+        {
+          "slot": 393,
+          "note": "Latin Numen and its gloss Divinity retained."
+        },
+        {
+          "slot": 478,
+          "note": "Source 'more excellent that' interpreted as 'more excellent than'; classic unchanged."
+        },
+        {
+          "slot": 496,
+          "note": "Henry's attributed observation about creatures looking toward lightning retained, not asserted as independently established fact."
+        },
+        {
+          "slot": 535,
+          "note": "Source visible label 38 points to Deut.4.28; proposed correction Deut.4.38. Destination remains unchanged."
+        },
+        {
+          "slot": 584,
+          "note": "Source reads 'see God'; possible omission of k in 'seek God'. Retained pending historical collation; no conjectural correction applied."
+        },
+        {
+          "slot": 619,
+          "note": "Henry says 'former chapter' although the preceding exhortation is in Deuteronomy 4 itself, and the antecedent of 'observe them' is unclear. Both preserved pending historical collation. His conjecture about the next Sabbath retained."
+        }
+      ],
+      "unlinked": "Identified unlinked biblical quotation/allusion candidates (not added): slots 249–250 Mic.6.8; 258–260 Ps.62.11; 303 Prov.4.23 and Eph.5.15; 309–312 Rom.1.25, Hos.4.7; 326 Rom.10.17; 327 Rom.10.8 and 1John.3.2; 354 Job.31.7; 458 Phil.4.6; 469 Gen.32.28; 445 Rom.3.2; 497 2Thess.1.7–8; 511 Isa.40.3; 514 Isa.33.14, Job.38.1; 521 Heb.12.21; 556 Zeph.1.12; 580 Luke.16.26; 619 Jas.1.23–25. Not exhaustive."
     }
   ],
   "reference_repairs": [
@@ -1239,23 +1385,32 @@
       "proposed_label": "Num. 13:1, 2",
       "proposed_destination": "Num.13.1-Num.13.2",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.4",
+      "slot": 535,
+      "label": "38",
+      "source_destination": "Deut.4.28",
+      "proposed_label": "38",
+      "proposed_destination": "Deut.4.38",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 14,
-    "source_words": 47605,
-    "slots": 3746,
-    "links": 473,
-    "corrected_slots": 555
+    "chapters": 15,
+    "source_words": 54790,
+    "slots": 4372,
+    "links": 554,
+    "corrected_slots": 626
   },
   "draft_totals": {
-    "chapters": 14,
-    "source_words": 47605,
-    "slots": 3746,
-    "links": 473
+    "chapters": 15,
+    "source_words": 54790,
+    "slots": 4372,
+    "links": 554
   },
   "integration_pending": true,
   "validation": {
@@ -1263,7 +1418,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.26–Deut.3: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3746 nonempty slots, all 473 ordered reference destinations and anchors preserved. Deut.2–3 checks executed with JS against repository-pinned files; repository Python suite not run.",
+    "structural_checks": "Passed for Num.26–Deut.4: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 4372 nonempty slots, all 554 ordered reference destinations and anchors preserved. Deut.2–4 checks executed with JS against repository-pinned files; repository Python suite not run.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
