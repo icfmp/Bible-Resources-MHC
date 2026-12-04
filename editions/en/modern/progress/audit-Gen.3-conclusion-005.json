@@ -1,0 +1,544 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.3",
+  "scope": "Genesis 3:17–24, judgment on Adam, redemption, expulsion",
+  "reviewed_slot_range": [
+    490,
+    726
+  ],
+  "source_words_whitespace_count": 4663,
+  "source_blob": "324b7250d90b9094595e73e83a09a4a5f48b1777",
+  "previous_modern_blob": "5a37421adbaa8fa649697cc4d17c8320b76588c5",
+  "modern_blob": "4e870b4518bc32f9fb9e901b91f5f7365fd29a3d",
+  "previous_preview_blob": "6e2196dac8bfbbb74a5409a41be1946d0a04d8c0",
+  "preview_blob": "30663222b39dcdb8e48f1cb8aa024fb7d5fb43fb",
+  "method": "Read all paired source/target passages and complete reading preview; review meaning, theology, rhetoric and idiomatic English. Retain adequate prose and revise identified departures.",
+  "changes": [
+    {
+      "slot": 518,
+      "before": "a lowly dwelling, reminding us of our humble condition and that our foundation is in the dust;",
+      "after": "a dishonorable dwelling, showing how lowly humanity is and that our foundation is in the dust;",
+      "reason": "Restore dishonor and indicative force."
+    },
+    {
+      "slot": 518,
+      "before": "human ingenuity and industry",
+      "after": "human ingenuity and hard work",
+      "reason": "Contemporary sense of industry."
+    },
+    {
+      "slot": 522,
+      "before": "and man, having become like a wild donkey's colt, receives the wild donkey's lot,",
+      "after": "and man, having become like a wild donkey's colt, has the wild donkey's lot,",
+      "reason": "Retain present state."
+    },
+    {
+      "slot": 539,
+      "before": "even the holy offspring",
+      "after": "even the holy seed",
+      "reason": "Maintain theological motif."
+    },
+    {
+      "slot": 542,
+      "before": "but as it were indirectly.",
+      "after": "but, so to speak, indirectly.",
+      "reason": "Natural contemporary phrasing."
+    },
+    {
+      "slot": 544,
+      "before": "His work will henceforth be toil, and he will continue at it ",
+      "after": "From now on his work will become toil, and he will continue at it ",
+      "reason": "Modern idiom."
+    },
+    {
+      "slot": 547,
+      "before": "by recognizing Providence in everything and expecting rest soon.",
+      "after": "by keeping God's providence in view in everything and expecting rest soon.",
+      "reason": "Clarify eyeing Providence."
+    },
+    {
+      "slot": 562,
+      "before": "experience interruptions to their joy",
+      "after": "have something to diminish their joy",
+      "reason": "Restore allays, not merely interruptions."
+    },
+    {
+      "slot": 566,
+      "before": "when he returns to the earth as to his bed",
+      "after": "when he returns to his earth as to his bed",
+      "reason": "Retain possessive dust motif."
+    },
+    {
+      "slot": 576,
+      "before": "made dust,",
+      "after": "made into dust,",
+      "reason": "Idiomatic expression."
+    },
+    {
+      "slot": 594,
+      "before": "without cohesion.",
+      "after": "with no solid substance.",
+      "reason": "Natural idiom for no consistency."
+    },
+    {
+      "slot": 601,
+      "before": "while the wind holds it up; but when that force is spent,",
+      "after": "while the wind that raised it holds it up; but when that force is spent,",
+      "reason": "Restore agent that raised the cloud."
+    },
+    {
+      "slot": 606,
+      "before": "and perhaps expressed more of them than we realize.",
+      "after": "and perhaps conveyed more of them than we realize.",
+      "reason": "Clarify intended reference."
+    },
+    {
+      "slot": 608,
+      "before": "the barrenness of a corrupt, sinful soul in what is good and its fruitfulness in evil.",
+      "after": "the barrenness of a corrupt, sinful soul with regard to good and its fruitfulness in evil.",
+      "reason": "Clear syntax."
+    },
+    {
+      "slot": 616,
+      "before": "How wonderfully the satisfaction our Lord Jesus made through his death and sufferings corresponded to the sentence passed here on our first parents.",
+      "after": "How wonderfully the satisfaction our Lord Jesus made through his death and sufferings answered to the sentence passed here on our first parents.",
+      "reason": "Retain atonement correspondence."
+    },
+    {
+      "slot": 630,
+      "before": "For us he sweated as it were great drops of blood.",
+      "after": "For us his sweat was like great drops of blood.",
+      "reason": "Contemporary idiom, preserve comparison."
+    },
+    {
+      "slot": 630,
+      "before": "He became obedient unto death.",
+      "after": "He became obedient to the point of death.",
+      "reason": "Contemporary rendering."
+    },
+    {
+      "slot": 641,
+      "before": "The reason for the name is given here, some thinking by Moses the historian, others by Adam himself:",
+      "after": "The reason for the name is given here (some think by Moses the historian, others by Adam himself):",
+      "reason": "Clarify parenthesis."
+    },
+    {
+      "slot": 651,
+      "before": "the offspring of the woman, of this woman",
+      "after": "the seed of the woman, of this woman",
+      "reason": "Preserve recurring motif."
+    },
+    {
+      "slot": 651,
+      "before": "the promised offspring, whom Adam had in view",
+      "after": "the promised seed, whom Adam had in view",
+      "reason": "Preserve recurring motif."
+    },
+    {
+      "slot": 653,
+      "before": "In that hope Adam thus triumphs.",
+      "after": "In that hope Adam triumphs in this way.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 662,
+      "before": "Clothing came in with sin.",
+      "after": "Clothing became necessary with the entrance of sin.",
+      "reason": "Clarify came in."
+    },
+    {
+      "slot": 662,
+      "before": "not to make outward apparel their adornment,",
+      "after": "not to make their clothes their adornment,",
+      "reason": "Contemporary vocabulary."
+    },
+    {
+      "slot": 669,
+      "before": "These garments of skin had a significance.",
+      "after": "These garments of skin had a symbolic meaning.",
+      "reason": "Clarify significancy in typological context."
+    },
+    {
+      "slot": 671,
+      "before": "to show them that they themselves were like beasts, mortal and dying.",
+      "after": "to show them that they themselves were beasts, mortal and dying.",
+      "reason": "Retain authorial quotation rather than soften."
+    },
+    {
+      "slot": 673,
+      "before": "This signified that, Jesus Christ having offered himself to God as a fragrant sacrifice, we are to clothe ourselves with his righteousness as with a garment,",
+      "after": "This signified that, since Jesus Christ has offered himself to God as a fragrant sacrifice, we are to clothe ourselves with his righteousness as with a garment,",
+      "reason": "Modern syntax."
+    },
+    {
+      "slot": 694,
+      "before": "What a fine god he makes, does he not?",
+      "after": "What a fine god he makes! Doesn't he?",
+      "reason": "Restore ironic question and exclamation."
+    },
+    {
+      "slot": 694,
+      "before": "what promotion and advantages",
+      "after": "what advancement and advantages",
+      "reason": "Idiomatic contemporary wording."
+    },
+    {
+      "slot": 697,
+      "before": "He brings them to this confusion with a view to their conversion.",
+      "after": "He puts them to this shame in order to bring them to conversion.",
+      "reason": "Confusion here means shame."
+    },
+    {
+      "slot": 699,
+      "before": "No, it never turned out to be what it claimed, but the opposite.",
+      "after": "No, no, it never turned out to be what it claimed, but the opposite.",
+      "reason": "Restore repetition."
+    },
+    {
+      "slot": 700,
+      "before": "How justly they were dismissed and shut out of paradise",
+      "after": "How justly they were driven away and shut out of paradise",
+      "reason": "Restore force of discarded."
+    },
+    {
+      "slot": 703,
+      "before": "and yet flatter himself with the notion that he would thereby live forever.",
+      "after": "and yet flatter himself with the delusion that by doing so he would live forever.",
+      "reason": "Conceit is false notion."
+    },
+    {
+      "slot": 703,
+      "before": "By usurping what they have no right to",
+      "after": "By claiming what they have no right to",
+      "reason": "Modern legal sense."
+    },
+    {
+      "slot": 704,
+      "before": "this bill of divorce",
+      "after": "this certificate of divorce",
+      "reason": "Modern legal vocabulary."
+    },
+    {
+      "slot": 713,
+      "before": "The communications of his grace were withheld",
+      "after": "The imparting of his grace was withheld",
+      "reason": "Clarify communications."
+    },
+    {
+      "slot": 715,
+      "before": "His acquaintance with God was diminished and lost",
+      "after": "His familiarity with God diminished and was lost",
+      "reason": "Modern relational sense."
+    },
+    {
+      "slot": 719,
+      "before": "reminding him of his latter end",
+      "after": "reminding him of his eventual death",
+      "reason": "Clarify latter end."
+    },
+    {
+      "slot": 719,
+      "before": "God's thoughts of love intended them for a second state of probation on new terms.",
+      "after": "God, in his loving thoughts toward them, intended them for a second state of testing on new terms.",
+      "reason": "Clarify probation."
+    },
+    {
+      "slot": 724,
+      "before": "This intimated to Adam that God was displeased with him.",
+      "after": "This made Adam aware that God was displeased with him.",
+      "reason": "Contemporary expression."
+    },
+    {
+      "slot": 724,
+      "before": "he was presently angry with him",
+      "after": "he was angry with him at that time",
+      "reason": "Presently can mean soon."
+    },
+    {
+      "slot": 726,
+      "before": "that way to the tree of life in which they had hitherto been.",
+      "after": "that way to the tree of life which they had been following until then.",
+      "reason": "Modern syntax."
+    },
+    {
+      "slot": 726,
+      "before": "It was henceforth vain for him and his descendants",
+      "after": "From then on it was useless for him and his descendants",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 726,
+      "before": "and we are all undone if judged by that covenant.",
+      "after": "and we are all ruined if judged by that covenant.",
+      "reason": "Current sense of undone."
+    },
+    {
+      "slot": 726,
+      "before": "the promised offspring, by whom the flaming sword is removed.",
+      "after": "the promised seed, by whom the flaming sword is removed.",
+      "reason": "Preserve theological motif."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 661,
+      "kind": "reference destination",
+      "receipt": "sources/cleaned/editorial/GEN_003_PRODIGAL_REFERENCE_003.json",
+      "before": "Luke.15.22",
+      "after": "Luke.15.22-Luke.15.23"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 507,
+        "label": "v. 17",
+        "destination": "Gen.3.17"
+      },
+      {
+        "slot": 519,
+        "label": "ch. i. 11",
+        "destination": "Gen.1.11"
+      },
+      {
+        "slot": 521,
+        "label": "29",
+        "destination": "Gen.1.29"
+      },
+      {
+        "slot": 526,
+        "label": "Job xxxix. 6",
+        "destination": "Job.39.6"
+      },
+      {
+        "slot": 528,
+        "label": "Ps. lxviii. 6",
+        "destination": "Ps.68.6"
+      },
+      {
+        "slot": 534,
+        "label": "2 Pet. iii. 7",
+        "destination": "2Pet.3.7"
+      },
+      {
+        "slot": 536,
+        "label": "10",
+        "destination": "2Pet.3.10"
+      },
+      {
+        "slot": 538,
+        "label": "v. 14",
+        "destination": "Gen.3.14"
+      },
+      {
+        "slot": 541,
+        "label": "Isa. lxv. 8",
+        "destination": "Isa.65.8"
+      },
+      {
+        "slot": 546,
+        "label": "v. 19",
+        "destination": "Gen.3.19"
+      },
+      {
+        "slot": 553,
+        "label": "v. 17",
+        "destination": "Gen.3.17"
+      },
+      {
+        "slot": 557,
+        "label": "v. 19",
+        "destination": "Gen.3.19"
+      },
+      {
+        "slot": 561,
+        "label": "Job xxi. 25",
+        "destination": "Job.21.25"
+      },
+      {
+        "slot": 585,
+        "label": "Ps. civ. 29",
+        "destination": "Ps.104.29"
+      },
+      {
+        "slot": 596,
+        "label": "Ps. ciii. 14",
+        "destination": "Ps.103.14"
+      },
+      {
+        "slot": 600,
+        "label": "Prov. viii. 26",
+        "destination": "Prov.8.26"
+      },
+      {
+        "slot": 602,
+        "label": "Rom. v. 12",
+        "destination": "Rom.5.12"
+      },
+      {
+        "slot": 607,
+        "label": "Rom. vii. 1-5",
+        "destination": "Rom.7.1-Rom.7.5"
+      },
+      {
+        "slot": 610,
+        "label": "Heb. vi. 8",
+        "destination": "Heb.6.8"
+      },
+      {
+        "slot": 614,
+        "label": "John iii. 31",
+        "destination": "John.3.31"
+      },
+      {
+        "slot": 619,
+        "label": "Isa. liii. 11",
+        "destination": "Isa.53.11"
+      },
+      {
+        "slot": 623,
+        "label": "Acts ii. 24",
+        "destination": "Acts.2.24"
+      },
+      {
+        "slot": 627,
+        "label": "Gal. iv. 4",
+        "destination": "Gal.4.4"
+      },
+      {
+        "slot": 629,
+        "label": "Gal. iii. 13",
+        "destination": "Gal.3.13"
+      },
+      {
+        "slot": 661,
+        "label": "Luke xv. 22, 23",
+        "destination": "Luke.15.22-Luke.15.23"
+      },
+      {
+        "slot": 663,
+        "label": "1 Pet. iii. 3",
+        "destination": "1Pet.3.3"
+      },
+      {
+        "slot": 665,
+        "label": "ch. xxviii. 20",
+        "destination": "Gen.28.20"
+      },
+      {
+        "slot": 668,
+        "label": "Hos. ii. 9",
+        "destination": "Hos.2.9"
+      },
+      {
+        "slot": 670,
+        "label": "Eccl. iii. 18",
+        "destination": "Eccl.3.18"
+      },
+      {
+        "slot": 675,
+        "label": "Isa. xxviii. 20",
+        "destination": "Isa.28.20"
+      },
+      {
+        "slot": 696,
+        "label": "Ps. lxxxiii. 16",
+        "destination": "Ps.83.16"
+      },
+      {
+        "slot": 698,
+        "label": "Rom. vi. 21",
+        "destination": "Rom.6.21"
+      },
+      {
+        "slot": 707,
+        "label": "v. 23",
+        "destination": "Gen.3.23"
+      },
+      {
+        "slot": 710,
+        "label": "v. 24",
+        "destination": "Gen.3.24"
+      },
+      {
+        "slot": 716,
+        "label": "Job xviii. 18",
+        "destination": "Job.18.18"
+      },
+      {
+        "slot": 718,
+        "label": "2 Pet. ii. 4",
+        "destination": "2Pet.2.4"
+      },
+      {
+        "slot": 725,
+        "label": "Num. xxii. 23",
+        "destination": "Num.22.23"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      "Luke.19.22",
+      "Rom.8.20",
+      "Ps.115.16",
+      "Job.4.19",
+      "Ps.107.34",
+      "Job.11.12",
+      "Dan.4.25",
+      "Lam.3.39",
+      "Ps.104.15",
+      "Isa.40.15",
+      "Ps.62.9",
+      "Job.6.12",
+      "Rom.2.7",
+      "Rom.6.23",
+      "1Cor.15.56",
+      "Jas.1.15",
+      "1Thess.5.3",
+      "Prov.24.31",
+      "Matt.19.23",
+      "Ps.30.5",
+      "Heb.9.26",
+      "Matt.27.29",
+      "Luke.22.44",
+      "Isa.53.3",
+      "Matt.26.38",
+      "Phil.2.8",
+      "Gen.17.5",
+      "Gen.17.15",
+      "Gen.1.28",
+      "Gen.12.3",
+      "Judg.13.23",
+      "Isa.3.16-Isa.3.24",
+      "1Tim.6.8",
+      "Rev.13.8",
+      "Eph.5.2",
+      "Rev.3.18",
+      "Rom.13.14",
+      "Deut.24.1",
+      "Prov.8.31",
+      "Judg.16.20",
+      "Isa.63.10",
+      "Heb.12.29",
+      "Rev.2.7",
+      "Heb.10.19-Heb.10.20"
+    ],
+    "action": "No new links inserted; explicit references checked in context."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 726,
+    "whole_chapter_reference_anchors_and_destinations": 124,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "contextual comparison complete; independent acceptance pending",
+  "next": {
+    "chapter": "Gen.4",
+    "slot": 1,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
