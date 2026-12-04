@@ -1,0 +1,424 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.1",
+  "scope": "Complete exposition of Genesis 1:9–19, third and fourth days",
+  "reviewed_slot_range": [
+    613,
+    788
+  ],
+  "source_words_whitespace_count": 2597,
+  "source_blob": "0f815b014fd9fbf788373cccef6fdc03a9b24a45",
+  "source_repair_commit": "1d854aeb22e273a1a5634ca0c85d9f4cad4beffd",
+  "previous_modern_blob": "d6e2e8bcf30f24c354e6f13a4eaf37b9cce6c62a",
+  "modern_blob": "bc610e6f868c60dffb2b541efdb95655e741d059",
+  "previous_preview_blob": "b72df3ec61a8d88d49b6d53b902d5a0a9cfd6df0",
+  "preview_blob": "5331053ea613fbbc90d616dfe37f0b3e2a5043a7",
+  "method": "Read all paired source and target content through the end of day four; compare meaning, rhetoric, contemporary phrasing, structure and explicit reference labels. Local revisions and preview updates; no independent review.",
+  "changes": [
+    {
+      "slot": 642,
+      "before": "the Creator's power had been exercised upon the upper part of the visible world",
+      "after": "the Creator had exercised his power in shaping the upper part of the visible world",
+      "reason": "Active contemporary construction, reflecting repaired source."
+    },
+    {
+      "slot": 642,
+      "before": "designed to be both a home and a source of nourishment for humanity.",
+      "after": "intended both as a home for humanity and for its sustenance.",
+      "reason": "Maintenance encompasses provision, not just nourishment; preserve both purposes."
+    },
+    {
+      "slot": 647,
+      "before": "in the hollows prepared and appointed to receive and hold them.",
+      "after": "in the hollows prepared and designated to receive them and give them a resting place.",
+      "reason": "Restore explicit rest and appointment."
+    },
+    {
+      "slot": 649,
+      "before": "in distant regions and washing different shores",
+      "after": "in distant regions and lapping against different shores",
+      "reason": "More natural image."
+    },
+    {
+      "slot": 653,
+      "before": "but their comfort is that they are only waters below heaven, for there are none in heaven.",
+      "after": "but it is their comfort that these waters lie only below heaven, for there are none in heaven.",
+      "reason": "Keep troubles/waters metaphor referent explicit."
+    },
+    {
+      "slot": 659,
+      "before": "must acknowledge their indebtedness to him",
+      "after": "must acknowledge how much they owe to him",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 665,
+      "before": "though it was once flooded and afterwards dried again",
+      "after": "though it was once overwhelmed by a flood and then dried again",
+      "reason": "Retain deluge and temporal sequence without adding a date."
+    },
+    {
+      "slot": 665,
+      "before": "must acknowledge ourselves to be tenants of and dependent upon the God whose",
+      "after": "must acknowledge that we are tenants of the God on whom we depend, the God whose",
+      "reason": "Retain tenancy and dependence with clearer syntax."
+    },
+    {
+      "slot": 671,
+      "before": "The earth was also equipped to maintain and sustain human life",
+      "after": "The earth was also furnished with everything needed to sustain and support human life",
+      "reason": "Preserve house/table imagery and natural syntax."
+    },
+    {
+      "slot": 673,
+      "before": "the many different and wonderful kinds of plants",
+      "after": "the numerous, diverse, and remarkable kinds of plants",
+      "reason": "Preserve abundance, variety, and curious design."
+    },
+    {
+      "slot": 675,
+      "before": "so that as long as humanity remained on earth, the earth would supply food for human use and benefit.",
+      "after": "so that for as long as humanity lives on earth, it can draw food from the earth for its use and benefit.",
+      "reason": "Restore intended continuing provision, not past-only duration."
+    },
+    {
+      "slot": 676,
+      "before": "Lord, what is man that you should visit him and care for him",
+      "after": "Lord, what are human beings that you should visit them and care for them",
+      "reason": "Modern generic human wording while preserving both verbs and the author's adapted biblical echo."
+    },
+    {
+      "slot": 677,
+      "before": "these guilty lives, liable to punishment and forfeited a thousand times over!",
+      "after": "these guilty lives that deserve punishment and have been forfeited a thousand times over!",
+      "reason": "Keep culpability, liability, and figurative repetition."
+    },
+    {
+      "slot": 679,
+      "before": "sovereign disposer not only of the earth itself but also of everything it contains",
+      "after": "the one with sovereign authority to dispose of not only the earth itself but everything it contains",
+      "reason": "Make archaic title accessible while preserving divine authority."
+    },
+    {
+      "slot": 683,
+      "before": "at the speaking of a word",
+      "after": "at a single spoken word",
+      "reason": "Current idiom, preserve emphasis on word."
+    },
+    {
+      "slot": 688,
+      "before": "The earth still operates under the effectiveness of this command to produce grass, plants, and its annual fruits.",
+      "after": "This command is still effective: the earth continues to produce grass, plants, and its annual produce.",
+      "reason": "Natural phrasing retaining the command's continuing efficacy."
+    },
+    {
+      "slot": 690,
+      "before": "God thus dealt wisely and graciously with humanity; let us not act foolishly or unwisely toward ourselves.",
+      "after": "God dealt wisely and graciously with humanity in this way. Let us not be foolish and fail to make wise provision for ourselves.",
+      "reason": "Clarify the particular application without dropping the contrast."
+    },
+    {
+      "slot": 693,
+      "before": "If through grace we have an interest in him who is the fountain, then even when the streams dry up and the",
+      "after": "If through grace we have a share in him who is the fountain, then even when the streams dry up and the",
+      "reason": "Convey older theological use of interest as participation or stake; retain fountain/streams contrast."
+    },
+    {
+      "slot": 719,
+      "before": "such a great beauty of the world above but such a great blessing to this lower world",
+      "after": "a great part of the beauty of the world above but also a great blessing to this lower world",
+      "reason": "Restore contribution to beauty and blessing."
+    },
+    {
+      "slot": 728,
+      "before": "it was, as it were, a chaos of light, scattered and confused.",
+      "after": "it was like a chaotic mass of light, scattered and disordered.",
+      "reason": "Contemporary wording of analogy, not a cosmological correction."
+    },
+    {
+      "slot": 738,
+      "before": "Its rising brings day, its setting night, its approach toward our tropic summer, its withdrawal toward the other winter.",
+      "after": "Its rising brings day and its setting brings night. Its approach toward our tropic brings summer, and its movement toward the other brings winter.",
+      "reason": "Resolve missing implied verbs while preserving author's original cosmological language."
+    },
+    {
+      "slot": 755,
+      "before": "Lord, what is man that he should receive such care!",
+      "after": "Lord, what are human beings that they should receive such attention!",
+      "reason": "Contemporary generic wording, retain rhetorical wonder."
+    },
+    {
+      "slot": 757,
+      "before": "neglecting the great task for which we were sent into the world!",
+      "after": "neglecting the great work we were sent into the world to do!",
+      "reason": "Natural phrasing, retain repeated work motif."
+    },
+    {
+      "slot": 763,
+      "before": "a noble example of the Creator's wisdom, power, and goodness",
+      "after": "a splendid example of the Creator's wisdom, power, and goodness",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 765,
+      "before": "its role as ruler of the night and its usefulness to the earth make it more excellent than they are.",
+      "after": "its role as ruler of the night and its usefulness to the earth make it superior to them.",
+      "reason": "Preserve the relative evaluation grounded in service."
+    },
+    {
+      "slot": 776,
+      "before": "because they are subordinate governors, ruling under him.",
+      "after": "because they are rulers appointed to govern under him.",
+      "reason": "Make deputy-governors accessible without tautology."
+    },
+    {
+      "slot": 785,
+      "before": "Those who live useful lives command respect, and in this way shine as lights.",
+      "after": "Those who lead useful lives earn respect and thereby shine as lights.",
+      "reason": "Modern idiom, retain connection."
+    },
+    {
+      "slot": 788,
+      "before": "appointed them to serve us as they do.",
+      "after": "made them what they are for us.",
+      "reason": "Do not narrow the claim to appointment alone."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 642,
+      "status": "candidate classic correction committed before target comparison; 1828 textual witness corroborates, screenshot inaccessible; target already reflected repaired reading"
+    },
+    {
+      "slot": 653,
+      "status": "candidate classic correction committed before target comparison; 1828 textual witness corroborates, screenshot inaccessible; target already reflected repaired reading"
+    },
+    {
+      "slot": 690,
+      "status": "candidate classic correction committed before target comparison; 1828 textual witness corroborates, screenshot inaccessible; target already reflected repaired reading"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 644,
+        "label": "v. 2",
+        "destination": "Gen.1.2"
+      },
+      {
+        "slot": 650,
+        "label": "Eccl. i. 7",
+        "destination": "Eccl.1.7"
+      },
+      {
+        "slot": 652,
+        "label": "Ps. xlii. 7; lxix. 2, 14, 15",
+        "destination": "Ps.42.7 Ps.69.2 Ps.69.14 Ps.69.15"
+      },
+      {
+        "slot": 654,
+        "label": "Ps. civ. 6-9",
+        "destination": "Ps.104.6-Ps.104.9"
+      },
+      {
+        "slot": 660,
+        "label": "Job xxxviii. 10, 11",
+        "destination": "Job.38.10-Job.38.11"
+      },
+      {
+        "slot": 667,
+        "label": "Ps. xcv. 5",
+        "destination": "Ps.95.5"
+      },
+      {
+        "slot": 669,
+        "label": "Jonah i. 9",
+        "destination": "Jonah.1.9"
+      },
+      {
+        "slot": 672,
+        "label": "v. 11, 12",
+        "destination": "Gen.1.11-Gen.1.12"
+      },
+      {
+        "slot": 682,
+        "label": "v. 2",
+        "destination": "Gen.1.2"
+      },
+      {
+        "slot": 685,
+        "label": "Hos. ii. 9",
+        "destination": "Hos.2.9"
+      },
+      {
+        "slot": 689,
+        "label": "Deut. xxxiii. 14",
+        "destination": "Deut.33.14"
+      },
+      {
+        "slot": 692,
+        "label": "Hos. ii. 21, 22",
+        "destination": "Hos.2.21-Hos.2.22"
+      },
+      {
+        "slot": 718,
+        "label": "Job xxvi. 13",
+        "destination": "Job.26.13"
+      },
+      {
+        "slot": 721,
+        "label": "v. 14, 15",
+        "destination": "Gen.1.14-Gen.1.15"
+      },
+      {
+        "slot": 727,
+        "label": "v. 3",
+        "destination": "Gen.1.3"
+      },
+      {
+        "slot": 733,
+        "label": "Luke viii. 16",
+        "destination": "Luke.8.16"
+      },
+      {
+        "slot": 737,
+        "label": "Dan. xii. 3",
+        "destination": "Dan.12.3"
+      },
+      {
+        "slot": 742,
+        "label": "Eccl. iii. 1",
+        "destination": "Eccl.3.1"
+      },
+      {
+        "slot": 744,
+        "label": "Matt. xvi. 2, 3",
+        "destination": "Matt.16.2-Matt.16.3"
+      },
+      {
+        "slot": 750,
+        "label": "John xi. 9",
+        "destination": "John.11.9"
+      },
+      {
+        "slot": 754,
+        "label": "John ix. 4",
+        "destination": "John.9.4"
+      },
+      {
+        "slot": 756,
+        "label": "Ps. viii. 3, 4",
+        "destination": "Ps.8.3-Ps.8.4"
+      },
+      {
+        "slot": 758,
+        "label": "Matt. v. 14",
+        "destination": "Matt.5.14"
+      },
+      {
+        "slot": 761,
+        "label": "v. 16-18",
+        "destination": "Gen.1.16-Gen.1.18"
+      },
+      {
+        "slot": 764,
+        "label": "Ps. xix. 1-6",
+        "destination": "Ps.19.1-Ps.19.6"
+      },
+      {
+        "slot": 767,
+        "label": "Matt. xx. 26",
+        "destination": "Matt.20.26"
+      },
+      {
+        "slot": 773,
+        "label": "v. 16",
+        "destination": "Gen.1.16"
+      },
+      {
+        "slot": 775,
+        "label": "18",
+        "destination": "Gen.1.18"
+      },
+      {
+        "slot": 779,
+        "label": "Ps. cxxxvi. 9",
+        "destination": "Ps.136.9"
+      },
+      {
+        "slot": 784,
+        "label": "Jer. xxxi. 35",
+        "destination": "Jer.31.35"
+      },
+      {
+        "slot": 787,
+        "label": "Deut. iv. 19",
+        "destination": "Deut.4.19"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 656,
+        "reference": "Ps.107.23"
+      },
+      {
+        "slot": 664,
+        "reference": "Ps.115.16"
+      },
+      {
+        "slot": 673,
+        "reference": "Ps.104.14"
+      },
+      {
+        "slot": 676,
+        "reference": "Ps.8.4"
+      },
+      {
+        "slot": 678,
+        "reference": "Ps.24.1"
+      },
+      {
+        "slot": 687,
+        "reference": "John.5.17"
+      },
+      {
+        "slot": 694,
+        "reference": "Hab.3.17-Hab.3.18"
+      },
+      {
+        "slot": 728,
+        "reference": "1Cor.14.33"
+      },
+      {
+        "slot": 728,
+        "reference": "Jas.1.17"
+      },
+      {
+        "slot": 735,
+        "reference": "Matt.5.15"
+      },
+      {
+        "slot": 788,
+        "reference": "Ps.92.1-Ps.92.2"
+      }
+    ],
+    "action": "Existing explicit labels and context reviewed; additional candidates require separate editorial adjudication."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 999,
+    "whole_chapter_reference_anchors_and_destinations": 186,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 789,
+    "phase": "contextual review"
+  },
+  "publication": false
+}

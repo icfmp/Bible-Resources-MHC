@@ -236,40 +236,41 @@
   ],
   "next": {
     "chapter": "Gen.1",
-    "slot": 613,
+    "slot": 789,
     "phase": "contextual review",
-    "note": "Continue day three. No chapter or cohort accepted."
+    "note": "Continue day five. No chapter or cohort accepted."
   },
   "publication": false,
   "recovery_checkpoint": {
     "chapter": "Gen.1",
-    "reviewed_scope": "Preface, introductions and exposition of Genesis 1:1–8",
+    "reviewed_scope": "Preface, introductions and exposition of Genesis 1:1–19",
     "reviewed_slot_range": [
       1,
-      612
+      788
     ],
-    "source_words_whitespace_count": 11250,
-    "modern_corrections": 135,
-    "classic_corrections": 9,
-    "references_contextually_checked": 116,
+    "source_words_whitespace_count": 13847,
+    "modern_corrections": 163,
+    "classic_corrections": 12,
+    "references_contextually_checked": 147,
     "whole_chapter_slots": 999,
     "whole_chapter_reference_occurrences": 186,
-    "source_blob": "6a168f1b47313ab43133974535cfdc16b60bc08e",
-    "target_blob": "d6e2e8bcf30f24c354e6f13a4eaf37b9cce6c62a",
-    "preview_blob": "b72df3ec61a8d88d49b6d53b902d5a0a9cfd6df0",
+    "source_blob": "0f815b014fd9fbf788373cccef6fdc03a9b24a45",
+    "target_blob": "bc610e6f868c60dffb2b541efdb95655e741d059",
+    "preview_blob": "5331053ea613fbbc90d616dfe37f0b3e2a5043a7",
     "audit_receipts": [
       "editions/en/modern/progress/audit-Gen.1-preface-001.json",
       "editions/en/modern/progress/audit-Gen.1-preface-002.json",
       "editions/en/modern/progress/audit-Gen.1-preface-003.json",
       "editions/en/modern/progress/audit-Gen.1-introduction-004.json",
       "editions/en/modern/progress/audit-Gen.1-creation-005.json",
-      "editions/en/modern/progress/audit-Gen.1-creation-006.json"
+      "editions/en/modern/progress/audit-Gen.1-creation-006.json",
+      "editions/en/modern/progress/audit-Gen.1-creation-007.json"
     ],
-    "verified_at_commit": "626c956604f3a0efd40c4861bdcfe6a9b38691f6",
+    "verified_at_commit": "1d854aeb22e273a1a5634ca0c85d9f4cad4beffd",
     "status": "Partial contextual re-audit; direct witness images, unresolved variants/reference additions, full chapter review, OSIS regeneration and repository suite pending",
     "next": {
       "chapter": "Gen.1",
-      "slot": 613,
+      "slot": 789,
       "phase": "contextual review"
     }
   },
