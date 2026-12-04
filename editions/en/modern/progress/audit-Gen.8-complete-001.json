@@ -1,0 +1,670 @@
+{
+  "schema": 1,
+  "cohort": "recovery-002",
+  "chapter": "Gen.8",
+  "scope": "Entire Genesis 8",
+  "reviewed_slot_range": [
+    1,
+    315
+  ],
+  "source_words_whitespace_count": 5199,
+  "source_blob": "e89e9daff1b9d3591a27febeafe2449ce310d8d7",
+  "previous_modern_blob": "f17c1e6ec2cf251248300aa033b7ea4e030405d3",
+  "modern_blob": "8c0bfc5cbddf55fc2f0d558ed88e779a2839c8fd",
+  "previous_preview_blob": "f2cf33916420002657752eae7431da28c70a6a91",
+  "preview_blob": "55610f15751a18c0b45af006ee131cb13ee72c69",
+  "method": "Compared all source and target passages and read complete preview; revise identified departures in meaning, theology, rhetoric and natural modern English. One explicit reference repaired in candidate classic first.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "the church in distress",
+      "after": "the church in confinement and distress",
+      "reason": "Preserve straits in physical and figurative context."
+    },
+    {
+      "slot": 1,
+      "before": "the brighter side of the cloud that there appeared so black and dark",
+      "after": "the brighter side of the cloud that appeared so black and dark in the previous chapter",
+      "reason": "Clarify demonstrative."
+    },
+    {
+      "slot": 5,
+      "before": "after sixteen days of receding the ark comes to rest",
+      "after": "after sixteen days of receding waters, the ark comes to rest",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 7,
+      "before": "after sixty days of receding the tops of the mountains appear above water",
+      "after": "after sixty days of receding waters, the tops of the mountains appear above water",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 37,
+      "before": "humanity, of whom he would not make a complete end",
+      "after": "humanity, whom he would not destroy completely",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 51,
+      "before": "remembered the holy offspring",
+      "after": "remembered the holy seed",
+      "reason": "Maintain recurring theological motif."
+    },
+    {
+      "slot": 51,
+      "before": "Noah himself, though he had found favor in the eyes of the Lord, yet seemed to be forgotten",
+      "after": "Noah himself, though he had found favor in the eyes of the Lord, seemed nevertheless to be forgotten",
+      "reason": "Modern syntax."
+    },
+    {
+      "slot": 51,
+      "before": "and began to plead,",
+      "after": "and began to protest to God,",
+      "reason": "Restore expostulation rather than mere petition."
+    },
+    {
+      "slot": 53,
+      "before": "however desolate and disconsolate their condition may be",
+      "after": "however desolate and inconsolable they may be",
+      "reason": "Natural modern expression."
+    },
+    {
+      "slot": 55,
+      "before": "not only of his people's persons but of their possessions, of them and everything belonging to them",
+      "after": "not only of his people themselves but of their possessions, of them and everything belonging to them",
+      "reason": "Clarify persons."
+    },
+    {
+      "slot": 63,
+      "before": "See here what God's remembrance of Noah was: it was his relief.",
+      "after": "See here what God's remembrance of Noah meant: he came to his relief.",
+      "reason": "Clarify referent."
+    },
+    {
+      "slot": 63,
+      "before": "Those whom God remembers he remembers effectively, for good.",
+      "after": "When God remembers people, his remembrance brings about their good.",
+      "reason": "Retain effectual action."
+    },
+    {
+      "slot": 76,
+      "before": "He who wounds is alone able to heal.",
+      "after": "Only he who wounds is able to heal.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 92,
+      "before": "God usually works deliverance for his people gradually",
+      "after": "God usually delivers his people gradually",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 103,
+      "before": "the house he was in upon firm ground and no longer moving",
+      "after": "the house in which he lived resting on firm ground and no longer moving",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 103,
+      "before": "after their being tossed about",
+      "after": "after they have been tossed about",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 103,
+      "before": "their timely and comfortable settlement",
+      "after": "a timely and comfortable place for them to settle",
+      "reason": "Clarify settlement."
+    },
+    {
+      "slot": 109,
+      "before": "At last they spot land and enter the day of its discovery in their journal.",
+      "after": "At last they spot land and record the date of its discovery in their journal.",
+      "reason": "Modern idiom."
+    },
+    {
+      "slot": 119,
+      "before": "drew her in to himself into the ark",
+      "after": "drew her back into the ark with him",
+      "reason": "Clarify direction."
+    },
+    {
+      "slot": 128,
+      "before": "bring him information from outside, a raven and a dove",
+      "after": "bring him information from outside the ark: a raven and a dove",
+      "reason": "Natural phrasing."
+    },
+    {
+      "slot": 133,
+      "before": "knowledge of the former was necessary to his preparing the ark and settling himself in it",
+      "after": "he needed the former knowledge to prepare the ark and settle himself in it",
+      "reason": "Current syntax."
+    },
+    {
+      "slot": 134,
+      "before": "yet he was inquisitive about it, as one who felt it a long time to be confined in this way",
+      "after": "he was eager to know when it would come, as someone who felt that his confinement had already lasted a long time",
+      "reason": "Clarify impatience without implying unbelief."
+    },
+    {
+      "slot": 134,
+      "before": "Desires for release from trouble, earnest expectations of it, and inquiries about its approach are entirely consistent with sincerity of faith and patience.",
+      "after": "Desiring release from trouble, eagerly expecting it, and asking how soon it may come are entirely consistent with sincere faith and patience.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 135,
+      "before": "He who believes does not make haste",
+      "after": "He who believes does not hurry",
+      "reason": "Preserve allusion in current English."
+    },
+    {
+      "slot": 136,
+      "before": "but he does hasten to go out to meet him",
+      "after": "but he does hurry out to meet him",
+      "reason": "Maintain wordplay."
+    },
+    {
+      "slot": 140,
+      "before": "This gave Noah little satisfaction.",
+      "after": "This told Noah very little.",
+      "reason": "Clarify informational context."
+    },
+    {
+      "slot": 140,
+      "before": "an olive leaf in her bill",
+      "after": "an olive leaf in her beak",
+      "reason": "Contemporary vocabulary."
+    },
+    {
+      "slot": 140,
+      "before": "Probably her first release was seven days after the release of the raven.",
+      "after": "Probably he first sent her out seven days after he sent out the raven.",
+      "reason": "Avoid implying permanent release."
+    },
+    {
+      "slot": 152,
+      "before": "drew her in to himself into the ark",
+      "after": "drew her back into the ark with him",
+      "reason": "Clarify direction."
+    },
+    {
+      "slot": 152,
+      "before": "those who fly to him for rest",
+      "after": "those who flee to him for rest",
+      "reason": "Natural idiom while preserving dove image."
+    },
+    {
+      "slot": 167,
+      "before": "Noah was more conscious of it than we are",
+      "after": "Noah felt the blessing of it more keenly than we do",
+      "reason": "Clarify sensible."
+    },
+    {
+      "slot": 171,
+      "before": "God considers our benefit rather than our desires",
+      "after": "God takes thought for our good rather than our desires",
+      "reason": "Historical sense of consults."
+    },
+    {
+      "slot": 192,
+      "before": "take indications from his providence",
+      "after": "take guidance from his providence",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 210,
+      "before": "taken such pains over them",
+      "after": "gone to such trouble for them",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 211,
+      "before": "out of fear or inclination",
+      "after": "out of fear or personal whim",
+      "reason": "Historical meaning of humour."
+    },
+    {
+      "slot": 211,
+      "before": "it must be regarded as a distinguishing favor",
+      "after": "it must be regarded as a special favor that sets them apart",
+      "reason": "Clarify distinguishing."
+    },
+    {
+      "slot": 211,
+      "before": "a very good account of his charge",
+      "after": "a very good account of those entrusted to him",
+      "reason": "Clarify charge."
+    },
+    {
+      "slot": 239,
+      "before": "it is not enough that we sacrifice; we must sacrifice what God appoints according to the law of sacrifice, and not a corrupt thing.",
+      "after": "it is not enough to offer a sacrifice; we must offer what God appoints according to the law of sacrifice, not something defective.",
+      "reason": "Clarify corrupt thing in sacrificial context."
+    },
+    {
+      "slot": 239,
+      "before": "all was his and owed to him",
+      "after": "everything belonged to God and came from him",
+      "reason": "Restore sense of owing to God."
+    },
+    {
+      "slot": 239,
+      "before": "Serving God with our little is the way to make it more, and we must never think wasted that with which God is honored.",
+      "after": "Serving God with the little we have is the way to increase it, and we must never regard as wasted anything that honors God.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 266,
+      "before": "I will not add to the curse upon the ground anymore.",
+      "after": "I will not add any further curse upon the ground.",
+      "reason": "Natural expression."
+    },
+    {
+      "slot": 278,
+      "before": "It is bred in the bone; he brought it into the world with him, was formed and conceived in it.",
+      "after": "It is in his very bones; he brought it into the world with him, and he was formed and conceived in it.",
+      "reason": "Retain metaphor and grammar."
+    },
+    {
+      "slot": 280,
+      "before": "No, “Therefore",
+      "after": " No, “Therefore",
+      "reason": "Restore missing space after quotation."
+    },
+    {
+      "slot": 292,
+      "before": "God's goodness takes occasion from human sinfulness to magnify itself the more.",
+      "after": "God's goodness uses human sinfulness as an occasion to display its greatness all the more.",
+      "reason": "Clarify argument."
+    },
+    {
+      "slot": 301,
+      "before": "not all night, as it probably was",
+      "after": " not all night, as it probably was",
+      "reason": "Restore missing space after quotation."
+    },
+    {
+      "slot": 303,
+      "before": "To this we owe the world's continued existence and the wheel of nature keeping its course.",
+      "after": "To this we owe the continued existence of the world and the steady course of nature's wheel.",
+      "reason": "Natural syntax and preserved image."
+    },
+    {
+      "slot": 305,
+      "before": "they are subject to changes—",
+      "after": "they are subject to alternating changes—",
+      "reason": "Convey vicissitudes."
+    },
+    {
+      "slot": 309,
+      "before": "It is constant in this inconstancy.",
+      "after": "It is constant in its very changeability.",
+      "reason": "Maintain paradox."
+    },
+    {
+      "slot": 77,
+      "before": "Job.12.14",
+      "after": "Job.12.14-Job.12.15",
+      "reason": "Propagate explicit source reference repair."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_008_JOB_REFERENCE_001.json",
+      "slot": 77
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 198,
+      "reading": "which he says",
+      "status": "Shared electronic reading; historical witness inaccessible, retain."
+    },
+    {
+      "slot": 303,
+      "reading": "wheel of nature keeps it track",
+      "status": "Probable transcription error; historical confirmation pending, retain."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Gen.8.1-Gen.8.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3",
+        "destination": "Gen.8.3"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 4",
+        "destination": "Gen.8.4"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 5",
+        "destination": "Gen.8.5"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 6-12",
+        "destination": "Gen.8.6-Gen.8.12"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 13",
+        "destination": "Gen.8.13"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 14",
+        "destination": "Gen.8.14"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 15-19",
+        "destination": "Gen.8.15-Gen.8.19"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 20",
+        "destination": "Gen.8.20"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 21, 22",
+        "destination": "Gen.8.21-Gen.8.22"
+      },
+      {
+        "slot": 34,
+        "label": "Luke xii. 6",
+        "destination": "Luke.12.6"
+      },
+      {
+        "slot": 36,
+        "label": "Isa. xlix. 15, 16",
+        "destination": "Isa.49.15-Isa.49.16"
+      },
+      {
+        "slot": 38,
+        "label": "Ezek. v. 13",
+        "destination": "Ezek.5.13"
+      },
+      {
+        "slot": 42,
+        "label": "Isa. i. 24",
+        "destination": "Isa.1.24"
+      },
+      {
+        "slot": 44,
+        "label": "Zech. vi. 8",
+        "destination": "Zech.6.8"
+      },
+      {
+        "slot": 48,
+        "label": "Hab. iii. 2",
+        "destination": "Hab.3.2"
+      },
+      {
+        "slot": 50,
+        "label": "Isa. lxiii. 11",
+        "destination": "Isa.63.11"
+      },
+      {
+        "slot": 54,
+        "label": "Job xiv. 13",
+        "destination": "Job.14.13"
+      },
+      {
+        "slot": 56,
+        "label": "Jon. iv. 11",
+        "destination": "Jonah.4.11"
+      },
+      {
+        "slot": 64,
+        "label": "Prov. xxx. 4",
+        "destination": "Prov.30.4"
+      },
+      {
+        "slot": 66,
+        "label": "Ps. cxxxv. 7",
+        "destination": "Ps.135.7"
+      },
+      {
+        "slot": 68,
+        "label": "Ps. cxlviii. 8",
+        "destination": "Ps.148.8"
+      },
+      {
+        "slot": 70,
+        "label": "Exod. xiv. 21",
+        "destination": "Exod.14.21"
+      },
+      {
+        "slot": 77,
+        "label": "Job xii. 14, 15",
+        "destination": "Job.12.14-Job.12.15"
+      },
+      {
+        "slot": 79,
+        "label": "Isa. lv. 10, 11",
+        "destination": "Isa.55.10-Isa.55.11"
+      },
+      {
+        "slot": 83,
+        "label": "v. 1",
+        "destination": "Gen.8.1"
+      },
+      {
+        "slot": 89,
+        "label": "v. 3",
+        "destination": "Gen.8.3"
+      },
+      {
+        "slot": 91,
+        "label": "ch. i. 9, 10",
+        "destination": "Gen.1.9-Gen.1.10"
+      },
+      {
+        "slot": 93,
+        "label": "Zech. iv. 10",
+        "destination": "Zech.4.10"
+      },
+      {
+        "slot": 95,
+        "label": "Prov. iv. 18",
+        "destination": "Prov.4.18"
+      },
+      {
+        "slot": 104,
+        "label": "Isa. liv. 11",
+        "destination": "Isa.54.11"
+      },
+      {
+        "slot": 106,
+        "label": "Acts ix. 31",
+        "destination": "Acts.9.31"
+      },
+      {
+        "slot": 108,
+        "label": "1 Kings xviii. 43, 44",
+        "destination": "1Kgs.18.43-1Kgs.18.44"
+      },
+      {
+        "slot": 130,
+        "label": "ch. vii. 4",
+        "destination": "Gen.7.4"
+      },
+      {
+        "slot": 137,
+        "label": "Isa. xxviii. 16",
+        "destination": "Isa.28.16"
+      },
+      {
+        "slot": 141,
+        "label": "Ps. v. 3",
+        "destination": "Ps.5.3"
+      },
+      {
+        "slot": 147,
+        "label": "Ps. cxvi. 7",
+        "destination": "Ps.116.7"
+      },
+      {
+        "slot": 151,
+        "label": "Ps. lv. 6",
+        "destination": "Ps.55.6"
+      },
+      {
+        "slot": 162,
+        "label": "v. 13",
+        "destination": "Gen.8.13"
+      },
+      {
+        "slot": 168,
+        "label": "Ps. xviii. 16",
+        "destination": "Ps.18.16"
+      },
+      {
+        "slot": 170,
+        "label": "v. 14",
+        "destination": "Gen.8.14"
+      },
+      {
+        "slot": 189,
+        "label": "v. 15-17",
+        "destination": "Gen.8.15-Gen.8.17"
+      },
+      {
+        "slot": 191,
+        "label": "ch. vii. 1",
+        "destination": "Gen.7.1"
+      },
+      {
+        "slot": 195,
+        "label": "Hab. ii. 3",
+        "destination": "Hab.2.3"
+      },
+      {
+        "slot": 205,
+        "label": "ch. vi. 18",
+        "destination": "Gen.6.18"
+      },
+      {
+        "slot": 209,
+        "label": "Zech. xii. 12",
+        "destination": "Zech.12.12"
+      },
+      {
+        "slot": 230,
+        "label": "v. 20",
+        "destination": "Gen.8.20"
+      },
+      {
+        "slot": 238,
+        "label": "ch. vii. 2, 3",
+        "destination": "Gen.7.2-Gen.7.3"
+      },
+      {
+        "slot": 240,
+        "label": "Jer. vi. 16",
+        "destination": "Jer.6.16"
+      },
+      {
+        "slot": 246,
+        "label": "v. 21",
+        "destination": "Gen.8.21"
+      },
+      {
+        "slot": 254,
+        "label": "Eph. v. 2",
+        "destination": "Eph.5.2"
+      },
+      {
+        "slot": 257,
+        "label": "ch. vi. 6",
+        "destination": "Gen.6.6"
+      },
+      {
+        "slot": 262,
+        "label": "Deut. xxxii. 36",
+        "destination": "Deut.32.36"
+      },
+      {
+        "slot": 268,
+        "label": "ch. iii. 17",
+        "destination": "Gen.3.17"
+      },
+      {
+        "slot": 273,
+        "label": "ch. vi. 5",
+        "destination": "Gen.6.5"
+      },
+      {
+        "slot": 285,
+        "label": "Isa. xlviii. 8",
+        "destination": "Isa.48.8"
+      },
+      {
+        "slot": 289,
+        "label": "Ps. lxxviii. 39",
+        "destination": "Ps.78.39"
+      },
+      {
+        "slot": 294,
+        "label": "v. 22",
+        "destination": "Gen.8.22"
+      },
+      {
+        "slot": 314,
+        "label": "Jer. xxxiii. 20, 21",
+        "destination": "Jer.33.20-Jer.33.21"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_recorded_repair": true,
+    "unlinked_quotation_candidates": [
+      "Isa.57.16",
+      "Jas.2.13",
+      "Ps.88.12",
+      "Ps.13.1",
+      "Prov.8.31",
+      "Wisdom.11.24",
+      "Hos.6.1",
+      "Prov.3.6",
+      "Heb.13.5",
+      "Heb.3.2",
+      "John.17.12",
+      "2Cor.9.7",
+      "Ps.65.1",
+      "Mal.1.14",
+      "Heb.13.15",
+      "Gen.4.7",
+      "Exod.31.17",
+      "Ps.51.5",
+      "2Pet.3.10-2Pet.3.13",
+      "Eccl.7.14",
+      "Ps.89.37"
+    ],
+    "action": "No new links inserted; explicit references checked in context, allusions remain candidates."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 315,
+    "whole_chapter_reference_anchors_and_destinations": 59,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "contextual comparison complete; independent acceptance pending",
+  "next": {
+    "chapter": "Gen.9",
+    "slot": 1,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
