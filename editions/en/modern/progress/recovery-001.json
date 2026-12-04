@@ -67,32 +67,28 @@
   },
   "base_audit_commit": "2c73dbc5556fba344ad0438da6b942967ff90cce",
   "partial_checkpoint": {
-    "chapter": "Gen.3",
-    "reviewed_scope": "Entire Genesis 3",
+    "chapter": "Gen.4",
+    "reviewed_scope": "Entire Genesis 4",
     "reviewed_slot_range": [
       1,
-      726
+      635
     ],
-    "source_words_whitespace_count": 16178,
-    "modern_corrections": 157,
-    "classic_corrections": 7,
-    "references_contextually_checked": 124,
-    "whole_chapter_slots": 726,
-    "whole_chapter_reference_occurrences": 124,
-    "source_blob": "324b7250d90b9094595e73e83a09a4a5f48b1777",
-    "target_blob": "4e870b4518bc32f9fb9e901b91f5f7365fd29a3d",
-    "preview_blob": "30663222b39dcdb8e48f1cb8aa024fb7d5fb43fb",
+    "source_words_whitespace_count": 11275,
+    "modern_corrections": 84,
+    "classic_corrections": 3,
+    "references_contextually_checked": 100,
+    "whole_chapter_slots": 635,
+    "whole_chapter_reference_occurrences": 100,
+    "source_blob": "9feb9c48c0bbf7b4f0d369eab0609f91df7375bd",
+    "target_blob": "761d72ed4001224a53a9e30de8fd215c5611b8f6",
+    "preview_blob": "e366c32d34cdcc4adae3e7fb36ae36bbb5e5962a",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.3-temptation-001.json",
-      "editions/en/modern/progress/audit-Gen.3-fall-002.json",
-      "editions/en/modern/progress/audit-Gen.3-arraignment-003.json",
-      "editions/en/modern/progress/audit-Gen.3-sentences-004.json",
-      "editions/en/modern/progress/audit-Gen.3-conclusion-005.json"
+      "editions/en/modern/progress/audit-Gen.4-complete-001.json"
     ],
-    "verified_at_commit": "0d22509e0190f91e1fc7a13eac3e89d0f3b4ab60",
+    "verified_at_commit": "0a07b86873f1c9c84ca0851fe1c8921462925da6",
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.4",
+      "chapter": "Gen.5",
       "slot": 1,
       "phase": "contextual review"
     }
@@ -107,10 +103,10 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.4",
+    "chapter": "Gen.5",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue Genesis 4; cohort remains Genesis 1–5."
+    "note": "Continue Genesis 5 to complete cohort 001."
   },
   "contextually_reviewed_chapters": [
     {
@@ -151,14 +147,27 @@
       "modern_corrections": 157,
       "classic_corrections": 7,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Gen.4",
+      "source_words_whitespace_count": 11275,
+      "pinned_operational_words": 11125,
+      "source_blob": "9feb9c48c0bbf7b4f0d369eab0609f91df7375bd",
+      "target_blob": "761d72ed4001224a53a9e30de8fd215c5611b8f6",
+      "preview_blob": "e366c32d34cdcc4adae3e7fb36ae36bbb5e5962a",
+      "slots": 635,
+      "references": 100,
+      "modern_corrections": 84,
+      "classic_corrections": 3,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 43688,
-    "modern_corrections": 447,
-    "classic_corrections": 25,
-    "references_contextually_checked": 395,
-    "contextually_reviewed_chapters": 3,
+    "source_words_whitespace_count": 54963,
+    "modern_corrections": 531,
+    "classic_corrections": 28,
+    "references_contextually_checked": 495,
+    "contextually_reviewed_chapters": 4,
     "accepted_chapters": 0
   }
 }

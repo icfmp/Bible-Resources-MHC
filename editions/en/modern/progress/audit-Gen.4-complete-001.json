@@ -1,0 +1,1102 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.4",
+  "scope": "Entire Genesis 4",
+  "reviewed_slot_range": [
+    1,
+    635
+  ],
+  "source_words_whitespace_count": 11275,
+  "source_blob": "9feb9c48c0bbf7b4f0d369eab0609f91df7375bd",
+  "previous_modern_blob": "f9087cbb708dc264d31a84a8d314a2f6921649ce",
+  "modern_blob": "761d72ed4001224a53a9e30de8fd215c5611b8f6",
+  "previous_preview_blob": "05c3419c7e7384edf577aee3adae7c28e919adcb",
+  "preview_blob": "e366c32d34cdcc4adae3e7fb36ae36bbb5e5962a",
+  "method": "Read all paired source/target passages, compare meaning, theology, rhetoric and idiomatic English. Retain adequate prose and revise identified departures. Three source defects repaired first. Check reference labels and destinations in context.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "between the woman's offspring and the serpent's offspring.",
+      "after": "between the seed of the woman and the seed of the serpent.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 49,
+      "before": "Many suppose Eve imagined this son was the promised offspring",
+      "after": "Many suppose Eve imagined this son was the promised seed",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 69,
+      "before": "When she thought she had obtained the promised offspring in Cain",
+      "after": "When she thought she had obtained the promised seed in Cain",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 69,
+      "before": "To those who have an interest in Christ and make him their all",
+      "after": "To those who have a share in Christ and make him their all",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 69,
+      "before": "What we are initially fond of as a possession, we afterward see reason to be dead to as a trifle.",
+      "after": "What we initially cherish as a possession, we later see reason to regard with indifference as a trifle.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 75,
+      "before": "heirs apparent to the world",
+      "after": "prospective heirs of the world",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 75,
+      "before": "mutual love is helped by mutual commerce.",
+      "after": "mutual love is fostered by trading with one another.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 82,
+      "before": "and probably his example drew Cain in.",
+      "after": "and probably his example led Cain to take up his occupation.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 82,
+      "before": "That calling or condition of life is best for us and should be chosen by us which is best for our souls, exposes us least to sin, and gives us the most opportunity of serving and enjoying God.",
+      "after": "We should choose the occupation or condition of life that is best for our souls, exposes us least to sin, and gives us the greatest opportunity to serve and enjoy God.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 99,
+      "before": "a divine appointment was given to Adam",
+      "after": "God had given Adam an ordinance",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 110,
+      "before": "godliness preceded profanity.",
+      "after": "godliness preceded ungodliness.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 154,
+      "before": "God regarded him as a holy man and therefore his offering as holy.",
+      "after": "God looked favorably on him as a holy man and therefore on his offering as a holy offering.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 159,
+      "before": "its blood shed for remission, thereby acknowledging himself a sinner, pleading against God's wrath,",
+      "after": "its blood shed for forgiveness, thereby acknowledging himself a sinner, praying that God's wrath would be averted,",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 161,
+      "before": "not the lame, lean, or refuse,",
+      "after": "not the lame or lean animals, or those he would have discarded,",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 166,
+      "before": "Cain did what he did only for company or to preserve his reputation",
+      "after": "Cain did what he did only to go along with others or to preserve his reputation",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 166,
+      "before": "Cain was unhumbled; his confidence was in himself.",
+      "after": "Cain had not humbled himself; his confidence was in himself.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 167,
+      "before": "He carried his ill nature in his face",
+      "after": "His face displayed his ill temper",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 191,
+      "before": "restore him to a good disposition",
+      "after": "restore him to a calm and proper disposition",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 205,
+      "before": "appropriate to a state of probation",
+      "after": "appropriate to a state of testing",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 206,
+      "before": "renders to them according to their works,",
+      "after": "repays them according to their works,",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 207,
+      "before": "distinguishing them according as they distinguish themselves. Such will be their fate.",
+      "after": "distinguishing them according to the distinctions they make by their own conduct. Such will be their sentence.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 212,
+      "before": "We do not stand on the footing of the first covenant",
+      "after": "We no longer stand on the terms of the first covenant",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 217,
+      "before": "you were frowned upon and rejected as a sinner.",
+      "after": "you fell under God's displeasure and were rejected as a sinner.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 221,
+      "before": "then it will appear that condemnation did not slumber.",
+      "after": "then it will be evident that condemnation was not asleep.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 232,
+      "before": "the propitiation is not far to seek. Lay hold of it,",
+      "after": "the propitiation is close at hand. Take hold of it,",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 235,
+      "before": "to obtain an interest in the sin offering",
+      "after": "to obtain a share in the sin offering",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 238,
+      "before": "the birthright (of which Cain was jealous)",
+      "after": "the birthright (which Cain was jealous of losing)",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 242,
+      "before": "the quiet people of the land",
+      "after": "the peaceable people of the land",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 246,
+      "before": "a sin of the first magnitude",
+      "after": "a sin of the greatest magnitude",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 246,
+      "before": "the hostility of the serpent's offspring toward the woman's offspring",
+      "after": "the hostility of the seed of the serpent toward the seed of the woman",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 276,
+      "before": "and in this employed directly by the destroyer.",
+      "after": "and in this directly employed by the destroyer.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 277,
+      "before": "the promised offspring would destroy him",
+      "after": "the promised seed would destroy him",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 277,
+      "before": "the firstborn to the dead, who first opened the womb into another world.",
+      "after": "the firstborn among the dead, who first opened the womb into another world.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 277,
+      "before": "Let this take away the terror of death, that it so early became the lot of God's chosen, which changes its character.",
+      "after": "Let this fact take away the terror of death: it so early became the lot of God's chosen, and that changes its character.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 277,
+      "before": "called to resist unto blood",
+      "after": "called to resist to the point of shedding blood",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 277,
+      "before": "faithful unto death.",
+      "after": "faithful to the point of death.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 299,
+      "before": "who will surely investigate bloodshed",
+      "after": "who will surely call people to account for bloodshed",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 306,
+      "before": "public ordinances",
+      "after": "public acts of worship",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 306,
+      "before": "and the penitent will do so.",
+      "after": "and those who repent will do so.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 311,
+      "before": "had the impudence to deny it",
+      "after": "had the audacity to deny it",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 317,
+      "before": "who never undertook to keep him.",
+      "after": "who never undertook to watch over him.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 317,
+      "before": "unconcerned about their brethren's affairs",
+      "after": "unconcerned about the affairs of their brothers and sisters",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 328,
+      "before": "Murder is a crying sin, none more so.",
+      "after": "No sin cries out to God more than murder.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 348,
+      "before": "but “murder will out.”",
+      "after": "but “murder will come to light.”",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 350,
+      "before": "all the woman's offspring who would likewise seal the truth",
+      "after": "all the seed of the woman who would likewise seal the truth",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 350,
+      "before": "Christ puts it all to one account",
+      "after": "Christ counts it all together",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 361,
+      "before": "God's pronouncing a man cursed makes him so",
+      "after": "When God pronounces a man cursed, that makes him cursed",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 370,
+      "before": "where he chose his portion and set his heart.",
+      "after": "in the very thing he had chosen as his portion and set his heart on.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 376,
+      "before": "made unfruitful and uncomfortable to him",
+      "after": "made barren and deprived of its comforts for him",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 380,
+      "before": "Justly was a man who had stripped himself of all humanity abhorred and abandoned by all humanity and made infamous.",
+      "after": "A man who had stripped himself of all humanity was justly abhorred and abandoned by all humankind and made infamous.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 384,
+      "before": "Those who are thus tossed must be fugitives.",
+      "after": "Those who are tossed about in this way must be fugitives.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 408,
+      "before": "Satan drives his subjects from presumption to despair.",
+      "after": "Satan drives his vassals from presumption to despair.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 410,
+      "before": "Unrepentant, unhumbled hearts are not reclaimed by God's rebukes",
+      "after": "Hearts that have neither repented nor humbled themselves are not brought back to God by his rebukes",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 414,
+      "before": "Cain elaborates on the sentence.",
+      "after": "Cain comments at length on the sentence.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 418,
+      "before": "It is as good to have no place on earth as not to have a settled place.",
+      "after": "To have no settled place on earth is as bad as having no place at all.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 431,
+      "before": "he thinks everyone he meets a bailiff.",
+      "after": "he thinks everyone he meets is a bailiff.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 452,
+      "before": "because by doing so the sentence he was under (that he should be a fugitive and wanderer) would be frustrated.",
+      "after": "because killing him would frustrate the sentence he was under (that he should be a fugitive and wanderer).",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 454,
+      "before": "a contempt shown toward an express declaration of God's mind, and therefore avenged sevenfold.",
+      "after": "an act of contempt against an explicit declaration of God's will, and therefore an offense to be avenged sevenfold.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 474,
+      "before": "He tamely submitted",
+      "after": "He submitted without resistance",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 478,
+      "before": "Hypocritical professors who have dissembled and trifled with God Almighty",
+      "after": "Hypocritical people who profess religion, who have concealed their true intentions and treated God Almighty lightly",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 481,
+      "before": "to their eternal confusion.",
+      "after": "to their eternal shame.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 485,
+      "before": "the holy offspring, his camp",
+      "after": "the holy seed, his camp",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 490,
+      "before": "There he chose his lot",
+      "after": "There he chose his portion",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 511,
+      "before": "seek their settlement and satisfaction here below",
+      "after": "seek their settled home and satisfaction in this world",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 513,
+      "before": "Thus many evade their convictions by plunging into the bustle of worldly business.",
+      "after": "Thus many evade the conviction of their conscience by plunging into the bustle of worldly business.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 526,
+      "before": "unlike those of the holy offspring",
+      "after": "unlike those of the holy seed",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 553,
+      "before": "(for all that appears they were the heathen of that age)",
+      "after": "(for all we can tell, they were the heathen of that age)",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 555,
+      "before": "particularly a player of the pipe",
+      "after": "particularly a player of the organ",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 559,
+      "before": "those destitute of the knowledge and grace of God",
+      "after": "those who lack the knowledge and grace of God",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 570,
+      "before": "some of the holy offspring",
+      "after": "some of the holy seed",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 570,
+      "before": "leave me to make my part good against him.",
+      "after": "leave me to hold my own against him.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 582,
+      "before": "never killed my own brother without provocation, as he did.",
+      "after": "never killed my own brother, and did not kill without provocation, as he did.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 584,
+      "before": "others cannot therefore be sure they may not be taken away by swift destruction.",
+      "after": "others cannot therefore be sure that swift destruction will not take them away.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 593,
+      "before": "another offspring instead of Abel,",
+      "after": "another seed instead of Abel,",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 602,
+      "before": "They saw their offspring,",
+      "after": "They saw their seed,",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 603,
+      "before": "another offspring instead of Abel,",
+      "after": "another seed instead of Abel,",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 605,
+      "before": "This other offspring was he in whom the church was to be built up and perpetuated.",
+      "after": "Through this other seed the church was to be built up and perpetuated.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 609,
+      "before": "Christ will still see his offspring",
+      "after": "Christ will still see his seed",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 609,
+      "before": "we fill their place.",
+      "after": "we fill the places they have left vacant.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 615,
+      "before": "Seth, from whom the true church was to come, is one fixed in place. In Christ and his church is the only true settlement.",
+      "after": "Seth, from whom the true church was to come, is one who is settled in place. In Christ and his church alone is true settledness.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 623,
+      "before": "if he does not also see peace upon Israel and those descended from him walking in the truth.",
+      "after": "if he does not also see peace upon Israel and his descendants walking in the truth.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 623,
+      "before": "in their private rooms and families",
+      "after": "in their private rooms and in their families",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 629,
+      "before": "all the more lively and resolute in religion.",
+      "after": "all the more active and resolute in their religion.",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    },
+    {
+      "slot": 635,
+      "before": "those who profess religion and the profane",
+      "after": "those who profess religion and those who live profanely",
+      "reason": "Contextual restoration of meaning, recurring terminology or contemporary idiom."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_004_TRANSCRIPTION_001.json",
+      "slots": [
+        110,
+        429,
+        609
+      ]
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Gen.4.1-Gen.4.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3, 4",
+        "destination": "Gen.4.3-Gen.4.4"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 5",
+        "destination": "Gen.4.5"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 5-7",
+        "destination": "Gen.4.5-Gen.4.7"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 8",
+        "destination": "Gen.4.8"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 9",
+        "destination": "Gen.4.9"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 9",
+        "destination": "Gen.4.9"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 10",
+        "destination": "Gen.4.10"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 11, 12",
+        "destination": "Gen.4.11-Gen.4.12"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 13, 14",
+        "destination": "Gen.4.13-Gen.4.14"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 15",
+        "destination": "Gen.4.15"
+      },
+      {
+        "slot": 24,
+        "label": "ver. 15, 16",
+        "destination": "Gen.4.15-Gen.4.16"
+      },
+      {
+        "slot": 26,
+        "label": "ver. 17-24",
+        "destination": "Gen.4.17-Gen.4.24"
+      },
+      {
+        "slot": 28,
+        "label": "ver. 25, 26",
+        "destination": "Gen.4.25-Gen.4.26"
+      },
+      {
+        "slot": 40,
+        "label": "ch. v. 4",
+        "destination": "Gen.5.4"
+      },
+      {
+        "slot": 57,
+        "label": "1 Sam. xvi. 6",
+        "destination": "1Sam.16.6"
+      },
+      {
+        "slot": 70,
+        "label": "Ps. xxxix. 5",
+        "destination": "Ps.39.5"
+      },
+      {
+        "slot": 81,
+        "label": "Jer. lii. 16",
+        "destination": "Jer.52.16"
+      },
+      {
+        "slot": 104,
+        "label": "1 John i. 1",
+        "destination": "1John.1.1"
+      },
+      {
+        "slot": 107,
+        "label": "Jer. vi. 16",
+        "destination": "Jer.6.16"
+      },
+      {
+        "slot": 109,
+        "label": "Isa. xxiii. 7",
+        "destination": "Isa.23.7"
+      },
+      {
+        "slot": 115,
+        "label": "ch. xviii. 19",
+        "destination": "Gen.18.19"
+      },
+      {
+        "slot": 117,
+        "label": "Eph. vi. 4",
+        "destination": "Eph.6.4"
+      },
+      {
+        "slot": 119,
+        "label": "1 Cor. xvi. 1, 2",
+        "destination": "1Cor.16.1-1Cor.16.2"
+      },
+      {
+        "slot": 124,
+        "label": "Isa. xxiii. 18",
+        "destination": "Isa.23.18"
+      },
+      {
+        "slot": 128,
+        "label": "Luke xviii. 10",
+        "destination": "Luke.18.10"
+      },
+      {
+        "slot": 131,
+        "label": "2 Cor. v. 9",
+        "destination": "2Cor.5.9"
+      },
+      {
+        "slot": 142,
+        "label": "Prov. xv. 8",
+        "destination": "Prov.15.8"
+      },
+      {
+        "slot": 145,
+        "label": "Isa. i. 13",
+        "destination": "Isa.1.13"
+      },
+      {
+        "slot": 149,
+        "label": "Matt. xxiii. 35",
+        "destination": "Matt.23.35"
+      },
+      {
+        "slot": 151,
+        "label": "Ps. xi. 7",
+        "destination": "Ps.11.7"
+      },
+      {
+        "slot": 153,
+        "label": "Prov. xv. 8",
+        "destination": "Prov.15.8"
+      },
+      {
+        "slot": 156,
+        "label": "Heb. xi. 4",
+        "destination": "Heb.11.4"
+      },
+      {
+        "slot": 171,
+        "label": "Luke xviii. 13",
+        "destination": "Luke.18.13"
+      },
+      {
+        "slot": 176,
+        "label": "Prov. xix. 3",
+        "destination": "Prov.19.3"
+      },
+      {
+        "slot": 181,
+        "label": "Luke xi. 52",
+        "destination": "Luke.11.52"
+      },
+      {
+        "slot": 194,
+        "label": "Luke xv. 28",
+        "destination": "Luke.15.28-Luke.15.32"
+      },
+      {
+        "slot": 197,
+        "label": "Ezek. xviii. 25",
+        "destination": "Ezek.18.25"
+      },
+      {
+        "slot": 220,
+        "label": "Lev. xviii. 30",
+        "destination": "Lev.18.30"
+      },
+      {
+        "slot": 223,
+        "label": "Num. xxxii. 23",
+        "destination": "Num.32.23"
+      },
+      {
+        "slot": 234,
+        "label": "Rev. iii. 20",
+        "destination": "Rev.3.20"
+      },
+      {
+        "slot": 239,
+        "label": "ch. xlix. 3",
+        "destination": "Gen.49.3"
+      },
+      {
+        "slot": 249,
+        "label": "Matt. xxiii. 35",
+        "destination": "Matt.23.35"
+      },
+      {
+        "slot": 251,
+        "label": "Jude 11",
+        "destination": "Jude.1.11"
+      },
+      {
+        "slot": 255,
+        "label": "Gal. iv. 29",
+        "destination": "Gal.4.29"
+      },
+      {
+        "slot": 259,
+        "label": "Matt. v. 21, 22",
+        "destination": "Matt.5.21-Matt.5.22"
+      },
+      {
+        "slot": 261,
+        "label": "Ps. l. 20",
+        "destination": "Ps.50.20"
+      },
+      {
+        "slot": 271,
+        "label": "1 John iii. 12",
+        "destination": "1John.3.12"
+      },
+      {
+        "slot": 298,
+        "label": "ch. ix. 6",
+        "destination": "Gen.9.6"
+      },
+      {
+        "slot": 318,
+        "label": "Lev. xix. 17",
+        "destination": "Lev.19.17"
+      },
+      {
+        "slot": 320,
+        "label": "Phil. ii. 4",
+        "destination": "Phil.2.4"
+      },
+      {
+        "slot": 323,
+        "label": "v. 10",
+        "destination": "Gen.4.10"
+      },
+      {
+        "slot": 329,
+        "label": "2 Chron. xxiv. 22",
+        "destination": "2Chr.24.22"
+      },
+      {
+        "slot": 333,
+        "label": "Rev. vi. 10",
+        "destination": "Rev.6.10"
+      },
+      {
+        "slot": 340,
+        "label": "v. 11",
+        "destination": "Gen.4.11"
+      },
+      {
+        "slot": 342,
+        "label": "Job xx. 27",
+        "destination": "Job.20.27"
+      },
+      {
+        "slot": 345,
+        "label": "Rom. viii. 20",
+        "destination": "Rom.8.20"
+      },
+      {
+        "slot": 347,
+        "label": "22",
+        "destination": "Rom.8.22"
+      },
+      {
+        "slot": 351,
+        "label": "Matt. xxiii. 35",
+        "destination": "Matt.23.35"
+      },
+      {
+        "slot": 353,
+        "label": "Heb. xii. 24",
+        "destination": "Heb.12.24"
+      },
+      {
+        "slot": 357,
+        "label": "v. 11",
+        "destination": "Gen.4.11"
+      },
+      {
+        "slot": 360,
+        "label": "Rom. i. 18",
+        "destination": "Rom.1.18"
+      },
+      {
+        "slot": 366,
+        "label": "Gal. iii. 10",
+        "destination": "Gal.3.10"
+      },
+      {
+        "slot": 368,
+        "label": "13",
+        "destination": "Gal.3.13"
+      },
+      {
+        "slot": 377,
+        "label": "Deut. xxviii. 15",
+        "destination": "Deut.28.15-Deut.28.68"
+      },
+      {
+        "slot": 411,
+        "label": "Exod. x. 17",
+        "destination": "Exod.10.17"
+      },
+      {
+        "slot": 413,
+        "label": "Lam. iii. 39",
+        "destination": "Lam.3.39"
+      },
+      {
+        "slot": 420,
+        "label": "Isa. i. 13",
+        "destination": "Isa.1.13"
+      },
+      {
+        "slot": 422,
+        "label": "15",
+        "destination": "Isa.1.15"
+      },
+      {
+        "slot": 434,
+        "label": "Prov. xxviii. 1",
+        "destination": "Prov.28.1"
+      },
+      {
+        "slot": 436,
+        "label": "Job xv. 20, 21",
+        "destination": "Job.15.20-Job.15.21"
+      },
+      {
+        "slot": 438,
+        "label": "Ps. liii. 5",
+        "destination": "Ps.53.5"
+      },
+      {
+        "slot": 444,
+        "label": "Job iii. 20-22",
+        "destination": "Job.3.20-Job.3.22"
+      },
+      {
+        "slot": 446,
+        "label": "Rev. ix. 5, 6",
+        "destination": "Rev.9.5-Rev.9.6"
+      },
+      {
+        "slot": 449,
+        "label": "v. 15",
+        "destination": "Gen.4.15"
+      },
+      {
+        "slot": 456,
+        "label": "Ps. lix. 11",
+        "destination": "Ps.59.11"
+      },
+      {
+        "slot": 458,
+        "label": "Eccl. viii. 10",
+        "destination": "Eccl.8.10"
+      },
+      {
+        "slot": 475,
+        "label": "v. 16",
+        "destination": "Gen.4.16"
+      },
+      {
+        "slot": 480,
+        "label": "2 Thess. i. 9",
+        "destination": "2Thess.1.9"
+      },
+      {
+        "slot": 487,
+        "label": "Rev. xx. 9",
+        "destination": "Rev.20.9"
+      },
+      {
+        "slot": 489,
+        "label": "ch. iii. 24",
+        "destination": "Gen.3.24"
+      },
+      {
+        "slot": 500,
+        "label": "v. 17",
+        "destination": "Gen.4.17"
+      },
+      {
+        "slot": 512,
+        "label": "Ps. xvii. 14",
+        "destination": "Ps.17.14"
+      },
+      {
+        "slot": 515,
+        "label": "Eccl. ix. 1, 2",
+        "destination": "Eccl.9.1-Eccl.9.2"
+      },
+      {
+        "slot": 521,
+        "label": "ch. v. 22",
+        "destination": "Gen.5.22"
+      },
+      {
+        "slot": 525,
+        "label": "John xiv. 22",
+        "destination": "John.14.22"
+      },
+      {
+        "slot": 527,
+        "label": "ch. v.",
+        "destination": "Gen.5.1-Gen.5.32"
+      },
+      {
+        "slot": 549,
+        "label": "Mal. ii. 15",
+        "destination": "Mal.2.15"
+      },
+      {
+        "slot": 551,
+        "label": "Matt. xix. 5",
+        "destination": "Matt.19.5"
+      },
+      {
+        "slot": 556,
+        "label": "Job xxi. 12, 13",
+        "destination": "Job.21.12-Job.21.13"
+      },
+      {
+        "slot": 569,
+        "label": "v. 24",
+        "destination": "Gen.4.24"
+      },
+      {
+        "slot": 573,
+        "label": "Phil. iii. 19",
+        "destination": "Phil.3.19"
+      },
+      {
+        "slot": 577,
+        "label": "v. 24",
+        "destination": "Gen.4.24"
+      },
+      {
+        "slot": 581,
+        "label": "v. 15",
+        "destination": "Gen.4.15"
+      },
+      {
+        "slot": 583,
+        "label": "Eccl. viii. 11",
+        "destination": "Eccl.8.11"
+      },
+      {
+        "slot": 600,
+        "label": "ch. xxvii. 45",
+        "destination": "Gen.27.45"
+      },
+      {
+        "slot": 604,
+        "label": "v. 25",
+        "destination": "Gen.4.25"
+      },
+      {
+        "slot": 608,
+        "label": "1 Cor. xv. 29",
+        "destination": "1Cor.15.29"
+      },
+      {
+        "slot": 616,
+        "label": "v. 26",
+        "destination": "Gen.4.26"
+      },
+      {
+        "slot": 622,
+        "label": "v. 26",
+        "destination": "Gen.4.26"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      "Rom.9.13",
+      "Eccl.12.8",
+      "Eccl.5.9",
+      "Heb.10.1",
+      "Heb.13.16",
+      "1Sam.16.7",
+      "Luke.18.14",
+      "Rom.14.23",
+      "Isa.3.9",
+      "Matt.20.15",
+      "Prov.14.30",
+      "2Pet.3.9",
+      "Deut.30.19",
+      "Rom.2.6",
+      "Ps.51.4",
+      "Acts.10.34",
+      "Rom.3.19",
+      "2Pet.2.3",
+      "John.8.44",
+      "Heb.12.15",
+      "1John.3.15",
+      "Heb.2.14",
+      "1Pet.4.12",
+      "Heb.12.4",
+      "Rev.2.10",
+      "Ps.9.12",
+      "Job.1.6",
+      "1John.1.9",
+      "Luke.23.34",
+      "Jer.20.3",
+      "Matt.25.41",
+      "Rom.12.19",
+      "1Cor.4.13",
+      "2Tim.3.5",
+      "Ps.116.7",
+      "Gen.49.7",
+      "Heb.11.9-Heb.11.10",
+      "1Cor.1.27",
+      "1Pet.3.7",
+      "Rom.2.5",
+      "Jer.2.19",
+      "Dan.7.25",
+      "Isa.53.10",
+      "Matt.3.9",
+      "Ps.128.6",
+      "3John.1.4"
+    ],
+    "action": "No new links inserted; explicit references checked in context."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 635,
+    "whole_chapter_reference_anchors_and_destinations": 100,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "contextual comparison complete; independent acceptance pending",
+  "next": {
+    "chapter": "Gen.5",
+    "slot": 1,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
