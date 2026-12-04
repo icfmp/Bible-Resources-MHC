@@ -75,7 +75,7 @@ II. Here is an encouraging promise, nay, it is a complication of promises, many,
 
 
 <!--s:0081-->
-2. <!--/s:0081-->*<!--s:0082-->I will bless thee,<!--/s:0082-->*<!--s:0083--> either particularly with the blessing of fruitfulness and increase, as he had blessed Adam and Noah, or, in general, "<!--/s:0083-->*<!--s:0084-->I will bless thee<!--/s:0084-->*<!--s:0085--> with all manner of blessings, both of the upper and the nether springs. Leave thy father's house, and I will give thee a father's blessing, better than that of they progenitors." Note, Obedient believers will be sure to inherit the blessing.
+2. <!--/s:0081-->*<!--s:0082-->I will bless thee,<!--/s:0082-->*<!--s:0083--> either particularly with the blessing of fruitfulness and increase, as he had blessed Adam and Noah, or, in general, "<!--/s:0083-->*<!--s:0084-->I will bless thee<!--/s:0084-->*<!--s:0085--> with all manner of blessings, both of the upper and the nether springs. Leave thy father's house, and I will give thee a father's blessing, better than that of thy progenitors." Note, Obedient believers will be sure to inherit the blessing.
 <!--/s:0085-->
 
 

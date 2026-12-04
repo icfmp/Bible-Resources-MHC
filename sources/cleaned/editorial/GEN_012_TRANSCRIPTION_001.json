@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "chapter": "Gen.12",
+  "slot": 85,
+  "before": "they progenitors",
+  "after": "thy progenitors",
+  "source_blob": "36ed31fd2ac6b60ee5841c1ea0866205a37418df",
+  "repaired_blob": "7f03a2fb9ffa8a73b5c4c5190208f78ed0246225",
+  "witnesses": [
+    "https://ccel.org/h/henry/mhc2/MHC01012.HTM",
+    "https://literature.my-french.com/an-exposition-of-the-old-and-new-testament-1828/18"
+  ],
+  "verification": "Both search-visible transcriptions attest thy progenitors. The latter is a mirror of the 1828 text; direct Wikisource and mirror page access failed. Textual corroboration only, not independent facsimile inspection. Existing modern reading your ancestors agrees.",
+  "publication": false
+}

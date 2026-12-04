@@ -235,37 +235,37 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.12",
+    "chapter": "Gen.13",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue Genesis 12 within recovery cohort 002."
+    "note": "Continue Genesis 13 within recovery cohort 002."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.11",
-    "reviewed_scope": "Entire Genesis 11",
+    "chapter": "Gen.12",
+    "reviewed_scope": "Entire Genesis 12",
     "reviewed_slot_range": [
       1,
-      319
+      370
     ],
-    "source_words_whitespace_count": 5246,
-    "modern_corrections": 45,
+    "source_words_whitespace_count": 6476,
+    "modern_corrections": 69,
     "classic_corrections": 1,
-    "references_contextually_checked": 51,
-    "whole_chapter_slots": 319,
-    "whole_chapter_reference_occurrences": 51,
-    "source_blob": "362e228b69d1cea1a5221f59354ac4385627f9ba",
-    "target_blob": "5b1a98ea98e80a2dd13d13affe9676e80e8b12b6",
-    "preview_blob": "42600834d21b05c1e9090a6dc2f87bcf5728bbd2",
+    "references_contextually_checked": 57,
+    "whole_chapter_slots": 370,
+    "whole_chapter_reference_occurrences": 57,
+    "source_blob": "7f03a2fb9ffa8a73b5c4c5190208f78ed0246225",
+    "target_blob": "8b5b2222c040246ce6e885c516b240574852b4f0",
+    "preview_blob": "48c78c39f95acce0ab8ffa1ab13537690d8b12df",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.11-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.12-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.12",
+      "chapter": "Gen.13",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Continue Genesis 12 within recovery cohort 002."
+      "note": "Continue Genesis 13 within recovery cohort 002."
     }
   },
   "active_recovery_cohort": "recovery-002"
