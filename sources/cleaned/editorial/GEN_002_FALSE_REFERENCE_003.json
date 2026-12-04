@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "chapter": "Gen.2",
+  "status": "candidate source markup repair",
+  "before_blob": "a797e0390d3bb5092fed5c2aa96f7586ec30550f",
+  "after_blob": "76e2ed06fffbe0ec190577398e573effd237fb16",
+  "changes": [
+    {
+      "slot": 427,
+      "before_destination": "PrMan.1.24",
+      "after_destination": null,
+      "label": "Man. 24",
+      "reason": "The label is the end of Genesis 2:23 and the verse number 24 in the embedded biblical quotation, not an authorial reference to Prayer of Manasseh. Removing the spurious wrapper leaves the classic text and slot intact."
+    }
+  ],
+  "checks": {
+    "only_expected_wrapper_removed": true,
+    "all_slot_text_unchanged": true
+  },
+  "osis_regeneration": false,
+  "publication": false
+}
