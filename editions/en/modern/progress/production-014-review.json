@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "014",
-  "status": "Partial production: Deut.6–7 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Deut.6–8 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Deut.6",
@@ -202,6 +202,116 @@
         }
       ],
       "unlinked": "Candidate unlinked allusions, not added: 79 Eph.5.11; 90 Job.38.11; 94 Gen.15.16, 1Pet.2.11; 95 Rom.6.14; 96 Gal.5.24; 107 1Kgs.11.1–8; 114 Gen.2.18; 140 Gen.46.27; 149 Matt.11.26; 159 Rom.8.7; 241 Eph.5.11; 246 Jer.44.4; 249 Josh.7; 256 Ps.115.8; 299 Rom.8.37; 330 Rom.8.31; 337 Matt.12.20; 341 Ps.115.16. Not exhaustive."
+    },
+    {
+      "chapter": "Deut.8",
+      "source_words": 4203,
+      "slots": 331,
+      "links": 53,
+      "corrected_slots": [
+        13,
+        28,
+        40,
+        44,
+        46,
+        58,
+        62,
+        69,
+        82,
+        85,
+        87,
+        94,
+        97,
+        110,
+        117,
+        120,
+        126,
+        131,
+        144,
+        150,
+        165,
+        175,
+        183,
+        191,
+        194,
+        209,
+        230,
+        236,
+        252,
+        254,
+        256,
+        266,
+        283,
+        286,
+        297,
+        316,
+        320,
+        329,
+        331
+      ],
+      "source_notes": [
+        {
+          "slot": 82,
+          "note": "Preserved the school metaphor, legal minority/coming-of-age imagery, the forty years, festival parallels and Ebenezer allusion."
+        },
+        {
+          "slot": 95,
+          "note": "Source reads 'and the fed them'; rendered 'and then fed them' as a grammatical interpretation. Classic source unchanged."
+        },
+        {
+          "slot": 106,
+          "note": "Henry's qualified discussion of naturally occurring manna-like material and the extraordinary biblical provision retained."
+        },
+        {
+          "slot": 120,
+          "note": "The distinction between physical life and the life sustained by the word, and the Christological manna typology, retained."
+        },
+        {
+          "slot": 128,
+          "note": "Jewish tradition of growing garments and Henry's reasoning about spare garments retained as attributed/authorial claims."
+        },
+        {
+          "slot": 160,
+          "note": "Visible v. 5 points to Deut.8.6; discipline in the immediate context is v.5. Correction proposed, not applied."
+        },
+        {
+          "slot": 183,
+          "note": "Preserved the qualified claim about Canaanite wells and historical interpretation of prosperity."
+        },
+        {
+          "slot": 184,
+          "note": "Retained the alternate reading 'date palms' as a reported possibility, without replacing honey."
+        },
+        {
+          "slot": 191,
+          "note": "Retained the source's term 'brass' in the quotation and commentary, not silently substituting copper or bronze."
+        },
+        {
+          "slot": 194,
+          "note": "Preserved Henry's qualified typological interpretation of Canaan, the gospel church and heaven."
+        },
+        {
+          "slot": 252,
+          "note": "Source 'not to surfeiting no excess' interpreted as 'not to gluttony or excess'; classic unchanged."
+        },
+        {
+          "slot": 259,
+          "note": "Author's gloss of Hosanna as 'God bless' retained, not revised as a lexical claim."
+        },
+        {
+          "slot": 266,
+          "note": "Repeated 'fruits of the land' in the source is preserved pending historical collation; missing punctuation after 'promise' supplied. Henry's national application remains his own."
+        },
+        {
+          "slot": 295,
+          "note": "Source 'lifting up on the heart' interpreted as 'lifting up of the heart'."
+        },
+        {
+          "slot": 311,
+          "note": "Bishop Patrick's observation about flint retained with attribution."
+        }
+      ],
+      "unlinked": "Candidate unlinked allusions, not added: 82 1Sam.7.12; 85 2Cor.12.7; 89 Ps.105.8; 98 Matt.5.6 (existing linked occurrence); 101 Prov.27.7; 107 Num.16.30; 110 Ps.104.15; 117 Ps.37.3; 121–125 John.6.27,34–35, John.1.1; 132–134 Luke.16.19; 136 Ps.119.7; 165 1Cor.11.32, 2Sam.7.14; 180 Gen.2.8; 183 Ps.107.34, Ps.104.15; 194 Heb.11.16, Isa.61.3, Ps.16.11; 261 1Thess.5.18; 320 Prov.4.7; 321–324 Prov.10.4,22. Not exhaustive."
     }
   ],
   "reference_repairs": [
@@ -330,23 +440,32 @@
       "proposed_label": "v. 17",
       "proposed_destination": "Deut.7.17-Deut.7.26",
       "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Deut.8",
+      "slot": 160,
+      "label": "v. 5",
+      "source_destination": "Deut.8.6",
+      "proposed_label": "v. 5",
+      "proposed_destination": "Deut.8.5",
+      "status": "proposed; not applied"
     }
   ],
   "open_source_references": [],
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 2,
-    "source_words": 8633,
-    "slots": 657,
-    "links": 112,
-    "corrected_slots": 74
+    "chapters": 3,
+    "source_words": 12836,
+    "slots": 988,
+    "links": 165,
+    "corrected_slots": 113
   },
   "draft_totals": {
-    "chapters": 2,
-    "source_words": 8633,
-    "slots": 657,
-    "links": 112
+    "chapters": 3,
+    "source_words": 12836,
+    "slots": 988,
+    "links": 165
   },
   "integration_pending": true,
   "validation": {
@@ -354,7 +473,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Deut.6–7: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 657 nonempty slots, all 112 ordered reference destinations and anchors preserved; JavaScript connector checks, repository Python suite not run.",
+    "structural_checks": "Deut.6–8: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 988 nonempty slots, all 165 ordered reference destinations and anchors preserved; JavaScript connector checks, repository Python suite not run.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
