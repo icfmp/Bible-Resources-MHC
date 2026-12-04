@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Fifth day and concluding exposition",
+  "status": "candidate clean corrections; direct scan inspection pending",
+  "before_blob": "0f815b014fd9fbf788373cccef6fdc03a9b24a45",
+  "after_blob": "08f5ac009985bdc92d6cc4005516131074df215c",
+  "source_baseline_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "changes": [
+    {
+      "slot": 810,
+      "before": "particular mention if made",
+      "after": "particular mention is made"
+    },
+    {
+      "slot": 811,
+      "before": "Job xli. :1",
+      "after": "Job xli. 1"
+    },
+    {
+      "slot": 988,
+      "before": "He said that,",
+      "after": "He that said,"
+    }
+  ],
+  "witnesses": [
+    {
+      "edition": "Barrington & Haswell reprint of the 1828 Towar & Hogan American edition",
+      "url": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_1",
+      "evidence": "Search-indexed historical transcription contains 'particular mention is made' and Job 41.1; reference label punctuation normalized only to remove stray colon. Existing destination unchanged."
+    },
+    {
+      "frame": 62,
+      "url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/62",
+      "evidence": "Search-indexed page transcription explicitly reads 'He that said'. No scan image inspected."
+    }
+  ],
+  "retained_variants": [
+    {
+      "slot": 763,
+      "accepted": "more than a million times greater than the earth",
+      "witness": "one hundred and sixty-six times greater than the earth",
+      "decision": "Keep accepted edition reading. This is a material numerical variant, not an obvious transcription error; do not silently modernize the author's astronomy."
+    }
+  ],
+  "checks": {
+    "exact_markdown_skeleton": true,
+    "slot_count": 999,
+    "existing_links_unchanged": true
+  },
+  "source_original_unchanged": true,
+  "osis_regeneration": false,
+  "publication": false
+}
