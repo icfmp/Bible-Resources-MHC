@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "chapter": "Gen.3",
+  "kind": "reference destination repair",
+  "slot": 661,
+  "source_blob": "6c919e24e769cfb698f0ae4797c4c4be8edbe283",
+  "repaired_blob": "324b7250d90b9094595e73e83a09a4a5f48b1777",
+  "label": "Luke xv. 22, 23",
+  "before": "Luke.15.22",
+  "after": "Luke.15.22-Luke.15.23",
+  "evidence": "Explicit printed reference label already present in classic manuscript. Both verses concern provision for returning prodigal: clothing and food. No change to authorial text or reference label.",
+  "publication": false
+}
