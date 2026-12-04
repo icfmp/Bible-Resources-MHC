@@ -1,0 +1,301 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Preface principles IV–VI, complete source paragraphs ending before author's account of undertaking",
+  "reviewed_slot_range": [
+    61,
+    148
+  ],
+  "source_words_whitespace_count": 1503,
+  "source_blob": "1eee2fbb5f181825e1249ba99734c449dea28e3f",
+  "source_repair_commit": "80cd404a7846beea054d02f9857ed57fab4f0248",
+  "previous_modern_blob": "4d9d6f9189dcf2074017259b5a6d64f097d315c8",
+  "modern_blob": "7b8a0f6c5112f8cdeb0151636e14175923879c09",
+  "previous_preview_blob": "738938cbfac69e6b5c79c3e3b2c8f6457a8e1ba1",
+  "preview_blob": "463ac89d8dda5976a7c05f60686cf4ffa002fbb0",
+  "method": "Read all source and target content in complete paragraphs; check claim, distinction, degree, quotations and readability; revise where required. Compare revised phrases within their paragraph. Partial same-editor re-audit, not independent review.",
+  "changes": [
+    {
+      "slot": 64,
+      "before": "upon whom the ends of the ages have come.",
+      "after": "on whom the ends of the ages have come.",
+      "reason": "Contemporary preposition; retain quotation."
+    },
+    {
+      "slot": 67,
+      "before": "Although we are not under the law as a covenant of innocence—for then, being guilty, we would inevitably perish under its curse—the law is not an outdated statute. It remains a declaration of God's will concerning good and evil, sin and duty, and its claim to our obedience is as binding as ever.",
+      "after": "Although we are not under the law as a covenant of innocence—if we were, being guilty, we would inevitably perish under its curse—that does not make the law an outdated statute. It remains a standing declaration of God's will concerning good and evil, sin and duty, and its claim to our obedience is as binding as ever.",
+      "reason": "Restore the enduring declaration and conditional contrast; follow corrected source."
+    },
+    {
+      "slot": 79,
+      "before": "Solomon's exhortation speaks to us as to sons.",
+      "after": "Solomon's exhortation addresses us as sons.",
+      "reason": "Contemporary syntax; retain paternal relationship."
+    },
+    {
+      "slot": 79,
+      "before": "It also reveals the universal and enduring law of grace, which we have some reason to expect from God's common kindness to humanity, since he places us in a better condition than the devils.",
+      "after": "It is also meant to reveal the universal and enduring law of grace, which we have some reason to expect from God's general kindness to humanity, since he places us in a better condition than the devils.",
+      "reason": "Restore author's distinction between intended purposes and completed acts."
+    },
+    {
+      "slot": 91,
+      "before": "that they commanded us to search and heed.",
+      "after": "that they commanded us to study and pay attention to.",
+      "reason": "Natural contemporary English; retain both duties."
+    },
+    {
+      "slot": 94,
+      "before": "by the Seventy, between two and three hundred years before Christ's birth, was a wonderful preparation for the nations to receive the gospel",
+      "after": "by the Seventy translators, between two and three hundred years before Christ's birth, prepared the nations well to receive the gospel",
+      "reason": "Clarify historical designation and modernize construction."
+    },
+    {
+      "slot": 99,
+      "before": "the rule by which we must order all our affections and conduct",
+      "after": "the rule by which we must shape all our affections and conduct",
+      "reason": "Contemporary expression retaining theological term 'affections'."
+    },
+    {
+      "slot": 110,
+      "before": "it is only a reflection of the written work, conforming to it",
+      "after": "it is only a reflection of the written word and conforms to it",
+      "reason": "Propagate attested classic correction; restore reference to Scripture, not a generic written work."
+    },
+    {
+      "slot": 113,
+      "before": "for guidance, correction, and comfort as the occasion requires",
+      "after": "for guidance, rebuke, and comfort as the occasion requires",
+      "reason": "Retain force of rebuke distinct from generic correction."
+    },
+    {
+      "slot": 115,
+      "before": "he lives with it as his constant companion and consults it as his wisest and most trustworthy counselor",
+      "after": "he speaks with it as his constant companion and consults it as his wisest and most trustworthy counselor",
+      "reason": "Restore personification and dialogue metaphor."
+    },
+    {
+      "slot": 118,
+      "before": "We should be well versed in Scripture, and we must become so through continual reading and careful attention",
+      "after": "We need to be ready to use Scripture, and we must develop that readiness through continual reading and careful attention",
+      "reason": "Distinguish ready access and use from depth of understanding in the following paragraph."
+    },
+    {
+      "slot": 119,
+      "before": "bring to our remembrance the things",
+      "after": "remind us of the things",
+      "reason": "Modernize archaic formulation in quotation."
+    },
+    {
+      "slot": 122,
+      "before": "when we resist Satan or examine our own hearts",
+      "after": "when we resist Satan or speak within our own hearts",
+      "reason": "Preserve the inward conversation image rather than substitute self-examination."
+    },
+    {
+      "slot": 126,
+      "before": "in this world, fully equipping both a Christian and a minister, and",
+      "after": "in this world, bring both a Christian and a minister to maturity, and",
+      "reason": "Restore a distinct clause rather than duplicate equip in the next slot."
+    },
+    {
+      "slot": 131,
+      "before": "mighty in the Scriptures,",
+      "after": "well versed in the Scriptures,",
+      "reason": "Modern English expression of proficiency in the Acts 18:24 quotation; surrounding paragraph explains depth."
+    },
+    {
+      "slot": 140,
+      "before": "their teaching, their devotions, their guidance and warnings",
+      "after": "their doctrines, their devotions, their guidance and warnings",
+      "reason": "Preserve doctrines rather than generic teaching."
+    },
+    {
+      "slot": 140,
+      "before": "What were the Levites appointed to do but teach Jacob the law",
+      "after": "What is the task of the Levites but to teach Jacob the law",
+      "reason": "Restore rhetorical present and natural syntax."
+    },
+    {
+      "slot": 142,
+      "before": "), not merely reading it but ",
+      "after": "), not merely to read it but ",
+      "reason": "Parallel infinitives following the preceding rhetorical question."
+    },
+    {
+      "slot": 143,
+      "before": "giving its meaning and helping people understand what was read?",
+      "after": "to explain its meaning and help people understand what was read?",
+      "reason": "Parallel infinitives and contemporary explanation."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 67,
+      "status": "corrected in classic before modern review"
+    },
+    {
+      "slot": 110,
+      "status": "corrected in classic before modern review"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 66,
+        "label": "Rom. 15. 4",
+        "destination": "Rom.15.4"
+      },
+      {
+        "slot": 72,
+        "label": "Heb. 4. 2",
+        "destination": "Heb.4.2"
+      },
+      {
+        "slot": 74,
+        "label": "1 Cor. 10. 11",
+        "destination": "1Cor.10.11"
+      },
+      {
+        "slot": 78,
+        "label": "Rev. 10. 11",
+        "destination": "Rev.10.11"
+      },
+      {
+        "slot": 84,
+        "label": "Heb. 1. 1",
+        "destination": "Heb.1.1"
+      },
+      {
+        "slot": 90,
+        "label": "Eph. 2. 20",
+        "destination": "Eph.2.20"
+      },
+      {
+        "slot": 93,
+        "label": "Rom. 7. 1",
+        "destination": "Rom.7.1"
+      },
+      {
+        "slot": 105,
+        "label": "Isa. 8. 16",
+        "destination": "Isa.8.16"
+      },
+      {
+        "slot": 107,
+        "label": "20",
+        "destination": "Isa.8.20"
+      },
+      {
+        "slot": 117,
+        "label": "Ps. 1. 2",
+        "destination": "Ps.1.2"
+      },
+      {
+        "slot": 121,
+        "label": "John 14. 26.",
+        "destination": "John.14.26"
+      },
+      {
+        "slot": 129,
+        "label": "2 Tim. 3. 17",
+        "destination": "2Tim.3.17"
+      },
+      {
+        "slot": 133,
+        "label": "Acts 18. 24.",
+        "destination": "Acts.18.24"
+      },
+      {
+        "slot": 137,
+        "label": "John 16. 13.",
+        "destination": "John.16.13"
+      },
+      {
+        "slot": 141,
+        "label": "Deut. 33. 10.",
+        "destination": "Deut.33.10"
+      },
+      {
+        "slot": 144,
+        "label": "Neh. 8. 8.",
+        "destination": "Neh.8.8"
+      },
+      {
+        "slot": 147,
+        "label": "Acts 8. 31",
+        "destination": "Acts.8.31"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "explicit_numeric_labels": "Reviewed existing labels in scope; no additional explicit numerical label observed in accepted source.",
+    "unlinked_quotation_candidates": [
+      {
+        "slots": [
+          64
+        ],
+        "reference": "1Cor.10.11",
+        "note": "Quotation; separately linked Rom.15.4 follows See"
+      },
+      {
+        "slots": [
+          79
+        ],
+        "reference": "Heb.12.5",
+        "note": "1828 witness prints label at boundary preceding Solomon's exhortation, whereas accepted classic omits it; see source repair 003"
+      },
+      {
+        "slots": [
+          80
+        ],
+        "reference": "Heb.1.2",
+        "note": "Quoted phrase; separately linked Heb.1.1 at slot 84"
+      },
+      {
+        "slots": [
+          91
+        ],
+        "reference": "2Chr.19.5-2Chr.19.11",
+        "note": "Jehoshaphat's judges; contextual candidate, precise passage requires review"
+      },
+      {
+        "slots": [
+          94
+        ],
+        "reference": "Heb.13.8",
+        "note": "Quoted formula"
+      },
+      {
+        "slots": [
+          98
+        ],
+        "reference": "Ezek.2.5",
+        "note": "Quoted formula; repeated elsewhere"
+      },
+      {
+        "slots": [
+          123
+        ],
+        "reference": "Matt.13.52",
+        "note": "Quoted words and householder image"
+      }
+    ],
+    "action": "Retain existing reference identities; record unlinked candidates and edition variant for separate source reference decisions."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 999,
+    "whole_chapter_reference_anchors_and_destinations": 186,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 149,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
