@@ -1,0 +1,318 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.1",
+  "scope": "Creation introduction and complete exposition of Genesis 1:1, ending before the unformed earth section",
+  "reviewed_slot_range": [
+    329,
+    419
+  ],
+  "source_words_whitespace_count": 1661,
+  "source_blob": "6a168f1b47313ab43133974535cfdc16b60bc08e",
+  "source_repair_commit": "d72d433180041d185ea0d7e46a0c6556b227b2f0",
+  "previous_modern_blob": "f5e360e34bf3825cd5f5dd8998871d11f940c64b",
+  "modern_blob": "4f001689951de9deec87510742e1e39e8a840de1",
+  "previous_preview_blob": "eb5144458118695aa2a7a363480212d7c37163c1",
+  "preview_blob": "182ed4aa44a1f4a4adedac035f1c546f0772b84b",
+  "method": "Read all paired source and target paragraphs through the end of the creation summary; compare meaning, rhetoric, contemporary phrasing, structure and explicit reference labels. Local revisions and preview updates; no independent review.",
+  "changes": [
+    {
+      "slot": 329,
+      "before": "the book of divine revelations intended to guide, support, and govern religion in the world",
+      "after": "the book of divine revelation meant to guide and sustain religion in the world and to serve as its standard",
+      "reason": "Preserve guide, support, and rule as distinct functions in current English."
+    },
+    {
+      "slot": 331,
+      "before": "The pagan philosophers went miserably wrong on this subject and became futile in their thinking.",
+      "after": "The pagan philosophers went badly astray on this subject and became futile in their thinking.",
+      "reason": "More natural contemporary wording; retain the biblical echo."
+    },
+    {
+      "slot": 331,
+      "before": "repair its deterioration and supply its deficiencies since the fall, and revive the precepts of the law of nature. The entrance of God's word gives us this light,",
+      "after": "restore what has deteriorated and supply what has been lost since the fall, and revive the precepts of the law of nature. We receive this light as we enter into God's word,",
+      "reason": "Clarify the purpose of revealed religion and preserve direction of the author's phrasing about entering God's word."
+    },
+    {
+      "slot": 335,
+      "before": "a more certain, better, more satisfying, and more useful understanding of the origin of the universe than all the volumes written by philosophers.",
+      "after": "a more certain and better understanding of the origin of the universe, one that is more satisfying and useful than all the volumes written by philosophers can offer.",
+      "reason": "Retain all four qualities and clarify the comparison."
+    },
+    {
+      "slot": 380,
+      "before": "every room wisely and beautifully furnished",
+      "after": "every room well and wisely furnished",
+      "reason": "The original emphasizes suitability and wisdom rather than introducing a separate beauty claim."
+    },
+    {
+      "slot": 380,
+      "before": "the earth is not only covered with grass and flowers but enriched within with metals and precious stones, which are more characteristic of its solid nature and more valuable, though their creation is not mentioned here",
+      "after": "the earth is not only adorned on its surface with grass and flowers but enriched within with metals and precious stones, which share more in its solid nature and are more valuable, though their creation is not mentioned here",
+      "reason": "Restore surface adornment and inner material comparison; modern follows the candidate restored finite verb."
+    },
+    {
+      "slot": 380,
+      "before": "It contains many kinds of beings whose natures and constitutions differ greatly from one another.",
+      "after": "It contains many kinds of beings that differ greatly from one another in nature and makeup.",
+      "reason": "Current idiom, preserve both characteristics."
+    },
+    {
+      "slot": 382,
+      "before": "far more finely made than any works of human art.",
+      "after": "far more finely made than anything human craftsmanship produces.",
+      "reason": "Clarify 'art' in the older sense without narrowing it to fine art."
+    },
+    {
+      "slot": 382,
+      "before": "their causes are linked in a remarkable chain.",
+      "after": "and their causes form a remarkable interconnected chain.",
+      "reason": "Preserve chain and connection; coordinate parallel clauses."
+    },
+    {
+      "slot": 389,
+      "before": "the plurality of persons in the Godhead",
+      "after": "the presence of more than one person in the Godhead",
+      "reason": "Readable contemporary English preserving the distinction of persons; following clause names the three."
+    },
+    {
+      "slot": 399,
+      "before": "What exalted thoughts this should give us",
+      "after": "What lofty thoughts this should inspire in us",
+      "reason": "Natural phrasing of the exclamation without loss of reverence."
+    },
+    {
+      "slot": 402,
+      "before": "Nothing is more injurious to the honor of the eternal mind of God than the supposition that matter is eternal.",
+      "after": "Nothing does more dishonor to the eternal mind of God than to suppose that matter is eternal.",
+      "reason": "Idiomatic contemporary English with the same claim."
+    },
+    {
+      "slot": 405,
+      "before": "according to his eternal purposes formed before all time.",
+      "after": "according to his eternal purposes before all time.",
+      "reason": "Avoid adding the notion that the eternal purposes were formed."
+    },
+    {
+      "slot": 409,
+      "before": "yet refuse to acknowledge the God who made it.",
+      "after": "yet refuse to acknowledge that there is a God who made it.",
+      "reason": "Restore the existential claim rather than imply acknowledgment of a particular already conceded being."
+    },
+    {
+      "slot": 409,
+      "before": "Atheism is folly,",
+      "after": "Atheism is foolishness,",
+      "reason": "Current vocabulary; retain the author's polemical judgment."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 380,
+      "status": "candidate repair recorded before modernization; printed-edition text layer corroborates 'are'; scan pixels unavailable"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 330,
+        "label": "Job xxxv. 10",
+        "destination": "Job.35.10"
+      },
+      {
+        "slot": 332,
+        "label": "Ps. cxix. 130.",
+        "destination": "Ps.119.130"
+      },
+      {
+        "slot": 334,
+        "label": "first verse",
+        "destination": "Gen.1.1"
+      },
+      {
+        "slot": 336,
+        "label": "Heb. xi. 3",
+        "destination": "Heb.11.3"
+      },
+      {
+        "slot": 339,
+        "label": "ver. 1, 2",
+        "destination": "Gen.1.1-Gen.1.2"
+      },
+      {
+        "slot": 341,
+        "label": "ver. 3-5",
+        "destination": "Gen.1.3-Gen.1.5"
+      },
+      {
+        "slot": 343,
+        "label": "ver. 6-8",
+        "destination": "Gen.1.6-Gen.1.8"
+      },
+      {
+        "slot": 345,
+        "label": "ver. 9-13",
+        "destination": "Gen.1.9-Gen.1.13"
+      },
+      {
+        "slot": 347,
+        "label": "ver. 14-19",
+        "destination": "Gen.1.14-Gen.1.19"
+      },
+      {
+        "slot": 349,
+        "label": "ver. 20-23",
+        "destination": "Gen.1.20-Gen.1.23"
+      },
+      {
+        "slot": 351,
+        "label": "ver. 24, 25",
+        "destination": "Gen.1.24-Gen.1.25"
+      },
+      {
+        "slot": 353,
+        "label": "ver. 26-28",
+        "destination": "Gen.1.26-Gen.1.28"
+      },
+      {
+        "slot": 355,
+        "label": "ver. 29, 30",
+        "destination": "Gen.1.29-Gen.1.30"
+      },
+      {
+        "slot": 357,
+        "label": "ver. 31",
+        "destination": "Gen.1.31"
+      },
+      {
+        "slot": 370,
+        "label": "v. 1",
+        "destination": "Gen.1.1"
+      },
+      {
+        "slot": 379,
+        "label": "Acts xvii. 24",
+        "destination": "Acts.17.24"
+      },
+      {
+        "slot": 390,
+        "label": "Prov. viii. 30",
+        "destination": "Prov.8.30"
+      },
+      {
+        "slot": 392,
+        "label": "John i. 3, 10",
+        "destination": "John.1.3 John.1.10"
+      },
+      {
+        "slot": 394,
+        "label": "Eph. iii. 9",
+        "destination": "Eph.3.9"
+      },
+      {
+        "slot": 396,
+        "label": "Col. i. 16",
+        "destination": "Col.1.16"
+      },
+      {
+        "slot": 398,
+        "label": "Heb. 1. 2",
+        "destination": "Heb.1.2"
+      },
+      {
+        "slot": 407,
+        "label": "John i. 1",
+        "destination": "John.1.1"
+      },
+      {
+        "slot": 410,
+        "label": "Ps. cxxi. 2",
+        "destination": "Ps.121.2"
+      },
+      {
+        "slot": 412,
+        "label": "cxxiv. 8",
+        "destination": "Ps.124.8"
+      },
+      {
+        "slot": 414,
+        "label": "Neh. ix. 5, 6",
+        "destination": "Neh.9.5-Neh.9.6"
+      },
+      {
+        "slot": 416,
+        "label": "Acts xvii. 24, 25",
+        "destination": "Acts.17.24-Acts.17.25"
+      },
+      {
+        "slot": 418,
+        "label": "Rev. iv. 11",
+        "destination": "Rev.4.11"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 331,
+        "reference": "1Cor.1.21"
+      },
+      {
+        "slot": 381,
+        "reference": "Ps.104.24"
+      },
+      {
+        "slot": 382,
+        "reference": "Rom.1.20"
+      },
+      {
+        "slot": 389,
+        "reference": "2Cor.2.16"
+      },
+      {
+        "slot": 402,
+        "reference": "2Cor.4.7"
+      },
+      {
+        "slot": 405,
+        "reference": "Isa.57.15"
+      },
+      {
+        "slot": 405,
+        "reference": "Job.38.2"
+      },
+      {
+        "slot": 409,
+        "reference": "Rom.1.20"
+      },
+      {
+        "slot": 409,
+        "reference": "2Cor.4.4"
+      },
+      {
+        "slot": 409,
+        "reference": "Matt.19.26"
+      },
+      {
+        "slot": 419,
+        "reference": "Rom.11.36"
+      }
+    ],
+    "action": "Record unlinked candidates; no unverified reference insertions."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 999,
+    "whole_chapter_reference_anchors_and_destinations": 186,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 420,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
