@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "chapter": "Gen.9",
+  "source_blob": "8285ba4fdb5afa96ac39792f09948ffd957e333f",
+  "repaired_blob": "f67c433f93ad1411879b849e64b319b213058f37",
+  "changes": [
+    {
+      "slot": 106,
+      "before": "character",
+      "after": "charter",
+      "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/106",
+      "evidence": "1828 page transcription confirms charter. Direct scan image not inspected."
+    },
+    {
+      "slot": 94,
+      "before": "Jas.9.7",
+      "after": "Jas.3.7",
+      "evidence": "Explicit label Jas. iii. 7; James has five chapters; 3:7 describes taming animals."
+    },
+    {
+      "slot": 339,
+      "before": "Gen.5.23",
+      "after": "Gen.9.23",
+      "evidence": "Explicit local v. 23 refers to Shem and Japheth covering their father, Genesis 9:23."
+    }
+  ],
+  "publication": false
+}
