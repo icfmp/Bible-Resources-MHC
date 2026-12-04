@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "chapter": "Gen.2",
+  "scope": "Introductory outline, second section",
+  "status": "candidate reference correction; direct scan inspection pending",
+  "before_blob": "ae331ff991f92a192b5c5b8eda39023d78044e26",
+  "after_blob": "a7c422ed78f08d653228d70f23180bb8894b273a",
+  "source_baseline_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "changes": [
+    {
+      "slot": 4,
+      "before_label": "ver. 1-7",
+      "after_label": "ver. 4-7",
+      "before_destination": "Gen.2.1-Gen.2.7",
+      "after_destination": "Gen.2.4-Gen.2.7",
+      "reason": "The 1828 historical transcription and the actual commentary section boundaries independently support the narrower range. No biblical verse text changed."
+    }
+  ],
+  "witnesses": [
+    {
+      "edition": "Barrington & Haswell reprint of the 1828 Towar & Hogan American edition",
+      "frame": 62,
+      "url": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/62",
+      "evidence": "Search-indexed page transcription reads v. 4..7. The existing commentary starts the section at v. 4, following v. 1–3. No image inspection."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Matthew_Henry%27s_Commentary_on_the_Whole_Bible/Volume_1/Genesis/Chapter_2",
+      "evidence": "Electronic version shares 1–7 label but explicitly titles the next section Verses 4–7."
+    }
+  ],
+  "retained_readings": [
+    {
+      "slot": 150,
+      "reading": "proportioned them",
+      "witness": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_2",
+      "decision": "Attested in historical transcription; retain as authorial wording, not a typo."
+    }
+  ],
+  "checks": {
+    "exact_skeleton_except_recorded_reference_destination": true,
+    "slot_count": 483,
+    "all_other_links_unchanged": true
+  },
+  "source_original_unchanged": true,
+  "osis_regeneration": false,
+  "publication": false
+}
