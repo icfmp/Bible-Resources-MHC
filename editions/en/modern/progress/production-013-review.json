@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "013",
-  "status": "Partial production: Num.26–Deut.2 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.26–Deut.3 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.26",
@@ -1104,6 +1104,85 @@
         }
       ],
       "unlinked": "Identified unlinked biblical quotations/allusions (candidate targets; not added): slot 56 Hab.2.3; 166 Eccl.9.11; 190–191 2Cor.4.7; 203 Matt.13.29–30; 272 Luke.19.42; 284 Jas.2.13; 291 Prov.13.22; 292 Heb.11.16 and Heb.11.10. Not exhaustive."
+    },
+    {
+      "chapter": "Deut.3",
+      "source_words": 3707,
+      "slots": 273,
+      "links": 35,
+      "corrected_slots": [
+        11,
+        14,
+        18,
+        26,
+        48,
+        50,
+        54,
+        55,
+        58,
+        62,
+        69,
+        90,
+        106,
+        128,
+        140,
+        149,
+        180,
+        186,
+        209,
+        214,
+        225,
+        226,
+        245,
+        248,
+        251,
+        252,
+        253,
+        254,
+        256,
+        260,
+        269,
+        273
+      ],
+      "source_notes": [
+        {
+          "slot": 12,
+          "note": "The reference followed by etc. legitimately spans Deuteronomy 3:26–29."
+        },
+        {
+          "slot": 62,
+          "note": "Henry's conjectural estimates of Og's stature and cubit length, all numerical values and qualifications retained; not asserted as independently verified historical measurements."
+        },
+        {
+          "slot": 145,
+          "note": "Henry's conjecture about Jacob's prediction and the subdivisions of Manasseh retained."
+        },
+        {
+          "slot": 149,
+          "note": "Henry's qualified supposition concerning winter quarters retained."
+        },
+        {
+          "slot": 152,
+          "note": "Source reads 'When we are rest'; rendered 'When we are at rest' as a documented grammatical interpretation; classic unchanged."
+        },
+        {
+          "slot": 228,
+          "note": "Henry's distinction between the warning to Moses and the sworn sentence upon Israel, and his comparison with Hezekiah and David, retained."
+        },
+        {
+          "slot": 242,
+          "note": "Author's interpretation of the mountain as Canaan with particular regard to the sanctuary retained."
+        },
+        {
+          "slot": 247,
+          "note": "Henry's distinction between deliverance from future wrath and signs of divine displeasure in the present retained."
+        },
+        {
+          "slot": 269,
+          "note": "Henry's conjecture about Moses's sight being exceptionally extended retained as conjecture."
+        }
+      ],
+      "unlinked": "Identified unlinked biblical quotations/allusions (candidate targets; not added): slot 79 Mal.3.6; 89–91 Eph.1.14; 145 Gen.48.19; 147 Gen.16.12 and Ezek.32.27; 152 Rom.12.5; 199–200 Isa.59.1 and Deut.32.4; 202 Ps.56.4; 206 Rom.8.31; 211 Jas.4.2; 214 Ps.68.24; 215–217 Ps.111.2; 228 2Kgs.20.1–6 and 2Sam.12.15–23; 243 Ps.101.1; 252 Luke.23.31; 253 John.11.42; 254 Matt.27.42; 255 Isa.45.19. Not exhaustive."
     }
   ],
   "reference_repairs": [
@@ -1166,17 +1245,17 @@
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 13,
-    "source_words": 43898,
-    "slots": 3473,
-    "links": 438,
-    "corrected_slots": 523
+    "chapters": 14,
+    "source_words": 47605,
+    "slots": 3746,
+    "links": 473,
+    "corrected_slots": 555
   },
   "draft_totals": {
-    "chapters": 13,
-    "source_words": 43898,
-    "slots": 3473,
-    "links": 438
+    "chapters": 14,
+    "source_words": 47605,
+    "slots": 3746,
+    "links": 473
   },
   "integration_pending": true,
   "validation": {
@@ -1184,7 +1263,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.26–Deut.2: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3473 nonempty slots, all 438 ordered reference destinations and anchors preserved. Deut.2 checks executed with JS against repository-pinned files; repository Python suite not run.",
+    "structural_checks": "Passed for Num.26–Deut.3: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3746 nonempty slots, all 473 ordered reference destinations and anchors preserved. Deut.2–3 checks executed with JS against repository-pinned files; repository Python suite not run.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
