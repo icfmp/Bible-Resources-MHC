@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "chapter": "Gen.4",
+  "kind": "candidate classic transcription repairs",
+  "source_blob": "9e91028209beff154949110bdb46fc426283e2a1",
+  "repaired_blob": "9feb9c48c0bbf7b4f0d369eab0609f91df7375bd",
+  "changes": [
+    {
+      "slot": 110,
+      "before": "That is a good thing for children",
+      "after": "That it is a good thing for children",
+      "witness": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_4"
+    },
+    {
+      "slot": 429,
+      "before": "He seen himself exposed",
+      "after": "He sees himself exposed",
+      "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/85"
+    },
+    {
+      "slot": 609,
+      "before": "want /f heirs",
+      "after": "want of heirs",
+      "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/88"
+    }
+  ],
+  "evidence_scope": "Historical 1828 page/chapter transcriptions consulted, not direct scan images. Retain the historically attested first mention of Adam at 4:25 (slot 598), despite apparent tension with 4:1; no silent authorial correction.",
+  "publication": false
+}
