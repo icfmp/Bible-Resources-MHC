@@ -236,37 +236,37 @@
   ],
   "next": {
     "chapter": "Gen.15",
-    "slot": 1,
-    "phase": "contextual review",
-    "note": "Continue Genesis 15 within recovery cohort 002."
+    "slot": 500,
+    "phase": "cohort remote consistency verification",
+    "note": "Verify all ten recovery-002 chapters and cumulative receipts before preparing cohort 003 from Genesis 16."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.14",
-    "reviewed_scope": "Entire Genesis 14",
+    "chapter": "Gen.15",
+    "reviewed_scope": "Entire Genesis 15",
     "reviewed_slot_range": [
       1,
-      287
+      500
     ],
-    "source_words_whitespace_count": 5289,
-    "modern_corrections": 59,
-    "classic_corrections": 1,
-    "references_contextually_checked": 52,
-    "whole_chapter_slots": 287,
-    "whole_chapter_reference_occurrences": 51,
-    "removed_false_positive_references": 1,
-    "source_blob": "76a4c1453dd35cc5bc93e4bb5be9a4db0f6a768f",
-    "target_blob": "dd7ab3c7dbfc9bd5513258b7bccb3f5e0ec15152",
-    "preview_blob": "d83f2544b80494b840d068a2fe7848df96210269",
+    "source_words_whitespace_count": 6968,
+    "modern_corrections": 90,
+    "classic_corrections": 4,
+    "references_contextually_checked": 103,
+    "whole_chapter_slots": 500,
+    "whole_chapter_reference_occurrences": 103,
+    "corrected_reference_destinations": 1,
+    "source_blob": "12db1b944c1a4560262a0f9a7f8d77fc5f4e7157",
+    "target_blob": "168e40dc4fe5f66fae68955604138a0d433e43de",
+    "preview_blob": "0aaa90f8555e055348c0995e01997b816d8a3f5f",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.14-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.15-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
       "chapter": "Gen.15",
-      "slot": 1,
-      "phase": "contextual review",
-      "note": "Continue Genesis 15 within recovery cohort 002."
+      "slot": 500,
+      "phase": "cohort remote consistency verification",
+      "note": "Verify all ten recovery-002 chapters and cumulative receipts before preparing cohort 003 from Genesis 16."
     }
   },
   "active_recovery_cohort": "recovery-002"

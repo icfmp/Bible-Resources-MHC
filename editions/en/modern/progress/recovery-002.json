@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "recovery-002",
   "edition": "en/modern",
-  "status": "in progress",
+  "status": "same-editor contextual comparison complete; cohort remote verification and independent acceptance pending",
   "target_source_words": 60000,
   "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
   "word_count_basis": "Pinned original source word counts for cohort boundaries; candidate corrections may change final counts. Partial reviewed words use whitespace counting, not directly interchangeable with pinned operational tokens.",
@@ -107,31 +107,31 @@
   },
   "base_audit_commit": "12d49fdc73ad4a9634e27c576b36c1b0295a7855",
   "partial_checkpoint": {
-    "chapter": "Gen.14",
-    "reviewed_scope": "Entire Genesis 14",
+    "chapter": "Gen.15",
+    "reviewed_scope": "Entire Genesis 15",
     "reviewed_slot_range": [
       1,
-      287
+      500
     ],
-    "source_words_whitespace_count": 5289,
-    "modern_corrections": 59,
-    "classic_corrections": 1,
-    "references_contextually_checked": 52,
-    "whole_chapter_slots": 287,
-    "whole_chapter_reference_occurrences": 51,
-    "removed_false_positive_references": 1,
-    "source_blob": "76a4c1453dd35cc5bc93e4bb5be9a4db0f6a768f",
-    "target_blob": "dd7ab3c7dbfc9bd5513258b7bccb3f5e0ec15152",
-    "preview_blob": "d83f2544b80494b840d068a2fe7848df96210269",
+    "source_words_whitespace_count": 6968,
+    "modern_corrections": 90,
+    "classic_corrections": 4,
+    "references_contextually_checked": 103,
+    "whole_chapter_slots": 500,
+    "whole_chapter_reference_occurrences": 103,
+    "corrected_reference_destinations": 1,
+    "source_blob": "12db1b944c1a4560262a0f9a7f8d77fc5f4e7157",
+    "target_blob": "168e40dc4fe5f66fae68955604138a0d433e43de",
+    "preview_blob": "0aaa90f8555e055348c0995e01997b816d8a3f5f",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.14-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.15-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
       "chapter": "Gen.15",
-      "slot": 1,
-      "phase": "contextual review",
-      "note": "Continue Genesis 15 within recovery cohort 002."
+      "slot": 500,
+      "phase": "cohort remote consistency verification",
+      "note": "Verify all ten recovery-002 chapters and cumulative receipts before preparing cohort 003 from Genesis 16."
     }
   },
   "completed_chapters": [],
@@ -145,9 +145,9 @@
   "publication": false,
   "next": {
     "chapter": "Gen.15",
-    "slot": 1,
-    "phase": "contextual review",
-    "note": "Continue Genesis 15 within recovery cohort 002."
+    "slot": 500,
+    "phase": "cohort remote consistency verification",
+    "note": "Verify all ten recovery-002 chapters and cumulative receipts before preparing cohort 003 from Genesis 16."
   },
   "contextually_reviewed_chapters": [
     {
@@ -268,15 +268,30 @@
       "modern_corrections": 59,
       "classic_corrections": 1,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Gen.15",
+      "source_words_whitespace_count": 6968,
+      "pinned_operational_words": 6825,
+      "source_blob": "12db1b944c1a4560262a0f9a7f8d77fc5f4e7157",
+      "target_blob": "168e40dc4fe5f66fae68955604138a0d433e43de",
+      "preview_blob": "0aaa90f8555e055348c0995e01997b816d8a3f5f",
+      "slots": 500,
+      "references": 103,
+      "corrected_reference_destinations": 1,
+      "modern_corrections": 90,
+      "classic_corrections": 4,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 50174,
-    "modern_corrections": 469,
-    "classic_corrections": 14,
-    "references_contextually_checked": 540,
-    "contextually_reviewed_chapters": 9,
+    "source_words_whitespace_count": 57142,
+    "modern_corrections": 559,
+    "classic_corrections": 18,
+    "references_contextually_checked": 643,
+    "contextually_reviewed_chapters": 10,
     "accepted_chapters": 0,
-    "removed_false_positive_references": 1
+    "removed_false_positive_references": 1,
+    "corrected_reference_destinations": 1
   }
 }

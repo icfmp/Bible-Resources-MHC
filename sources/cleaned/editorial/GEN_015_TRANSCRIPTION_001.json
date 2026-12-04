@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "chapter": "Gen.15",
+  "source_blob": "45dde374c37922965ace6322b649e1555fe978e6",
+  "repaired_blob": "12db1b944c1a4560262a0f9a7f8d77fc5f4e7157",
+  "repairs": [
+    {
+      "slot": 259,
+      "before": "thought they are not recorded",
+      "after": "though they are not recorded",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_15",
+        "https://ccel.org/h/henry/mhc2/MHC01015.HTM"
+      ]
+    },
+    {
+      "slot": 331,
+      "before": "They shall be suffers.",
+      "after": "They shall be sufferers.",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_15",
+        "https://worthy.bible/commentaries/matthew-henry-commentary/commentary-on-genesis-15"
+      ]
+    },
+    {
+      "slot": 400,
+      "before": "peace and truth is his days",
+      "after": "peace and truth in his days",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_15"
+      ],
+      "reason": "1828 transcription and 2 Kings 20:19 support in; Worthy reproduces is."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "slot": 167,
+      "label": "Rom. iv. 3",
+      "before": "Rom.4.4",
+      "after": "Rom.4.3",
+      "witness": "https://www.biblegateway.com/passage/?search=Romans+4%3A3&version=KJV",
+      "reason": "The printed label and quotation of Gen.15:6 in Romans 4:3 establish intended destination."
+    }
+  ],
+  "verification": "Search-visible 1828 transcription, CCEL and Worthy textual witnesses corroborate repairs as listed. Direct web page fetch failed; no facsimile inspection or exact edition collation. Candidate Markdown only.",
+  "publication": false
+}
