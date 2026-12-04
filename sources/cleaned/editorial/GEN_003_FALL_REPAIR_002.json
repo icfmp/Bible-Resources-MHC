@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "chapter": "Gen.3",
+  "scope": "Consequences of the fall",
+  "status": "candidate clean repairs corroborated by 1828 text; no scan-image inspection",
+  "before_blob": "57755bb639bcd6ef8c89d33bd05faff7c20b7ded",
+  "after_blob": "6c919e24e769cfb698f0ae4797c4c4be8edbe283",
+  "changes": [
+    {
+      "slot": 229,
+      "before": "sets men against themselves disturbs their peace",
+      "after": "sets men against themselves, disturbs their peace",
+      "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/72"
+    },
+    {
+      "slot": 231,
+      "before": "What deceiver Satan is",
+      "after": "What a deceiver Satan is",
+      "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/72"
+    },
+    {
+      "slot": 259,
+      "before": "they see themselves a based",
+      "after": "they see themselves abased",
+      "witness": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_3"
+    }
+  ],
+  "unresolved": [
+    {
+      "slot": 259,
+      "reading": "having offended, they fled for the same",
+      "decision": "Retain pending historical collation; electronic witnesses agree, but this does not establish historical correctness."
+    }
+  ],
+  "checks": {
+    "exact_markdown_skeleton": true,
+    "slot_count": 726,
+    "existing_links_unchanged": true
+  },
+  "source_original_unchanged": true,
+  "osis_regeneration": false,
+  "publication": false
+}
