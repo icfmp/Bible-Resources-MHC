@@ -1,0 +1,398 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.3",
+  "scope": "Genesis 3:14–16, serpent, Redeemer, Eve",
+  "reviewed_slot_range": [
+    340,
+    489
+  ],
+  "source_words_whitespace_count": 3129,
+  "source_blob": "6c919e24e769cfb698f0ae4797c4c4be8edbe283",
+  "previous_modern_blob": "257f65b06c56e1e9ee570b6c09469c2354e06fc9",
+  "modern_blob": "5a37421adbaa8fa649697cc4d17c8320b76588c5",
+  "previous_preview_blob": "fa88a0d52babf8312c0b94d35fc87748b8762a63",
+  "preview_blob": "6e2196dac8bfbbb74a5409a41be1946d0a04d8c0",
+  "method": "Read all paired source/target passages and complete reading preview; review meaning, theology, rhetoric and idiomatic English. Retain adequate prose and revise identified departures. No source defect established in block.",
+  "changes": [
+    {
+      "slot": 351,
+      "before": "The prisoners have been found guilty by their own confession, quite apart from the personal and infallible knowledge of the Judge.",
+      "after": "The prisoners have been found guilty by their own confession, in addition to the Judge's personal and infallible knowledge of their guilt.",
+      "reason": "Restore cumulative evidence."
+    },
+    {
+      "slot": 352,
+      "before": "to testify his displeasure against sin and his concern for the injured honor of Adam and Eve",
+      "after": "to show his displeasure with sin and his zeal for the injured honor of Adam and Eve",
+      "reason": "Restore force of jealousy for honor."
+    },
+    {
+      "slot": 368,
+      "before": "Cunning without holiness",
+      "after": "Cunning that has not been sanctified",
+      "reason": "Retain theological nuance."
+    },
+    {
+      "slot": 372,
+      "before": "his punishment was being compelled to eat what he would not:",
+      "after": "his punishment was being forced to eat what he did not want to eat:",
+      "reason": "Clarify contrast."
+    },
+    {
+      "slot": 377,
+      "before": "How sad that the serpent's curse should be the greedy worldling's choice, whose character is that he ",
+      "after": "How sad that a greedy, worldly person should choose the very thing that constitutes the serpent's curse! Such a person ",
+      "reason": "Natural contemporary syntax."
+    },
+    {
+      "slot": 384,
+      "before": "as it would if God gave it permission",
+      "after": "as it would if God authorized it to do so",
+      "reason": "Retain commission."
+    },
+    {
+      "slot": 392,
+      "before": "had just been very familiar and friendly in their conversation",
+      "after": "had just conversed so familiarly and cordially",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 393,
+      "before": "who merely used the serpent as the means of his appearance, but was himself the chief agent",
+      "after": "who merely used the serpent as the means by which he appeared, but was himself the principal agent",
+      "reason": "Clarify agency."
+    },
+    {
+      "slot": 393,
+      "before": "is chiefly intended in the sentence",
+      "after": "is the chief target of the sentence",
+      "reason": "Modern idiom."
+    },
+    {
+      "slot": 394,
+      "before": "A perpetual reproach is placed upon this great enemy of both God and humanity.",
+      "after": "Lasting disgrace is imposed on this great enemy of both God and humanity.",
+      "reason": "Modern wording."
+    },
+    {
+      "slot": 394,
+      "before": "Under the cover of the serpent",
+      "after": "Under the guise of the serpent",
+      "reason": "Clarify metaphor."
+    },
+    {
+      "slot": 396,
+      "before": "is justly exposed to contempt and lies waiting to be trodden upon.",
+      "after": "is justly exposed to contempt and lies there to be trampled on.",
+      "reason": "Idiomatic expression."
+    },
+    {
+      "slot": 396,
+      "before": "actually seduced into his interests",
+      "after": "actually enticed to join his side",
+      "reason": "Modern idiom."
+    },
+    {
+      "slot": 400,
+      "before": "and he will forever be a captive to the honor of divine sovereignty that he has injured.",
+      "after": "and he will forever be held captive in vindication of the honor of divine sovereignty that he has affronted.",
+      "reason": "Clarify judicial meaning."
+    },
+    {
+      "slot": 403,
+      "before": "Through the exercise of their graces",
+      "after": "By exercising the graces God has given them",
+      "reason": "Clarify theological term."
+    },
+    {
+      "slot": 409,
+      "before": "Otherwise the sentence that followed upon them would have overwhelmed them.",
+      "after": "Otherwise the sentence pronounced on them next would have overwhelmed them.",
+      "reason": "Modern syntax."
+    },
+    {
+      "slot": 415,
+      "before": "and that by earnestly serving God day and night they hoped to attain this promise and its benefit.",
+      "after": "and that, as they earnestly served God day and night, they hoped to receive what was promised and enjoy its benefit.",
+      "reason": "Avoid unintended causal connection to works."
+    },
+    {
+      "slot": 415,
+      "before": "Here they are given notice of three things concerning Christ.",
+      "after": "Three things about Christ are revealed to them here.",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 421,
+      "before": "But God honors the woman by calling him her seed",
+      "after": "But God honors the woman by calling him her seed rather than Adam's",
+      "reason": "Restore contrast."
+    },
+    {
+      "slot": 425,
+      "before": "He was sent out,",
+      "after": "He was sent forth,",
+      "reason": "Retain biblical idiom."
+    },
+    {
+      "slot": 441,
+      "before": "But the woman's offspring was made sin and a curse for us",
+      "after": "But the seed of the woman was made sin and a curse for us",
+      "reason": "Preserve recurring theological phrase."
+    },
+    {
+      "slot": 446,
+      "before": "But while the heel is bruised on earth, the head is safely in heaven.",
+      "after": "But while the heel is bruised on earth, it is well that the head is safe in heaven.",
+      "reason": "Restore reassurance."
+    },
+    {
+      "slot": 446,
+      "before": "But her offspring would arise in the fullness of time to vindicate her",
+      "after": "But the seed of the woman would be raised up in the fullness of time to avenge her wrong",
+      "reason": "Restore passive and retributive meaning."
+    },
+    {
+      "slot": 450,
+      "before": "He will bruise your head,",
+      "after": "He will bruise his head,",
+      "reason": "Preserve Henry's wording without harmonizing quotation."
+    },
+    {
+      "slot": 451,
+      "before": "disarmed the strong man, and divided his plunder.",
+      "after": "dispossessed the armed strong man, and divided his plunder.",
+      "reason": "Restore dispossession rather than disarmament."
+    },
+    {
+      "slot": 476,
+      "before": "The whole sex, equal to man by creation, is made inferior on account of sin",
+      "after": "Women as a whole, equal to men by creation, are made inferior on account of sin",
+      "reason": "Modern syntax, preserve historical authorial position."
+    },
+    {
+      "slot": 480,
+      "before": "sui juris—free to dispose of herself,",
+      "after": "sui juris—free to act on her own authority,",
+      "reason": "Clarify legal terminology."
+    },
+    {
+      "slot": 485,
+      "before": "Therefore it should not be complained of, however harsh; rather, we should complain of the sin that made it so.",
+      "after": "Therefore one should not complain of that subjection, however harsh, but of the sin that made it so.",
+      "reason": "Clarify referent."
+    },
+    {
+      "slot": 489,
+      "before": "The sentence was not a curse to bring her to ruin but discipline to bring her to repentance.",
+      "after": "The sentence was not a curse to bring her to ruin but corrective discipline to bring her to repentance.",
+      "reason": "Retain chastisement nuance."
+    }
+  ],
+  "source_repairs": [],
+  "references": {
+    "existing": [
+      {
+        "slot": 353,
+        "label": "Rom. viii. 20",
+        "destination": "Rom.8.20"
+      },
+      {
+        "slot": 355,
+        "label": "Exod. xxi. 28, 29",
+        "destination": "Exod.21.28-Exod.21.29"
+      },
+      {
+        "slot": 361,
+        "label": "ch. i. 22",
+        "destination": "Gen.1.22"
+      },
+      {
+        "slot": 365,
+        "label": "v. 1",
+        "destination": "Gen.3.1"
+      },
+      {
+        "slot": 371,
+        "label": "Ps. xliv. 25",
+        "destination": "Ps.44.25"
+      },
+      {
+        "slot": 376,
+        "label": "Mic. vii. 17",
+        "destination": "Mic.7.17"
+      },
+      {
+        "slot": 379,
+        "label": "Amos ii. 7",
+        "destination": "Amos.2.7"
+      },
+      {
+        "slot": 383,
+        "label": "ch. xlix. 17",
+        "destination": "Gen.49.17"
+      },
+      {
+        "slot": 387,
+        "label": "Ps. xci. 13",
+        "destination": "Ps.91.13"
+      },
+      {
+        "slot": 391,
+        "label": "Mark xvi. 18",
+        "destination": "Mark.16.18"
+      },
+      {
+        "slot": 397,
+        "label": "1 John v. 18",
+        "destination": "1John.5.18"
+      },
+      {
+        "slot": 402,
+        "label": "Rev. xii. 7",
+        "destination": "Rev.12.7"
+      },
+      {
+        "slot": 404,
+        "label": "Ps. cxxxix. 21, 22",
+        "destination": "Ps.139.21-Ps.139.22"
+      },
+      {
+        "slot": 407,
+        "label": "1 John iii. 13",
+        "destination": "1John.3.13"
+      },
+      {
+        "slot": 412,
+        "label": "Heb. x. 7",
+        "destination": "Heb.10.7"
+      },
+      {
+        "slot": 420,
+        "label": "Luke iii.",
+        "destination": "Luke.3.1-Luke.3.38"
+      },
+      {
+        "slot": 424,
+        "label": "1 Tim. ii. 15",
+        "destination": "1Tim.2.15"
+      },
+      {
+        "slot": 428,
+        "label": "Gal. iv. 4",
+        "destination": "Gal.4.4"
+      },
+      {
+        "slot": 431,
+        "label": "Heb. ii. 11",
+        "destination": "Heb.2.11"
+      },
+      {
+        "slot": 433,
+        "label": "14",
+        "destination": "Heb.2.14"
+      },
+      {
+        "slot": 437,
+        "label": "Job xxv. 4",
+        "destination": "Job.25.4"
+      },
+      {
+        "slot": 440,
+        "label": "Job xiv. 1",
+        "destination": "Job.14.1"
+      },
+      {
+        "slot": 445,
+        "label": "Heb. ii. 14",
+        "destination": "Heb.2.14"
+      },
+      {
+        "slot": 448,
+        "label": "Col. ii. 15",
+        "destination": "Col.2.15"
+      },
+      {
+        "slot": 454,
+        "label": "Luke x. 18",
+        "destination": "Luke.10.18"
+      },
+      {
+        "slot": 457,
+        "label": "Rev. xx. 2",
+        "destination": "Rev.20.2"
+      },
+      {
+        "slot": 459,
+        "label": "Rom. xvi. 20",
+        "destination": "Rom.16.20"
+      },
+      {
+        "slot": 461,
+        "label": "Rev. xx. 10",
+        "destination": "Rev.20.10"
+      },
+      {
+        "slot": 478,
+        "label": "1 Tim. ii. 11, 12",
+        "destination": "1Tim.2.11-1Tim.2.12"
+      },
+      {
+        "slot": 482,
+        "label": "Num. xxx. 6-8",
+        "destination": "Num.30.6-Num.30.8"
+      },
+      {
+        "slot": 488,
+        "label": "John xvi. 21",
+        "destination": "John.16.21"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      "Isa.3.9",
+      "2Cor.5.4",
+      "Rom.6.13",
+      "1Kgs.14.16",
+      "Matt.23.14",
+      "Isa.66.4",
+      "Matt.3.7",
+      "Acts.28.3-Acts.28.5",
+      "Exod.14.20",
+      "Isa.14.12",
+      "Prov.29.23",
+      "Matt.8.29",
+      "Luke.22.31",
+      "1Pet.5.8",
+      "Eph.6.16",
+      "Jas.4.7",
+      "Gal.5.17",
+      "Acts.26.7",
+      "2Cor.5.21",
+      "Gal.3.13",
+      "Isa.63.9",
+      "Luke.11.21-Luke.11.22",
+      "Eccl.12.2",
+      "Heb.12.5-Heb.12.11",
+      "Col.3.18",
+      "1Pet.3.1"
+    ],
+    "action": "No new links inserted; explicit references checked in context."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 726,
+    "whole_chapter_reference_anchors_and_destinations": 124,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.3",
+    "slot": 490,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
