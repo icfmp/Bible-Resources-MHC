@@ -68,20 +68,20 @@
   "base_audit_commit": "2c73dbc5556fba344ad0438da6b942967ff90cce",
   "partial_checkpoint": {
     "chapter": "Gen.1",
-    "reviewed_scope": "Preface, introductions and exposition of Genesis 1:1–19",
+    "reviewed_scope": "Entire Genesis 1 manuscript including preface, introductions and exposition of all 31 verses",
     "reviewed_slot_range": [
       1,
-      788
+      999
     ],
-    "source_words_whitespace_count": 13847,
-    "modern_corrections": 163,
-    "classic_corrections": 12,
-    "references_contextually_checked": 147,
+    "source_words_whitespace_count": 18437,
+    "modern_corrections": 201,
+    "classic_corrections": 15,
+    "references_contextually_checked": 186,
     "whole_chapter_slots": 999,
     "whole_chapter_reference_occurrences": 186,
-    "source_blob": "0f815b014fd9fbf788373cccef6fdc03a9b24a45",
-    "target_blob": "bc610e6f868c60dffb2b541efdb95655e741d059",
-    "preview_blob": "5331053ea613fbbc90d616dfe37f0b3e2a5043a7",
+    "source_blob": "08f5ac009985bdc92d6cc4005516131074df215c",
+    "target_blob": "894a318562e343c127c66cb82913f488bb01ef4d",
+    "preview_blob": "d1da5e88850372cfaf45d0ed14e19b4d0af03ac1",
     "audit_receipts": [
       "editions/en/modern/progress/audit-Gen.1-preface-001.json",
       "editions/en/modern/progress/audit-Gen.1-preface-002.json",
@@ -89,13 +89,14 @@
       "editions/en/modern/progress/audit-Gen.1-introduction-004.json",
       "editions/en/modern/progress/audit-Gen.1-creation-005.json",
       "editions/en/modern/progress/audit-Gen.1-creation-006.json",
-      "editions/en/modern/progress/audit-Gen.1-creation-007.json"
+      "editions/en/modern/progress/audit-Gen.1-creation-007.json",
+      "editions/en/modern/progress/audit-Gen.1-creation-008.json"
     ],
-    "verified_at_commit": "1d854aeb22e273a1a5634ca0c85d9f4cad4beffd",
-    "status": "Partial contextual re-audit; direct witness images, unresolved variants/reference additions, full chapter review, OSIS regeneration and repository suite pending",
+    "verified_at_commit": "4200c182f961addd173597f2d202d1a72ff655c3",
+    "status": "Full contiguous same-editor contextual comparison of this chapter complete; chapter acceptance pending unresolved historical collation, source rebuild, reference candidates and repository suite",
     "next": {
-      "chapter": "Gen.1",
-      "slot": 789,
+      "chapter": "Gen.2",
+      "slot": 1,
       "phase": "contextual review"
     }
   },
@@ -109,9 +110,24 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.1",
-    "slot": 789,
+    "chapter": "Gen.2",
+    "slot": 1,
     "phase": "contextual review",
-    "note": "Continue day five. No chapter or cohort accepted."
-  }
+    "note": "Proceed with Genesis 2 contextual comparison within the same cohort; Gen.1 candidate remains unaccepted pending source/reference/technical gates."
+  },
+  "contextually_reviewed_chapters": [
+    {
+      "chapter": "Gen.1",
+      "source_words_whitespace_count": 18437,
+      "pinned_operational_words": 18223,
+      "source_blob": "08f5ac009985bdc92d6cc4005516131074df215c",
+      "target_blob": "894a318562e343c127c66cb82913f488bb01ef4d",
+      "preview_blob": "d1da5e88850372cfaf45d0ed14e19b4d0af03ac1",
+      "slots": 999,
+      "references": 186,
+      "modern_corrections": 201,
+      "classic_corrections": 15,
+      "status": "Full contiguous same-editor contextual comparison of this chapter complete; chapter acceptance pending unresolved historical collation, source rebuild, reference candidates and repository suite"
+    }
+  ]
 }

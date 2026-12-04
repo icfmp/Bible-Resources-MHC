@@ -1,0 +1,596 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.1",
+  "scope": "Complete exposition of Genesis 1:20–31, fifth and sixth days, approval and conclusion; three follow-up repairs to previously reviewed units",
+  "reviewed_slot_range": [
+    789,
+    999
+  ],
+  "source_words_whitespace_count": 4590,
+  "source_blob": "08f5ac009985bdc92d6cc4005516131074df215c",
+  "source_repair_commit": "4200c182f961addd173597f2d202d1a72ff655c3",
+  "previous_modern_blob": "bc610e6f868c60dffb2b541efdb95655e741d059",
+  "modern_blob": "894a318562e343c127c66cb82913f488bb01ef4d",
+  "previous_preview_blob": "5331053ea613fbbc90d616dfe37f0b3e2a5043a7",
+  "preview_blob": "d1da5e88850372cfaf45d0ed14e19b4d0af03ac1",
+  "method": "Read all paired source and target content through the end of chapter, including the complete reader-facing preview of this section. Compare meaning, theology, rhetoric, contemporary phrasing and reference labels. Local revisions to previously translated prose; no independent review.",
+  "changes": [
+    {
+      "slot": 493,
+      "before": "May the sight of light lead us to and help us contemplate in faith",
+      "after": "May the sight of light lead us to contemplate in faith, and help us to contemplate,",
+      "reason": "Follow-up: preserve leading and assistance."
+    },
+    {
+      "slot": 503,
+      "before": "the blessed Spirit wins the will and affections by enlightening the mind.",
+      "after": "the blessed Spirit captures the will and affections by enlightening the mind.",
+      "reason": "Follow-up: retain the stronger captive metaphor."
+    },
+    {
+      "slot": 601,
+      "before": "the dismay and defeat of all who hate him!",
+      "after": "the overthrow of all who hate him!",
+      "reason": "Follow-up: do not expand one term into two distinct effects."
+    },
+    {
+      "slot": 804,
+      "before": "Each day so far has produced very noble and excellent things that we can never sufficiently admire.",
+      "after": "Each day so far has produced things of great nobility and excellence, which we can never admire enough.",
+      "reason": "More natural modern phrasing; preserve the two qualities and author's admiration."
+    },
+    {
+      "slot": 804,
+      "before": "This teaches us to press toward perfection and seek to make our last works our best.",
+      "after": "This teaches us to strive for perfection and aim to make our last works our best.",
+      "reason": "Contemporary idiom preserving the author's application."
+    },
+    {
+      "slot": 806,
+      "before": "God commanded them to be produced.",
+      "after": "God commanded that they come into being.",
+      "reason": "Natural wording of creation."
+    },
+    {
+      "slot": 810,
+      "before": "remarkably demonstrate the Creator's power and greatness.",
+      "after": "are striking proofs of the Creator's power and greatness.",
+      "reason": "Preserve the evidentiary force."
+    },
+    {
+      "slot": 812,
+      "before": "the wonderful powers of sensation with which they are endowed",
+      "after": "their wonderful powers of sensory life",
+      "reason": "Contemporary expression retaining the distinction of sensitive life."
+    },
+    {
+      "slot": 812,
+      "before": "silence and put to shame the objections of atheists and unbelievers",
+      "after": "silence and discredit the objections of atheists and unbelievers",
+      "reason": "More natural collocation; preserve force of polemic."
+    },
+    {
+      "slot": 814,
+      "before": "Life is something that wears away; its strength is not the strength of stones.",
+      "after": "Life gradually wears away; it does not have the strength of stones.",
+      "reason": "Natural contemporary rhythm and preserved stone analogy."
+    },
+    {
+      "slot": 824,
+      "before": "It is a pity that fishing and bird hunting, innocent recreations in themselves, should ever be abused to distract anyone from God and their duty.",
+      "after": "It is a pity when fishing and bird hunting, harmless forms of recreation in themselves, are misused to distract anyone from God and their duty.",
+      "reason": "Current idiom, preserve qualification and moral application."
+    },
+    {
+      "slot": 834,
+      "before": "creeping things belonging to the earth",
+      "after": "creatures that creep along the ground",
+      "reason": "Natural contemporary wording."
+    },
+    {
+      "slot": 838,
+      "before": "corresponding to the ideas of them in the divine purposes concerning their creation.",
+      "after": "matching God's own conception of them in his plans for their creation.",
+      "reason": "Clarify the original idea/counsel distinction."
+    },
+    {
+      "slot": 838,
+      "before": "some are harmless, others ravenous;",
+      "after": "some are harmless, others voracious;",
+      "reason": "Retain the sense of predatory appetite in accessible vocabulary."
+    },
+    {
+      "slot": 854,
+      "before": "it was not fitting for humanity to enter the palace prepared for them until it was fully fitted and furnished to receive them.",
+      "after": "it was not fitting for them to enter the palace prepared for them until it was fully equipped and furnished to receive them.",
+      "reason": "Improve readability and retain preparation metaphor."
+    },
+    {
+      "slot": 855,
+      "before": "the word of command becomes a word of consultation",
+      "after": "the command gives way to deliberation",
+      "reason": "Modern idiom, preserve command/consultation contrast."
+    },
+    {
+      "slot": 864,
+      "before": "deliberate upon and agree in it",
+      "after": "consult together and agree on it",
+      "reason": "Preserve both consultation and concurrence."
+    },
+    {
+      "slot": 870,
+      "before": "denote the closest image, the nearest resemblance among all visible creatures.",
+      "after": "express the closest likeness, the nearest resemblance to God found among visible creatures.",
+      "reason": "Clarify what is resembled and preserve repetition of emphasis."
+    },
+    {
+      "slot": 872,
+      "before": "human nature and constitution, not those of the body (for God has no body), but those of the soul.",
+      "after": "human nature and makeup—not the nature and makeup of the body (for God has no body), but of the soul.",
+      "reason": "Clarify referents and use contemporary vocabulary."
+    },
+    {
+      "slot": 872,
+      "before": "But it is especially the soul, the great soul of humanity, that bears God's image.",
+      "after": "But it is especially the human soul, in all its greatness, that bears God's image.",
+      "reason": "Preserve emphatic repetition's sense in modern English."
+    },
+    {
+      "slot": 872,
+      "before": "an intelligent, immortal, active spirit that exercises influence, in this resembling God",
+      "after": "an intelligent, immortal spirit, a spirit that acts and exerts influence, and in these respects resembles God",
+      "reason": "Restore distinct qualities and clarify the comparison."
+    },
+    {
+      "slot": 876,
+      "before": "Yet the government of oneself through freedom of will reflects God's image more than the government of other creatures does.",
+      "after": "Yet governing oneself through freedom of will reflects God's image more than governing other creatures does.",
+      "reason": "Modern syntax retaining both forms of government."
+    },
+    {
+      "slot": 882,
+      "before": "All human natural powers were habitually in conformity with the whole will of God.",
+      "after": "All human natural capacities were consistently aligned with the whole will of God.",
+      "reason": "Contemporary phrasing of settled conformity."
+    },
+    {
+      "slot": 882,
+      "before": "Thoughts could easily be directed and fixed on the best subjects, without vanity or unruliness.",
+      "after": "Thoughts could easily be directed toward the best subjects and held there, without vanity or unruliness.",
+      "reason": "Clarify both directing and sustained focus."
+    },
+    {
+      "slot": 899,
+      "before": "Had he put her away,",
+      "after": "If he had divorced her,",
+      "reason": "Modern equivalent in marriage context."
+    },
+    {
+      "slot": 901,
+      "before": "descendants of a common family",
+      "after": "descendants of a common ancestor",
+      "reason": "Restore ancestry implied by 'common stock'."
+    },
+    {
+      "slot": 908,
+      "before": "to be the intelligence of this globe.",
+      "after": "to be the mind of this globe.",
+      "reason": "Render original metaphor accessibly, without changing its referent."
+    },
+    {
+      "slot": 913,
+      "before": "It is because of this blessing that God commanded at the beginning that the human race still exists, and that as",
+      "after": "Because of the blessing God commanded at the beginning, the human race still exists, and",
+      "reason": "Clarify causal structure; remove stray 'as' in target."
+    },
+    {
+      "slot": 919,
+      "before": "which is more under their care and within their reach.",
+      "after": "which are more directly under their care and within their reach.",
+      "reason": "Correct agreement with living creatures, preserve comparative."
+    },
+    {
+      "slot": 930,
+      "before": "the fruit of a tree bearing seed.",
+      "after": "seed-bearing fruit.",
+      "reason": "Natural phrase across preserved supplied-word marker."
+    },
+    {
+      "slot": 946,
+      "before": "marrow and fat and all the delicacies of a king's table",
+      "after": "marrow and rich fat, and all the food from the king's table",
+      "reason": "Retain the source's particular comparison and scriptural echo."
+    },
+    {
+      "slot": 950,
+      "before": "How greatly we are indebted to him!",
+      "after": "How much we owe him!",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 959,
+      "before": "instead of anxiously worrying about what they will eat or drink.",
+      "after": "instead of worrying anxiously about what they will eat or drink.",
+      "reason": "Improve idiom while retaining anxiety."
+    },
+    {
+      "slot": 977,
+      "before": "the eternal mind of God's solemn reflection on the expressions of his own wisdom and the products of his own power.",
+      "after": "the solemn reflection of God's eternal mind on the copies of his own wisdom and the products of his own power.",
+      "reason": "Restore exact copy metaphor, natural possessive placement."
+    },
+    {
+      "slot": 981,
+      "before": "we should examine our hearts concerning what we have done that day.",
+      "after": "we should speak within our own hearts about what we have done that day.",
+      "reason": "Restore inner conversation metaphor rather than mere examination."
+    },
+    {
+      "slot": 982,
+      "before": "teaching us not to answer a matter before hearing it.",
+      "after": "teaching us not to answer before we have heard the matter.",
+      "reason": "Natural contemporary syntax while retaining proverbial application."
+    },
+    {
+      "slot": 994,
+      "before": "so that his wisdom, power, and goodness might be more distinctly seen and meditated upon by us;",
+      "after": "so that we might see his wisdom, power, and goodness more clearly and reflect on them more distinctly;",
+      "reason": "Active modern syntax preserving seeing and meditation."
+    },
+    {
+      "slot": 998,
+      "before": "in every place of his dominion",
+      "after": "everywhere he rules",
+      "reason": "Current wording preserving universality of dominion."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 810,
+      "status": "candidate classic correction committed before target comparison; 1828 textual witness corroborates; target already reflected repaired reading"
+    },
+    {
+      "slot": 811,
+      "status": "candidate classic correction committed before target comparison; 1828 textual witness corroborates; target already reflected repaired reading"
+    },
+    {
+      "slot": 988,
+      "status": "candidate classic correction committed before target comparison; 1828 textual witness corroborates; target already reflected repaired reading"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 805,
+        "label": "v. 20, 21",
+        "destination": "Gen.1.20-Gen.1.21"
+      },
+      {
+        "slot": 811,
+        "label": "Job xli. 1",
+        "destination": "Job.41.1"
+      },
+      {
+        "slot": 813,
+        "label": "Ps. civ. 25",
+        "destination": "Ps.104.25"
+      },
+      {
+        "slot": 816,
+        "label": "v. 22",
+        "destination": "Gen.1.22"
+      },
+      {
+        "slot": 819,
+        "label": "Eccl. iii. 14",
+        "destination": "Eccl.3.14"
+      },
+      {
+        "slot": 821,
+        "label": "Job xii. 7",
+        "destination": "Job.12.7"
+      },
+      {
+        "slot": 823,
+        "label": "9",
+        "destination": "Job.12.9"
+      },
+      {
+        "slot": 853,
+        "label": "Job xxxviii. 4",
+        "destination": "Job.38.4"
+      },
+      {
+        "slot": 859,
+        "label": "Prov. viii. 31",
+        "destination": "Prov.8.31"
+      },
+      {
+        "slot": 877,
+        "label": "Eph. iv. 24",
+        "destination": "Eph.4.24"
+      },
+      {
+        "slot": 879,
+        "label": "Col. iii. 10",
+        "destination": "Col.3.10"
+      },
+      {
+        "slot": 881,
+        "label": "Eccl. vii. 29",
+        "destination": "Eccl.7.29"
+      },
+      {
+        "slot": 883,
+        "label": "Jam. iii. 9",
+        "destination": "Jas.3.9"
+      },
+      {
+        "slot": 885,
+        "label": "Gen. ix. 6",
+        "destination": "Gen.9.6"
+      },
+      {
+        "slot": 892,
+        "label": "ch. ii",
+        "destination": "Gen.2.21-Gen.2.23"
+      },
+      {
+        "slot": 896,
+        "label": "Mal. ii. 15",
+        "destination": "Mal.2.15"
+      },
+      {
+        "slot": 898,
+        "label": "Matt. xix. 4, 5",
+        "destination": "Matt.19.4-Matt.19.5"
+      },
+      {
+        "slot": 900,
+        "label": "Luke xx. 34-36",
+        "destination": "Luke.20.34-Luke.20.36"
+      },
+      {
+        "slot": 907,
+        "label": "Acts xvii. 26",
+        "destination": "Acts.17.26"
+      },
+      {
+        "slot": 909,
+        "label": "Ps. cxlv. 10",
+        "destination": "Ps.145.10"
+      },
+      {
+        "slot": 912,
+        "label": "1 Chron. xxvi. 5",
+        "destination": "1Chr.26.5"
+      },
+      {
+        "slot": 920,
+        "label": "1 Cor. iii. 22",
+        "destination": "1Cor.3.22"
+      },
+      {
+        "slot": 938,
+        "label": "Ps. cxxxvi. 25",
+        "destination": "Ps.136.25"
+      },
+      {
+        "slot": 940,
+        "label": "Ps. xxxvi. 6",
+        "destination": "Ps.36.6"
+      },
+      {
+        "slot": 943,
+        "label": "v. 29",
+        "destination": "Gen.1.29"
+      },
+      {
+        "slot": 945,
+        "label": "ch. ix. 3",
+        "destination": "Gen.9.3"
+      },
+      {
+        "slot": 947,
+        "label": "John vi. 49",
+        "destination": "John.6.49"
+      },
+      {
+        "slot": 949,
+        "label": "Ps. civ. 14",
+        "destination": "Ps.104.14"
+      },
+      {
+        "slot": 951,
+        "label": "Ps. lxxviii. 18",
+        "destination": "Ps.78.18"
+      },
+      {
+        "slot": 953,
+        "label": "Dan. i. 15",
+        "destination": "Dan.1.15"
+      },
+      {
+        "slot": 956,
+        "label": "v. 30",
+        "destination": "Gen.1.30"
+      },
+      {
+        "slot": 960,
+        "label": "Matt. vi. 26",
+        "destination": "Matt.6.26"
+      },
+      {
+        "slot": 973,
+        "label": "Ps. cxxxix. 1-16",
+        "destination": "Ps.139.1-Ps.139.16"
+      },
+      {
+        "slot": 976,
+        "label": "Acts xv. 18",
+        "destination": "Acts.15.18"
+      },
+      {
+        "slot": 978,
+        "label": "Jer. ii. 23",
+        "destination": "Jer.2.23"
+      },
+      {
+        "slot": 980,
+        "label": "Ps. cxix. 59",
+        "destination": "Ps.119.59"
+      },
+      {
+        "slot": 984,
+        "label": "Zech. iv. 7",
+        "destination": "Zech.4.7"
+      },
+      {
+        "slot": 993,
+        "label": "1 Cor. xv. 52",
+        "destination": "1Cor.15.52"
+      },
+      {
+        "slot": 997,
+        "label": "Rev. xiv. 6, 7",
+        "destination": "Rev.14.6-Rev.14.7"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 804,
+        "reference": "1Cor.15.39"
+      },
+      {
+        "slot": 814,
+        "reference": "Job.6.12"
+      },
+      {
+        "slot": 835,
+        "reference": "Ps.68.11"
+      },
+      {
+        "slot": 854,
+        "reference": "Ps.49.12"
+      },
+      {
+        "slot": 864,
+        "reference": "Matt.28.19"
+      },
+      {
+        "slot": 871,
+        "reference": "Heb.1.3"
+      },
+      {
+        "slot": 872,
+        "reference": "John.1.14"
+      },
+      {
+        "slot": 872,
+        "reference": "Phil.3.21"
+      },
+      {
+        "slot": 873,
+        "reference": "Prov.20.27"
+      },
+      {
+        "slot": 886,
+        "reference": "Isa.14.12"
+      },
+      {
+        "slot": 901,
+        "reference": "Acts.17.26"
+      },
+      {
+        "slot": 914,
+        "reference": "Eccl.1.4"
+      },
+      {
+        "slot": 946,
+        "reference": "Ps.78.25"
+      },
+      {
+        "slot": 950,
+        "reference": "John.6.27"
+      },
+      {
+        "slot": 950,
+        "reference": "John.6.34"
+      },
+      {
+        "slot": 950,
+        "reference": "1Cor.6.13"
+      },
+      {
+        "slot": 950,
+        "reference": "1Tim.6.17"
+      },
+      {
+        "slot": 958,
+        "reference": "1Cor.9.9"
+      },
+      {
+        "slot": 959,
+        "reference": "Ps.104.21"
+      },
+      {
+        "slot": 959,
+        "reference": "Ps.147.9"
+      },
+      {
+        "slot": 959,
+        "reference": "Ps.145.16"
+      },
+      {
+        "slot": 959,
+        "reference": "1Pet.5.7"
+      },
+      {
+        "slot": 969,
+        "reference": "Deut.32.4"
+      },
+      {
+        "slot": 969,
+        "reference": "1Sam.3.12"
+      },
+      {
+        "slot": 982,
+        "reference": "Prov.18.13"
+      },
+      {
+        "slot": 985,
+        "reference": "1Cor.4.5"
+      },
+      {
+        "slot": 994,
+        "reference": "Exod.20.11"
+      },
+      {
+        "slot": 998,
+        "reference": "Ps.103.22"
+      },
+      {
+        "slot": 999,
+        "reference": "Ps.103.1"
+      }
+    ],
+    "action": "Existing labels and context reviewed; additional candidates remain unverified as exact authorial reference identities and require separate adjudication."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 999,
+    "whole_chapter_reference_anchors_and_destinations": 186,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "final contiguous contextual review block; chapter editorial acceptance pending",
+  "next": {
+    "chapter": "Gen.2",
+    "slot": 1,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
