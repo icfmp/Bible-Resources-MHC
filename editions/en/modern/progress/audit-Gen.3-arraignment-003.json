@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.3",
+  "scope": "Genesis 3:9–13, arraignment, confession and excuses",
+  "reviewed_slot_range": [
+    266,
+    339
+  ],
+  "source_words_whitespace_count": 1605,
+  "source_blob": "6c919e24e769cfb698f0ae4797c4c4be8edbe283",
+  "previous_modern_blob": "0b3971767d835ae8bd75420ad8cfdca296820e26",
+  "modern_blob": "257f65b06c56e1e9ee570b6c09469c2354e06fc9",
+  "previous_preview_blob": "242e855a6ca1c7f7795aeca495b259b71be40f27",
+  "preview_blob": "fa88a0d52babf8312c0b94d35fc87748b8762a63",
+  "method": "Read all paired source/target passages through Genesis 3:13 and inspected reading preview; compare meaning, rhetoric, idiomatic English and existing reference labels. Local corrections to reviewed paragraphs, not new translation. No source defect established in this block.",
+  "changes": [
+    {
+      "slot": 277,
+      "before": "question of lament: \"Poor Adam, what has become of you?\"",
+      "after": "question of lament: \"Poor Adam, what has become of you?\" \"",
+      "reason": "Restore opening quotation and separating space before alternate reading."
+    },
+    {
+      "slot": 281,
+      "before": "You who were my friend and favorite",
+      "after": "You who were my friend and favored one",
+      "reason": "Natural expression of favor."
+    },
+    {
+      "slot": 287,
+      "before": "on the highway to utter ruin",
+      "after": "on the road to utter ruin",
+      "reason": "Natural modern idiom."
+    },
+    {
+      "slot": 287,
+      "before": "God's inquiry after Adam may be regarded as a gracious pursuit, undertaken in kindness and with a view to his recovery.",
+      "after": "God's search for Adam may be seen as a gracious pursuit, undertaken out of kindness toward him and for his recovery.",
+      "reason": "Contemporary wording of inquiry."
+    },
+    {
+      "slot": 287,
+      "before": "Had God not called him to reclaim him",
+      "after": "Had God not called out to bring him back",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 291,
+      "before": "Nothing else can be impenetrable armor and cover the shame of our nakedness.",
+      "after": "Only this righteousness can serve as armor that cannot be pierced and cover the shame of our nakedness.",
+      "reason": "Clarify both functions of righteousness."
+    },
+    {
+      "slot": 310,
+      "before": "they try to excuse and minimize their fault",
+      "after": "they try to excuse and downplay their fault",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 316,
+      "before": "I commanded you otherwise.",
+      "after": "My command to you was the very opposite.",
+      "reason": "Retain emphasis of repeated command."
+    },
+    {
+      "slot": 319,
+      "before": "a sacred and solemn covenant",
+      "after": "a sacred and most solemn covenant",
+      "reason": "Restore intensifier."
+    },
+    {
+      "slot": 325,
+      "before": "so he makes it appear that he received the fruit at only one remove from God's own hand.",
+      "after": "so he makes it appear that only one intermediary stood between the fruit and God's own hand.",
+      "reason": "Clarify legal argument of indirect blame."
+    },
+    {
+      "slot": 327,
+      "before": "Sin is a child that no one is willing to acknowledge as their own",
+      "after": "Sin is a brat that no one is willing to acknowledge as their own",
+      "reason": "Restore vivid negative metaphor."
+    },
+    {
+      "slot": 329,
+      "before": "When he speaks attractively, do not believe him.",
+      "after": "When he speaks persuasively, do not believe him.",
+      "reason": "Current meaning of speaks fair."
+    },
+    {
+      "slot": 335,
+      "before": "it is our own desire that draws us aside and entices us",
+      "after": "it is our own evil desire that draws us away and entices us",
+      "reason": "Retain negative sense of lust."
+    },
+    {
+      "slot": 337,
+      "before": "a known fraud and sworn enemy",
+      "after": "a known deceiver and sworn enemy",
+      "reason": "Person, not abstract fraud."
+    }
+  ],
+  "source_repairs": [],
+  "references": {
+    "existing": [
+      {
+        "slot": 290,
+        "label": "v. 10",
+        "destination": "Gen.3.10"
+      },
+      {
+        "slot": 313,
+        "label": "v. 11",
+        "destination": "Gen.3.11"
+      },
+      {
+        "slot": 318,
+        "label": "v. 13",
+        "destination": "Gen.3.13"
+      },
+      {
+        "slot": 332,
+        "label": "Rom. vii. 11",
+        "destination": "Rom.7.11"
+      },
+      {
+        "slot": 334,
+        "label": "Heb. iii. 13",
+        "destination": "Heb.3.13"
+      },
+      {
+        "slot": 336,
+        "label": "Jam. i. 14",
+        "destination": "Jas.1.14"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      "Ps.51.4 justified when speaking",
+      "Isa.14.12 Lucifer",
+      "Luke.15.4 lost sheep",
+      "Rom.13.14 put on Christ",
+      "Rev.3.18 shame of nakedness",
+      "Heb.4.16 approach boldly",
+      "Isa.3.9 countenances testify",
+      "Rom.3.4 overcome when judging",
+      "Jas.1.13 tempted by God"
+    ],
+    "action": "No new links inserted; explicit references checked in context."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 726,
+    "whole_chapter_reference_anchors_and_destinations": 124,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.3",
+    "slot": 340,
+    "phase": "contextual review"
+  },
+  "publication": false
+}

@@ -68,29 +68,30 @@
   "base_audit_commit": "2c73dbc5556fba344ad0438da6b942967ff90cce",
   "partial_checkpoint": {
     "chapter": "Gen.3",
-    "reviewed_scope": "Outline and Genesis 3:1–8",
+    "reviewed_scope": "Outline and Genesis 3:1–13",
     "reviewed_slot_range": [
       1,
-      265
+      339
     ],
-    "source_words_whitespace_count": 6781,
-    "modern_corrections": 69,
+    "source_words_whitespace_count": 8386,
+    "modern_corrections": 83,
     "classic_corrections": 6,
-    "references_contextually_checked": 50,
+    "references_contextually_checked": 56,
     "whole_chapter_slots": 726,
     "whole_chapter_reference_occurrences": 124,
     "source_blob": "6c919e24e769cfb698f0ae4797c4c4be8edbe283",
-    "target_blob": "0b3971767d835ae8bd75420ad8cfdca296820e26",
-    "preview_blob": "242e855a6ca1c7f7795aeca495b259b71be40f27",
+    "target_blob": "257f65b06c56e1e9ee570b6c09469c2354e06fc9",
+    "preview_blob": "fa88a0d52babf8312c0b94d35fc87748b8762a63",
     "audit_receipts": [
       "editions/en/modern/progress/audit-Gen.3-temptation-001.json",
-      "editions/en/modern/progress/audit-Gen.3-fall-002.json"
+      "editions/en/modern/progress/audit-Gen.3-fall-002.json",
+      "editions/en/modern/progress/audit-Gen.3-arraignment-003.json"
     ],
-    "verified_at_commit": "c4242d74c6d5c19429f0089755825631cb2695fb",
+    "verified_at_commit": "24d7f36662284cd7eb12a36384b0b9007ade67ae",
     "status": "partial contextual comparison; further review required",
     "next": {
       "chapter": "Gen.3",
-      "slot": 266,
+      "slot": 340,
       "phase": "contextual review"
     }
   },
@@ -105,9 +106,9 @@
   "publication": false,
   "next": {
     "chapter": "Gen.3",
-    "slot": 266,
+    "slot": 340,
     "phase": "contextual review",
-    "note": "Continue Genesis 3:9–13; cohort remains Genesis 1–5."
+    "note": "Continue Genesis 3:14–15; cohort remains Genesis 1–5."
   },
   "contextually_reviewed_chapters": [
     {
@@ -138,10 +139,10 @@
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 34291,
-    "modern_corrections": 359,
+    "source_words_whitespace_count": 35896,
+    "modern_corrections": 373,
     "classic_corrections": 24,
-    "references_contextually_checked": 321,
+    "references_contextually_checked": 327,
     "contextually_reviewed_chapters": 2,
     "accepted_chapters": 0
   }
