@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "chapter": "Gen.11",
+  "slot": 89,
+  "before": "the band of ambitious Nimrod",
+  "after": "the hand of ambitious Nimrod",
+  "source_blob": "39837fdeb83a028bbf8091530a60beb0f62a25a3",
+  "repaired_blob": "362e228b69d1cea1a5221f59354ac4385627f9ba",
+  "witness": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_11",
+  "corroborating_text_layer": "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Genesis.pdf#page=62",
+  "verification": "1828-derived transcription and printed PDF text layer agree on hand; CrossWire/CCEL reads band. Candidate spelling repair only; screenshot failed, edition identity and raster collation not established. Existing modern reading hand agrees with candidate.",
+  "publication": false
+}

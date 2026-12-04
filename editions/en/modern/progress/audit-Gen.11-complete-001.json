@@ -1,0 +1,709 @@
+{
+  "schema": 1,
+  "cohort": "recovery-002",
+  "chapter": "Gen.11",
+  "scope": "Entire Genesis 11",
+  "reviewed_slot_range": [
+    1,
+    319
+  ],
+  "source_words_whitespace_count": 5246,
+  "source_blob": "362e228b69d1cea1a5221f59354ac4385627f9ba",
+  "previous_modern_blob": "11ee8649a9ce517863112153de56ee80a03f2cef",
+  "modern_blob": "5b1a98ea98e80a2dd13d13affe9676e80e8b12b6",
+  "previous_preview_blob": "39440814d5d1965aba348c1073f9b4f6bfcd25cb",
+  "preview_blob": "42600834d21b05c1e9090a6dc2f87bcf5728bbd2",
+  "method": "Read all paired classic/modern slots in contiguous expositions; review genealogy, biblical quotations, doctrinal nuances and references; preserve layout headings and regenerate preview by exact paragraph mapping, not by repository renderer. Candidate classic repair documented first; other uncertainties retained.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "those who professed religion and the profane",
+      "after": "those who professed faith and those who lived ungodly lives",
+      "reason": "Clarify the historical contrast between professing believers and the profane."
+    },
+    {
+      "slot": 3,
+      "before": "presumptuous and provocative plan",
+      "after": "presumptuous plan that provoked God",
+      "reason": "Clarify object of provocation."
+    },
+    {
+      "slot": 11,
+      "before": "and following.",
+      "after": " and following.",
+      "reason": "Restore spacing after link."
+    },
+    {
+      "slot": 12,
+      "before": "(2247",
+      "after": "(",
+      "reason": "Restore original heading slot order."
+    },
+    {
+      "slot": 14,
+      "before": " )",
+      "after": " 2247)",
+      "reason": "Keep date readable as BC 2247."
+    },
+    {
+      "slot": 31,
+      "before": "as the increase of their respective companies required",
+      "after": "as the growth of their respective groups required",
+      "reason": "Contemporary idiom for companies."
+    },
+    {
+      "slot": 47,
+      "before": "Attractive conveniences for the present often prove too strong a temptation to neglect both duty and interest with respect to the future.",
+      "after": "Present comforts often tempt us so strongly that we neglect both our duty and our future welfare.",
+      "reason": "Clarify interest as welfare, retain temporal contrast."
+    },
+    {
+      "slot": 48,
+      "before": "put themselves in a position of defense",
+      "after": "prepared themselves for defense",
+      "reason": "Natural idiom."
+    },
+    {
+      "slot": 68,
+      "before": "See what expedients those who are resolute in their purposes will find.",
+      "after": "See how resourceful people can be when they are determined to achieve their aims.",
+      "reason": "Clarify make shift."
+    },
+    {
+      "slot": 68,
+      "before": "Were we but zealous in a good thing, we would not stop our work so often as we do on the pretext that we lack conveniences for carrying it on.",
+      "after": "If only we were zealous in a good cause, we would not stop our work so often on the pretext that we lack the means to carry it on.",
+      "reason": "Modern syntax and meaning."
+    },
+    {
+      "slot": 74,
+      "before": "secure themselves against the waters",
+      "after": "protect themselves from the waters",
+      "reason": "Natural contemporary idiom."
+    },
+    {
+      "slot": 80,
+      "before": "to make posterity know that such men as they had existed in the world",
+      "after": "to let future generations know that men like them had existed in the world",
+      "reason": "Natural contemporary idiom."
+    },
+    {
+      "slot": 80,
+      "before": "A desire for honor and a name among people commonly inspires a strange ardor for great and difficult undertakings and often betrays people into what is evil and offensive to God.",
+      "after": "A craving for honor and reputation among people commonly inspires a remarkable zeal for great and difficult undertakings and often leads people into evil that offends God.",
+      "reason": "Clarify affectation as craving for recognition."
+    },
+    {
+      "slot": 89,
+      "before": "God orders them to disperse.",
+      "after": " God orders them to disperse.",
+      "reason": "Separate quotation from commentary."
+    },
+    {
+      "slot": 89,
+      "before": "he might not fail to have them under his power",
+      "after": "he could be sure of keeping them under his power",
+      "reason": "Natural syntax and purpose."
+    },
+    {
+      "slot": 91,
+      "before": "seeks to step onto the throne of God",
+      "after": "seeks to take God's throne",
+      "reason": "Clarify usurpation."
+    },
+    {
+      "slot": 101,
+      "before": "now nothing they have imagined doing will be restrained from them",
+      "after": "now nothing they have planned to do will be withheld from them",
+      "reason": "Contemporary syntax without replacing the quoted biblical text."
+    },
+    {
+      "slot": 114,
+      "before": "the turning of those perverse men's counsel headlong",
+      "after": "the overturning of those perverse men's plans",
+      "reason": "Clarify idiom."
+    },
+    {
+      "slot": 115,
+      "before": "God's taking notice of the plan that was underway:",
+      "after": "How God took notice of the plan that was underway:",
+      "reason": "Natural introductory syntax."
+    },
+    {
+      "slot": 118,
+      "before": "condemns none unheard",
+      "after": "condemns no one without hearing their case",
+      "reason": "Natural legal idiom."
+    },
+    {
+      "slot": 131,
+      "before": "if they had so much thoughtfulness left",
+      "after": "if they still had enough good sense",
+      "reason": "Clarify consideration."
+    },
+    {
+      "slot": 133,
+      "before": "from which they promised themselves immortal honor, might turn to their perpetual reproach",
+      "after": "from which they expected undying honor, might become their lasting disgrace",
+      "reason": "Natural antithesis."
+    },
+    {
+      "slot": 135,
+      "before": "which appears in the considerations upon which he proceeded in this resolution",
+      "after": "which is evident in the reasons for his decision",
+      "reason": "Clarify syntax."
+    },
+    {
+      "slot": 139,
+      "before": "they will outweigh the church",
+      "after": "they will gain overwhelming strength against the church",
+      "reason": "Clarify overbalance in context."
+    },
+    {
+      "slot": 139,
+      "before": "wickedness and profanity",
+      "after": "wickedness and ungodliness",
+      "reason": "Profaneness is broader than profane speech."
+    },
+    {
+      "slot": 139,
+      "before": "Unity is a matter of policy",
+      "after": "Unity can be a matter of strategy",
+      "reason": "Clarify historical policy."
+    },
+    {
+      "slot": 162,
+      "before": "No, only,",
+      "after": "No, only, “",
+      "reason": "Restore opening quotation mark."
+    },
+    {
+      "slot": 164,
+      "before": "banished or transported",
+      "after": "banished or sent into exile",
+      "reason": "Clarify transported as penal removal."
+    },
+    {
+      "slot": 164,
+      "before": "Punishments are chiefly reserved for the future state.",
+      "after": "Punishments are chiefly reserved for the life to come.",
+      "reason": "Clarify eschatological meaning."
+    },
+    {
+      "slot": 164,
+      "before": "of disposing them to scatter",
+      "after": "of making them willing to disperse",
+      "reason": "Clarify dispose."
+    },
+    {
+      "slot": 175,
+      "before": "and in whatever they dealt proudly, he was above them",
+      "after": "and in the very things in which they acted proudly, he proved himself superior to them",
+      "reason": "Clarify Exodus allusion."
+    },
+    {
+      "slot": 192,
+      "before": "They departed in companies",
+      "after": "They departed in groups",
+      "reason": "Contemporary vocabulary."
+    },
+    {
+      "slot": 200,
+      "before": "God's hand is to be acknowledged in all providences that scatter.",
+      "after": "We must acknowledge God's hand in every act of providence that scatters people.",
+      "reason": "Clarify theological term without removing it."
+    },
+    {
+      "slot": 206,
+      "before": "come together again until the great day",
+      "after": "all come together again until the great day",
+      "reason": "Restore all."
+    },
+    {
+      "slot": 247,
+      "before": "the promised offspring",
+      "after": "the promised seed",
+      "reason": "Preserve covenant terminology and connection to seed of woman."
+    },
+    {
+      "slot": 255,
+      "before": "together, and you have",
+      "after": " together, and you have",
+      "reason": "Restore spacing after reference."
+    },
+    {
+      "slot": 255,
+      "before": "at such a distance from the fountainhead",
+      "after": "so far removed from the first ancestor",
+      "reason": "Clarify genealogical metaphor."
+    },
+    {
+      "slot": 255,
+      "before": "leave God alone to",
+      "after": "leave it to God alone to",
+      "reason": "Clarify intended trust rather than leaving God undisturbed."
+    },
+    {
+      "slot": 258,
+      "before": "the utmost people ordinarily reach",
+      "after": "the highest age people ordinarily reach",
+      "reason": "Clarify age."
+    },
+    {
+      "slot": 262,
+      "before": "(1921",
+      "after": "(",
+      "reason": "Restore original heading slot order."
+    },
+    {
+      "slot": 264,
+      "before": " )",
+      "after": " 1921)",
+      "reason": "Keep date readable as BC 1921."
+    },
+    {
+      "slot": 284,
+      "before": "the rock from which they were hewn",
+      "after": "the rock from which they were cut",
+      "reason": "Contemporary idiom preserving Isaiah metaphor."
+    },
+    {
+      "slot": 307,
+      "before": "death does not go by seniority",
+      "after": "death does not follow the order of age",
+      "reason": "Clarify seniority."
+    },
+    {
+      "slot": 312,
+      "before": "It concerns us to hasten out of our natural state, lest death surprise us in it.",
+      "after": "It is vital that we hasten out of our natural state, lest death overtake us in it.",
+      "reason": "Preserve pastoral urgency."
+    },
+    {
+      "slot": 319,
+      "before": "and following.",
+      "after": " and following.",
+      "reason": "Restore spacing after reference."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_011_TRANSCRIPTION_001.json",
+      "slot": 89
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 198,
+      "reading": "That dispersion which sought to evade",
+      "status": "Missing subject probable; 1828 witness has a different sentence, not exact restoration. Classic unchanged; existing modern supplies contextual subject they."
+    },
+    {
+      "slot": 249,
+      "reading": "and c., so that put",
+      "status": "Unbalanced parenthesis and likely abbreviation corruption; existing modern resolves punctuation contextually. No classic edit without edition collation."
+    },
+    {
+      "slot": 296,
+      "reading": "Acts vii. 4",
+      "status": "Acts 7:4 describes departure after father's death but age 75 is in Gen.12:4. Retain author's attribution; flag possible supplementary reference."
+    },
+    {
+      "slot": 201,
+      "reading": "Multiple destinations in one reference occurrence",
+      "status": "Retain existing compound destination."
+    },
+    {
+      "slot": 64,
+      "reading": "Isa. ii. 3, 5",
+      "status": "Existing range includes verse 4; preserve source anchor and destination; review range policy separately."
+    },
+    {
+      "slot": 195,
+      "reading": "Gen.10.20",
+      "status": "1828 transcription agrees; other digital transcription gives 30; retain pinned destination."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-9",
+        "destination": "Gen.11.1-Gen.11.9"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1-4",
+        "destination": "Gen.11.1-Gen.11.4"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 5-9",
+        "destination": "Gen.11.5-Gen.11.9"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 10-26",
+        "destination": "Gen.11.10-Gen.11.26"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 27",
+        "destination": "Gen.11.27-Gen.11.32"
+      },
+      {
+        "slot": 34,
+        "label": "Josh. xviii. 3",
+        "destination": "Josh.18.3"
+      },
+      {
+        "slot": 38,
+        "label": "v. 1",
+        "destination": "Gen.11.1"
+      },
+      {
+        "slot": 40,
+        "label": "v. 2",
+        "destination": "Gen.11.2"
+      },
+      {
+        "slot": 51,
+        "label": "ch. iv. 17",
+        "destination": "Gen.4.17"
+      },
+      {
+        "slot": 56,
+        "label": "v. 3",
+        "destination": "Gen.11.3"
+      },
+      {
+        "slot": 58,
+        "label": "v. 4",
+        "destination": "Gen.11.4"
+      },
+      {
+        "slot": 62,
+        "label": "Ps. cxxii. 1",
+        "destination": "Ps.122.1"
+      },
+      {
+        "slot": 64,
+        "label": "Isa. ii. 3, 5",
+        "destination": "Isa.2.3-Isa.2.5"
+      },
+      {
+        "slot": 66,
+        "label": "Jer. l. 5",
+        "destination": "Jer.50.5"
+      },
+      {
+        "slot": 70,
+        "label": "Isa. liv. 11, 12",
+        "destination": "Isa.54.11-Isa.54.12"
+      },
+      {
+        "slot": 72,
+        "label": "Rev. xxi. 19",
+        "destination": "Rev.21.19"
+      },
+      {
+        "slot": 86,
+        "label": "ch. ix. 1",
+        "destination": "Gen.9.1"
+      },
+      {
+        "slot": 117,
+        "label": "v. 5",
+        "destination": "Gen.11.5"
+      },
+      {
+        "slot": 119,
+        "label": "Ps. cxiii. 6.",
+        "destination": "Ps.113.6"
+      },
+      {
+        "slot": 129,
+        "label": "Job xl. 11-14",
+        "destination": "Job.40.11-Job.40.14"
+      },
+      {
+        "slot": 136,
+        "label": "v. 6",
+        "destination": "Gen.11.6"
+      },
+      {
+        "slot": 147,
+        "label": "v. 7",
+        "destination": "Gen.11.7"
+      },
+      {
+        "slot": 157,
+        "label": "Isa. lix. 17, 18",
+        "destination": "Isa.59.17-Isa.59.18"
+      },
+      {
+        "slot": 165,
+        "label": "Judg. ix. 23",
+        "destination": "Judg.9.23"
+      },
+      {
+        "slot": 167,
+        "label": "Ps. lv. 9",
+        "destination": "Ps.55.9"
+      },
+      {
+        "slot": 170,
+        "label": "v. 8, 9",
+        "destination": "Gen.11.8-Gen.11.9"
+      },
+      {
+        "slot": 174,
+        "label": "Jer. xliv. 28",
+        "destination": "Jer.44.28"
+      },
+      {
+        "slot": 179,
+        "label": "Acts ii.",
+        "destination": "Acts.2.1-Acts.2.13"
+      },
+      {
+        "slot": 181,
+        "label": "Rom. xv. 6",
+        "destination": "Rom.15.6"
+      },
+      {
+        "slot": 186,
+        "label": "Prov. xxi. 30",
+        "destination": "Prov.21.30"
+      },
+      {
+        "slot": 188,
+        "label": "Isa. viii. 9, 10",
+        "destination": "Isa.8.9-Isa.8.10"
+      },
+      {
+        "slot": 191,
+        "label": "v. 8, 9",
+        "destination": "Gen.11.8-Gen.11.9"
+      },
+      {
+        "slot": 193,
+        "label": "ch. x. 5",
+        "destination": "Gen.10.5"
+      },
+      {
+        "slot": 195,
+        "label": "20",
+        "destination": "Gen.10.20"
+      },
+      {
+        "slot": 197,
+        "label": "31",
+        "destination": "Gen.10.31"
+      },
+      {
+        "slot": 201,
+        "label": "ch. xlix. 5, 7; Ps. lxxxiii. 3-13",
+        "destination": "Gen.49.5 Gen.49.7 Ps.83.3-Ps.83.13"
+      },
+      {
+        "slot": 207,
+        "label": "Matt. xxv. 31, 32",
+        "destination": "Matt.25.31-Matt.25.32"
+      },
+      {
+        "slot": 248,
+        "label": "Matt. i. 1",
+        "destination": "Matt.1.1-Matt.1.17"
+      },
+      {
+        "slot": 250,
+        "label": "ch. v.",
+        "destination": "Gen.5"
+      },
+      {
+        "slot": 252,
+        "label": "ch. xi.",
+        "destination": "Gen.11.10-Gen.11.26"
+      },
+      {
+        "slot": 254,
+        "label": "and Matt. i",
+        "destination": "Matt.1.1-Matt.1.17"
+      },
+      {
+        "slot": 257,
+        "label": "Eccl. iii. 15",
+        "destination": "Eccl.3.15"
+      },
+      {
+        "slot": 260,
+        "label": "ch. xlvii. 9",
+        "destination": "Gen.47.9"
+      },
+      {
+        "slot": 288,
+        "label": "Josh. xxiv. 2",
+        "destination": "Josh.24.2"
+      },
+      {
+        "slot": 290,
+        "label": "v. 26",
+        "destination": "Gen.11.26"
+      },
+      {
+        "slot": 292,
+        "label": "v. 32",
+        "destination": "Gen.11.32"
+      },
+      {
+        "slot": 296,
+        "label": "Acts vii. 4",
+        "destination": "Acts.7.4"
+      },
+      {
+        "slot": 304,
+        "label": "v. 28",
+        "destination": "Gen.11.28"
+      },
+      {
+        "slot": 309,
+        "label": "Job x. 22",
+        "destination": "Job.10.22"
+      },
+      {
+        "slot": 315,
+        "label": "ch. xx. 12",
+        "destination": "Gen.20.12"
+      },
+      {
+        "slot": 318,
+        "label": "ch. xii. 1",
+        "destination": "Gen.12.1-Gen.12.20"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 61,
+        "destination": "Heb.10.24"
+      },
+      {
+        "slot": 78,
+        "destination": "Isa.14.14"
+      },
+      {
+        "slot": 90,
+        "destination": "Isa.45.9"
+      },
+      {
+        "slot": 91,
+        "destination": "Isa.42.8"
+      },
+      {
+        "slot": 122,
+        "destination": "1Cor.10.22"
+      },
+      {
+        "slot": 126,
+        "destination": "Eph.2.2"
+      },
+      {
+        "slot": 126,
+        "destination": "Isa.1.4"
+      },
+      {
+        "slot": 126,
+        "destination": "Gen.49.6"
+      },
+      {
+        "slot": 132,
+        "destination": "Luke.14.30"
+      },
+      {
+        "slot": 139,
+        "destination": "Matt.10.34"
+      },
+      {
+        "slot": 159,
+        "destination": "Ps.103.10"
+      },
+      {
+        "slot": 162,
+        "destination": "Num.16.30-Num.16.33"
+      },
+      {
+        "slot": 175,
+        "destination": "Exod.18.11"
+      },
+      {
+        "slot": 176,
+        "destination": "Job.9.4"
+      },
+      {
+        "slot": 178,
+        "destination": "Prov.21.1"
+      },
+      {
+        "slot": 180,
+        "destination": "John.11.52"
+      },
+      {
+        "slot": 185,
+        "destination": "Ps.2.1-Ps.2.4"
+      },
+      {
+        "slot": 247,
+        "destination": "Jas.2.23"
+      },
+      {
+        "slot": 247,
+        "destination": "Gal.3.16"
+      },
+      {
+        "slot": 255,
+        "destination": "Gen.3.15"
+      },
+      {
+        "slot": 258,
+        "destination": "Ps.90.10"
+      },
+      {
+        "slot": 258,
+        "destination": "Matt.24.22"
+      },
+      {
+        "slot": 284,
+        "destination": "Isa.51.1"
+      },
+      {
+        "slot": 297,
+        "destination": "Gen.12.4"
+      },
+      {
+        "slot": 299,
+        "destination": "Matt.19.30"
+      },
+      {
+        "slot": 316,
+        "destination": "Gen.17.17"
+      },
+      {
+        "slot": 319,
+        "destination": "Mark.12.34"
+      }
+    ],
+    "action": "Existing 51 anchors checked contextually; no links added or retargeted; quotation/allusion candidates remain open."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 319,
+    "whole_chapter_reference_anchors_and_destinations": 51,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact paragraph mapping; all existing 22 added headings retained; preview paragraph sequence agrees with revised manuscript. Repository renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
