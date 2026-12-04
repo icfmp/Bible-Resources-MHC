@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "status": "partial source repair; corrected classic Markdown candidate, not an accepted new baseline",
+  "audit_branch": "audit/source-clean-and-modern",
+  "baseline_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "baseline_osis_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "parent": "bcdbe48cfee115ec90b9f13e5048847146f9f84e",
+  "method": "Source-first repair, exact per-slot preconditions. Textual witness corroboration of five transcription errors and a source reference label; explicit biblical evidence for sixteen digital destination repairs. No normalization beyond recorded edits. Historical scan pixels were not accessible; Wikisource page transcriptions are textual witnesses, not claimed direct visual collation. The older OSIS, baseline receipts and packet cache remain immutable and must be regenerated/repinned only after reviewed source transition.",
+  "witnesses": {
+    "genesis_45": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/45",
+    "genesis_46": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/46",
+    "genesis_56": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/56",
+    "genesis_58": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/58",
+    "exodus": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Exodus",
+    "edition_note": "Barrington & Haswell reprint of 1828 Towar & Hogan American edition; distinct witness, not automatic equivalence."
+  },
+  "retained_readings": [
+    {
+      "chapter": "Gen.1",
+      "slot": 540,
+      "reading": "In that world between these two",
+      "reason": "Attested in 1828 frame 56; valid authorial wording, not a transcription error."
+    },
+    {
+      "chapter": "Exod.16",
+      "slot": 390,
+      "reason": "1828 witness adds 'the morning of our days'; possible edition variant or omission; no restoration without further edition comparison."
+    }
+  ],
+  "chapters": [
+    {
+      "chapter": "Gen.1",
+      "before_blob": "63a87e79f0aa385c8fb898f08a045f96274511c0",
+      "after_blob": "dffdfc412ef7e4dd7907c0e999439d6d92b10199",
+      "slots": 999,
+      "links": 186,
+      "changes": [
+        {
+          "kind": "text",
+          "slot": 60,
+          "before": "there are not the words",
+          "after": "these are not the words",
+          "evidence": "1828 vol.1 frame 45; validated transcription / John 10:21"
+        },
+        {
+          "kind": "text",
+          "slot": 105,
+          "before": "Isa. 16. 16",
+          "after": "Isa. 8. 16",
+          "evidence": "1828 vol.1 frame 46; validated transcription; existing destination Isa.8.16 and following Isa.8.20 corroborate"
+        },
+        {
+          "kind": "text",
+          "slot": 513,
+          "before": "The world of God",
+          "after": "The word of God",
+          "evidence": "1828 vol.1 frame 56; corroborated by Digital Puritan Genesis PDF textual extraction, printed p.24; Hebrews 4:12 allusion"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 742,
+          "label": "Eccl. iii. 1",
+          "before": "Eccl.3.11",
+          "after": "Eccl.3.1",
+          "evidence": "1828 vol.1 frame 58 validated transcription; Eccl.3.1 matches the quoted wording"
+        }
+      ]
+    },
+    {
+      "chapter": "Exod.16",
+      "before_blob": "3371ade38bcf0241fe1f9737288118fd8afb9ba9",
+      "after_blob": "c2ba006c39204a7e126b27982e265d04cade74f0",
+      "slots": 390,
+      "links": 56,
+      "changes": [
+        {
+          "kind": "text",
+          "slot": 319,
+          "before": "kept of for",
+          "after": "kept for",
+          "evidence": "1828 Exodus chapter 16 transcription; Digital Puritan Exodus PDF p.60 textual corroboration documented in production-007-rework-Exod.16.json"
+        },
+        {
+          "kind": "text",
+          "slot": 336,
+          "before": "on he seventh day",
+          "after": "on the seventh day",
+          "evidence": "1828 Exodus chapter 16 transcription; Digital Puritan Exodus PDF p.60"
+        },
+        {
+          "kind": "text",
+          "slot": 374,
+          "before": "gratefully to won",
+          "after": "gratefully to own",
+          "evidence": "1828 Exodus chapter 16 transcription; Digital Puritan Exodus PDF p.60"
+        }
+      ]
+    },
+    {
+      "chapter": "Deut.6",
+      "before_blob": "f0fa01aa4927255ebd52f6862debaadfc179390d",
+      "after_blob": "d04b9176c5c95dff0741b5da8051d0dcff9a1d6d",
+      "slots": 307,
+      "links": 45,
+      "changes": [
+        {
+          "kind": "reference_destination",
+          "slot": 12,
+          "label": "ver. 10-12",
+          "before": "Deut.6.10-Deut.6.24",
+          "after": "Deut.6.10-Deut.6.12",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        }
+      ]
+    },
+    {
+      "chapter": "Deut.7",
+      "before_blob": "00d6c2ad953b2ce42463ea2822721bad4514aa53",
+      "after_blob": "5eb60e11a0e58a6838ad9e3d8ee22635f099d3e4",
+      "slots": 350,
+      "links": 67,
+      "changes": [
+        {
+          "kind": "reference_destination",
+          "slot": 2,
+          "label": "ver. 11, 12",
+          "before": "Deut.8.11-Deut.8.12",
+          "after": "Deut.7.11-Deut.7.12",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 4,
+          "label": "ver. 1, 2",
+          "before": "Deut.8.1-Deut.8.2",
+          "after": "Deut.7.1-Deut.7.2",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 6,
+          "label": "16",
+          "before": "Deut.8.16",
+          "after": "Deut.7.16",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 8,
+          "label": "24",
+          "before": "Deut.8.24",
+          "after": "Deut.7.24",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 10,
+          "label": "ver. 3, 4",
+          "before": "Deut.8.3-Deut.8.4",
+          "after": "Deut.7.3-Deut.7.4",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 12,
+          "label": "ver. 5",
+          "before": "Deut.8.5",
+          "after": "Deut.7.5",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 14,
+          "label": "25",
+          "before": "Deut.8.25",
+          "after": "Deut.7.25",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 16,
+          "label": "26",
+          "before": "Deut.8.26",
+          "after": "Deut.7.26",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 18,
+          "label": "ver. 6",
+          "before": "Deut.8.6",
+          "after": "Deut.7.6",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 20,
+          "label": "ver. 7, 8",
+          "before": "Deut.8.7-Deut.8.8",
+          "after": "Deut.7.7-Deut.7.8",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 22,
+          "label": "ver. 9, 10",
+          "before": "Deut.8.9-Deut.8.10",
+          "after": "Deut.7.9-Deut.7.10",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 24,
+          "label": "ver. 12-15",
+          "before": "Deut.8.12-Deut.8.15",
+          "after": "Deut.7.12-Deut.7.15",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        },
+        {
+          "kind": "reference_destination",
+          "slot": 26,
+          "label": "ver. 17",
+          "before": "Deut.8.17-Deut.8.26",
+          "after": "Deut.7.17-Deut.7.26",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        }
+      ]
+    },
+    {
+      "chapter": "Deut.8",
+      "before_blob": "d97d589e7d0cc65a7b212e966551992c2cf73be0",
+      "after_blob": "0a956ac4ee3cc7710e11db72a011bbb4aa4fda38",
+      "slots": 331,
+      "links": 53,
+      "changes": [
+        {
+          "kind": "reference_destination",
+          "slot": 160,
+          "label": "v. 5",
+          "before": "Deut.8.6",
+          "after": "Deut.8.5",
+          "evidence": "Explicit local verse label, introduction or exposition subject and biblical verse inventory within same chapter; digital link metadata, not authorial wording"
+        }
+      ]
+    }
+  ],
+  "checks": "All original numbered slot IDs, counts, nonempty content, skeleton excluding explicitly authorized reference destination edits, ordered reference anchors and counts preserved. Connector JS checks only; Python roundtrip and new baseline generation not run.",
+  "publication": false,
+  "totals": {
+    "chapters": 5,
+    "transcription_errors": 5,
+    "reference_label_errors": 1,
+    "reference_destinations": 16,
+    "total": 22
+  }
+}
