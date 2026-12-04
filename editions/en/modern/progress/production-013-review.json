@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cohort": "013",
-  "status": "Partial production: Num.26–Deut.1 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.26–Deut.2 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "articles": [
     {
       "chapter": "Num.26",
@@ -1031,6 +1031,79 @@
         }
       ],
       "unlinked": "Implicit allusions not exhaustively audited."
+    },
+    {
+      "chapter": "Deut.2",
+      "source_words": 3634,
+      "slots": 292,
+      "links": 50,
+      "corrected_slots": [
+        1,
+        14,
+        15,
+        18,
+        54,
+        55,
+        57,
+        67,
+        75,
+        83,
+        96,
+        125,
+        147,
+        168,
+        177,
+        203,
+        254,
+        257,
+        260,
+        265,
+        267,
+        283
+      ],
+      "source_notes": [
+        {
+          "slot": 18,
+          "note": "The reference followed by etc. legitimately spans Deuteronomy 2:33–37."
+        },
+        {
+          "slot": 54,
+          "note": "Henry's conjecture about multi-year stops and his theological distinction between Israel's preparation and Canaanite judgment retained."
+        },
+        {
+          "slot": 67,
+          "note": "The author's dictum on dominion and grace is retained without doctrinal alteration."
+        },
+        {
+          "slot": 164,
+          "note": "Bishop Patrick's identification of the Avites remains attributed conjecture."
+        },
+        {
+          "slot": 168,
+          "note": "Source reads 'on defence', likely a transposition of 'no defence'. Retained verbatim within the modern sentence pending historical collation; no conjectural correction applied."
+        },
+        {
+          "slot": 186,
+          "note": "Henry's historical assertion that the veterans learned warfare from the Egyptians retained as his own statement."
+        },
+        {
+          "slot": 204,
+          "note": "Source heading 'History of the Moabites' does not match the main subject of vv. 24–37 (Sihon). Retained pending historical collation and approved editorial correction."
+        },
+        {
+          "slot": 260,
+          "note": "Author's restriction of particular divine land grants to that historical setting preserved."
+        },
+        {
+          "slot": 267,
+          "note": "Henry's distinction between the offer of the gospel and grace to believe is retained."
+        },
+        {
+          "slot": 283,
+          "note": "Author's explicit prohibition of treating the exceptional judgment as a precedent for indiscriminate military executions is preserved."
+        }
+      ],
+      "unlinked": "Identified unlinked biblical quotations/allusions (candidate targets; not added): slot 56 Hab.2.3; 166 Eccl.9.11; 190–191 2Cor.4.7; 203 Matt.13.29–30; 272 Luke.19.42; 284 Jas.2.13; 291 Prov.13.22; 292 Heb.11.16 and Heb.11.10. Not exhaustive."
     }
   ],
   "reference_repairs": [
@@ -1093,17 +1166,17 @@
   "source_reference_policy": "Do not change source or existing reference destinations silently.",
   "independent_review": false,
   "totals": {
-    "chapters": 12,
-    "source_words": 40264,
-    "slots": 3181,
-    "links": 388,
-    "corrected_slots": 501
+    "chapters": 13,
+    "source_words": 43898,
+    "slots": 3473,
+    "links": 438,
+    "corrected_slots": 523
   },
   "draft_totals": {
-    "chapters": 12,
-    "source_words": 40264,
-    "slots": 3181,
-    "links": 388
+    "chapters": 13,
+    "source_words": 43898,
+    "slots": 3473,
+    "links": 438
   },
   "integration_pending": true,
   "validation": {
@@ -1111,7 +1184,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.26–Deut.1: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3181 nonempty slots, all 388 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.26–Deut.2: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3473 nonempty slots, all 438 ordered reference destinations and anchors preserved. Deut.2 checks executed with JS against repository-pinned files; repository Python suite not run.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",

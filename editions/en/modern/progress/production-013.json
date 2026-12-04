@@ -4,14 +4,14 @@
   "edition": "en/modern",
   "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
   "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
-  "status": "Partial production: Num.26–Deut.1 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "status": "Partial production: Num.26–Deut.2 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
   "target_source_words": 60000,
   "completed_chapters": 0,
   "source_words_final_reviewed": 0,
-  "source_words_translated": 40264,
+  "source_words_translated": 43898,
   "partial_chapters": [],
   "next": {
-    "chapter": "Deut.2",
+    "chapter": "Deut.3",
     "slot": 1,
     "phase": "first_pass"
   },
@@ -905,6 +905,48 @@
       ],
       "reference_discrepancies": 2,
       "validation_status": "two-pass draft; final editorial acceptance pending"
+    },
+    {
+      "chapter": "Deut.2",
+      "source_blob": "a675382bef2910618067fc060560f2434313c0eb",
+      "target_blob": "a002be7699007a7e2bdd77a0edf42e08c09b598b",
+      "source_words": 3634,
+      "slots": 292,
+      "references": 50,
+      "translation": "complete draft",
+      "same_editor_review": "contextual comparison against classic Markdown; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript",
+      "all_explicit_references_audit": "50 linked occurrences structurally preserved; unlinked quotation/allusion candidates recorded; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        1,
+        14,
+        15,
+        18,
+        54,
+        55,
+        57,
+        67,
+        75,
+        83,
+        96,
+        125,
+        147,
+        168,
+        177,
+        203,
+        254,
+        257,
+        260,
+        265,
+        267,
+        283
+      ],
+      "reference_discrepancies": 0,
+      "validation_status": "two-pass draft; final editorial acceptance pending"
     }
   ],
   "validation": {
@@ -912,7 +954,7 @@
     "independent_review": false,
     "previous_cohort_acceptance_pending": true,
     "production_complete": false,
-    "structural_checks": "Passed for Num.26–Deut.1: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3181 nonempty slots, all 388 ordered reference destinations and anchors unchanged.",
+    "structural_checks": "Passed for Num.26–Deut.2: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 3473 nonempty slots, all 438 ordered reference destinations and anchors preserved. Deut.2 checks executed with JS against repository-pinned files; repository Python suite not run.",
     "same_editor_comparison_complete_for_saved_chapters": true,
     "final_editorial_acceptance": false,
     "reading_previews": "not generated",
@@ -921,9 +963,9 @@
     "same_editor_comparison_complete": false
   },
   "draft_totals": {
-    "chapters": 12,
-    "source_words": 40264,
-    "slots": 3181,
-    "links": 388
+    "chapters": 13,
+    "source_words": 43898,
+    "slots": 3473,
+    "links": 438
   }
 }
