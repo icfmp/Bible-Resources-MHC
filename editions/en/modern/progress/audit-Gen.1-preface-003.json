@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "chapter": "Gen.1",
+  "scope": "Preface closing paragraphs (author's reasons, exegetical method, Christological typology, prayer and conclusion)",
+  "reviewed_slot_range": [
+    149,
+    255
+  ],
+  "source_words_whitespace_count": 2462,
+  "source_blob": "c6b9ecf48c3aa3bfcd11c6cdb2dd06808c8f5ed3",
+  "source_repair_commit": "ba2cf33d20478e1e8c583bb6ce0ebddf9c4e250a",
+  "previous_modern_blob": "7b8a0f6c5112f8cdeb0151636e14175923879c09",
+  "modern_blob": "614fbafeb4965b2c492328b45a6fc75759cc2634",
+  "previous_preview_blob": "463ac89d8dda5976a7c05f60686cf4ffa002fbb0",
+  "preview_blob": "493e96b34ba63bd22bf7852cf3815d0ce4161b28",
+  "method": "Read all source and target content in complete paragraphs; check claim, distinction, degree, quotations and readability; revise where required. Compare revised phrases within their paragraph. Partial same-editor re-audit, not independent review.",
+  "changes": [
+    {
+      "slot": 149,
+      "before": "any help offered to sincere Christians",
+      "after": "any help offered to faithful Christians",
+      "reason": "Preserve the ethical and religious force of 'good Christians'."
+    },
+    {
+      "slot": 149,
+      "before": "This is what has led me to undertake this work, which I have approached",
+      "after": "This is what led me into this undertaking, which I have pursued",
+      "reason": "Preserve continued work, not only initial approach."
+    },
+    {
+      "slot": 151,
+      "before": "lest I concern myself with things beyond my reach and harm such a worthy undertaking by handling it badly.",
+      "after": "for fear that I might involve myself in things too high for me and harm such a worthy undertaking through my lack of skill.",
+      "reason": "Preserve the echo of Ps.131.1 and corrected classic reading."
+    },
+    {
+      "slot": 153,
+      "before": "For a long time, I have spent what little time I could spare in my study from continual preparation for preaching in writing expositions of parts of the New Testament.",
+      "after": "For a long time, I have used what little time I could spare in my study from continual preparation for preaching to write expositions of parts of the New Testament.",
+      "reason": "Natural syntax; retain limits of spare study time."
+    },
+    {
+      "slot": 154,
+      "before": "Everyone who studies has a favorite subject that gives him more delight than any other;",
+      "after": "Trahit sua quemque voluptas—Everyone who studies has a favorite subject that gives them more delight than any other;",
+      "reason": "Restore Latin quotation and preserve Henry's own explanation."
+    },
+    {
+      "slot": 155,
+      "before": "whose memory will always be very precious to me.",
+      "after": "whose memory will always be very dear and precious to me.",
+      "reason": "Restore both elements of the author's affectionate remembrance."
+    },
+    {
+      "slot": 158,
+      "before": "However often we read it, we will always find something new.",
+      "after": "Semper habet aliquid relegentibus—However often we read it, we will always find something new.",
+      "reason": "Restore omitted Latin."
+    },
+    {
+      "slot": 162,
+      "before": "until we all reach full maturity.",
+      "after": "until we all reach mature manhood.",
+      "reason": "Restore the corporate biblical image of Eph.4.13."
+    },
+    {
+      "slot": 163,
+      "before": "variety of gifts and workings,",
+      "after": "variety of gifts and ways of working,",
+      "reason": "Natural contemporary expression of the quoted distinction."
+    },
+    {
+      "slot": 164,
+      "before": "all from ",
+      "after": "but all from ",
+      "reason": "Restore explicit contrast between diversity and common source."
+    },
+    {
+      "slot": 172,
+      "before": "their detailed examination of its plants",
+      "after": "their dissection of its plants",
+      "reason": "Restore the botanical image of anatomies."
+    },
+    {
+      "slot": 172,
+      "before": "Those skilled in the arts of spiritual warfare",
+      "after": "Those skilled in the arts of war",
+      "reason": "Keep author's extended metaphor rather than add a qualifier."
+    },
+    {
+      "slot": 174,
+      "before": "is no less necessary in its place or beneficial to God's household",
+      "after": "is no less necessary in its place and no less beneficial to God's household",
+      "reason": "Restore both positive claims."
+    },
+    {
+      "slot": 178,
+      "before": "those who are the eyes and head",
+      "after": "those eyes and heads",
+      "reason": "Preserve the plural image of the author's analogy."
+    },
+    {
+      "slot": 186,
+      "before": "are admirably useful, especially",
+      "after": "are extremely helpful, especially",
+      "reason": "Natural contemporary idiom."
+    },
+    {
+      "slot": 187,
+      "before": "do what has already been done,",
+      "after": "actum agere—do what has already been done,",
+      "reason": "Restore omitted Latin."
+    },
+    {
+      "slot": 188,
+      "before": "or, to borrow the apostle's words,",
+      "after": "nor, if I may borrow the apostle's words,",
+      "reason": "Restore paired negation and modest qualification."
+    },
+    {
+      "slot": 203,
+      "before": "When careful explanation of the text",
+      "after": "When scholarly explanation of the text",
+      "reason": "Preserve the specific contrast between critical explanation and practical application."
+    },
+    {
+      "slot": 209,
+      "before": "I will be quite content with this work of the Gibeonites",
+      "after": "I will gladly accept this role of the Gibeonites",
+      "reason": "Retain the author's willing humility."
+    },
+    {
+      "slot": 214,
+      "before": "where this has already been done abundantly, to our satisfaction and benefit.",
+      "after": "where this has already been done at length, much to our satisfaction and benefit.",
+      "reason": "Natural expression of extent."
+    },
+    {
+      "slot": 214,
+      "before": "derive teachings from every verse or paragraph",
+      "after": "draw doctrines from every verse or paragraph",
+      "reason": "Retain doctrinal specificity."
+    },
+    {
+      "slot": 216,
+      "before": "disputed questions and quarrels about words",
+      "after": "controversies over uncertain matters and quarrels about words",
+      "reason": "Preserve doubt and controversy."
+    },
+    {
+      "slot": 220,
+      "before": "more types: figures of the one who was to come, in things and persons—shadows whose substance is Christ,",
+      "after": "more types, both things and people that foreshadow the one who was to come—shadows whose reality is Christ,",
+      "reason": "Clarify typological language without simplifying the contrast between shadow and substance."
+    },
+    {
+      "slot": 226,
+      "before": "It is no objection to applying the ceremonial institutions to Christ and his grace that the people to whom they were given could not recognize this meaning or use in them.",
+      "after": "The fact that the people who received the ceremonial institutions could not discern their meaning or use in this respect is no objection to applying them to Christ and his grace.",
+      "reason": "Make the concessive argument easier to follow."
+    },
+    {
+      "slot": 232,
+      "before": "could not look steadily at the end of what was being abolished,",
+      "after": "could not look steadily at the end of what has been abolished,",
+      "reason": "Preserve tense of the quoted clause."
+    },
+    {
+      "slot": 233,
+      "before": "it does not follow that we, who have happily been given a key to these mysteries, cannot through them",
+      "after": "that does not mean that we, who have been blessed with a key to these mysteries, cannot through them",
+      "reason": "Replace dated phrasing; preserve the logical contrast."
+    },
+    {
+      "slot": 237,
+      "before": "though they could form no clearer or more certain idea of that coming world than we can of the world to come.",
+      "after": "though they could form no more definite or certain idea of the age they were awaiting than we can of the one we await.",
+      "reason": "Disambiguate the distinct expected ages in Henry's analogy."
+    },
+    {
+      "slot": 237,
+      "before": "as far short of the truth and as far from it",
+      "after": "as incomplete and as inaccurate",
+      "reason": "Preserve the distinction between incomplete and erroneous knowledge in natural English."
+    },
+    {
+      "slot": 238,
+      "before": "There is not a single letter in the law on which great mountains do not depend.",
+      "after": "Non est in lege vel una litera à quâ non pendent magni montes—There is not a single letter in the law that does not bear the weight of mountains.",
+      "reason": "Restore corrected Latin and Henry's English rendering, not merely a paraphrase of Latin."
+    },
+    {
+      "slot": 239,
+      "before": "there is not an idle word in the Bible.",
+      "after": "there is not a single word without purpose in the Bible.",
+      "reason": "Modernize 'idle' in its contextual sense."
+    },
+    {
+      "slot": 241,
+      "before": "magnify the law and make it honorable",
+      "after": "exalt the law and honor it",
+      "reason": "Contemporary equivalents for the biblical quotation, without replacing with another Bible version."
+    },
+    {
+      "slot": 245,
+      "before": "magnify his word above all his name",
+      "after": "exalt his word above all his name",
+      "reason": "Consistent contemporary equivalent while preserving the original quotation's reading."
+    },
+    {
+      "slot": 250,
+      "before": "Father, magnify the Holy Scriptures.",
+      "after": "Father, exalt the Holy Scriptures.",
+      "reason": "Consistent wording for the application of the preceding quotation."
+    },
+    {
+      "slot": 253,
+      "before": "I hope that anything that makes reading Scripture easier, more pleasant, and more profitable will be graciously accepted by the one who smiled upon the widow's two small coins cast into the treasury, as an intention to magnify Scripture and make it honorable.",
+      "after": "I hope that whatever helps make Scripture easier, more pleasant, and more profitable to read will be graciously accepted, as an attempt to exalt and honor it, by the one who smiled on the widow's two small coins placed in the treasury.",
+      "reason": "Clarify sentence and preserve the author's metaphor, hope, and intent."
+    },
+    {
+      "slot": 254,
+      "before": "All that remains for me is to commend myself to my friends' prayers and to commend them to the grace of the Lord Jesus.",
+      "after": "All that remains for me is to ask my friends to pray for me and to entrust them to the grace of the Lord Jesus.",
+      "reason": "Modern idiom without losing reciprocal commendation."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 151,
+      "status": "corrected in classic before modern review"
+    },
+    {
+      "slot": 153,
+      "status": "corrected in classic before modern review"
+    },
+    {
+      "slot": 155,
+      "status": "corrected in classic before modern review"
+    },
+    {
+      "slot": 238,
+      "status": "corrected in classic before modern review"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 150,
+        "label": "1 Cor. 2. 3.",
+        "destination": "1Cor.2.3"
+      },
+      {
+        "slot": 161,
+        "label": "1 Chron. 22. 14",
+        "destination": "1Chr.22.14"
+      },
+      {
+        "slot": 167,
+        "label": "1 Cor. 12. 4",
+        "destination": "1Cor.12.4"
+      },
+      {
+        "slot": 169,
+        "label": "6.",
+        "destination": "1Cor.12.6"
+      },
+      {
+        "slot": 173,
+        "label": "2 Kings 25. 12.",
+        "destination": "2Kgs.25.12"
+      },
+      {
+        "slot": 180,
+        "label": "1 Cor. 12. 21",
+        "destination": "1Cor.12.21"
+      },
+      {
+        "slot": 190,
+        "label": "2 Cor. 10. 16",
+        "destination": "2Cor.10.16"
+      },
+      {
+        "slot": 198,
+        "label": "Ps. 119. 105.",
+        "destination": "Ps.119.105"
+      },
+      {
+        "slot": 221,
+        "label": "Rom. 5. 14",
+        "destination": "Rom.5.14"
+      },
+      {
+        "slot": 225,
+        "label": "John 5. 39",
+        "destination": "John.5.39"
+      },
+      {
+        "slot": 228,
+        "label": "2 Cor. 3. 13, 14",
+        "destination": "2Cor.3.13-2Cor.3.14"
+      },
+      {
+        "slot": 230,
+        "label": "18",
+        "destination": "2Cor.3.18"
+      },
+      {
+        "slot": 243,
+        "label": "Isa. 42. 21",
+        "destination": "Isa.42.21"
+      },
+      {
+        "slot": 247,
+        "label": "Ps. 138. 2.",
+        "destination": "Ps.138.2"
+      },
+      {
+        "slot": 252,
+        "label": "John xii. 28",
+        "destination": "John.12.28"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "explicit_numeric_labels": "Reviewed existing labels in scope; no additional explicit numerical label observed in accepted source.",
+    "unlinked_quotation_candidates": [
+      {
+        "slots": [
+          151
+        ],
+        "reference": "Ps.131.1",
+        "note": "Allusion to things too high"
+      },
+      {
+        "slots": [
+          152
+        ],
+        "reference": "Eph.3.8",
+        "note": "Quoted phrase"
+      },
+      {
+        "slots": [
+          162
+        ],
+        "reference": "Eph.4.13",
+        "note": "Allusion to the perfect man"
+      },
+      {
+        "slots": [
+          172
+        ],
+        "reference": "2Cor.8.18",
+        "note": "Praise in all the churches"
+      },
+      {
+        "slots": [
+          175
+        ],
+        "reference": "Ps.104.27",
+        "note": "Possible allusion; wording also in Ps.145.15, Matt.24.45 and Luke.12.42, do not choose without evidence"
+      },
+      {
+        "slots": [
+          203
+        ],
+        "reference": "Gen.29.2-Gen.29.10",
+        "note": "Well and flocks image"
+      },
+      {
+        "slots": [
+          204,
+          206,
+          208
+        ],
+        "reference": "John.4.11",
+        "note": "Allusion to well, vessel and living water"
+      },
+      {
+        "slots": [
+          209,
+          210
+        ],
+        "reference": "Josh.9.27",
+        "note": "Gibeonites"
+      },
+      {
+        "slots": [
+          211
+        ],
+        "reference": "Isa.12.3",
+        "note": "Wells of salvation"
+      },
+      {
+        "slots": [
+          215
+        ],
+        "reference": "2Tim.3.16",
+        "note": "Quoted sequence"
+      },
+      {
+        "slots": [
+          217
+        ],
+        "reference": "Matt.13.44",
+        "note": "Hidden treasure"
+      },
+      {
+        "slots": [
+          219
+        ],
+        "reference": "Rev.13.8",
+        "note": "Quoted phrase"
+      },
+      {
+        "slots": [
+          220
+        ],
+        "reference": "John.5.46",
+        "note": "Moses wrote of Christ"
+      },
+      {
+        "slots": [
+          223
+        ],
+        "reference": "Phil.1.21",
+        "note": "Quoted phrase"
+      },
+      {
+        "slots": [
+          236
+        ],
+        "reference": "Heb.10.1",
+        "note": "Quoted phrase; also Heb.9.11"
+      },
+      {
+        "slots": [
+          239
+        ],
+        "reference": "1Cor.2.13",
+        "note": "Quoted phrase"
+      },
+      {
+        "slots": [
+          253
+        ],
+        "reference": "1Cor.15.10",
+        "note": "Grace by which I am what I am"
+      },
+      {
+        "slots": [
+          253
+        ],
+        "reference": "Mark.12.41-Mark.12.44",
+        "note": "Widow's offering; parallel Luke.21.1-Luke.21.4"
+      },
+      {
+        "slots": [
+          255
+        ],
+        "reference": "Rom.8.18",
+        "note": "Glory to be revealed; possible other allusion"
+      }
+    ],
+    "action": "Retain existing reference identities; record unlinked candidates and edition variant for separate source reference decisions."
+  },
+  "source_variants": "See GEN_001_PREFACE_REPAIR_004.json for historical spelling Pool, philology/philosophy reading, and missing signature/date in accepted edition. No silent restoration.",
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 999,
+    "whole_chapter_reference_anchors_and_destinations": 186,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.1",
+    "slot": 256,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
