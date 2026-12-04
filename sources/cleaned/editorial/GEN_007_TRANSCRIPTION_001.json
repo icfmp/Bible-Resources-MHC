@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Gen.7",
+  "slot": 141,
+  "before": "the earth had in it bowels those waters",
+  "after": "the earth had in its bowels those waters",
+  "source_blob": "cb61384a7545fd072c936d24b800ea37633434ff",
+  "repaired_blob": "9913adc892e821608f8e44358eefe264f8c2089c",
+  "witness": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/99",
+  "verification": "1828 historical page transcription explicitly reads 'its bowels'; image collation pending",
+  "retained_reading": {
+    "slot": 384,
+    "reason": "1828 chapter transcription confirms right/left wording; retain author's reading rather than harmonizing to Psalm 91:7",
+    "witness": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_7"
+  },
+  "publication": false
+}
