@@ -1,0 +1,384 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.3",
+  "scope": "Genesis 3:6–8, transgression, shame and fear",
+  "reviewed_slot_range": [
+    144,
+    265
+  ],
+  "source_words_whitespace_count": 3239,
+  "source_blob": "6c919e24e769cfb698f0ae4797c4c4be8edbe283",
+  "source_repair_commit": "c4242d74c6d5c19429f0089755825631cb2695fb",
+  "previous_modern_blob": "3f2a2e74ad6a7b9fa741d3d2e790adde51f8fef1",
+  "modern_blob": "0b3971767d835ae8bd75420ad8cfdca296820e26",
+  "previous_preview_blob": "d077e8186d16428041cc4c90c64727ddfd54dde6",
+  "preview_blob": "242e855a6ca1c7f7795aeca495b259b71be40f27",
+  "method": "Read all paired source/target passages through Genesis 3:8 and inspected the full current preview for that scope. Revise authorial meaning, missing Latin and idiomatic English; retain adequate prose. Three candidate source corrections committed first, supported by 1828 transcriptions.",
+  "changes": [
+    {
+      "slot": 165,
+      "before": "Satan, as it were, directly challenges God by undertaking to entice them into breaking that very command.",
+      "after": "Satan, in effect, directly contested God's command by undertaking to entice them into breaking that very command.",
+      "reason": "Legal contest image and narrative tense."
+    },
+    {
+      "slot": 168,
+      "before": "her consideration—or rather, her failure to consider carefully.",
+      "after": "her deliberation—or rather, her lack of deliberation.",
+      "reason": "Restore wordplay."
+    },
+    {
+      "slot": 171,
+      "before": "When we think forbidden fruit no more harmful than other fruit",
+      "after": "When we consider forbidden fruit no more harmful than other fruit",
+      "reason": "Current syntax."
+    },
+    {
+      "slot": 172,
+      "before": "We desire what is forbidden.",
+      "after": "Nitimur in vetitum—We desire what is forbidden.",
+      "reason": "Restore Latin."
+    },
+    {
+      "slot": 173,
+      "before": "that it was not only nothing to fear but",
+      "after": "that it was a tree not only free from danger but",
+      "reason": "Natural syntax and restore assumed quality."
+    },
+    {
+      "slot": 177,
+      "before": "Christ is a tree to be desired for making one wise,",
+      "after": "Christ is a tree to be desired because he makes us wise,",
+      "reason": "Clarity; echo preceding tree."
+    },
+    {
+      "slot": 181,
+      "before": "so that we may be wise unto salvation",
+      "after": "so that we may be wise for salvation",
+      "reason": "Current English of biblical phrase."
+    },
+    {
+      "slot": 182,
+      "before": "steps that take hold of hell",
+      "after": "steps that lead straight to hell",
+      "reason": "Clarify proverbial image."
+    },
+    {
+      "slot": 184,
+      "before": "The eye affects the heart with guilt as well as grief.",
+      "after": "What the eye sees can bring guilt as well as grief to the heart.",
+      "reason": "Clarify causality without changing claim."
+    },
+    {
+      "slot": 196,
+      "before": "abandon it before we begin to meddle with it",
+      "after": "leave it alone before we have anything to do with it",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 197,
+      "before": "Stop evil at its beginning.",
+      "after": "Obsta principiis—Stop evil at its beginning.",
+      "reason": "Restore Latin."
+    },
+    {
+      "slot": 200,
+      "before": "was prevailed upon by her to eat as well",
+      "after": "she persuaded him to eat as well",
+      "reason": "Active contemporary phrasing."
+    },
+    {
+      "slot": 200,
+      "before": "To all the rest she added that",
+      "after": "In addition to all those arguments, she told him that",
+      "reason": "Clarify referent."
+    },
+    {
+      "slot": 204,
+      "before": "the corrupt, worldly reasonings of a foolish mind",
+      "after": "the corrupt reasoning of a vain mind given over to the flesh",
+      "reason": "Retain carnal nature, vanity and reasoning."
+    },
+    {
+      "slot": 204,
+      "before": "He would choose his own portion and be his own master",
+      "after": "He wanted to serve himself his own portion and be his own master",
+      "reason": "Restore carver metaphor in contemporary language."
+    },
+    {
+      "slot": 208,
+      "before": "he was in the fullness of his strength, neither weakened nor impaired",
+      "after": "he had all his strength, neither weakened nor impaired",
+      "reason": "Natural idiom."
+    },
+    {
+      "slot": 210,
+      "before": "The greatest aggravation of his sin",
+      "after": "What made his sin most grievous",
+      "reason": "Current wording."
+    },
+    {
+      "slot": 210,
+      "before": "he stood as a public person, a representative",
+      "after": "he stood as the public representative of humanity",
+      "reason": "Historical legal meaning."
+    },
+    {
+      "slot": 210,
+      "before": "Human nature was entirely lodged in our first parents",
+      "after": "All human nature then resided in our first parents",
+      "reason": "Clearer wording of theological argument."
+    },
+    {
+      "slot": 212,
+      "before": "in the very act itself;",
+      "after": "ipso facto—in the very act itself;",
+      "reason": "Restore Latin."
+    },
+    {
+      "slot": 217,
+      "before": "the powerful conviction that came upon their own hearts",
+      "after": "the powerful convictions they experienced in their own hearts",
+      "reason": "Plural convictions."
+    },
+    {
+      "slot": 219,
+      "before": "eating forbidden food",
+      "after": "eating forbidden fruit",
+      "reason": "Preserve author's choice of word in analogy with Jonathan."
+    },
+    {
+      "slot": 221,
+      "before": "their hearts struck them for what they had done",
+      "after": "their consciences reproached them for what they had done",
+      "reason": "Modern idiom for hearts smiting."
+    },
+    {
+      "slot": 227,
+      "before": "stripped of all their ornaments and signs of honor",
+      "after": "stripped of all their adornments and signs of honor",
+      "reason": "Current vocabulary."
+    },
+    {
+      "slot": 231,
+      "before": "when he speaks attractively, do not believe him",
+      "after": "when he speaks persuasively, do not believe him",
+      "reason": "Meaning of speaks fair."
+    },
+    {
+      "slot": 232,
+      "before": "the pitiful expedient they used to lessen this conviction and protect themselves against it",
+      "after": "the pitiful device they used to lessen these convictions and shield themselves from them",
+      "reason": "Plural and metaphor."
+    },
+    {
+      "slot": 240,
+      "before": "vain and trivial",
+      "after": "futile and frivolous",
+      "reason": "Preserve uselessness and frivolity."
+    },
+    {
+      "slot": 250,
+      "before": "as one still willing to deal familiarly with them",
+      "after": "as one still willing to have close dealings with them",
+      "reason": "Modern relational idiom."
+    },
+    {
+      "slot": 250,
+      "before": "not to be heated or hasty",
+      "after": "not to become hot-tempered or hasty",
+      "reason": "Current expression."
+    },
+    {
+      "slot": 253,
+      "before": "a still, small voice like that in which he came to inquire after Elijah",
+      "after": "a quiet, gentle voice like the one in which he came to inquire after Elijah",
+      "reason": "Current idiom, preserve inquiry."
+    },
+    {
+      "slot": 259,
+      "before": "Nothing therefore remained but a fearful expectation of judgment.",
+      "after": "Nothing therefore remained but a certain, fearful expectation of judgment.",
+      "reason": "Restore certain in biblical echo."
+    },
+    {
+      "slot": 259,
+      "before": "He promised they would be knowledgeable",
+      "after": "He promised they would gain knowledge",
+      "reason": "Natural idiom."
+    },
+    {
+      "slot": 265,
+      "before": "the arrest of death",
+      "after": "death's seizure of us",
+      "reason": "Preserve judicial arrest metaphor in current language."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 229,
+      "status": "historical transcription corroborates candidate classic repair; modern already conveyed corrected reading"
+    },
+    {
+      "slot": 231,
+      "status": "historical transcription corroborates candidate classic repair; modern already conveyed corrected reading"
+    },
+    {
+      "slot": 259,
+      "status": "historical transcription corroborates candidate classic repair; modern already conveyed corrected reading"
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 259,
+      "reading": "having offended, they fled for the same",
+      "status": "unresolved; retain source; electronic witnesses agree; no verified historical alternative"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 167,
+        "label": "1 Tim. ii. 14",
+        "destination": "1Tim.2.14"
+      },
+      {
+        "slot": 170,
+        "label": "ch. ii. 9",
+        "destination": "Gen.2.9"
+      },
+      {
+        "slot": 178,
+        "label": "Col. ii. 3",
+        "destination": "Col.2.3"
+      },
+      {
+        "slot": 180,
+        "label": "1 Cor. i. 30",
+        "destination": "1Cor.1.30"
+      },
+      {
+        "slot": 185,
+        "label": "Prov. xxiii. 31",
+        "destination": "Prov.23.31"
+      },
+      {
+        "slot": 187,
+        "label": "Matt. v. 28",
+        "destination": "Matt.5.28"
+      },
+      {
+        "slot": 189,
+        "label": "ch. xx. 16",
+        "destination": "Gen.20.16"
+      },
+      {
+        "slot": 193,
+        "label": "Matt. iv. 6",
+        "destination": "Matt.4.6"
+      },
+      {
+        "slot": 207,
+        "label": "Rom. v. 19",
+        "destination": "Rom.5.19"
+      },
+      {
+        "slot": 215,
+        "label": "v. 7",
+        "destination": "Gen.3.7"
+      },
+      {
+        "slot": 220,
+        "label": "1 Sam. xiv. 27",
+        "destination": "1Sam.14.27"
+      },
+      {
+        "slot": 224,
+        "label": "Num. xxii. 31",
+        "destination": "Num.22.31"
+      },
+      {
+        "slot": 242,
+        "label": "Job xxxi. 33",
+        "destination": "Job.31.33"
+      },
+      {
+        "slot": 245,
+        "label": "v. 8",
+        "destination": "Gen.3.8"
+      },
+      {
+        "slot": 252,
+        "label": "Isa. xxvii. 4",
+        "destination": "Isa.27.4"
+      },
+      {
+        "slot": 254,
+        "label": "Hos. xi. 8, 9",
+        "destination": "Hos.11.8-Hos.11.9"
+      },
+      {
+        "slot": 260,
+        "label": "Ps. cxxxix. 7",
+        "destination": "Ps.139.7-Ps.139.13"
+      },
+      {
+        "slot": 262,
+        "label": "Jer. xxiii. 24",
+        "destination": "Jer.23.24"
+      },
+      {
+        "slot": 264,
+        "label": "Jon. ii. 8",
+        "destination": "Jonah.2.8"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      "Gen.4.7 sin at door",
+      "Rom.7.18 flesh",
+      "2Tim.3.15 wise for salvation",
+      "1Cor.13.12 know as known",
+      "Ps.131.1 high things",
+      "1Cor.4.6 beyond written",
+      "Prov.5.5 steps to hell",
+      "Ps.119.37 vanity",
+      "Eph.6.16 fiery darts",
+      "Job.31.1 covenant eyes",
+      "Josh.7 Achan",
+      "Prov.17.14 bursting water",
+      "Job.38.11 this far",
+      "Prov.9.17 stolen waters",
+      "John.5.44 honor",
+      "Rom.7.23 law in members",
+      "Dan.12.2 everlasting contempt",
+      "Prov.14.34 reproach",
+      "Prov.26.25 speaks fair",
+      "1Sam.15.30 honor me",
+      "Acts.17.31 man appointed",
+      "Ps.18.11 pavilion",
+      "Ps.104.3 wings",
+      "1Kgs.19.12 quiet voice",
+      "Heb.10.27 fearful expectation",
+      "Jas.1.17 Father of lights",
+      "Job.16.2 miserable comforters"
+    ],
+    "action": "No new links inserted; explicit references checked in context."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 726,
+    "whole_chapter_reference_anchors_and_destinations": 124,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.3",
+    "slot": 266,
+    "phase": "contextual review"
+  },
+  "publication": false
+}

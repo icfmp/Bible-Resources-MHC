@@ -68,28 +68,29 @@
   "base_audit_commit": "2c73dbc5556fba344ad0438da6b942967ff90cce",
   "partial_checkpoint": {
     "chapter": "Gen.3",
-    "reviewed_scope": "Chapter outline and complete exposition of Genesis 3:1–5",
+    "reviewed_scope": "Outline and Genesis 3:1–8",
     "reviewed_slot_range": [
       1,
-      143
+      265
     ],
-    "source_words_whitespace_count": 3542,
-    "modern_corrections": 36,
-    "classic_corrections": 3,
-    "references_contextually_checked": 31,
+    "source_words_whitespace_count": 6781,
+    "modern_corrections": 69,
+    "classic_corrections": 6,
+    "references_contextually_checked": 50,
     "whole_chapter_slots": 726,
     "whole_chapter_reference_occurrences": 124,
-    "source_blob": "57755bb639bcd6ef8c89d33bd05faff7c20b7ded",
-    "target_blob": "3f2a2e74ad6a7b9fa741d3d2e790adde51f8fef1",
-    "preview_blob": "d077e8186d16428041cc4c90c64727ddfd54dde6",
+    "source_blob": "6c919e24e769cfb698f0ae4797c4c4be8edbe283",
+    "target_blob": "0b3971767d835ae8bd75420ad8cfdca296820e26",
+    "preview_blob": "242e855a6ca1c7f7795aeca495b259b71be40f27",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.3-temptation-001.json"
+      "editions/en/modern/progress/audit-Gen.3-temptation-001.json",
+      "editions/en/modern/progress/audit-Gen.3-fall-002.json"
     ],
-    "verified_at_commit": "24f938916167c82fa88629227e0bf205abda39ee",
+    "verified_at_commit": "c4242d74c6d5c19429f0089755825631cb2695fb",
     "status": "partial contextual comparison; further review required",
     "next": {
       "chapter": "Gen.3",
-      "slot": 144,
+      "slot": 266,
       "phase": "contextual review"
     }
   },
@@ -104,9 +105,9 @@
   "publication": false,
   "next": {
     "chapter": "Gen.3",
-    "slot": 144,
+    "slot": 266,
     "phase": "contextual review",
-    "note": "Continue Genesis 3:6–8; cohort remains Genesis 1–5."
+    "note": "Continue Genesis 3:9–13; cohort remains Genesis 1–5."
   },
   "contextually_reviewed_chapters": [
     {
@@ -137,10 +138,10 @@
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 31052,
-    "modern_corrections": 326,
-    "classic_corrections": 21,
-    "references_contextually_checked": 302,
+    "source_words_whitespace_count": 34291,
+    "modern_corrections": 359,
+    "classic_corrections": 24,
+    "references_contextually_checked": 321,
     "contextually_reviewed_chapters": 2,
     "accepted_chapters": 0
   }
