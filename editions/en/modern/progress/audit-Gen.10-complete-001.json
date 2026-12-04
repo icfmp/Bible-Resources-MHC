@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "cohort": "recovery-002",
+  "chapter": "Gen.10",
+  "scope": "Entire Genesis 10",
+  "reviewed_slot_range": [
+    1,
+    222
+  ],
+  "source_words_whitespace_count": 2823,
+  "source_blob": "63d85200cc07b89f838a25a16a09315b34abea6c",
+  "previous_modern_blob": "fd9994f6eead1616d84e0f2077f43259e864d86d",
+  "modern_blob": "87fb1524db5251f3aec633f50518ff37c828a78f",
+  "previous_preview_blob": "75615891d206696c4d09833b6109b2fc52a45cc1",
+  "preview_blob": "0d6a65eaa8eb512bd46e983df4048615de8c299b",
+  "method": "Compared all source and target passages and read complete preview; revise identified departures in meaning, theology, rhetoric and natural modern English. Correct attested introductory typo in candidate classic first. Retain author's historical and genealogical hypotheses, edition-specific biblical text and reference labels.",
+  "changes": [
+    {
+      "slot": 7,
+      "before": "the revolutions of nations",
+      "after": "the upheavals among nations",
+      "reason": "Historical sense of revolutions."
+    },
+    {
+      "slot": 7,
+      "before": "the distance of time",
+      "after": "the passage of time",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 7,
+      "before": "In this chapter alone we have a brief account",
+      "after": "Here in this chapter we have only a brief account",
+      "reason": "Clarify brevity rather than absolute uniqueness."
+    },
+    {
+      "slot": 15,
+      "before": "and following.",
+      "after": " and following.",
+      "reason": "Restore spacing after reference."
+    },
+    {
+      "slot": 31,
+      "before": "Notice is taken that Noah's sons had sons born to them after the flood",
+      "after": "Notice that sons were born to Noah's sons after the flood",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 31,
+      "before": "repair and rebuild the world of humanity",
+      "after": "restore and rebuild the human race",
+      "reason": "Clarify world of mankind."
+    },
+    {
+      "slot": 64,
+      "before": "What is noteworthy and instructive in these verses",
+      "after": "What deserves our attention and from which we can learn in these verses",
+      "reason": "Restore practical sense of improvable."
+    },
+    {
+      "slot": 71,
+      "before": "So soon was the tremendous judgment that the pride and tyranny of those mighty men had brought upon the world forgotten.",
+      "after": "How quickly people forgot the tremendous judgment that the pride and tyranny of those mighty men had brought upon the world!",
+      "reason": "Natural rhetorical syntax."
+    },
+    {
+      "slot": 71,
+      "before": "a desire for dominion seem bred in the bone",
+      "after": "a craving for dominion seem to be ingrained in them",
+      "reason": "Historical sense of affectation."
+    },
+    {
+      "slot": 76,
+      "before": "In this way he gained his neighbors' affection and became their prince.",
+      "after": "In this way he insinuated himself into his neighbors' affections and became their prince.",
+      "reason": "Preserve possible calculated action."
+    },
+    {
+      "slot": 85,
+      "before": "a he-goat charging forward",
+      "after": "a male goat charging forward",
+      "reason": "Contemporary vocabulary."
+    },
+    {
+      "slot": 91,
+      "before": "daring heaven with his impieties",
+      "after": "challenging heaven with his ungodly acts",
+      "reason": "Current idiom."
+    },
+    {
+      "slot": 91,
+      "before": "as though he and his hunters could defy the Almighty",
+      "after": "as though he and his hunters could outdo the Almighty in boldness",
+      "reason": "Preserve out-brave."
+    },
+    {
+      "slot": 98,
+      "before": "See the antiquity of civil government",
+      "after": "Notice how far back civil government goes",
+      "reason": "Contemporary expression."
+    },
+    {
+      "slot": 106,
+      "before": "Much wants more and still cries,",
+      "after": "The more it has, the more it wants, and it still cries,",
+      "reason": "Clarify proverb in context of ambition."
+    },
+    {
+      "slot": 108,
+      "before": "tyrants toward people are rebels against God",
+      "after": "those who tyrannize over people are rebels against God",
+      "reason": "Current syntax."
+    },
+    {
+      "slot": 128,
+      "before": "he assigned the lot of that cursed race devoted to destruction in that spot of ground",
+      "after": "he allotted that very piece of land to the cursed people destined for destruction",
+      "reason": "Clarify land allotment without changing authorial view."
+    },
+    {
+      "slot": 134,
+      "before": "God's curse always works truly and terribly.",
+      "after": "God's curse always has real and terrible effects.",
+      "reason": "Clarify really."
+    },
+    {
+      "slot": 134,
+      "before": "sinners are reserved and bound over for a day of wrath",
+      "after": "sinners are held in reserve and committed for judgment on a day of wrath",
+      "reason": "Retain judicial metaphor."
+    },
+    {
+      "slot": 181,
+      "before": "Abraham and his offspring",
+      "after": "Abraham and his seed",
+      "reason": "Preserve covenant motif."
+    },
+    {
+      "slot": 189,
+      "before": "a man eminent for religion",
+      "after": "a man distinguished for his godliness",
+      "reason": "Contemporary vocabulary."
+    },
+    {
+      "slot": 193,
+      "before": "when the inspired writer would give Shem an honorable title",
+      "after": "when the inspired writer wished to give Shem an honorable title",
+      "reason": "Current syntax."
+    },
+    {
+      "slot": 199,
+      "before": "was entailed (",
+      "after": "was passed down to his descendants (",
+      "reason": "Clarify legal entail."
+    },
+    {
+      "slot": 203,
+      "before": "upon whose offspring the blessing was entailed",
+      "after": "upon whose descendants the blessing was settled",
+      "reason": "Clarify legal entail."
+    },
+    {
+      "slot": 203,
+      "before": "Shem's holy offspring than Ham's royal offspring",
+      "after": "Shem's holy seed than Ham's royal seed",
+      "reason": "Retain parallel."
+    },
+    {
+      "slot": 214,
+      "before": "Those are brothers in the best sense who are so by grace, and who meet in God's covenant and the communion of saints.",
+      "after": "Those who are brothers by grace, and who meet in God's covenant and the communion of saints, are brothers in the fullest sense.",
+      "reason": "Natural syntax."
+    },
+    {
+      "slot": 214,
+      "before": "God in dispensing his grace does not go by seniority.",
+      "after": "God does not distribute his grace according to age.",
+      "reason": "Contemporary idiom."
+    },
+    {
+      "slot": 222,
+      "before": "Whichever of these was the occasion",
+      "after": "Whichever of these events gave rise to the name",
+      "reason": "Clarify antecedent."
+    },
+    {
+      "slot": 222,
+      "before": "godly Eber saw reason to perpetuate its remembrance in his son's name",
+      "after": "godly Eber saw reason to preserve its memory in his son's name",
+      "reason": "Current idiom."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_010_TRANSCRIPTION_001.json",
+      "slot": 7
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 14,
+      "reading": "ver. 21, &c.",
+      "status": "1828 variant gives 21–31; retain baseline's and following and existing destination."
+    },
+    {
+      "slot": 65,
+      "reading": "v. 8-10",
+      "status": "1828 variant gives 8–11; retain baseline edition."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ch. ix. 19",
+        "destination": "Gen.9.19"
+      },
+      {
+        "slot": 4,
+        "label": "ch. ix. 1",
+        "destination": "Gen.9.1"
+      },
+      {
+        "slot": 6,
+        "label": "7",
+        "destination": "Gen.9.7"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 2-5",
+        "destination": "Gen.10.2-Gen.10.5"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 6-20",
+        "destination": "Gen.10.6-Gen.10.20"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 8-10",
+        "destination": "Gen.10.8-Gen.10.10"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 21",
+        "destination": "Gen.10.21-Gen.10.32"
+      },
+      {
+        "slot": 32,
+        "label": "v. 5",
+        "destination": "Gen.10.5"
+      },
+      {
+        "slot": 36,
+        "label": "Jer. xxv. 22",
+        "destination": "Jer.25.22"
+      },
+      {
+        "slot": 38,
+        "label": "Isa. xlii. 4",
+        "destination": "Isa.42.4"
+      },
+      {
+        "slot": 65,
+        "label": "v. 8-10",
+        "destination": "Gen.10.8-Gen.10.10"
+      },
+      {
+        "slot": 70,
+        "label": "ch. vi. 4",
+        "destination": "Gen.6.4"
+      },
+      {
+        "slot": 72,
+        "label": "Isa. xiv. 14, 15",
+        "destination": "Isa.14.14-Isa.14.15"
+      },
+      {
+        "slot": 78,
+        "label": "Luke xxii. 25",
+        "destination": "Luke.22.25"
+      },
+      {
+        "slot": 86,
+        "label": "Dan. viii. 5",
+        "destination": "Dan.8.5"
+      },
+      {
+        "slot": 93,
+        "label": "Isa. vii. 13",
+        "destination": "Isa.7.13"
+      },
+      {
+        "slot": 97,
+        "label": "v. 10",
+        "destination": "Gen.10.10"
+      },
+      {
+        "slot": 103,
+        "label": "v. 11",
+        "destination": "Gen.10.11"
+      },
+      {
+        "slot": 129,
+        "label": "Deut. xxxii. 8",
+        "destination": "Deut.32.8"
+      },
+      {
+        "slot": 133,
+        "label": "Eccl. ix. 1",
+        "destination": "Eccl.9.1"
+      },
+      {
+        "slot": 183,
+        "label": "ch. xiv. 13",
+        "destination": "Gen.14.13"
+      },
+      {
+        "slot": 188,
+        "label": "Phil. iii. 5",
+        "destination": "Phil.3.5"
+      },
+      {
+        "slot": 200,
+        "label": "ch. ix. 22",
+        "destination": "Gen.9.22"
+      },
+      {
+        "slot": 204,
+        "label": "ch. xvii. 20",
+        "destination": "Gen.17.20"
+      },
+      {
+        "slot": 217,
+        "label": "v. 25",
+        "destination": "Gen.10.25"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      "Deut.32.39",
+      "1Sam.2.6",
+      "Rev.18.3",
+      "Rev.17.5",
+      "Dan.2.38",
+      "Judg.21.25",
+      "Prov.30.15",
+      "1Sam.15.23",
+      "Prov.26.2",
+      "Rom.2.5",
+      "Gen.9.27",
+      "Matt.20.16"
+    ],
+    "action": "No new links inserted; explicit references checked in context, allusions remain candidates. Explicit local v. 21 in slot 172 remains unlinked in baseline."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 222,
+    "whole_chapter_reference_anchors_and_destinations": 25,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "contextual comparison complete; independent acceptance pending",
+  "next": {
+    "chapter": "Gen.11",
+    "slot": 1,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
