@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "chapter": "Gen.6",
+  "kind": "candidate classic corrections",
+  "source_blob": "528343de2831933ffa43e0b4a9864a000ddeb162",
+  "repaired_blob": "1cffa8a2ccd600abca5e88a51bcca5a0ad38d9f3",
+  "changes": [
+    {
+      "slot": 164,
+      "before": "Ps. cxv. 10",
+      "after": "Ps. xcv. 10",
+      "witness": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_6"
+    },
+    {
+      "slot": 403,
+      "before": "habi/tations",
+      "after": "habitations",
+      "witness": "https://en.wikisource.org/wiki/Matthew_Henry%27s_Commentary_on_the_Whole_Bible/Volume_1/Genesis/Chapter_6"
+    }
+  ],
+  "evidence_scope": "1828 transcription explicitly cites Psalm 95:10; existing OSIS anchor already points there. Later electronic witness confirms unsplit habitations; slash is a transcription artifact. Historical page images not inspected. Preserve unresolved variants until collation.",
+  "unresolved": [
+    {
+      "slot": 125,
+      "reading": "He observed that the streams of sin that flowed",
+      "reason": "Grammatical defect; exact historic reading not verified in this pass."
+    },
+    {
+      "slot": 189,
+      "reading": "blotted out a book",
+      "reason": "Probable missing 'of'; do not alter source without corroboration."
+    }
+  ],
+  "publication": false
+}
