@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "chapter": "Gen.8",
+  "slot": 77,
+  "kind": "explicit reference destination repair",
+  "source_blob": "eed313bd7346d6e19e9da4bee5dedfa14ab7a093",
+  "repaired_blob": "e89e9daff1b9d3591a27febeafe2449ce310d8d7",
+  "label": "Job xii. 14, 15",
+  "before": "Job.12.14",
+  "after": "Job.12.14-Job.12.15",
+  "evidence": "Explicit classic reference names both verses. Job 12:14 concerns shutting and 12:15 concerns withholding and sending waters. No authorial wording changed.",
+  "unresolved": [
+    {
+      "slot": 198,
+      "reading": "which he says",
+      "status": "Shared electronic reading; historical witness inaccessible, retain."
+    },
+    {
+      "slot": 303,
+      "reading": "wheel of nature keeps it track",
+      "status": "Probable transcription error; shared electronic reading, historical witness inaccessible, retain."
+    }
+  ],
+  "publication": false
+}
