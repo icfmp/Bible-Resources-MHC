@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "cohort": "recovery-001",
+  "chapter": "Gen.2",
+  "scope": "Entire chapter outline and complete exposition of Genesis 2:1–7",
+  "reviewed_slot_range": [
+    1,
+    154
+  ],
+  "source_words_whitespace_count": 2382,
+  "source_blob": "a7c422ed78f08d653228d70f23180bb8894b273a",
+  "source_repair_commit": "af8aba80161a4f8e8f7676900ccaf372b6e51e93",
+  "previous_modern_blob": "df26e116b6d6ab3ade60758081de32dfaf624d69",
+  "modern_blob": "b863a65efcb6f3afef5008e50a1c739c171b4d82",
+  "previous_preview_blob": "c31d58c3518a2ae321e4376b03824de1c482c718",
+  "preview_blob": "863f1110dd28408433977e49576554da8e676301",
+  "method": "Read all paired source and target content in context through Genesis 2:7, and complete current reading preview for the scope. Compare meaning, theological and rhetorical detail, idiomatic contemporary phrasing and reference labels. Local revisions to previously translated prose; no independent review.",
+  "changes": [
+    {
+      "slot": 4,
+      "before": "vv. 1–7 / Gen.2.1-Gen.2.7",
+      "after": "vv. 4–7 / Gen.2.4-Gen.2.7",
+      "reason": "Propagate historically corroborated outline correction."
+    },
+    {
+      "slot": 3,
+      "before": "and gives a more particular account of the creation of humanity",
+      "after": "and explains the creation of humanity in greater detail",
+      "reason": "Modern syntax, preserve second section of outline."
+    },
+    {
+      "slot": 25,
+      "before": "numerous, yet organized, disciplined, and under command.",
+      "after": "numerous, yet arranged in ranks, disciplined, and under command.",
+      "reason": "Preserve specifically military image of marshalling."
+    },
+    {
+      "slot": 29,
+      "before": "God, who began the building, showed himself fully able to finish it.",
+      "after": "God, who began the building, showed that he was fully able to finish it.",
+      "reason": "Current phrasing."
+    },
+    {
+      "slot": 31,
+      "before": "pleased with the examples of his own goodness and the displays of his own glory.",
+      "after": "pleased with the expressions of his own goodness and the displays of his own glory.",
+      "reason": "Convey 'instances' as manifestations in his works."
+    },
+    {
+      "slot": 36,
+      "before": "we have reason to honor it for its antiquity, its great Author, and the fact that the first Sabbath was made holy by God himself and by our first parents in their innocence, in obedience to him.",
+      "after": "we have reason to honor it because it goes back so far, because of its great Author, and because the first Sabbath was made holy by God himself and by our first parents in their innocence, in obedience to him.",
+      "reason": "Clarify three grounds without changing author's claim."
+    },
+    {
+      "slot": 36,
+      "before": "the completion of our redemption.",
+      "after": "the completion of the work of our redemption.",
+      "reason": "Restore focus on the completed work."
+    },
+    {
+      "slot": 66,
+      "before": "Just as he is known by the name Jehovah when he appears to fulfill what he has promised",
+      "after": "Just as he became known by the name Jehovah when he appeared to fulfill what he had promised",
+      "reason": "Retain historical past time in the Exodus allusion."
+    },
+    {
+      "slot": 70,
+      "before": "is that great and incommunicable name of God that signifies that he has his being from himself and gives being to all things.",
+      "after": "is that great name of God that belongs to him alone. It signifies that he exists of himself and gives existence to all things.",
+      "reason": "Explain incommunicable in contemporary terms, retaining divine self-existence."
+    },
+    {
+      "slot": 73,
+      "before": "The earth did not produce its fruits of itself, through any inherent power of its own, but solely by God's almighty power",
+      "after": "The earth did not produce its fruit on its own through any inherent power, but solely through God's almighty power",
+      "reason": "Natural contemporary idiom, preserve causal distinction."
+    },
+    {
+      "slot": 73,
+      "before": "does not grow of itself in the soil of nature",
+      "after": "does not grow on its own in the soil of nature",
+      "reason": "Current idiom, preserve plant metaphor."
+    },
+    {
+      "slot": 75,
+      "before": "if it falls abundantly in its season",
+      "after": "if it falls abundantly at the right season",
+      "reason": "Natural wording of timely provision."
+    },
+    {
+      "slot": 78,
+      "before": "Although God ordinarily works through means, he is not bound to them.",
+      "after": "Although God usually works through means, he is not bound to them.",
+      "reason": "Contemporary adverb, retain theological distinction."
+    },
+    {
+      "slot": 82,
+      "before": "waters the church without noise,",
+      "after": "waters the church without a sound,",
+      "reason": "Natural imagery."
+    },
+    {
+      "slot": 103,
+      "before": "Its material was of little value.",
+      "after": "Its material was lowly and insignificant.",
+      "reason": "Preserve humble/lowly material."
+    },
+    {
+      "slot": 112,
+      "before": "for we are his descendants and made of the same material.",
+      "after": "for we are his descendants and fashioned from the same material.",
+      "reason": "Preserve mold imagery."
+    },
+    {
+      "slot": 125,
+      "before": "Our closest associations are with the earth,",
+      "after": "We are intimately familiar with the earth,",
+      "reason": "Retain familiarity rather than an unsupported superlative."
+    },
+    {
+      "slot": 133,
+      "before": "a word suggesting a gradual process carried out with great precision and care.",
+      "after": "a word suggesting a gradual process carried out with great precision and accuracy.",
+      "reason": "Retain exactness, not an additional quality of care."
+    },
+    {
+      "slot": 138,
+      "before": "The workmanship surpassed the materials.",
+      "after": "Materiam superabat opus—The workmanship surpassed the materials.",
+      "reason": "Restore the omitted Latin quotation with its translation."
+    },
+    {
+      "slot": 146,
+      "before": "The human soul has a lofty origin and serves a wonderful purpose. It originates in and is produced by the breath of heaven.",
+      "after": "The human soul has a lofty origin and plays a remarkable role. It comes from the breath of heaven, which brings it into being.",
+      "reason": "Contemporary syntax; preserve origin and function."
+    },
+    {
+      "slot": 150,
+      "before": "Let the soul God has breathed into us long for him, and let it be devoted to him since it comes from him.",
+      "after": "Let the soul God has breathed into us breathe its longing for him, and let it be devoted to him since it comes from him.",
+      "reason": "Restore the breath metaphor in Henry's prayerful application."
+    },
+    {
+      "slot": 150,
+      "before": "The soul takes up residence in a house of clay and is its life and support.",
+      "after": "The soul makes its home in a house of clay and gives it life and support.",
+      "reason": "Natural phrasing, retain dwelling metaphor."
+    },
+    {
+      "slot": 150,
+      "before": "By it man is a living soul, that is, a living human being, for the soul is the person.",
+      "after": "Through the soul a person is a living soul—that is, a living human being—for the soul is the person.",
+      "reason": "Contemporary phrasing, retain the author's distinction."
+    },
+    {
+      "slot": 150,
+      "before": "Before God, who gave us these souls, we must soon give an account of them: how we employed them, used them, directed their powers, and disposed of them.",
+      "after": "We must soon give an account of these souls to God, who gave them to us: how we employed them, used them, apportioned their powers, and disposed of them.",
+      "reason": "Retain the four distinct verbs; 'proportioned them' is attested, not a typo."
+    },
+    {
+      "slot": 150,
+      "before": "If we are then found to have lost them, even to gain the world, we will be ruined forever.",
+      "after": "If it is then found that we have lost them, even if it was to gain the world, we will be ruined forever.",
+      "reason": "Clarify concessive logic."
+    },
+    {
+      "slot": 152,
+      "before": "perhaps he indicated that he was the one who originally formed man from clay.",
+      "after": "perhaps he was indicating that he was the one who originally formed man from clay.",
+      "reason": "Smooth temporal relationship."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 4,
+      "status": "candidate outline label and destination correction recorded before modernization; 1828 textual witness and internal section boundaries support the change"
+    }
+  ],
+  "source_investigation": [
+    {
+      "slot": 150,
+      "reading": "proportioned them",
+      "witness": "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_2",
+      "decision": "retain attested wording"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-3",
+        "destination": "Gen.2.1-Gen.2.3"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 4-7",
+        "destination": "Gen.2.4-Gen.2.7"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 8-17",
+        "destination": "Gen.2.8-Gen.2.17"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 18",
+        "destination": "Gen.2.18-Gen.2.25"
+      },
+      {
+        "slot": 20,
+        "label": "v. 1, 2",
+        "destination": "Gen.2.1-Gen.2.2"
+      },
+      {
+        "slot": 26,
+        "label": "Dan. iv. 35",
+        "destination": "Dan.4.35"
+      },
+      {
+        "slot": 28,
+        "label": "Eccl. iii. 14",
+        "destination": "Eccl.3.14"
+      },
+      {
+        "slot": 30,
+        "label": "John v. 17",
+        "destination": "John.5.17"
+      },
+      {
+        "slot": 33,
+        "label": "v. 3",
+        "destination": "Gen.2.3"
+      },
+      {
+        "slot": 35,
+        "label": "Jer. vi. 16",
+        "destination": "Jer.6.16"
+      },
+      {
+        "slot": 67,
+        "label": "Exod. vi. 3",
+        "destination": "Exod.6.3"
+      },
+      {
+        "slot": 72,
+        "label": "v. 5, 6",
+        "destination": "Gen.2.5-Gen.2.6"
+      },
+      {
+        "slot": 77,
+        "label": "Amos iv. 7",
+        "destination": "Amos.4.7"
+      },
+      {
+        "slot": 83,
+        "label": "Deut. xxxii. 2",
+        "destination": "Deut.32.2"
+      },
+      {
+        "slot": 86,
+        "label": "v. 7",
+        "destination": "Gen.2.7"
+      },
+      {
+        "slot": 89,
+        "label": "Ps. cxxxix. 14",
+        "destination": "Ps.139.14"
+      },
+      {
+        "slot": 91,
+        "label": "Job xxxiii. 6",
+        "destination": "Job.33.6"
+      },
+      {
+        "slot": 95,
+        "label": "v. 4",
+        "destination": "Job.33.4"
+      },
+      {
+        "slot": 99,
+        "label": "ch. xxxii. 8",
+        "destination": "Job.32.8"
+      },
+      {
+        "slot": 106,
+        "label": "v. 6",
+        "destination": "Gen.2.6"
+      },
+      {
+        "slot": 111,
+        "label": "1 Cor. xv. 47",
+        "destination": "1Cor.15.47"
+      },
+      {
+        "slot": 115,
+        "label": "Ps. cxxxix. 15",
+        "destination": "Ps.139.15"
+      },
+      {
+        "slot": 118,
+        "label": "Job i. 21",
+        "destination": "Job.1.21"
+      },
+      {
+        "slot": 120,
+        "label": "Job iv. 19",
+        "destination": "Job.4.19"
+      },
+      {
+        "slot": 122,
+        "label": "Job x. 9",
+        "destination": "Job.10.9"
+      },
+      {
+        "slot": 124,
+        "label": "Job xxviii. 5",
+        "destination": "Job.28.5"
+      },
+      {
+        "slot": 126,
+        "label": "Job xvii. 14",
+        "destination": "Job.17.14"
+      },
+      {
+        "slot": 134,
+        "label": "Isa. lxiv. 8",
+        "destination": "Isa.64.8"
+      },
+      {
+        "slot": 136,
+        "label": "Ps. cxxxix. 15, 16",
+        "destination": "Ps.139.15-Ps.139.16"
+      },
+      {
+        "slot": 140,
+        "label": "Rom. xii. 1",
+        "destination": "Rom.12.1"
+      },
+      {
+        "slot": 142,
+        "label": "1 Cor. vi. 19",
+        "destination": "1Cor.6.19"
+      },
+      {
+        "slot": 144,
+        "label": "Phil. iii. 21",
+        "destination": "Phil.3.21"
+      },
+      {
+        "slot": 147,
+        "label": "Eccl. xii. 7",
+        "destination": "Eccl.12.7"
+      },
+      {
+        "slot": 151,
+        "label": "Prov. xv. 32",
+        "destination": "Prov.15.32"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 29,
+        "reference": "Luke.14.28-Luke.14.30"
+      },
+      {
+        "slot": 34,
+        "reference": "Exod.20.8-Exod.20.11"
+      },
+      {
+        "slot": 36,
+        "reference": "Rev.4.11"
+      },
+      {
+        "slot": 73,
+        "reference": "Ezek.34.29"
+      },
+      {
+        "slot": 81,
+        "reference": "2Cor.4.7"
+      },
+      {
+        "slot": 148,
+        "reference": "Exod.25.16"
+      },
+      {
+        "slot": 150,
+        "reference": "Heb.12.9"
+      },
+      {
+        "slot": 150,
+        "reference": "Ps.31.5"
+      },
+      {
+        "slot": 150,
+        "reference": "Matt.16.26"
+      },
+      {
+        "slot": 152,
+        "reference": "John.9.6"
+      },
+      {
+        "slot": 153,
+        "reference": "John.20.22"
+      }
+    ],
+    "action": "Existing explicit labels and context reviewed, further candidates not inserted without separate verification."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 483,
+    "whole_chapter_reference_anchors_and_destinations": 86,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact localized changes mirrored; full renderer not rerun",
+    "python_suite": "not run"
+  },
+  "status": "partial contextual comparison; further review required",
+  "next": {
+    "chapter": "Gen.2",
+    "slot": 155,
+    "phase": "contextual review"
+  },
+  "publication": false
+}
