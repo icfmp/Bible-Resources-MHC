@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "cohort": "014",
+  "edition": "en/modern",
+  "source_commit": "c85648d44ef1776c6050151705c6a71bebac9f5b",
+  "source_sha256": "069d18e5be5839e3082fbdd33280802c5287b0d5be2703cb0494f4c29f1f4749",
+  "status": "Partial production: Deut.6 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "target_source_words": 60000,
+  "completed_chapters": 0,
+  "source_words_final_reviewed": 0,
+  "source_words_translated": 4343,
+  "partial_chapters": [],
+  "next": {
+    "chapter": "Deut.7",
+    "slot": 1,
+    "phase": "first_pass"
+  },
+  "publication": false,
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Deut.6",
+        "words": 4343,
+        "slots": 307,
+        "paragraphs": 15,
+        "references": 45,
+        "markdown_sha256": "e2fa9090e27a534d57d9bcad05e9911ab3efab77cf9e26b1f068e3e71891062c"
+      },
+      {
+        "chapter": "Deut.7",
+        "words": 4290,
+        "slots": 350,
+        "paragraphs": 19,
+        "references": 67,
+        "markdown_sha256": "b33a41fbebf2fe3916dbba8ce34afdd183669a4c8760ca3ac43f07ba1b8fc84c"
+      },
+      {
+        "chapter": "Deut.8",
+        "words": 4203,
+        "slots": 331,
+        "paragraphs": 17,
+        "references": 53,
+        "markdown_sha256": "5a81bcca09f29f68c8208d9309d48cb2c1d35d526ce6ab543eb68bf149432c5c"
+      },
+      {
+        "chapter": "Deut.9",
+        "words": 3377,
+        "slots": 309,
+        "paragraphs": 10,
+        "references": 45,
+        "markdown_sha256": "9de015948cef72b33c218c64397517e91ad87fdf51132c4a8a9c75c8eafa75df"
+      },
+      {
+        "chapter": "Deut.10",
+        "words": 3750,
+        "slots": 292,
+        "paragraphs": 16,
+        "references": 43,
+        "markdown_sha256": "85c1f9cda806d3131820348c6b9fa05e525174b75db415012aa12b61b4d1ffe6"
+      },
+      {
+        "chapter": "Deut.11",
+        "words": 4115,
+        "slots": 335,
+        "paragraphs": 17,
+        "references": 52,
+        "markdown_sha256": "a43ae761bd89d577606279272bcde85faaed08ac8fc48bba9a1608b888a19fc3"
+      },
+      {
+        "chapter": "Deut.12",
+        "words": 5345,
+        "slots": 352,
+        "paragraphs": 16,
+        "references": 58,
+        "markdown_sha256": "44edeb451c318b3d43f81c32d8ccc090b6cd6fa7ff0b4ad794b87bcc1fff48d4"
+      },
+      {
+        "chapter": "Deut.13",
+        "words": 3531,
+        "slots": 232,
+        "paragraphs": 15,
+        "references": 27,
+        "markdown_sha256": "4208bcd46fefc732ce9f151c306a348ec1890ab1516fffb1987cecc8a3b51464"
+      },
+      {
+        "chapter": "Deut.14",
+        "words": 3448,
+        "slots": 268,
+        "paragraphs": 15,
+        "references": 33,
+        "markdown_sha256": "d5ecdd21ad549413ef52608abc4e59dc449dff9527a0cdf9ae202f7cd1c22cab"
+      },
+      {
+        "chapter": "Deut.15",
+        "words": 3595,
+        "slots": 282,
+        "paragraphs": 11,
+        "references": 53,
+        "markdown_sha256": "86dc3fca3c8f7e3ae4c99e21c8ee4e25922e3e86c905509c574a8663e7f9264f"
+      },
+      {
+        "chapter": "Deut.16",
+        "words": 3287,
+        "slots": 305,
+        "paragraphs": 10,
+        "references": 48,
+        "markdown_sha256": "3de6946d7cdf86c773618329205940d1e93542d64df24f08e941297704e05f4d"
+      },
+      {
+        "chapter": "Deut.17",
+        "words": 4824,
+        "slots": 298,
+        "paragraphs": 18,
+        "references": 49,
+        "markdown_sha256": "3daa287a13c5f0755f69e9d15b52510fbd7ab5c91c6577005b2b084ccbd577a2"
+      },
+      {
+        "chapter": "Deut.18",
+        "words": 4237,
+        "slots": 310,
+        "paragraphs": 19,
+        "references": 54,
+        "markdown_sha256": "238d691f4bbdb50b1e49a50e92616e77ff47733066b89f563be8660431ec007d"
+      },
+      {
+        "chapter": "Deut.19",
+        "words": 3218,
+        "slots": 207,
+        "paragraphs": 12,
+        "references": 30,
+        "markdown_sha256": "e15f0907410a780ccc90bb38289551810ef91b5427dff93a7dc2e3dd1440c56d"
+      },
+      {
+        "chapter": "Deut.20",
+        "words": 3779,
+        "slots": 233,
+        "paragraphs": 16,
+        "references": 37,
+        "markdown_sha256": "b423188ac74608dd827974a9f84cae417883211c37b95ff149068216d29ed056"
+      }
+    ],
+    "source_words": 59342,
+    "slots": 4411,
+    "paragraphs": 226,
+    "references": 694,
+    "first_excluded_article": {
+      "chapter": "Deut.21",
+      "words": 4942,
+      "slots": 277,
+      "paragraphs": 22,
+      "references": 38,
+      "markdown_sha256": "394d6b3471a36cf7794bcd0465b7053257e2753af20f8537acb85c57f04d983b"
+    },
+    "next_cohort_start": "Deut.21"
+  },
+  "completion_rule": "All planned articles modernized and separately comparatively reviewed; preserve source skeleton and reference audit; no intermediate OSIS or PR.",
+  "articles": [
+    {
+      "chapter": "Deut.6",
+      "source_blob": "f0fa01aa4927255ebd52f6862debaadfc179390d",
+      "target_blob": "c45b4af3a6ae60588fecb6b9d96135433c2a7d10",
+      "source_words": 4343,
+      "slots": 307,
+      "references": 45,
+      "translation": "complete draft",
+      "same_editor_review": "contextual comparison against classic Markdown; corrections saved",
+      "independent_review": false,
+      "markdown_skeleton_check": "passed",
+      "existing_reference_targets": "all preserved in manuscript",
+      "all_explicit_references_audit": "45 linked occurrences structurally preserved; identified semantic discrepancy recorded; implicit allusions not exhaustively audited",
+      "osis_reinjection": "deferred",
+      "chapter_complete": false,
+      "review_corrected_slots": [
+        1,
+        30,
+        32,
+        34,
+        41,
+        57,
+        59,
+        81,
+        102,
+        119,
+        125,
+        134,
+        136,
+        142,
+        146,
+        148,
+        149,
+        151,
+        153,
+        167,
+        175,
+        181,
+        182,
+        189,
+        201,
+        202,
+        219,
+        244,
+        245,
+        246,
+        254,
+        285,
+        298
+      ],
+      "reference_discrepancies": 1,
+      "validation_status": "two-pass draft; final editorial acceptance pending"
+    }
+  ],
+  "validation": {
+    "publication": false,
+    "independent_review": false,
+    "previous_cohort_acceptance_pending": true,
+    "production_complete": false,
+    "structural_checks": "Deut.6: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 307 nonempty slots, all 45 ordered reference destinations and anchors preserved; JavaScript connector checks, repository Python suite not run.",
+    "same_editor_comparison_complete_for_saved_chapters": true,
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated",
+    "osis_reinjection": "deferred",
+    "historical_witness_collation": "not performed",
+    "same_editor_comparison_complete": false
+  },
+  "draft_totals": {
+    "chapters": 1,
+    "source_words": 4343,
+    "slots": 307,
+    "links": 45
+  }
+}

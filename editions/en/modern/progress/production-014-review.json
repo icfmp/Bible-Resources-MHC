@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "cohort": "014",
+  "status": "Partial production: Deut.6 modernized and compared by same editor; remaining chapters and final editorial acceptance pending",
+  "articles": [
+    {
+      "chapter": "Deut.6",
+      "source_words": 4343,
+      "slots": 307,
+      "links": 45,
+      "corrected_slots": [
+        1,
+        30,
+        32,
+        34,
+        41,
+        57,
+        59,
+        81,
+        102,
+        119,
+        125,
+        134,
+        136,
+        142,
+        146,
+        148,
+        149,
+        151,
+        153,
+        167,
+        175,
+        181,
+        182,
+        189,
+        201,
+        202,
+        219,
+        244,
+        245,
+        246,
+        254,
+        285,
+        298
+      ],
+      "source_notes": [
+        {
+          "slot": 12,
+          "note": "The label 10–12 is linked to Deut.6.10-Deut.6.24; immediate subject is prosperity in vv.10–12. Proposed narrowing, not applied."
+        },
+        {
+          "slot": 127,
+          "note": "Source reads 'one fountain that a thousand cisterns'; rendered 'than' on grammatical evidence. Trinitarian reading remains attributed to some interpreters, not made categorical."
+        },
+        {
+          "slot": 136,
+          "note": "Source reads 'Some have hence though'; interpreted as 'thought'. All five forms of love and the author's qualified observation on 'with all our heart' preserved."
+        },
+        {
+          "slot": 142,
+          "note": "Source 'laid up on our heart' rendered idiomatically 'stored up in our hearts'."
+        },
+        {
+          "slot": 148,
+          "note": "Source 'of in journeys' interpreted as 'or on journeys'; Bishop Patrick's attribution, Jewish interpretation, knife-sharpening analogy, all listed occasions and pastoral distinctions retained."
+        },
+        {
+          "slot": 151,
+          "note": "Henry's conjecture about written copies of the law and the origin of phylacteries retained with qualifications."
+        },
+        {
+          "slot": 153,
+          "note": "English Reformation practice and distinction between literal observance and intention retained."
+        },
+        {
+          "slot": 167,
+          "note": "Source 'what they had come to them so cheaply' interpreted grammatically as 'they received what they had at so little cost'."
+        },
+        {
+          "slot": 172,
+          "note": "Source 'him that his our only portion' interpreted as 'him who is our only portion'."
+        },
+        {
+          "slot": 205,
+          "note": "Henry's report of Patrick citing Maimonides preserved as an attributed assertion."
+        },
+        {
+          "slot": 272,
+          "note": "Henry's statement about diligence and salvation retained, without theological harmonization."
+        },
+        {
+          "slot": 274,
+          "note": "Source 'that is, so in' interpreted as 'which is so in'."
+        },
+        {
+          "slot": 298,
+          "note": "Preserved the covenant of innocence, hypothetical legal justification and acceptance of sincere obedience through a Mediator; no doctrinal revision."
+        }
+      ],
+      "unlinked": "Candidate unlinked allusions, not added: 127 Jer.2.13; 133 Prov.23.26; 136 1John.3.18; 138 Rom.5.5; 148 2Tim.1.14, Luke.19.42; 154 Isa.49.16; 181 Isa.51.1; 182 Job.8.7; 219 Heb.3.12; 284 Rom.12.1; 285 Mal.1.8; 287–289 Hos.6.3; 298 1Tim.4.8, Gal.3.10; 307 Ps.19.11. Not exhaustive."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "chapter": "Deut.6",
+      "slot": 12,
+      "label": "ver. 10-12",
+      "source_destination": "Deut.6.10-Deut.6.24",
+      "proposed_label": "v. 10–12",
+      "proposed_destination": "Deut.6.10-Deut.6.12",
+      "status": "proposed; not applied"
+    }
+  ],
+  "open_source_references": [],
+  "source_reference_policy": "Do not change source or existing reference destinations silently.",
+  "independent_review": false,
+  "totals": {
+    "chapters": 1,
+    "source_words": 4343,
+    "slots": 307,
+    "links": 45,
+    "corrected_slots": 33
+  },
+  "draft_totals": {
+    "chapters": 1,
+    "source_words": 4343,
+    "slots": 307,
+    "links": 45
+  },
+  "integration_pending": true,
+  "validation": {
+    "publication": false,
+    "independent_review": false,
+    "previous_cohort_acceptance_pending": true,
+    "production_complete": false,
+    "structural_checks": "Deut.6: pinned packet equality, exact Markdown skeleton and ordered slot IDs, 307 nonempty slots, all 45 ordered reference destinations and anchors preserved; JavaScript connector checks, repository Python suite not run.",
+    "same_editor_comparison_complete_for_saved_chapters": true,
+    "final_editorial_acceptance": false,
+    "reading_previews": "not generated",
+    "osis_reinjection": "deferred",
+    "historical_witness_collation": "not performed",
+    "same_editor_comparison_complete": false
+  }
+}
