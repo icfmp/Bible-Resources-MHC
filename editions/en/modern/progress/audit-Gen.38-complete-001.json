@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.38",
+  "scope": "Entire Genesis 38",
+  "reviewed_slot_range": [
+    1,
+    216
+  ],
+  "source_words_whitespace_count": 3475,
+  "source_blob": "e899ceda834fbf6b397e8274e2fbc8089dbb4f81",
+  "previous_modern_blob": "12e11f8613c23c0cde8484589d1e6937c7156e8c",
+  "modern_blob": "c53976585b60db81d027383ac1eb12b76fe112c7",
+  "previous_preview_blob": "f15a7a4ee746e6aa0b4021ef73e215a38fd9f502",
+  "preview_blob": "8b08f9d8d82436948b0bdaa47d4e845faf667bdf",
+  "method": "Contiguous paired comparison of Judah's marriage, sons, Tamar's conduct, Judah's confession and genealogy. Preserve historical conjectures, authorial moral judgments, repentance and grace; no endorsement of historical judgments by the editor.",
+  "changes": [
+    {
+      "slot": 5,
+      "before": "even the worst",
+      "after": "even the chief of sinners",
+      "reason": "Contextual modernization preserving Henry's covenant terminology, biblical echoes and contrast"
+    },
+    {
+      "slot": 15,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving Henry's covenant terminology, biblical echoes and contrast"
+    },
+    {
+      "slot": 57,
+      "before": "the company of Israel's descendants",
+      "after": "the company of the seed of Israel",
+      "reason": "Contextual modernization preserving Henry's covenant terminology, biblical echoes and contrast"
+    },
+    {
+      "slot": 71,
+      "before": "to raise up offspring for his brother",
+      "after": "to raise up seed for his brother",
+      "reason": "Contextual modernization preserving Henry's covenant terminology, biblical echoes and contrast"
+    },
+    {
+      "slot": 122,
+      "before": "Abraham and his descendants",
+      "after": "Abraham and his seed",
+      "reason": "Contextual modernization preserving Henry's covenant terminology, biblical echoes and contrast"
+    },
+    {
+      "slot": 138,
+      "before": "a young goat from the flock.",
+      "after": "a young goat from the flock,",
+      "reason": "Contextual modernization preserving Henry's covenant terminology, biblical echoes and contrast"
+    },
+    {
+      "slot": 150,
+      "before": "lest we be condemned.",
+      "after": "lest we be damned.",
+      "reason": "Contextual modernization preserving Henry's covenant terminology, biblical echoes and contrast"
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 124,
+      "reading": "Time of jollity often prove",
+      "status": "Likely number disagreement; modern follows sense. Exact historical collation pending."
+    },
+    {
+      "slot": 190,
+      "reading": "not burnt to death, but burnt in the cheek or forehead",
+      "status": "Retain Henry's conjecture about branding and alternative reading in slot 196; not an established fact."
+    },
+    {
+      "slot": 212,
+      "reading": "by which she was corrected for her sin",
+      "status": "Retain authorial interpretation without adding editorial endorsement."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "Heb. vii. 14",
+        "destination": "Heb.7.14"
+      },
+      {
+        "slot": 4,
+        "label": "ch. xlix. 8",
+        "destination": "Gen.49.8"
+      },
+      {
+        "slot": 6,
+        "label": "John viii. 41",
+        "destination": "John.8.41"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 1-11",
+        "destination": "Gen.38.1-Gen.38.11"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 12-23",
+        "destination": "Gen.38.12-Gen.38.23"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 24-26",
+        "destination": "Gen.38.24-Gen.38.26"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 27",
+        "destination": "Gen.38.27-Gen.38.30"
+      },
+      {
+        "slot": 56,
+        "label": "v. 1",
+        "destination": "Gen.38.1"
+      },
+      {
+        "slot": 58,
+        "label": "v. 2",
+        "destination": "Gen.38.2"
+      },
+      {
+        "slot": 64,
+        "label": "v. 7",
+        "destination": "Gen.38.7"
+      },
+      {
+        "slot": 70,
+        "label": "Deut. xxv. 5",
+        "destination": "Deut.25.5"
+      },
+      {
+        "slot": 74,
+        "label": "v. 11",
+        "destination": "Gen.38.11"
+      },
+      {
+        "slot": 123,
+        "label": "Matt. i. 3",
+        "destination": "Matt.1.3"
+      },
+      {
+        "slot": 126,
+        "label": "v. 14",
+        "destination": "Gen.38.14"
+      },
+      {
+        "slot": 129,
+        "label": "Tit. ii. 5",
+        "destination": "Titus.2.5"
+      },
+      {
+        "slot": 132,
+        "label": "v. 15",
+        "destination": "Gen.38.15"
+      },
+      {
+        "slot": 136,
+        "label": "2 Pet. ii. 14",
+        "destination": "2Pet.2.14"
+      },
+      {
+        "slot": 146,
+        "label": "v. 23",
+        "destination": "Gen.38.23"
+      },
+      {
+        "slot": 191,
+        "label": "v. 24",
+        "destination": "Gen.38.24"
+      },
+      {
+        "slot": 193,
+        "label": "Rom. ii. 1",
+        "destination": "Rom.2.1"
+      },
+      {
+        "slot": 195,
+        "label": "xiv. 22",
+        "destination": "Rom.14.22"
+      },
+      {
+        "slot": 200,
+        "label": "v. 25, 26",
+        "destination": "Gen.38.25-Gen.38.26"
+      },
+      {
+        "slot": 206,
+        "label": "ch. xxxvii. 32",
+        "destination": "Gen.37.32"
+      },
+      {
+        "slot": 215,
+        "label": "Matt. i. 3",
+        "destination": "Matt.1.3"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 5,
+        "destination": "1Tim.1.15"
+      },
+      {
+        "slot": 5,
+        "destination": "Rom.8.3"
+      },
+      {
+        "slot": 121,
+        "destination": "Gen.34.7"
+      },
+      {
+        "slot": 122,
+        "destination": "Gen.12.3"
+      },
+      {
+        "slot": 122,
+        "destination": "Gen.49.10"
+      },
+      {
+        "slot": 137,
+        "destination": "Job.31.1"
+      },
+      {
+        "slot": 137,
+        "destination": "Ps.119.37"
+      },
+      {
+        "slot": 139,
+        "destination": "Mic.6.7"
+      },
+      {
+        "slot": 139,
+        "destination": "Job.28.19"
+      },
+      {
+        "slot": 139,
+        "destination": "Matt.16.26"
+      },
+      {
+        "slot": 139,
+        "destination": "Hos.4.11"
+      },
+      {
+        "slot": 202,
+        "destination": "Isa.47.10"
+      },
+      {
+        "slot": 203,
+        "destination": "Eccl.10.20"
+      },
+      {
+        "slot": 203,
+        "destination": "2Pet.3.10"
+      },
+      {
+        "slot": 214,
+        "destination": "Matt.11.12"
+      },
+      {
+        "slot": 214,
+        "destination": "Rom.9.30-33"
+      },
+      {
+        "slot": 214,
+        "destination": "Rom.11.25-26"
+      }
+    ],
+    "action": "Preserve all explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 216,
+    "whole_chapter_reference_anchors_and_destinations": 24,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 24 blocks; 7 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

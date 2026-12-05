@@ -236,36 +236,36 @@
   ],
   "next": {
     "chapter": "Gen.38",
-    "slot": 1,
-    "phase": "contextual review",
-    "note": "Continue recovery cohort 004."
+    "slot": 216,
+    "phase": "cohort verification",
+    "note": "All 12 chapter comparisons complete; verify recovery cohort 004 remotely before moving to Gen.39."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.37",
-    "reviewed_scope": "Entire Genesis 37",
+    "chapter": "Gen.38",
+    "reviewed_scope": "Entire Genesis 38",
     "reviewed_slot_range": [
       1,
-      299
+      216
     ],
-    "source_words_whitespace_count": 5213,
-    "modern_corrections": 11,
-    "classic_corrections": 1,
-    "references_contextually_checked": 48,
-    "whole_chapter_slots": 299,
-    "whole_chapter_reference_occurrences": 48,
-    "source_blob": "6d8948e73ea84b13294edc6c4f7b7b1e0bdf4e25",
-    "target_blob": "71b76b269199d3d02cab4f10114849a495121173",
-    "preview_blob": "81558b1573d0442e2e45a403857fd2e2121cedf3",
+    "source_words_whitespace_count": 3475,
+    "modern_corrections": 7,
+    "classic_corrections": 0,
+    "references_contextually_checked": 24,
+    "whole_chapter_slots": 216,
+    "whole_chapter_reference_occurrences": 24,
+    "source_blob": "e899ceda834fbf6b397e8274e2fbc8089dbb4f81",
+    "target_blob": "c53976585b60db81d027383ac1eb12b76fe112c7",
+    "preview_blob": "8b08f9d8d82436948b0bdaa47d4e845faf667bdf",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.37-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.38-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
       "chapter": "Gen.38",
-      "slot": 1,
-      "phase": "contextual review",
-      "note": "Continue recovery cohort 004."
+      "slot": 216,
+      "phase": "cohort verification",
+      "note": "All 12 chapter comparisons complete; verify recovery cohort 004 remotely before moving to Gen.39."
     }
   },
   "active_recovery_cohort": "recovery-004"
