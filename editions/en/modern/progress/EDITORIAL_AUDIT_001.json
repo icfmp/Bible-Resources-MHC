@@ -46,7 +46,7 @@
         "range": "Gen.39–Exod.2",
         "chapters": 14,
         "source_words": 59213,
-        "editorial_status": "same-editor contextual comparison in progress"
+        "editorial_status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending"
       },
       {
         "cohort": 6,
@@ -235,10 +235,10 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Exod.2",
-    "slot": 327,
-    "phase": "cohort verification",
-    "note": "All 14 chapter comparisons complete; remote verification before cohort 006."
+    "chapter": "Exod.3",
+    "slot": 1,
+    "phase": "next cohort preparation",
+    "note": "Prepare recovery cohort 006 (Exod.3–15, 59,576 pinned source words) using pinned rule. Cohort 005 independent acceptance pending."
   },
   "publication": false,
   "recovery_checkpoint": {
@@ -262,11 +262,14 @@
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Exod.2",
-      "slot": 327,
-      "phase": "cohort verification",
-      "note": "All 14 chapter comparisons complete; remote verification before cohort 006."
-    }
+      "chapter": "Exod.3",
+      "slot": 1,
+      "phase": "next cohort preparation",
+      "note": "Prepare recovery cohort 006 (Exod.3–15, 59,576 pinned source words) using pinned rule. Cohort 005 independent acceptance pending."
+    },
+    "cohort": "recovery-005",
+    "cohort_status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending",
+    "verification_receipt": "editions/en/modern/progress/recovery-005-verification.json"
   },
   "active_recovery_cohort": "recovery-005"
 }
