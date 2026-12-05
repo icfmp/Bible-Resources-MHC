@@ -1,0 +1,410 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.20",
+  "scope": "Entire Genesis 20",
+  "reviewed_slot_range": [
+    1,
+    231
+  ],
+  "source_words_whitespace_count": 3405,
+  "source_blob": "02e8d1c9699f0c1afc5d47ea5a02129b2b367647",
+  "previous_modern_blob": "4ca2199099debe27fd7918dde48588b23204471d",
+  "modern_blob": "48882966dcdbb14f3c037b9fbab889fc71c4f6f3",
+  "previous_preview_blob": "8a832262b0006d70faa7ca8a6310c95fe8f13186",
+  "preview_blob": "c1a0bf21b1a76d7990c5f41c36e0b593f5c3ba8c",
+  "method": "Contiguous paired comparison; preserve author's interpretation of equivocation, restraining grace, restitution, and conjectures concerning Abraham and Sarah.",
+  "changes": [
+    {
+      "slot": 32,
+      "before": "an ambiguous statement bordering on a lie",
+      "after": "a deliberately equivocal statement bordering on a lie",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 32,
+      "before": "ruin human conversation",
+      "after": "undermine human communication",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 32,
+      "before": "the folly of the suspicion that led him into it",
+      "after": "the folly of the suggestion that led him into it",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 34,
+      "before": "pregnant with the promised offspring",
+      "after": "pregnant with the promised seed",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 38,
+      "before": "One person's sin often occasions another's.",
+      "after": "One person's sin often gives occasion for another's.",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 74,
+      "before": "God's saying so of a man makes him so",
+      "after": "God's pronouncing a man dead makes him so",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 104,
+      "before": "for whom God particularly concerns himself",
+      "after": "for whom God has a special concern",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 106,
+      "before": "obliged in justice",
+      "after": "bound in justice",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 141,
+      "before": "He calls the sin he now finds himself to have been in danger of committing a great sin.",
+      "after": "He describes as a great sin the sin he now realizes he was in danger of committing.",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 143,
+      "before": "Ambiguous speech and concealment",
+      "after": "Deliberate equivocation and deception",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 156,
+      "before": "denominational name",
+      "after": "party name",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 156,
+      "before": "very injurious to both Christ and Christians",
+      "after": "a great injustice to both Christ and Christians",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 172,
+      "before": "when they first became travelers",
+      "after": "when they first became sojourners",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 205,
+      "before": "seeking to encourage him to stay by giving him royal gifts",
+      "after": "seeking to encourage him to stay, for he gives him royal gifts",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 213,
+      "before": "either as compensation for the wrong he had attempted to do in taking her into his house (when",
+      "after": "either as compensation for the wrong he had attempted to do in taking her into his house: when",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 215,
+      "before": "), or to obtain Abraham's prayers for him.",
+      "after": ". Or he did so to secure Abraham's prayers for him.",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 217,
+      "before": "those who have a relationship with heaven",
+      "after": "those who have an interest in heaven",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 231,
+      "before": "The prayers of good people may be a kindness to great people",
+      "after": "The prayers of godly people may be a kindness to people of high standing",
+      "reason": "Contextual modernization preserving authorial meaning"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_020_TRANSCRIPTION_001.json",
+      "slot": 97
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 76,
+      "reading": "v. 6",
+      "status": "1828 witness reads v.4,5; likely historical citation difference; retain baseline pending collation."
+    },
+    {
+      "slot": 205,
+      "reading": "courting his stay because he gives him his royal gifts",
+      "status": "1828 transcription of printed page 153 supplies 'because he saw that God was with him, v. 15' before separate gift item. CCEL-derived texts have baseline conflation. Potential lost phrase, numbering and reference; do not reconstruct silently; require exact edition collation and structural repair decision.",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/153",
+        "https://www.biblehub.com/commentaries/mhcw/genesis/20.htm"
+      ]
+    },
+    {
+      "slot": 176,
+      "reading": "It may, for aught I know, be suggested",
+      "status": "Retain author's conjecture and qualification."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Gen.20.1-Gen.20.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3",
+        "destination": "Gen.20.3"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 4-6",
+        "destination": "Gen.20.4-Gen.20.6"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 7",
+        "destination": "Gen.20.7"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 8-10",
+        "destination": "Gen.20.8-Gen.20.10"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 11-13",
+        "destination": "Gen.20.11-Gen.20.13"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 14-16",
+        "destination": "Gen.20.14-Gen.20.16"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 17, 18",
+        "destination": "Gen.20.17-Gen.20.18"
+      },
+      {
+        "slot": 29,
+        "label": "v. 1",
+        "destination": "Gen.20.1"
+      },
+      {
+        "slot": 31,
+        "label": "ch. xii. 13",
+        "destination": "Gen.12.13"
+      },
+      {
+        "slot": 33,
+        "label": "Jer. iii. 22",
+        "destination": "Jer.3.22"
+      },
+      {
+        "slot": 35,
+        "label": "Judg. xiii. 4",
+        "destination": "Judg.13.4"
+      },
+      {
+        "slot": 66,
+        "label": "Ps. cv. 14, 15",
+        "destination": "Ps.105.14-Ps.105.15"
+      },
+      {
+        "slot": 69,
+        "label": "v. 3",
+        "destination": "Gen.20.3"
+      },
+      {
+        "slot": 76,
+        "label": "v. 6",
+        "destination": "Gen.20.6"
+      },
+      {
+        "slot": 78,
+        "label": "1 John iii. 21",
+        "destination": "1John.3.21"
+      },
+      {
+        "slot": 80,
+        "label": "ch. xviii. 23",
+        "destination": "Gen.18.23"
+      },
+      {
+        "slot": 83,
+        "label": "v. 4",
+        "destination": "Gen.20.4"
+      },
+      {
+        "slot": 88,
+        "label": "v. 6",
+        "destination": "Gen.20.6"
+      },
+      {
+        "slot": 93,
+        "label": "1 Sam. xxv. 32, 33",
+        "destination": "1Sam.25.32-1Sam.25.33"
+      },
+      {
+        "slot": 99,
+        "label": "v. 7",
+        "destination": "Gen.20.7"
+      },
+      {
+        "slot": 101,
+        "label": "Lev. v. 3-5",
+        "destination": "Lev.5.3-Lev.5.5"
+      },
+      {
+        "slot": 109,
+        "label": "Col. iii. 25",
+        "destination": "Col.3.25"
+      },
+      {
+        "slot": 136,
+        "label": "v. 8",
+        "destination": "Gen.20.8"
+      },
+      {
+        "slot": 140,
+        "label": "v. 9, 10",
+        "destination": "Gen.20.9-Gen.20.10"
+      },
+      {
+        "slot": 147,
+        "label": "v. 10",
+        "destination": "Gen.20.10"
+      },
+      {
+        "slot": 151,
+        "label": "v. 11",
+        "destination": "Gen.20.11"
+      },
+      {
+        "slot": 155,
+        "label": "Ps. xxxvi. 1",
+        "destination": "Ps.36.1"
+      },
+      {
+        "slot": 157,
+        "label": "Matt. vii. 1",
+        "destination": "Matt.7.1"
+      },
+      {
+        "slot": 160,
+        "label": "v. 12",
+        "destination": "Gen.20.12"
+      },
+      {
+        "slot": 164,
+        "label": "ch. xiv. 16",
+        "destination": "Gen.14.16"
+      },
+      {
+        "slot": 173,
+        "label": "v. 13",
+        "destination": "Gen.20.13"
+      },
+      {
+        "slot": 177,
+        "label": "ch. xxi. 1, 2",
+        "destination": "Gen.21.1-Gen.21.2"
+      },
+      {
+        "slot": 206,
+        "label": "v. 14",
+        "destination": "Gen.20.14"
+      },
+      {
+        "slot": 210,
+        "label": "v. 16",
+        "destination": "Gen.20.16"
+      },
+      {
+        "slot": 214,
+        "label": "Lev. vi. 5",
+        "destination": "Lev.6.5"
+      },
+      {
+        "slot": 216,
+        "label": "1 Cor. ix. 11",
+        "destination": "1Cor.9.11"
+      },
+      {
+        "slot": 222,
+        "label": "ch. xxxi. 1",
+        "destination": "Job.31.1"
+      },
+      {
+        "slot": 226,
+        "label": "v. 17, 18",
+        "destination": "Gen.20.17-Gen.20.18"
+      },
+      {
+        "slot": 228,
+        "label": "Num. xii. 13",
+        "destination": "Num.12.13"
+      },
+      {
+        "slot": 230,
+        "label": "Job xlii. 8-10",
+        "destination": "Job.42.8-Job.42.10"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 30,
+        "destination": "Heb.11.13"
+      },
+      {
+        "slot": 38,
+        "destination": "Prov.17.14"
+      },
+      {
+        "slot": 38,
+        "destination": "Eccl.10.8"
+      },
+      {
+        "slot": 65,
+        "destination": "Gen.41.1"
+      },
+      {
+        "slot": 65,
+        "destination": "Dan.2.1"
+      },
+      {
+        "slot": 137,
+        "destination": "Ps.66.16"
+      },
+      {
+        "slot": 176,
+        "destination": "Matt.10.16"
+      },
+      {
+        "slot": 213,
+        "destination": "1Sam.6.3"
+      }
+    ],
+    "action": "Preserve all 41 anchors and destinations; record candidates only."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 231,
+    "whole_chapter_reference_anchors_and_destinations": 41,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 42 blocks and 15 editorial headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

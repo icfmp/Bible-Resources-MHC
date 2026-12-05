@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "chapter": "Gen.20",
+  "source_blob": "3ac385218ddcbcb234b8a70177507f6903c08dc1",
+  "repaired_blob": "02e8d1c9699f0c1afc5d47ea5a02129b2b367647",
+  "repairs": [
+    {
+      "slot": 97,
+      "before": "not that thou art better informed",
+      "after": "now that thou art better informed",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_20"
+      ],
+      "reason": "1828 transcription confirms now, already present in modern."
+    }
+  ],
+  "verification": "Search-visible 1828 transcription; no visual facsimile or exact-edition collation. Candidate only.",
+  "publication": false
+}
