@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "recovery-004",
   "edition": "en/modern",
-  "status": "same-editor contextual comparison in progress",
+  "status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending",
   "target_source_words": 60000,
   "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
   "word_count_basis": "Pinned original source word counts for cohort boundaries; candidate corrections may change final counts. Partial reviewed words use whitespace counting, not directly interchangeable with pinned operational tokens.",
@@ -159,10 +159,10 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.38",
-    "slot": 216,
-    "phase": "cohort verification",
-    "note": "All 12 chapter comparisons complete; verify recovery cohort 004 remotely before moving to Gen.39."
+    "chapter": "Gen.39",
+    "slot": 1,
+    "phase": "next cohort preparation",
+    "note": "Prepare recovery cohort 005 using the pinned consecutive complete article rule. Cohort 004 acceptance remains pending."
   },
   "contextually_reviewed_chapters": [
     {
@@ -331,5 +331,6 @@
     "contextually_reviewed_chapters": 12,
     "accepted_chapters": 0,
     "removed_false_positive_references": 1
-  }
+  },
+  "verification_receipt": "editions/en/modern/progress/recovery-004-verification.json"
 }
