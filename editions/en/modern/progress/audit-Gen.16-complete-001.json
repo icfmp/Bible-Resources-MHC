@@ -1,0 +1,895 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.16",
+  "scope": "Entire Genesis 16",
+  "reviewed_slot_range": [
+    1,
+    322
+  ],
+  "source_words_whitespace_count": 4435,
+  "source_blob": "4dfdb57fbde150ef077a6b3eb3c033a301c8234c",
+  "previous_modern_blob": "2d5071c5b84468a757c3ec602880047f985cd2f1",
+  "modern_blob": "33c5b2bf2c054778f30ae3ff27753365d13b3fab",
+  "previous_preview_blob": "fed13167396278e80d03d18e02c6e7a0a4f21014",
+  "preview_blob": "c87109d4d335779807efd7df82d971f72f2176a7",
+  "method": "Compared every paired slot in contiguous expositions including marriage, treatment of Hagar, historical interpretations of Ishmael, covenant typology and God's providential care. Preserve author's historical opinions and qualifications; do not make them contemporary claims. Classic unchanged. Exact preview paragraph mapping.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "Hagar is the person most concerned in the story of this chapter",
+      "after": "Hagar is the central figure in the story of this chapter",
+      "reason": "Historical concerned"
+    },
+    {
+      "slot": 1,
+      "before": "bestowed upon Abram",
+      "after": "gave to Abram",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 25,
+      "before": "a disorderly desire to build up families for the more rapid population of the world and the church",
+      "after": "an improperly directed desire to build up families so that the world and the church might grow more rapidly",
+      "reason": "Clarify peopling"
+    },
+    {
+      "slot": 29,
+      "before": "the least suspected hand",
+      "after": "the person we least suspect",
+      "reason": "Clarify idiom"
+    },
+    {
+      "slot": 30,
+      "before": "The inducement to this marriage",
+      "after": "The motive for this marriage",
+      "reason": "Historical inducement"
+    },
+    {
+      "slot": 35,
+      "before": "a sharer in his considerable possessions",
+      "after": "shared in his considerable possessions",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 35,
+      "before": "Some cross or other is appointed to temper our great enjoyments.",
+      "after": "Some cross or other is appointed to temper our greatest earthly enjoyments.",
+      "reason": "Clarify alloy metaphor"
+    },
+    {
+      "slot": 35,
+      "before": "God acts in this as it has pleased him.",
+      "after": "In this God acts as he sees fit.",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 42,
+      "before": "as an affliction of his appointing",
+      "after": "as an affliction he has appointed",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 43,
+      "before": "She used this as an argument to persuade Abram to marry his servant, and by it he was prevailed upon to do so.",
+      "after": "She used this argument to persuade Abram to marry his servant, and it persuaded him to do so.",
+      "reason": "Historical prevailed"
+    },
+    {
+      "slot": 43,
+      "before": "to seize an expected mercy",
+      "after": "to grasp prematurely at a blessing we expect",
+      "reason": "Clarify catch at"
+    },
+    {
+      "slot": 45,
+      "before": "the promised offspring upon whom the covenant would be bestowed",
+      "after": "the promised seed to whom the covenant would pass",
+      "reason": "Preserve covenant and inheritance language"
+    },
+    {
+      "slot": 45,
+      "before": "foul temptations may have very fair pretexts and be disguised by what is very plausible",
+      "after": "wicked temptations may have very attractive pretexts and be disguised by plausible arguments",
+      "reason": "Historical fair"
+    },
+    {
+      "slot": 45,
+      "before": "Worldly wisdom not only anticipates God's time of mercy but takes us out of God's way.",
+      "after": "Fleshly wisdom not only tries to bring forward God's appointed time for mercy but also leads us out of God's way.",
+      "reason": "Preserve fleshly and temporal meaning"
+    },
+    {
+      "slot": 45,
+      "before": "This would be happily prevented",
+      "after": "This could be avoided with good results",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 54,
+      "before": "between me and you",
+      "after": "between you and me",
+      "reason": "Natural word order"
+    },
+    {
+      "slot": 59,
+      "before": "When we do not do well",
+      "after": "When we fail to do what is right",
+      "reason": "Clarify biblical allusion"
+    },
+    {
+      "slot": 62,
+      "before": "perhaps reproaches her with her barrenness, insults her to make her miserable",
+      "after": "perhaps reproaches her for her barrenness and taunts her to provoke her",
+      "reason": "Historical fret"
+    },
+    {
+      "slot": 64,
+      "before": "bringing forth an heir to Abram, to that good land, and to the promise",
+      "after": "bearing Abram an heir to that good land and to the promise",
+      "reason": "Clarify inheritance"
+    },
+    {
+      "slot": 68,
+      "before": "It is a hard thing to bear honor properly.",
+      "after": "It is difficult to handle honor well.",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 68,
+      "before": "the stone will return upon him who rolls it",
+      "after": "the stone will roll back upon the one who rolls it",
+      "reason": "Preserve Prov 26:27 echo"
+    },
+    {
+      "slot": 69,
+      "before": "Abram is loudly reproached and cannot be at ease while Sarai is angry.",
+      "after": "Abram is subjected to loud complaints and cannot be at ease while Sarai is in a bad temper.",
+      "reason": "Preserve distinction"
+    },
+    {
+      "slot": 77,
+      "before": "passionate people",
+      "after": "people ruled by anger",
+      "reason": "Historical passionate"
+    },
+    {
+      "slot": 81,
+      "before": "Rash and bold appeals for judgment",
+      "after": "Rash and bold invocations of God's judgment",
+      "reason": "Preserve imprecations"
+    },
+    {
+      "slot": 84,
+      "before": "the matter of the female servant",
+      "after": "the matter concerning the servant",
+      "reason": "Natural wording"
+    },
+    {
+      "slot": 86,
+      "before": "he would not encourage or protect her in anything disrespectful to Sarai",
+      "after": "he would not support or protect her in any conduct disrespectful to Sarai",
+      "reason": "Clarify countenance"
+    },
+    {
+      "slot": 92,
+      "before": "making her serve with severity",
+      "after": "making her work under severe conditions",
+      "reason": "Clarify rigor"
+    },
+    {
+      "slot": 97,
+      "before": "entirely deserted her service",
+      "after": "abandoned her duties altogether",
+      "reason": "Historical service"
+    },
+    {
+      "slot": 118,
+      "before": "out of her place, out of the path of duty",
+      "after": "away from her proper place and off the path of duty",
+      "reason": "Natural wording"
+    },
+    {
+      "slot": 118,
+      "before": "glad of clear water to refresh herself with",
+      "after": "glad to find clear water to refresh herself",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 128,
+      "before": "our place and relationships",
+      "after": "our position and responsibilities toward others",
+      "reason": "Historical relation"
+    },
+    {
+      "slot": 131,
+      "before": "appropriate and very relevant.",
+      "after": "appropriate and very relevant. “",
+      "reason": "Restore opening quote"
+    },
+    {
+      "slot": 133,
+      "before": " “Consider that you are",
+      "after": " Consider that you are",
+      "reason": "Continuous quotation"
+    },
+    {
+      "slot": 133,
+      "before": "upon every slight inducement",
+      "after": "for the slightest reason",
+      "reason": "Historical inducement"
+    },
+    {
+      "slot": 133,
+      "before": "ought to consider this.\n\n",
+      "after": "ought to consider this.\n\n“",
+      "reason": "Restore opening quote of second question"
+    },
+    {
+      "slot": 135,
+      "before": " “You are running into sin",
+      "after": " You are running into sin",
+      "reason": "Continuous quotation"
+    },
+    {
+      "slot": 138,
+      "before": "where they have fallen from,",
+      "after": "from where they have fallen,",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 140,
+      "before": "where they are falling to.",
+      "after": "where they are falling.",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 152,
+      "before": "to take improper courses",
+      "after": "to take a wrong course of action",
+      "reason": "Clarify irregular courses"
+    },
+    {
+      "slot": 152,
+      "before": "become accessories to their sins",
+      "after": "share responsibility for their sins",
+      "reason": "Historical accessory"
+    },
+    {
+      "slot": 153,
+      "before": "compassionate counsel:",
+      "after": "compassionate counsel: “",
+      "reason": "Restore opening quote"
+    },
+    {
+      "slot": 156,
+      "before": ". “Go home",
+      "after": ". Go home",
+      "reason": "Continuous quotation"
+    },
+    {
+      "slot": 156,
+      "before": "He makes no question that she would be welcome",
+      "after": "He has no doubt that she would be welcomed",
+      "reason": "Historical makes no question"
+    },
+    {
+      "slot": 156,
+      "before": "must hasten their return and reformation",
+      "after": "must return and reform their conduct without delay",
+      "reason": "Clarify reformation"
+    },
+    {
+      "slot": 163,
+      "before": "your offspring exceedingly, so that they will not be numbered for multitude",
+      "after": "your seed exceedingly, so that they will be too numerous to count",
+      "reason": "Preserve seed and modernize idiom"
+    },
+    {
+      "slot": 186,
+      "before": "her offspring",
+      "after": "her seed",
+      "reason": "Preserve covenant motif"
+    },
+    {
+      "slot": 186,
+      "before": "God will meet with mercy those who are returning to their duty",
+      "after": "God will meet those returning to their duty with mercy",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 192,
+      "before": "under the particular notice and care",
+      "after": "under the particular watch and care",
+      "reason": "Clarify cognizance"
+    },
+    {
+      "slot": 192,
+      "before": "and that of a",
+      "after": "and assures her it will be a",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 198,
+      "before": "similar help in similar difficulties",
+      "after": "similar help in similar circumstances of need",
+      "reason": "Clarify exigencies"
+    },
+    {
+      "slot": 203,
+      "before": "in a day of affliction",
+      "after": "in a time of affliction",
+      "reason": "Natural wording"
+    },
+    {
+      "slot": 209,
+      "before": "numerous offspring",
+      "after": "numerous descendants",
+      "reason": "Natural collective noun"
+    },
+    {
+      "slot": 212,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 214,
+      "before": "multiply them",
+      "after": "multiply it",
+      "reason": "Preserve collective Hebrew gloss"
+    },
+    {
+      "slot": 215,
+      "before": "multiply them in every age so as to perpetuate them",
+      "after": "multiply it in every age so as to perpetuate it",
+      "reason": "Preserve collective seed"
+    },
+    {
+      "slot": 215,
+      "before": "the Turks of the present day",
+      "after": "the Turks of Henry's own day",
+      "reason": "Clarify historical time without asserting genealogy as fact"
+    },
+    {
+      "slot": 216,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 218,
+      "before": "outward common blessings",
+      "after": "common outward blessings",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 218,
+      "before": "Many are multiplied who are not sanctified.",
+      "after": "Many increase in number without being sanctified.",
+      "reason": "Clarify contrast"
+    },
+    {
+      "slot": 222,
+      "before": "living at large",
+      "after": "living without restraint",
+      "reason": "Historical at large"
+    },
+    {
+      "slot": 222,
+      "before": "impatient of service and restraint",
+      "after": "unwilling to endure service or restraint",
+      "reason": "Clarify impatient"
+    },
+    {
+      "slot": 222,
+      "before": "It is grace that reclaims people",
+      "after": "It is grace that restores people",
+      "reason": "Historical reclaims"
+    },
+    {
+      "slot": 228,
+      "before": "repaid in their own coin",
+      "after": "treated in the same way",
+      "reason": "Contemporary idiom"
+    },
+    {
+      "slot": 230,
+      "before": "will be able to hold his own against them",
+      "after": "will be able to stand his ground against them",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 239,
+      "before": "Observe in what she said the following.",
+      "after": "Notice the following in what she said.",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 244,
+      "before": "This would be his name to her forever, and his memorial by which she would know him and remember him while she lived:",
+      "after": "This was to be his name to her forever, and the memorial by which she would know and remember him throughout her life:",
+      "reason": "Preserve obligation in should"
+    },
+    {
+      "slot": 250,
+      "before": "with application to ourselves",
+      "after": "as applying to ourselves",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 254,
+      "before": "A believing regard for God as a God who sees us",
+      "after": "Regarding God with faith as a God who sees us",
+      "reason": "Clarify believing regard"
+    },
+    {
+      "slot": 258,
+      "before": "my secret movements toward you",
+      "after": "the secret stirrings of my heart toward you",
+      "reason": "Historical motions"
+    },
+    {
+      "slot": 260,
+      "before": "stir us to duty",
+      "after": "spur us to do our duty",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 262,
+      "before": "God's favor to her:",
+      "after": "God's favor to her: “",
+      "reason": "Opening quotation"
+    },
+    {
+      "slot": 266,
+      "before": "of him who sees me? So it might be read",
+      "after": "of him who sees me?” So it might be read",
+      "reason": "Closing quotation"
+    },
+    {
+      "slot": 281,
+      "before": "has an eye of favor toward them",
+      "after": "looks on them with favor",
+      "reason": "Clarify metaphor"
+    },
+    {
+      "slot": 281,
+      "before": "The relationship is maintained by the eye.",
+      "after": "This communion is maintained by the eye.",
+      "reason": "Preserve intercourse meaning"
+    },
+    {
+      "slot": 291,
+      "before": "as a penitent reflection:",
+      "after": "as a penitent reflection: “",
+      "reason": "Opening quotation"
+    },
+    {
+      "slot": 295,
+      "before": " “No, I was",
+      "after": " No, I was",
+      "reason": "Continuous quote"
+    },
+    {
+      "slot": 295,
+      "before": "as careless and unmindful of him as ever I used to be",
+      "after": "as careless and forgetful of him as I had ever been",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 295,
+      "before": "God often anticipates us with his favors",
+      "after": "God often grants us his favors before we seek him",
+      "reason": "Clarify anticipates"
+    },
+    {
+      "slot": 303,
+      "before": "manifested the special notice and care he took of",
+      "after": "showed the special attention and care he gave to",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 303,
+      "before": "are to be held in everlasting remembrance by us",
+      "after": "are to be remembered by us forever",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 322,
+      "before": "The carnal offspring in the church are brought forth sooner than the spiritual.",
+      "after": "The carnal seed in the church is brought forth sooner than the spiritual seed.",
+      "reason": "Preserve contrast and Galatians motif"
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 2,
+      "reading": "ch. xiv. 16",
+      "destination": "Gen.14.16",
+      "probable_intended_destination": "Gen.12.16",
+      "status": "Context plainly points to Pharaoh's gifts in Gen.12:16. CCEL-derived transcriptions preserve xiv.16; distinguish historical citation error from incorrect hyperlink encoding. Preserve label and destination pending editorial decision and exact edition collation.",
+      "witnesses": [
+        "https://www.biblesnet.com/matthew_henry_commentary/MHC01016.HTM",
+        "https://www.netministries.org/resources/resource-ot-genesis/16/mhc"
+      ]
+    },
+    {
+      "slot": 215,
+      "reading": "It is supposed that the Turks at this day descend from Ishmael",
+      "status": "Historical conjecture, not verified genealogy; retain uncertainty and clarify Henry's own time in modern edition."
+    },
+    {
+      "slot": 246,
+      "reading": "a seeing God, and all-seeing God",
+      "status": "Shared in searchable CCEL-related transcriptions. Preserve classic, modern grammar already adjusted.",
+      "witness": "https://www.biblesnet.com/matthew_henry_commentary/MHC01016.HTM"
+    },
+    {
+      "slot": 295,
+      "reading": "I was a careless",
+      "status": "Shared in searchable CCEL-related transcriptions. Preserve classic pending exact-edition collation; modern grammar already adjusted.",
+      "witness": "https://www.biblegateway.com/resources/matthew-henry/Gen.16.10-Gen.16.14"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ch. xiv. 16",
+        "destination": "Gen.14.16"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1-3",
+        "destination": "Gen.16.1-Gen.16.3"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 4-6",
+        "destination": "Gen.16.4-Gen.16.6"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 7-14",
+        "destination": "Gen.16.7-Gen.16.14"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 15, 16",
+        "destination": "Gen.16.15-Gen.16.16"
+      },
+      {
+        "slot": 28,
+        "label": "v. 2",
+        "destination": "Gen.16.2"
+      },
+      {
+        "slot": 34,
+        "label": "ch. xii. 14",
+        "destination": "Gen.12.14"
+      },
+      {
+        "slot": 39,
+        "label": "ch. xxxiii. 5",
+        "destination": "Gen.33.5"
+      },
+      {
+        "slot": 41,
+        "label": "ch. xxx. 2",
+        "destination": "Gen.30.2"
+      },
+      {
+        "slot": 61,
+        "label": "v. 4",
+        "destination": "Gen.16.4"
+      },
+      {
+        "slot": 63,
+        "label": "1 Sam. i. 6",
+        "destination": "1Sam.1.6"
+      },
+      {
+        "slot": 65,
+        "label": "Prov. xxix. 21",
+        "destination": "Prov.29.21"
+      },
+      {
+        "slot": 67,
+        "label": "xxx. 21-23",
+        "destination": "Prov.30.21-Prov.30.23"
+      },
+      {
+        "slot": 70,
+        "label": "v. 5",
+        "destination": "Gen.16.5"
+      },
+      {
+        "slot": 83,
+        "label": "v. 6",
+        "destination": "Gen.16.6"
+      },
+      {
+        "slot": 89,
+        "label": "Prov. xv. 1",
+        "destination": "Prov.15.1"
+      },
+      {
+        "slot": 94,
+        "label": "Job xxxi. 15",
+        "destination": "Job.31.15"
+      },
+      {
+        "slot": 102,
+        "label": "1 Pet. ii. 20",
+        "destination": "1Pet.2.20"
+      },
+      {
+        "slot": 114,
+        "label": "Heb. ii. 5",
+        "destination": "Heb.2.5"
+      },
+      {
+        "slot": 117,
+        "label": "v. 7",
+        "destination": "Gen.16.7"
+      },
+      {
+        "slot": 119,
+        "label": "Hos. ii. 14",
+        "destination": "Hos.2.14"
+      },
+      {
+        "slot": 122,
+        "label": "v. 8",
+        "destination": "Gen.16.8"
+      },
+      {
+        "slot": 129,
+        "label": "Eccl. x. 4",
+        "destination": "Eccl.10.4"
+      },
+      {
+        "slot": 136,
+        "label": "Deut. viii. 15",
+        "destination": "Deut.8.15"
+      },
+      {
+        "slot": 142,
+        "label": "Jer. ii. 18",
+        "destination": "Jer.2.18"
+      },
+      {
+        "slot": 146,
+        "label": "John vi. 68",
+        "destination": "John.6.68"
+      },
+      {
+        "slot": 155,
+        "label": "v. 9",
+        "destination": "Gen.16.9"
+      },
+      {
+        "slot": 183,
+        "label": "v. 9",
+        "destination": "Gen.16.9"
+      },
+      {
+        "slot": 188,
+        "label": "Ps. xxxii. 5",
+        "destination": "Ps.32.5"
+      },
+      {
+        "slot": 199,
+        "label": "Ps. x. 17",
+        "destination": "Ps.10.17"
+      },
+      {
+        "slot": 202,
+        "label": "v. 11",
+        "destination": "Gen.16.11"
+      },
+      {
+        "slot": 206,
+        "label": "Deut. xxvi. 7",
+        "destination": "Deut.26.7"
+      },
+      {
+        "slot": 208,
+        "label": "Ps. xxxi. 22",
+        "destination": "Ps.31.22"
+      },
+      {
+        "slot": 210,
+        "label": "v. 10",
+        "destination": "Gen.16.10"
+      },
+      {
+        "slot": 217,
+        "label": "ch. xiii. 16",
+        "destination": "Gen.13.16"
+      },
+      {
+        "slot": 219,
+        "label": "v. 12",
+        "destination": "Gen.16.12"
+      },
+      {
+        "slot": 231,
+        "label": "ch. xxv. 18",
+        "destination": "Gen.25.18"
+      },
+      {
+        "slot": 238,
+        "label": "v. 13, 14",
+        "destination": "Gen.16.13-Gen.16.14"
+      },
+      {
+        "slot": 251,
+        "label": "Ps. cxxxix. 1",
+        "destination": "Ps.139.1"
+      },
+      {
+        "slot": 259,
+        "label": "Ps. xliv. 20, 21",
+        "destination": "Ps.44.20-Ps.44.21"
+      },
+      {
+        "slot": 267,
+        "label": "Exod. xxxiii. 23",
+        "destination": "Exod.33.23"
+      },
+      {
+        "slot": 272,
+        "label": "1 Cor. xiii. 12",
+        "destination": "1Cor.13.12"
+      },
+      {
+        "slot": 274,
+        "label": "Judg. vi. 21, 22",
+        "destination": "Judg.6.21-Judg.6.22"
+      },
+      {
+        "slot": 276,
+        "label": "xiii. 21",
+        "destination": "Judg.13.21"
+      },
+      {
+        "slot": 278,
+        "label": "Luke xxiv. 31, 32",
+        "destination": "Luke.24.31-Luke.24.32"
+      },
+      {
+        "slot": 282,
+        "label": "2 Sam. vii. 18",
+        "destination": "2Sam.7.18"
+      },
+      {
+        "slot": 290,
+        "label": "John xiv. 22",
+        "destination": "John.14.22"
+      },
+      {
+        "slot": 296,
+        "label": "Isa. lxv. 1",
+        "destination": "Isa.65.1"
+      },
+      {
+        "slot": 300,
+        "label": "v. 14",
+        "destination": "Gen.16.14"
+      },
+      {
+        "slot": 316,
+        "label": "Gal. iv. 23",
+        "destination": "Gal.4.23"
+      },
+      {
+        "slot": 318,
+        "label": "v. 25",
+        "destination": "Gal.4.25"
+      },
+      {
+        "slot": 321,
+        "label": "Matt. iii. 9",
+        "destination": "Matt.3.9"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 24,
+        "destination": "Matt.19.8"
+      },
+      {
+        "slot": 42,
+        "destination": "2Kgs.6.33"
+      },
+      {
+        "slot": 44,
+        "destination": "Isa.28.16"
+      },
+      {
+        "slot": 46,
+        "destination": "Gal.5.8"
+      },
+      {
+        "slot": 59,
+        "destination": "Gen.4.7"
+      },
+      {
+        "slot": 68,
+        "destination": "Prov.26.27"
+      },
+      {
+        "slot": 76,
+        "destination": "Job.2.10"
+      },
+      {
+        "slot": 87,
+        "destination": "Eccl.10.4"
+      },
+      {
+        "slot": 92,
+        "destination": "Eph.6.9"
+      },
+      {
+        "slot": 97,
+        "destination": "1Sam.19.10"
+      },
+      {
+        "slot": 112,
+        "destination": "Gal.4.24"
+      },
+      {
+        "slot": 113,
+        "destination": "Acts.7.53"
+      },
+      {
+        "slot": 118,
+        "destination": "Heb.11.16"
+      },
+      {
+        "slot": 138,
+        "destination": "Rev.2.5"
+      },
+      {
+        "slot": 196,
+        "destination": "1Tim.2.15"
+      },
+      {
+        "slot": 222,
+        "destination": "Job.11.12"
+      },
+      {
+        "slot": 255,
+        "destination": "Luke.15.18"
+      },
+      {
+        "slot": 257,
+        "destination": "Ps.51.4"
+      },
+      {
+        "slot": 303,
+        "destination": "Ps.66.16"
+      },
+      {
+        "slot": 322,
+        "destination": "2Tim.3.5"
+      }
+    ],
+    "action": "Preserve all 52 original anchors and destinations; flag probable authorial citation error at slot 2. Unlinked quotation/allusion candidates recorded only."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 322,
+    "whole_chapter_reference_anchors_and_destinations": 52,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact paragraph mapping; all 20 editorial headings retained. Repository renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
