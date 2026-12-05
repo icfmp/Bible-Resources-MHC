@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "edition": "en/modern",
+  "status": "same-editor contextual comparison in progress",
+  "target_source_words": 60000,
+  "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
+  "word_count_basis": "Pinned original source word counts for cohort boundaries; candidate corrections may change final counts. Partial reviewed words use whitespace counting, not directly interchangeable with pinned operational tokens.",
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete chapter articles in canonical order until the cumulative source-word count reaches or exceeds 60,000; remove the last article to stay strictly below 60,000. If the first article itself exceeds 60,000, process it alone. Do not divide any article into multiple cohorts. Technical processing groups are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Gen.27",
+        "words": 6678,
+        "slots": 448,
+        "paragraphs": 27,
+        "references": 68,
+        "markdown_sha256": "f234a71052cb04e847c3171306a46b9b2044b0d55e56a155ec9cec8b8ab063ed"
+      },
+      {
+        "chapter": "Gen.28",
+        "words": 5421,
+        "slots": 301,
+        "paragraphs": 24,
+        "references": 61,
+        "markdown_sha256": "9ce259e81791f1c3ca9f781554a6eec0fa0b156f305cddaf1026c1ad44541048"
+      },
+      {
+        "chapter": "Gen.29",
+        "words": 4009,
+        "slots": 300,
+        "paragraphs": 12,
+        "references": 49,
+        "markdown_sha256": "62667179f913b1a9bdde62c056db228289bb2f252573ed949dd64978a7b3ad5d"
+      },
+      {
+        "chapter": "Gen.30",
+        "words": 5431,
+        "slots": 353,
+        "paragraphs": 21,
+        "references": 52,
+        "markdown_sha256": "50b8dfd6fd29c9e351839e995811cec333cf58f1c62b07a8dd9e71f08c9adb95"
+      },
+      {
+        "chapter": "Gen.31",
+        "words": 7033,
+        "slots": 464,
+        "paragraphs": 34,
+        "references": 72,
+        "markdown_sha256": "40e373ee17d9da487e35006193c1da295e2eb7ae02fadbc139f1a8b7ae511b96"
+      },
+      {
+        "chapter": "Gen.32",
+        "words": 6511,
+        "slots": 413,
+        "paragraphs": 26,
+        "references": 66,
+        "markdown_sha256": "01db462cc8d07293586d1562d45e69d8d0a8da8a67d1b96118f0a412f9cea921"
+      },
+      {
+        "chapter": "Gen.33",
+        "words": 3556,
+        "slots": 202,
+        "paragraphs": 17,
+        "references": 38,
+        "markdown_sha256": "aeb786d99d3ed77a4257d4dbe54c4e16f82cc460cd4d3a04c4b1c4f0a219d87b"
+      },
+      {
+        "chapter": "Gen.34",
+        "words": 4112,
+        "slots": 207,
+        "paragraphs": 16,
+        "references": 26,
+        "markdown_sha256": "a6ead3c862de686feace4b2d5d51664f531698a43c2fa07124dfcacc6b312221"
+      },
+      {
+        "chapter": "Gen.35",
+        "words": 4465,
+        "slots": 317,
+        "paragraphs": 16,
+        "references": 56,
+        "markdown_sha256": "03643bfc4b9d89a23343f6dd9a941537c9a4c594ebe342d73be8ab4d7d72e5e8"
+      },
+      {
+        "chapter": "Gen.36",
+        "words": 2694,
+        "slots": 274,
+        "paragraphs": 9,
+        "references": 32,
+        "markdown_sha256": "a2630a988fbb9b7b022b11ef3bd7e57b562f10e3b5844d3ce407e5f03fc07a8c"
+      },
+      {
+        "chapter": "Gen.37",
+        "words": 5151,
+        "slots": 299,
+        "paragraphs": 16,
+        "references": 48,
+        "markdown_sha256": "eebdb59976e5f4955c6ee94a2d049e9ec4c8cc4fd76476461bdccf2615793ced"
+      },
+      {
+        "chapter": "Gen.38",
+        "words": 3442,
+        "slots": 216,
+        "paragraphs": 12,
+        "references": 24,
+        "markdown_sha256": "2bd1d00be92f2ed01235007bd1609dc95c76e8c201b057f31af0866e97f2ddef"
+      }
+    ],
+    "source_words": 58503,
+    "slots": 3794,
+    "paragraphs": 230,
+    "references": 592,
+    "first_excluded_article": {
+      "chapter": "Gen.39",
+      "words": 3844,
+      "slots": 240,
+      "paragraphs": 20,
+      "references": 38,
+      "markdown_sha256": "1f25eed77c53b5f67b84821eb8523a52655dafe2e75e447a84c50539ff59ff75"
+    },
+    "next_cohort_start": "Gen.39"
+  },
+  "base_audit_commit": "eaa55266bee899069fdf501d9f186668406bb2e9",
+  "partial_checkpoint": null,
+  "completed_chapters": [],
+  "requirements": [
+    "Review full contiguous paragraphs for faithful, idiomatic contemporary English, not lexical substitutions; preserve authorial content and theology.",
+    "Verify suspected source defects with historical witnesses; record exact source repair first; distinguish textual corroboration from raster verification and keep unresolved variants open.",
+    "Compare complete revised units against repaired classic source; review explicit references, meaningful headings and readable paragraphs; retain reference candidates separately.",
+    "Retain reproducible evidence, structural checks and checkpoint receipts; do not mark a chapter or cohort accepted while gates are outstanding.",
+    "Rebuild and validate corrected clean OSIS baseline and repin downstream inputs before integration; no publication."
+  ],
+  "publication": false,
+  "next": {
+    "chapter": "Gen.27",
+    "slot": 1,
+    "phase": "contextual review",
+    "note": "Start full recovery cohort 004; no partial checkpoint may be marked accepted."
+  },
+  "contextually_reviewed_chapters": [],
+  "recovery_totals": {
+    "source_words_whitespace_count": 0,
+    "modern_corrections": 0,
+    "classic_corrections": 0,
+    "references_contextually_checked": 0,
+    "contextually_reviewed_chapters": 0,
+    "accepted_chapters": 0
+  }
+}

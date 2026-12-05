@@ -39,7 +39,7 @@
         "range": "Gen.27–38",
         "chapters": 12,
         "source_words": 58503,
-        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+        "editorial_status": "same-editor contextual comparison in progress"
       },
       {
         "cohort": 5,
@@ -237,39 +237,19 @@
   "next": {
     "chapter": "Gen.27",
     "slot": 1,
-    "phase": "next cohort preparation",
-    "note": "Prepare recovery cohort 004 using the pinned consecutive complete article rule. Cohort 003 acceptance remains pending."
+    "phase": "contextual review",
+    "note": "Start full recovery cohort 004; no partial checkpoint may be marked accepted."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.26",
-    "reviewed_scope": "Entire Genesis 26",
-    "reviewed_slot_range": [
-      1,
-      341
-    ],
-    "source_words_whitespace_count": 4700,
-    "modern_corrections": 14,
-    "classic_corrections": 0,
-    "references_contextually_checked": 57,
-    "whole_chapter_slots": 341,
-    "whole_chapter_reference_occurrences": 57,
-    "source_blob": "3ca46d91bce53ace0f90b92554e853b7e9ed6b99",
-    "target_blob": "eb0961b48919ce0eab9adb21c379a2d83eb28018",
-    "preview_blob": "a7c3a7ec110c8f7474ef612e813b7737959804aa",
-    "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.26-complete-001.json"
-    ],
-    "status": "contextual comparison complete; independent acceptance pending",
+    "cohort": "recovery-004",
+    "status": "prepared; no contextual comparison recorded",
     "next": {
       "chapter": "Gen.27",
       "slot": 1,
-      "phase": "next cohort preparation",
-      "note": "Prepare recovery cohort 004 using the pinned consecutive complete article rule. Cohort 003 acceptance remains pending."
-    },
-    "cohort": "recovery-003",
-    "cohort_status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending",
-    "verification_receipt": "editions/en/modern/progress/recovery-003-verification.json"
+      "phase": "contextual review",
+      "note": "Start full recovery cohort 004; no partial checkpoint may be marked accepted."
+    }
   },
-  "active_recovery_cohort": "recovery-003"
+  "active_recovery_cohort": "recovery-004"
 }
