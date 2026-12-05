@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Gen.47",
+  "source_blob": "006679aaf434b127a5e6a35ce80d1d26c20fb100",
+  "repaired_blob": "8e3c33317b679a61d33951e686905026b1c9f499",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 209,
+      "label": "ix. 4, 26",
+      "before": "Exod.9.4",
+      "after": "Exod.9.4 Exod.9.26",
+      "reason": "Explicit nonconsecutive verses in Exodus 9, both describe distinction between Israel and Egypt; use existing composite destination convention; renderer support pending."
+    }
+  ],
+  "verification": "Explicit anchor and both biblical destinations checked; no source text changes.",
+  "publication": false
+}

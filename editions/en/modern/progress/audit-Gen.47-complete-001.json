@@ -1,0 +1,478 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.47",
+  "scope": "Entire Genesis 47",
+  "reviewed_slot_range": [
+    1,
+    277
+  ],
+  "source_words_whitespace_count": 4608,
+  "source_blob": "8e3c33317b679a61d33951e686905026b1c9f499",
+  "previous_modern_blob": "278ca63e392793fdf78c2c1ae080dd2cacb4b9d5",
+  "modern_blob": "95a2066c865faed9cf1cf854875b23482c8936d8",
+  "previous_preview_blob": "1cf41673b16061e095592b5169538dad640a4e9c",
+  "preview_blob": "5f622ce5234727519115f7a4b05583946b8730f5",
+  "method": "Contiguous paired comparison of Jacob before Pharaoh, pilgrimage, famine, economic transactions and burial oath; preserve Henry's historical legal analogies, judgments and theological argument without editorial endorsement.",
+  "changes": [
+    {
+      "slot": 9,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    },
+    {
+      "slot": 48,
+      "before": "Few and troubled",
+      "after": "Few and evil",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    },
+    {
+      "slot": 68,
+      "before": "uses his influence on their behalf",
+      "after": "uses his standing with the Father on their behalf",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    },
+    {
+      "slot": 96,
+      "before": "it should always be gracious",
+      "after": "it should always be with grace",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    },
+    {
+      "slot": 136,
+      "before": "suitable food",
+      "after": "food sufficient for their needs",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    },
+    {
+      "slot": 195,
+      "before": "provides food for all living creatures",
+      "after": "provides food for all flesh",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    },
+    {
+      "slot": 223,
+      "before": "the degrading conditions of serfdom, at the mercy of the crown",
+      "after": "the degrading tenure of serfdom, at the discretion of the crown",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    },
+    {
+      "slot": 260,
+      "before": "God takes account of the weakness of his people",
+      "after": "God takes account of the condition of his people",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    },
+    {
+      "slot": 265,
+      "before": "his descendants should possess it",
+      "after": "his posterity should possess it",
+      "reason": "Contextual comparison: preserve biblical allusions, historical legal language and meaning."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_047_REFERENCE_001.json",
+      "slot": 209
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 93,
+      "reading": "Egyptian longevity",
+      "status": "Historical author's assertion retained; no modern historical endorsement."
+    },
+    {
+      "slot": 232,
+      "reading": "good bargain and justice",
+      "status": "Preserve author's economic and moral judgment, including the distinction between ruler and people's rights."
+    },
+    {
+      "slot": 234,
+      "reading": "Jewish writers say",
+      "status": "Retain explicit attribution and conjectural explanation."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-10",
+        "destination": "Gen.47.1-Gen.47.10"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 11, 12",
+        "destination": "Gen.47.11-Gen.47.12"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 27-31",
+        "destination": "Gen.47.27-Gen.47.31"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 13",
+        "destination": "Gen.47.13-Gen.47.26"
+      },
+      {
+        "slot": 58,
+        "label": "v. 1",
+        "destination": "Gen.47.1"
+      },
+      {
+        "slot": 61,
+        "label": "Matt. xx. 23",
+        "destination": "Matt.20.23"
+      },
+      {
+        "slot": 71,
+        "label": "v. 3",
+        "destination": "Gen.47.3"
+      },
+      {
+        "slot": 73,
+        "label": "ch. xlvi. 33",
+        "destination": "Gen.46.33"
+      },
+      {
+        "slot": 77,
+        "label": "v. 4",
+        "destination": "Gen.47.4"
+      },
+      {
+        "slot": 80,
+        "label": "v. 5, 6",
+        "destination": "Gen.47.5-Gen.47.6"
+      },
+      {
+        "slot": 84,
+        "label": "v. 7",
+        "destination": "Gen.47.7"
+      },
+      {
+        "slot": 88,
+        "label": "v. 8",
+        "destination": "Gen.47.8"
+      },
+      {
+        "slot": 90,
+        "label": "Lev. xix. 32",
+        "destination": "Lev.19.32"
+      },
+      {
+        "slot": 92,
+        "label": "Isa. iii. 5",
+        "destination": "Isa.3.5"
+      },
+      {
+        "slot": 95,
+        "label": "v. 9",
+        "destination": "Gen.47.9"
+      },
+      {
+        "slot": 99,
+        "label": "Heb. xi. 13",
+        "destination": "Heb.11.13"
+      },
+      {
+        "slot": 105,
+        "label": "Ps. xc. 12",
+        "destination": "Ps.90.12"
+      },
+      {
+        "slot": 107,
+        "label": "Ps. xxxix. 4",
+        "destination": "Ps.39.4"
+      },
+      {
+        "slot": 115,
+        "label": "Job xiv. 1",
+        "destination": "Job.14.1"
+      },
+      {
+        "slot": 120,
+        "label": "v. 7",
+        "destination": "Gen.47.7"
+      },
+      {
+        "slot": 124,
+        "label": "v. 10",
+        "destination": "Gen.47.10"
+      },
+      {
+        "slot": 126,
+        "label": "Ps. cv. 15",
+        "destination": "Ps.105.15"
+      },
+      {
+        "slot": 128,
+        "label": "Ezra vi. 10",
+        "destination": "Ezra.6.10"
+      },
+      {
+        "slot": 133,
+        "label": "v. 11",
+        "destination": "Gen.47.11"
+      },
+      {
+        "slot": 137,
+        "label": "v. 12",
+        "destination": "Gen.47.12"
+      },
+      {
+        "slot": 139,
+        "label": "Ps. xxxvii. 19",
+        "destination": "Ps.37.19"
+      },
+      {
+        "slot": 199,
+        "label": "v. 13",
+        "destination": "Gen.47.13"
+      },
+      {
+        "slot": 201,
+        "label": "v. 15",
+        "destination": "Gen.47.15"
+      },
+      {
+        "slot": 203,
+        "label": "19",
+        "destination": "Gen.47.19"
+      },
+      {
+        "slot": 205,
+        "label": "Eccl. viii. 6, 7",
+        "destination": "Eccl.8.6-Eccl.8.7"
+      },
+      {
+        "slot": 207,
+        "label": "Exod. viii. 22",
+        "destination": "Exod.8.22"
+      },
+      {
+        "slot": 209,
+        "label": "ix. 4, 26",
+        "destination": "Exod.9.4"
+      },
+      {
+        "slot": 211,
+        "label": "x. 23",
+        "destination": "Exod.10.23"
+      },
+      {
+        "slot": 213,
+        "label": "Isa. lxv. 13",
+        "destination": "Isa.65.13"
+      },
+      {
+        "slot": 217,
+        "label": "Ps. xxxiv. 10",
+        "destination": "Ps.34.10"
+      },
+      {
+        "slot": 220,
+        "label": "v. 14",
+        "destination": "Gen.47.14"
+      },
+      {
+        "slot": 222,
+        "label": "v. 17",
+        "destination": "Gen.47.17"
+      },
+      {
+        "slot": 228,
+        "label": "Lam. iv. 9",
+        "destination": "Lam.4.9"
+      },
+      {
+        "slot": 231,
+        "label": "v. 26",
+        "destination": "Gen.47.26"
+      },
+      {
+        "slot": 233,
+        "label": "v. 21",
+        "destination": "Gen.47.21"
+      },
+      {
+        "slot": 236,
+        "label": "v. 25",
+        "destination": "Gen.47.25"
+      },
+      {
+        "slot": 239,
+        "label": "v. 22",
+        "destination": "Gen.47.22"
+      },
+      {
+        "slot": 257,
+        "label": "v. 27, 28",
+        "destination": "Gen.47.27-Gen.47.28"
+      },
+      {
+        "slot": 259,
+        "label": "ch. xxxvii. 2",
+        "destination": "Gen.37.2"
+      },
+      {
+        "slot": 262,
+        "label": "v. 29",
+        "destination": "Gen.47.29"
+      },
+      {
+        "slot": 266,
+        "label": "Heb. xi. 14",
+        "destination": "Heb.11.14"
+      },
+      {
+        "slot": 268,
+        "label": "v. 29",
+        "destination": "Gen.47.29"
+      },
+      {
+        "slot": 270,
+        "label": "31",
+        "destination": "Gen.47.31"
+      },
+      {
+        "slot": 274,
+        "label": "Heb. xi. 21",
+        "destination": "Heb.11.21"
+      },
+      {
+        "slot": 276,
+        "label": "Ps. xxii. 29",
+        "destination": "Ps.22.29"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 209,
+        "label": "ix. 4, 26",
+        "before": "Exod.9.4",
+        "after": "Exod.9.4 Exod.9.26",
+        "reason": "Explicit nonconsecutive verses in Exodus 9, both describe distinction between Israel and Egypt; use existing composite destination convention; renderer support pending."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 65,
+        "destination": "Heb.2.11"
+      },
+      {
+        "slot": 76,
+        "destination": "2Thess.3.10"
+      },
+      {
+        "slot": 81,
+        "destination": "Prov.22.29"
+      },
+      {
+        "slot": 96,
+        "destination": "Col.4.6"
+      },
+      {
+        "slot": 104,
+        "destination": "2Pet.1.14"
+      },
+      {
+        "slot": 110,
+        "destination": "Ps.90.4"
+      },
+      {
+        "slot": 118,
+        "destination": "Prov.16.31"
+      },
+      {
+        "slot": 129,
+        "destination": "Matt.10.41"
+      },
+      {
+        "slot": 138,
+        "destination": "Esth.4.14"
+      },
+      {
+        "slot": 195,
+        "destination": "Jer.10.7"
+      },
+      {
+        "slot": 195,
+        "destination": "Rev.15.3"
+      },
+      {
+        "slot": 195,
+        "destination": "Ps.136.25"
+      },
+      {
+        "slot": 204,
+        "destination": "Jude.1.21"
+      },
+      {
+        "slot": 204,
+        "destination": "Isa.56.12"
+      },
+      {
+        "slot": 215,
+        "destination": "Deut.33.29"
+      },
+      {
+        "slot": 224,
+        "destination": "Job.2.4"
+      },
+      {
+        "slot": 230,
+        "destination": "Ps.103.9"
+      },
+      {
+        "slot": 232,
+        "destination": "Prov.11.14"
+      },
+      {
+        "slot": 234,
+        "destination": "Jer.48.11"
+      },
+      {
+        "slot": 241,
+        "destination": "Mic.4.5"
+      },
+      {
+        "slot": 242,
+        "destination": "1Thess.5.13"
+      },
+      {
+        "slot": 260,
+        "destination": "Ps.103.14"
+      },
+      {
+        "slot": 263,
+        "destination": "Hos.12.4"
+      },
+      {
+        "slot": 265,
+        "destination": "Heb.9.27"
+      },
+      {
+        "slot": 265,
+        "destination": "Eccl.8.8"
+      },
+      {
+        "slot": 265,
+        "destination": "Eccl.9.10"
+      }
+    ],
+    "action": "Preserve all occurrences; restore missing second explicit destination; unlinked candidates separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 277,
+    "whole_chapter_reference_anchors_and_destinations": 50,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 39 blocks; 13 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
