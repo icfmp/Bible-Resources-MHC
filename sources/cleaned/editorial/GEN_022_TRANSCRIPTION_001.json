@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "chapter": "Gen.22",
+  "source_blob": "c8ddcc17ba271a2de6ca917b31961f33b0705723",
+  "repaired_blob": "1808f986bea8b70a0b9c069b0c23f914d75ad74a",
+  "repairs": [
+    {
+      "slot": 118,
+      "before": "of if he had died",
+      "after": "or if he had died",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/159"
+      ],
+      "reason": "Historical page transcription confirms conjunction."
+    },
+    {
+      "slot": 222,
+      "before": "being willing of serve",
+      "after": "being willing to serve",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/160",
+        "https://www.ccel.org/h/henry/mhc2/MHC01022.HTM"
+      ],
+      "reason": "Historical witness and CCEL confirm infinitive."
+    }
+  ],
+  "verification": "Search-indexed historical page transcriptions; direct raster/exact-edition collation remains pending.",
+  "publication": false
+}

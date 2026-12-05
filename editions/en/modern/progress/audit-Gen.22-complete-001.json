@@ -1,0 +1,557 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.22",
+  "scope": "Entire Genesis 22",
+  "reviewed_slot_range": [
+    1,
+    324
+  ],
+  "source_words_whitespace_count": 5307,
+  "source_blob": "1808f986bea8b70a0b9c069b0c23f914d75ad74a",
+  "previous_modern_blob": "6b7ed6bef939a17e0f85b9ad99c43e55adaf1406",
+  "modern_blob": "3bb48ba4b23a9dab93e645a0d8e5373467a6308e",
+  "previous_preview_blob": "1b32425e1f3e200b22f78125b2490463f3e815bb",
+  "preview_blob": "895ddec6b995d221a48a78a8ad3d7e81adf8b9c3",
+  "method": "Contiguous paired comparison; preserve typology, singular seed and covenant theology.",
+  "changes": [
+    {
+      "slot": 13,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 52,
+      "before": "and ",
+      "after": " and ",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 76,
+      "before": "Send for Ishmael and offer him",
+      "after": "Send for Ishmael to come back, and offer him",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 86,
+      "before": "but offer him as a sacrifice, doing so devoutly",
+      "after": "but kill him as a sacrifice, doing so devoutly",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 118,
+      "before": "be obedient without being unnatural",
+      "after": "obey without violating his natural affection",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 123,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 124,
+      "before": "that offspring",
+      "after": "that seed",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 124,
+      "before": "with Isaac's blood upon his clothing",
+      "after": "with Isaac's blood sprinkled on his clothes and staining them all",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 155,
+      "before": "good instruction in the faith",
+      "after": "being well catechized",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 163,
+      "before": "its very soon application to himself",
+      "after": "applying it to himself very soon",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 176,
+      "before": "his Isaac's funeral pile",
+      "after": "Isaac's funeral pyre",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 176,
+      "before": "Abraham's darling",
+      "after": "Abraham's beloved child",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 217,
+      "before": "without any reflection upon the unchangeableness of God's counsels",
+      "after": "without calling into question the unchangeableness of God's counsels",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 229,
+      "before": "the blessed offspring",
+      "after": "the blessed seed",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 231,
+      "before": " ” he said, ",
+      "after": "” he said, ",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 233,
+      "before": "that blessed offspring",
+      "after": "that blessed seed",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 264,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 266,
+      "before": "your offspring will possess the gate of their enemies",
+      "after": "your seed will possess the gate of his enemies",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 268,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 269,
+      "before": "as the consideration of the covenant",
+      "after": "as the consideration for the covenant",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 272,
+      "before": "and in",
+      "after": "and in ",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 274,
+      "before": "praises it",
+      "after": " praises it",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 276,
+      "before": "a proportionate consideration",
+      "after": "a consideration equal in value",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 287,
+      "before": "What a figure Abraham's offspring make in history!",
+      "after": "What a prominent place Abraham's seed occupies in history!",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 291,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 295,
+      "before": "his spiritual offspring",
+      "after": "his spiritual seed",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 296,
+      "before": "Your offspring will possess the gate of their enemies.",
+      "after": "Your seed will possess the gate of his enemies.",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    },
+    {
+      "slot": 302,
+      "before": "In your offspring,",
+      "after": "In your seed,",
+      "reason": "Contextual modernization preserving theological and biblical vocabulary"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_022_TRANSCRIPTION_001.json",
+      "slot": 118
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_022_TRANSCRIPTION_001.json",
+      "slot": 222
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 166,
+      "reading": "Ps. lxxxix. 20",
+      "status": "Historical witness also reads Ps. 89.20; the wording 'found the ransom' echoes Job 33:24. Preserve author's explicit citation; candidate allusion recorded."
+    },
+    {
+      "slot": 128,
+      "reading": "similar objection",
+      "status": "Possible plural typo; leave source pending exact collation."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Gen.22.1-Gen.22.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3-10",
+        "destination": "Gen.22.3-Gen.22.10"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 11, 12",
+        "destination": "Gen.22.11-Gen.22.12"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 13, 14",
+        "destination": "Gen.22.13-Gen.22.14"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 15-19",
+        "destination": "Gen.22.15-Gen.22.19"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 20",
+        "destination": "Gen.22.20-Gen.22.24"
+      },
+      {
+        "slot": 28,
+        "label": "v. 1",
+        "destination": "Gen.22.1"
+      },
+      {
+        "slot": 32,
+        "label": "1 Kings xx. 11",
+        "destination": "1Kgs.20.11"
+      },
+      {
+        "slot": 34,
+        "label": "Ps. xxx. 6, 7",
+        "destination": "Ps.30.6-Ps.30.7"
+      },
+      {
+        "slot": 40,
+        "label": "1 Pet. i. 7",
+        "destination": "1Pet.1.7"
+      },
+      {
+        "slot": 51,
+        "label": "ch. xv. 1",
+        "destination": "Gen.15.1"
+      },
+      {
+        "slot": 53,
+        "label": "ch. xvii. 1",
+        "destination": "Gen.17.1"
+      },
+      {
+        "slot": 57,
+        "label": "v. 2",
+        "destination": "Gen.22.2"
+      },
+      {
+        "slot": 63,
+        "label": "Ps. l. 9",
+        "destination": "Ps.50.9"
+      },
+      {
+        "slot": 75,
+        "label": "ch. xvii. 19",
+        "destination": "Gen.17.19"
+      },
+      {
+        "slot": 112,
+        "label": "Heb. xi. 17",
+        "destination": "Heb.11.17"
+      },
+      {
+        "slot": 115,
+        "label": "ch. ix. 5, 6",
+        "destination": "Gen.9.5-Gen.9.6"
+      },
+      {
+        "slot": 117,
+        "label": "Isa. lxi. 8",
+        "destination": "Isa.61.8"
+      },
+      {
+        "slot": 119,
+        "label": "Deut. xiii. 8, 9",
+        "destination": "Deut.13.8-Deut.13.9"
+      },
+      {
+        "slot": 121,
+        "label": "Deut. xxi. 18, 19",
+        "destination": "Deut.21.18-Deut.21.19"
+      },
+      {
+        "slot": 127,
+        "label": "Exod. iv. 25, 26",
+        "destination": "Exod.4.25-Exod.4.26"
+      },
+      {
+        "slot": 129,
+        "label": "Gal. i. 15, 16",
+        "destination": "Gal.1.15-Gal.1.16"
+      },
+      {
+        "slot": 133,
+        "label": "v. 3",
+        "destination": "Gen.22.3"
+      },
+      {
+        "slot": 138,
+        "label": "v. 5",
+        "destination": "Gen.22.5"
+      },
+      {
+        "slot": 141,
+        "label": "v. 5",
+        "destination": "Gen.22.5"
+      },
+      {
+        "slot": 144,
+        "label": "John xix. 17",
+        "destination": "John.19.17"
+      },
+      {
+        "slot": 146,
+        "label": "v. 6",
+        "destination": "Gen.22.6"
+      },
+      {
+        "slot": 149,
+        "label": "v. 7, 8",
+        "destination": "Gen.22.7-Gen.22.8"
+      },
+      {
+        "slot": 157,
+        "label": "Job ix. 23",
+        "destination": "Job.9.23"
+      },
+      {
+        "slot": 166,
+        "label": "Ps. lxxxix. 20",
+        "destination": "Ps.89.20"
+      },
+      {
+        "slot": 170,
+        "label": "Ps. x. 17",
+        "destination": "Ps.10.17"
+      },
+      {
+        "slot": 172,
+        "label": "Ps. li. 17",
+        "destination": "Ps.51.17"
+      },
+      {
+        "slot": 175,
+        "label": "v. 9, 10",
+        "destination": "Gen.22.9-Gen.22.10"
+      },
+      {
+        "slot": 181,
+        "label": "Isa. liii. 10",
+        "destination": "Isa.53.10"
+      },
+      {
+        "slot": 183,
+        "label": "Zech. xiii. 7",
+        "destination": "Zech.13.7"
+      },
+      {
+        "slot": 185,
+        "label": "Luke xiv. 26",
+        "destination": "Luke.14.26"
+      },
+      {
+        "slot": 187,
+        "label": "1 Sam. iii. 18",
+        "destination": "1Sam.3.18"
+      },
+      {
+        "slot": 216,
+        "label": "v. 11, 12",
+        "destination": "Gen.22.11-Gen.22.12"
+      },
+      {
+        "slot": 224,
+        "label": "v. 13",
+        "destination": "Gen.22.13"
+      },
+      {
+        "slot": 234,
+        "label": "2 Chron. iii. 1",
+        "destination": "2Chr.3.1"
+      },
+      {
+        "slot": 239,
+        "label": "v. 14",
+        "destination": "Gen.22.14"
+      },
+      {
+        "slot": 241,
+        "label": "v. 8",
+        "destination": "Gen.22.8"
+      },
+      {
+        "slot": 271,
+        "label": "v. 16",
+        "destination": "Gen.22.16"
+      },
+      {
+        "slot": 273,
+        "label": "v. 18",
+        "destination": "Gen.22.18"
+      },
+      {
+        "slot": 279,
+        "label": "Heb. vi. 13",
+        "destination": "Heb.6.13"
+      },
+      {
+        "slot": 281,
+        "label": "Heb. vi. 17",
+        "destination": "Heb.6.17"
+      },
+      {
+        "slot": 286,
+        "label": "v. 17",
+        "destination": "Gen.22.17"
+      },
+      {
+        "slot": 288,
+        "label": "Matt. xix. 29",
+        "destination": "Matt.19.29"
+      },
+      {
+        "slot": 290,
+        "label": "Luke i. 73",
+        "destination": "Luke.1.73-Luke.1.75"
+      },
+      {
+        "slot": 294,
+        "label": "Gal. iii. 14",
+        "destination": "Gal.3.14"
+      },
+      {
+        "slot": 298,
+        "label": "Luke i. 74",
+        "destination": "Luke.1.74"
+      },
+      {
+        "slot": 304,
+        "label": "Gal. iii. 16",
+        "destination": "Gal.3.16"
+      },
+      {
+        "slot": 310,
+        "label": "Isa. lxv. 16",
+        "destination": "Isa.65.16"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 76,
+        "destination": "Gen.42.36"
+      },
+      {
+        "slot": 122,
+        "destination": "Ps.30.9"
+      },
+      {
+        "slot": 135,
+        "destination": "Josh.9.27"
+      },
+      {
+        "slot": 142,
+        "destination": "1Cor.7.35"
+      },
+      {
+        "slot": 159,
+        "destination": "Luke.14.17"
+      },
+      {
+        "slot": 165,
+        "destination": "Job.33.24"
+      },
+      {
+        "slot": 184,
+        "destination": "Matt.5.29"
+      },
+      {
+        "slot": 212,
+        "destination": "Lam.3.32"
+      },
+      {
+        "slot": 227,
+        "destination": "Matt.9.29"
+      },
+      {
+        "slot": 228,
+        "destination": "Job.22.28"
+      },
+      {
+        "slot": 230,
+        "destination": "John.18.8"
+      },
+      {
+        "slot": 251,
+        "destination": "1Tim.3.16"
+      },
+      {
+        "slot": 276,
+        "destination": "1Sam.15.22"
+      },
+      {
+        "slot": 284,
+        "destination": "Heb.6.18"
+      },
+      {
+        "slot": 297,
+        "destination": "Rom.8.37"
+      },
+      {
+        "slot": 297,
+        "destination": "1John.5.4"
+      }
+    ],
+    "action": "Preserve all explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 324,
+    "whole_chapter_reference_anchors_and_destinations": 53,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 56 blocks and 15 editorial headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
