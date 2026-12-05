@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Gen.49",
+  "source_blob": "b201d6cb03a68756df7d68fefb1a40b18061bbe4",
+  "repaired_blob": "821f20f985dfde8474d8d67d405544b7b3d05b12",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 173,
+      "label": "Hag. ii. 7",
+      "before": "Gal.2.7",
+      "after": "Hag.2.7",
+      "reason": "The explicit anchor and quotation 'desire of all nations' identify Haggai 2:7, not Galatians."
+    }
+  ],
+  "verification": "Explicit anchor and biblical quotation agree; no source text changes.",
+  "publication": false
+}

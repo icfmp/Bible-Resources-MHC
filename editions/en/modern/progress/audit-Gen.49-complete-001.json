@@ -1,0 +1,701 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.49",
+  "scope": "Entire Genesis 49",
+  "reviewed_slot_range": [
+    1,
+    474
+  ],
+  "source_words_whitespace_count": 7349,
+  "source_blob": "821f20f985dfde8474d8d67d405544b7b3d05b12",
+  "previous_modern_blob": "a92a0311d679e6606870c95dd220a50dcb607508",
+  "modern_blob": "e9148c4472d6cb37483e43e060c1ea8690217c4c",
+  "previous_preview_blob": "5af18c63ab26ceb8c1475b45ab09948511f32c70",
+  "preview_blob": "48ca99e6a2729876b0fe7c44118d67f9f33cb62c",
+  "method": "Contiguous paired comparison of Jacob's prophecy concerning all twelve tribes, messianic interpretation, moral instruction, alternative readings, burial and death; retain Henry's historical claims and polemic as authorial content, not editorial endorsement.",
+  "changes": [
+    {
+      "slot": 3,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 35,
+      "before": "not neglect their meetings together",
+      "after": "not forsake assembling together",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 58,
+      "before": "a church of firstborn children",
+      "after": "a church of the firstborn",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 62,
+      "before": "chose a modest settlement",
+      "after": "ignobly chose a settlement",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 133,
+      "before": "Those who bring praise to God",
+      "after": "Those who are a praise to God",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 154,
+      "before": "his descendant, the promised offspring",
+      "after": "his seed, the promised seed",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 195,
+      "before": "it was",
+      "after": "was",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 214,
+      "before": "a deer set free",
+      "after": "a doe set free",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 247,
+      "before": "the promised offspring",
+      "after": "the promised seed",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 266,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 285,
+      "before": "a deer set free",
+      "after": "a doe set free",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 286,
+      "before": "the loving deer (for that is its description",
+      "after": "the loving doe (for that is her description",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 288,
+      "before": "the deer set free",
+      "after": "the doe set free",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 288,
+      "before": "the swift deer",
+      "after": "the swift doe",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 290,
+      "before": "the trembling deer",
+      "after": "the trembling doe",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 292,
+      "before": "Naphtali like a deer",
+      "after": "Naphtali like a doe",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 332,
+      "before": "blessings in store for his descendants",
+      "after": "blessings in store for his seed",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 336,
+      "before": "His mistress in Potiphar's household",
+      "after": "Potiphar's wife",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 368,
+      "before": "help your descendants",
+      "after": "help your seed",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 378,
+      "before": "the new person receives",
+      "after": "the new man receives",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 457,
+      "before": "the inheritance of his descendants",
+      "after": "the inheritance of his seed",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 471,
+      "before": "He breathed his last.",
+      "after": "He gave up his spirit.",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_049_REFERENCE_001.json",
+      "slot": 173
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 158,
+      "reading": "Judea became a province at Christ's birth",
+      "status": "Preserve author's historical chronology; no silent harmonization or editorial endorsement."
+    },
+    {
+      "slot": 162,
+      "reading": "inferred against the Jews",
+      "status": "Retain historical theological polemic without editorial endorsement or expansion."
+    },
+    {
+      "slot": 240,
+      "reading": "Philistines upon the roof",
+      "status": "Preserve author's account as written; do not harmonize with Judges."
+    },
+    {
+      "slot": 394,
+      "reading": "Nazarite",
+      "status": "Preserve explicitly attributed alternative reading."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ch. ix. 25",
+        "destination": "Gen.9.25-Gen.9.27"
+      },
+      {
+        "slot": 4,
+        "label": "Rev. xxi. 12",
+        "destination": "Rev.21.12"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 1, 2",
+        "destination": "Gen.49.1-Gen.49.2"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 3-28",
+        "destination": "Gen.49.3-Gen.49.28"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 29-32",
+        "destination": "Gen.49.29-Gen.49.32"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 33",
+        "destination": "Gen.49.33"
+      },
+      {
+        "slot": 32,
+        "label": "v. 2",
+        "destination": "Gen.49.2"
+      },
+      {
+        "slot": 36,
+        "label": "v. 1",
+        "destination": "Gen.49.1"
+      },
+      {
+        "slot": 42,
+        "label": "v. 2",
+        "destination": "Gen.49.2"
+      },
+      {
+        "slot": 48,
+        "label": "Prov. iv. 1",
+        "destination": "Prov.4.1"
+      },
+      {
+        "slot": 51,
+        "label": "v. 3, 4",
+        "destination": "Gen.49.3-Gen.49.4"
+      },
+      {
+        "slot": 53,
+        "label": "v. 3",
+        "destination": "Gen.49.3"
+      },
+      {
+        "slot": 59,
+        "label": "v. 4",
+        "destination": "Gen.49.4"
+      },
+      {
+        "slot": 64,
+        "label": "ch. xlii. 22",
+        "destination": "Gen.42.22"
+      },
+      {
+        "slot": 70,
+        "label": "Prov. vi. 32, 33",
+        "destination": "Prov.6.32-Prov.6.33"
+      },
+      {
+        "slot": 87,
+        "label": "v. 5",
+        "destination": "Gen.49.5"
+      },
+      {
+        "slot": 91,
+        "label": "ch. xxxiv. 30",
+        "destination": "Gen.34.30"
+      },
+      {
+        "slot": 99,
+        "label": "Matt. v. 22",
+        "destination": "Matt.5.22"
+      },
+      {
+        "slot": 103,
+        "label": "Num. xxv. 14",
+        "destination": "Num.25.14"
+      },
+      {
+        "slot": 130,
+        "label": "v. 8",
+        "destination": "Gen.49.8"
+      },
+      {
+        "slot": 132,
+        "label": "ch. xxix. 35",
+        "destination": "Gen.29.35"
+      },
+      {
+        "slot": 136,
+        "label": "Ps. xviii. 40",
+        "destination": "Ps.18.40"
+      },
+      {
+        "slot": 141,
+        "label": "Ps. lx. 7",
+        "destination": "Ps.60.7"
+      },
+      {
+        "slot": 143,
+        "label": "Judg. i. 2",
+        "destination": "Judg.1.2"
+      },
+      {
+        "slot": 146,
+        "label": "v. 9",
+        "destination": "Gen.49.9"
+      },
+      {
+        "slot": 153,
+        "label": "v. 10",
+        "destination": "Gen.49.10"
+      },
+      {
+        "slot": 159,
+        "label": "Luke ii. 1",
+        "destination": "Luke.2.1"
+      },
+      {
+        "slot": 163,
+        "label": "v. 11, 12",
+        "destination": "Gen.49.11-Gen.49.12"
+      },
+      {
+        "slot": 167,
+        "label": "Rev. v. 5",
+        "destination": "Rev.5.5"
+      },
+      {
+        "slot": 173,
+        "label": "Hag. ii. 7",
+        "destination": "Gal.2.7"
+      },
+      {
+        "slot": 175,
+        "label": "John xii. 32",
+        "destination": "John.12.32"
+      },
+      {
+        "slot": 177,
+        "label": "John xi. 52",
+        "destination": "John.11.52"
+      },
+      {
+        "slot": 179,
+        "label": "Isa. lv. 1",
+        "destination": "Isa.55.1"
+      },
+      {
+        "slot": 217,
+        "label": "v. 13",
+        "destination": "Gen.49.13"
+      },
+      {
+        "slot": 220,
+        "label": "Josh. xix. 11",
+        "destination": "Josh.19.11"
+      },
+      {
+        "slot": 225,
+        "label": "v. 14, 15",
+        "destination": "Gen.49.14-Gen.49.15"
+      },
+      {
+        "slot": 236,
+        "label": "v. 16, 17",
+        "destination": "Gen.49.16-Gen.49.17"
+      },
+      {
+        "slot": 239,
+        "label": "Col. iii. 11",
+        "destination": "Col.3.11"
+      },
+      {
+        "slot": 242,
+        "label": "v. 18",
+        "destination": "Gen.49.18"
+      },
+      {
+        "slot": 248,
+        "label": "v. 10",
+        "destination": "Gen.49.10"
+      },
+      {
+        "slot": 252,
+        "label": "Heb. xi. 13, 14",
+        "destination": "Heb.11.13-Heb.11.14"
+      },
+      {
+        "slot": 255,
+        "label": "v. 19",
+        "destination": "Gen.49.19"
+      },
+      {
+        "slot": 259,
+        "label": "1 Chron. xii. 8",
+        "destination": "1Chr.12.8"
+      },
+      {
+        "slot": 265,
+        "label": "1 Chron. v. 18",
+        "destination": "1Chr.5.18-1Chr.5.22"
+      },
+      {
+        "slot": 270,
+        "label": "Rom. viii. 37",
+        "destination": "Rom.8.37"
+      },
+      {
+        "slot": 273,
+        "label": "v. 20",
+        "destination": "Gen.49.20"
+      },
+      {
+        "slot": 278,
+        "label": "Eccl. v. 9",
+        "destination": "Eccl.5.9"
+      },
+      {
+        "slot": 281,
+        "label": "v. 21",
+        "destination": "Gen.49.21"
+      },
+      {
+        "slot": 287,
+        "label": "Prov. v. 19",
+        "destination": "Prov.5.19"
+      },
+      {
+        "slot": 289,
+        "label": "Ps. xviii. 33",
+        "destination": "Ps.18.33"
+      },
+      {
+        "slot": 322,
+        "label": "v. 22",
+        "destination": "Gen.49.22"
+      },
+      {
+        "slot": 326,
+        "label": "ch. xli. 52",
+        "destination": "Gen.41.52"
+      },
+      {
+        "slot": 331,
+        "label": "v. 23, 24",
+        "destination": "Gen.49.23-Gen.49.24"
+      },
+      {
+        "slot": 333,
+        "label": "v. 23",
+        "destination": "Gen.49.23"
+      },
+      {
+        "slot": 337,
+        "label": "v. 24",
+        "destination": "Gen.49.24"
+      },
+      {
+        "slot": 355,
+        "label": "Isa. l. 7-9",
+        "destination": "Isa.50.7-Isa.50.9"
+      },
+      {
+        "slot": 361,
+        "label": "v. 25",
+        "destination": "Gen.49.25"
+      },
+      {
+        "slot": 375,
+        "label": "1 Pet. i. 23",
+        "destination": "1Pet.1.23"
+      },
+      {
+        "slot": 377,
+        "label": "ii. 2",
+        "destination": "1Pet.2.2"
+      },
+      {
+        "slot": 380,
+        "label": "v. 26",
+        "destination": "Gen.49.26"
+      },
+      {
+        "slot": 384,
+        "label": "Isa. liv. 10",
+        "destination": "Isa.54.10"
+      },
+      {
+        "slot": 397,
+        "label": "v. 27",
+        "destination": "Gen.49.27"
+      },
+      {
+        "slot": 403,
+        "label": "Judg. iii. 15",
+        "destination": "Judg.3.15"
+      },
+      {
+        "slot": 405,
+        "label": "xx. 16",
+        "destination": "Judg.20.16"
+      },
+      {
+        "slot": 407,
+        "label": "Judg. xx. 14",
+        "destination": "Judg.20.14"
+      },
+      {
+        "slot": 409,
+        "label": "Rom. xi. 1",
+        "destination": "Rom.11.1"
+      },
+      {
+        "slot": 411,
+        "label": "Phil. iii. 5",
+        "destination": "Phil.3.5"
+      },
+      {
+        "slot": 444,
+        "label": "v. 28",
+        "destination": "Gen.49.28"
+      },
+      {
+        "slot": 450,
+        "label": "v. 29",
+        "destination": "Gen.49.29"
+      },
+      {
+        "slot": 456,
+        "label": "v. 31",
+        "destination": "Gen.49.31"
+      },
+      {
+        "slot": 458,
+        "label": "v. 30",
+        "destination": "Gen.49.30"
+      },
+      {
+        "slot": 460,
+        "label": "32",
+        "destination": "Gen.49.32"
+      },
+      {
+        "slot": 463,
+        "label": "v. 33",
+        "destination": "Gen.49.33"
+      },
+      {
+        "slot": 465,
+        "label": "Dan. x. 19",
+        "destination": "Dan.10.19"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 173,
+        "label": "Hag. ii. 7",
+        "before": "Gal.2.7",
+        "after": "Hag.2.7",
+        "reason": "The explicit anchor and quotation 'desire of all nations' identify Haggai 2:7, not Galatians."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 3,
+        "destination": "Acts.2.4"
+      },
+      {
+        "slot": 3,
+        "destination": "2Cor.12.9"
+      },
+      {
+        "slot": 35,
+        "destination": "Heb.10.25"
+      },
+      {
+        "slot": 45,
+        "destination": "Gen.32.28"
+      },
+      {
+        "slot": 57,
+        "destination": "Gen.29.32"
+      },
+      {
+        "slot": 58,
+        "destination": "Rom.8.29"
+      },
+      {
+        "slot": 58,
+        "destination": "Heb.12.23"
+      },
+      {
+        "slot": 96,
+        "destination": "Ps.49.12"
+      },
+      {
+        "slot": 96,
+        "destination": "Rev.2.24"
+      },
+      {
+        "slot": 142,
+        "destination": "Num.10.14"
+      },
+      {
+        "slot": 154,
+        "destination": "Gen.22.18"
+      },
+      {
+        "slot": 158,
+        "destination": "John.8.56"
+      },
+      {
+        "slot": 161,
+        "destination": "John.19.15"
+      },
+      {
+        "slot": 162,
+        "destination": "Matt.11.3"
+      },
+      {
+        "slot": 164,
+        "destination": "Ps.104.15"
+      },
+      {
+        "slot": 168,
+        "destination": "Col.2.15"
+      },
+      {
+        "slot": 168,
+        "destination": "Heb.1.3"
+      },
+      {
+        "slot": 169,
+        "destination": "Isa.33.22"
+      },
+      {
+        "slot": 223,
+        "destination": "Acts.17.26"
+      },
+      {
+        "slot": 240,
+        "destination": "Matt.10.16"
+      },
+      {
+        "slot": 240,
+        "destination": "Judg.16.30"
+      },
+      {
+        "slot": 336,
+        "destination": "Eph.6.16"
+      },
+      {
+        "slot": 336,
+        "destination": "2Cor.12.7"
+      },
+      {
+        "slot": 342,
+        "destination": "Eccl.9.18"
+      },
+      {
+        "slot": 346,
+        "destination": "2Cor.12.9"
+      },
+      {
+        "slot": 363,
+        "destination": "1Sam.7.12"
+      },
+      {
+        "slot": 368,
+        "destination": "Ps.133.3"
+      },
+      {
+        "slot": 413,
+        "destination": "Job.12.16"
+      },
+      {
+        "slot": 454,
+        "destination": "Heb.12.23"
+      },
+      {
+        "slot": 469,
+        "destination": "Ps.3.5"
+      },
+      {
+        "slot": 470,
+        "destination": "Heb.12.9"
+      }
+    ],
+    "action": "Preserve all reference occurrences; correct Haggai destination; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 474,
+    "whole_chapter_reference_anchors_and_destinations": 74,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 66 blocks; 19 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
