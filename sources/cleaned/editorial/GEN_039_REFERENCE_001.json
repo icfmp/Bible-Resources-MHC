@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "chapter": "Gen.39",
+  "source_blob": "fb30fa3b814d38bfba0c44921951c385fb56a99d",
+  "repaired_blob": "4748e71bf4b00043570d2675fc9f2b9ceea20f76",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 118,
+      "label": "Luke viii. 27",
+      "before": "Luke.7.27",
+      "after": "Luke.8.27",
+      "reason": "Match source's printed chapter and the account of the demoniac."
+    },
+    {
+      "slot": 120,
+      "label": "29",
+      "before": "Luke.7.29",
+      "after": "Luke.8.29",
+      "reason": "Continue the preceding explicit citation of Luke chapter 8."
+    }
+  ],
+  "verification": "Explicit source anchor and biblical context match; text unchanged. No historical facsimile inspection.",
+  "publication": false
+}

@@ -235,20 +235,37 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.39",
+    "chapter": "Gen.40",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Start recovery cohort 005."
+    "note": "Continue recovery cohort 005."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "cohort": "recovery-005",
-    "status": "prepared; no contextual comparison recorded",
+    "chapter": "Gen.39",
+    "reviewed_scope": "Entire Genesis 39",
+    "reviewed_slot_range": [
+      1,
+      240
+    ],
+    "source_words_whitespace_count": 3897,
+    "modern_corrections": 16,
+    "classic_corrections": 2,
+    "references_contextually_checked": 38,
+    "whole_chapter_slots": 240,
+    "whole_chapter_reference_occurrences": 38,
+    "source_blob": "4748e71bf4b00043570d2675fc9f2b9ceea20f76",
+    "target_blob": "dba345346f7bdd2c0c867953bf12bceb1ba0a0c9",
+    "preview_blob": "1443062b74bbd731939ed0dcc3a12d0b57669c0a",
+    "audit_receipts": [
+      "editions/en/modern/progress/audit-Gen.39-complete-001.json"
+    ],
+    "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.39",
+      "chapter": "Gen.40",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Start recovery cohort 005."
+      "note": "Continue recovery cohort 005."
     }
   },
   "active_recovery_cohort": "recovery-005"

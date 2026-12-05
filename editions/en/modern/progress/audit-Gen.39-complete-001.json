@@ -1,0 +1,438 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.39",
+  "scope": "Entire Genesis 39",
+  "reviewed_slot_range": [
+    1,
+    240
+  ],
+  "source_words_whitespace_count": 3897,
+  "source_blob": "4748e71bf4b00043570d2675fc9f2b9ceea20f76",
+  "previous_modern_blob": "5d5fdd9a6879b9fd91e68e7a3b7c9cef49d28853",
+  "modern_blob": "dba345346f7bdd2c0c867953bf12bceb1ba0a0c9",
+  "previous_preview_blob": "1cede162bbc46ef44eb7e475e8b15f49b1e29e3f",
+  "preview_blob": "1443062b74bbd731939ed0dcc3a12d0b57669c0a",
+  "method": "Contiguous paired comparison of Joseph's service, temptation, resistance, false accusation and imprisonment. Preserve typology, moral reasoning and providence; distinguish historical judgments from editorial endorsement.",
+  "changes": [
+    {
+      "slot": 50,
+      "before": "It was better than trading in silver.",
+      "after": "It was better than the profit from trading in silver.",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 50,
+      "before": "the placement and employment of poor servants",
+      "after": "the placement and circumstances of even poor servants",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 102,
+      "before": "boldness and immodesty in Joseph's mistress",
+      "after": "shamelessness and immodesty in Joseph's master's wife",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 110,
+      "before": "Charm is deceitful and deceives.",
+      "after": "Charm is deceitful—it deceives.",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 112,
+      "before": "Joseph's mistress",
+      "after": "Joseph's master's wife",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 126,
+      "before": "The tempter was his mistress",
+      "after": "The tempter was his master's wife",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 126,
+      "before": "His mistress was in the house with him.",
+      "after": "His master's wife was in the house with him.",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 128,
+      "before": "his mistress would protect him",
+      "after": "his master's wife would protect him",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 136,
+      "before": "a base desire",
+      "after": "a base lust",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 160,
+      "before": "my mistress, myself",
+      "after": "my master's wife, myself",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 170,
+      "before": "to negotiate with the temptation",
+      "after": "to entertain the temptation",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 181,
+      "before": "his mistress now tries",
+      "after": "his master's wife now tries",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 183,
+      "before": "stirred their mistress up",
+      "after": "stirred their master's wife up",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 193,
+      "before": "his lustful mistress",
+      "after": "his master's lustful wife",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 221,
+      "before": "upon his mistress",
+      "after": "upon his master's wife",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    },
+    {
+      "slot": 230,
+      "before": "a ruler in a small sphere even in the prison",
+      "after": "a ruler in a small sphere, even in prison",
+      "reason": "Contextual modernization preserving historical authorial meaning; avoid the modern ambiguity of mistress where it denotes the mistress of the household."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_039_REFERENCE_001.json",
+      "slot": 118
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_039_REFERENCE_001.json",
+      "slot": 120
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 67,
+      "reading": "He that is faithful in a few things stand fair",
+      "status": "Possible grammatical corruption; no classic textual emendation without witness."
+    },
+    {
+      "slot": 102,
+      "reading": "the shame and scandal of her sex",
+      "status": "Retain author's historical judgment, not editorial endorsement."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1",
+        "destination": "Gen.39.1"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 2-6",
+        "destination": "Gen.39.2-Gen.39.6"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 7-12",
+        "destination": "Gen.39.7-Gen.39.12"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 13-18",
+        "destination": "Gen.39.13-Gen.39.18"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 19, 20",
+        "destination": "Gen.39.19-Gen.39.20"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 21-23",
+        "destination": "Gen.39.21-Gen.39.23"
+      },
+      {
+        "slot": 49,
+        "label": "v. 1",
+        "destination": "Gen.39.1"
+      },
+      {
+        "slot": 53,
+        "label": "v. 2, 3",
+        "destination": "Gen.39.2-Gen.39.3"
+      },
+      {
+        "slot": 58,
+        "label": "v. 4",
+        "destination": "Gen.39.4"
+      },
+      {
+        "slot": 66,
+        "label": "Ps. ci. 6",
+        "destination": "Ps.101.6"
+      },
+      {
+        "slot": 68,
+        "label": "Matt. xxv. 21",
+        "destination": "Matt.25.21"
+      },
+      {
+        "slot": 71,
+        "label": "v. 6",
+        "destination": "Gen.39.6"
+      },
+      {
+        "slot": 74,
+        "label": "v. 5",
+        "destination": "Gen.39.5"
+      },
+      {
+        "slot": 80,
+        "label": "ch. xxx. 27",
+        "destination": "Gen.30.27"
+      },
+      {
+        "slot": 106,
+        "label": "v. 7",
+        "destination": "Gen.39.7"
+      },
+      {
+        "slot": 109,
+        "label": "v. 6",
+        "destination": "Gen.39.6"
+      },
+      {
+        "slot": 111,
+        "label": "Job xxxi. 1",
+        "destination": "Job.31.1"
+      },
+      {
+        "slot": 113,
+        "label": "ch. xx. 16",
+        "destination": "Gen.20.16"
+      },
+      {
+        "slot": 118,
+        "label": "Luke viii. 27",
+        "destination": "Luke.7.27"
+      },
+      {
+        "slot": 120,
+        "label": "29",
+        "destination": "Luke.7.29"
+      },
+      {
+        "slot": 123,
+        "label": "v. 10",
+        "destination": "Gen.39.10"
+      },
+      {
+        "slot": 127,
+        "label": "v. 11",
+        "destination": "Gen.39.11"
+      },
+      {
+        "slot": 131,
+        "label": "v. 8, 9",
+        "destination": "Gen.39.8-Gen.39.9"
+      },
+      {
+        "slot": 133,
+        "label": "v. 9",
+        "destination": "Gen.39.9"
+      },
+      {
+        "slot": 141,
+        "label": "1 John iii. 9",
+        "destination": "1John.3.9"
+      },
+      {
+        "slot": 155,
+        "label": "Rom. vii. 13",
+        "destination": "Rom.7.13"
+      },
+      {
+        "slot": 164,
+        "label": "v. 10",
+        "destination": "Gen.39.10"
+      },
+      {
+        "slot": 169,
+        "label": "v. 12",
+        "destination": "Gen.39.12"
+      },
+      {
+        "slot": 182,
+        "label": "v. 13-15",
+        "destination": "Gen.39.13-Gen.39.15"
+      },
+      {
+        "slot": 186,
+        "label": "Prov. vii. 19",
+        "destination": "Prov.7.19"
+      },
+      {
+        "slot": 190,
+        "label": "v. 17, 18",
+        "destination": "Gen.39.17-Gen.39.18"
+      },
+      {
+        "slot": 222,
+        "label": "v. 19, 20",
+        "destination": "Gen.39.19-Gen.39.20"
+      },
+      {
+        "slot": 224,
+        "label": "Ps. cv. 18",
+        "destination": "Ps.105.18"
+      },
+      {
+        "slot": 227,
+        "label": "v. 21",
+        "destination": "Gen.39.21"
+      },
+      {
+        "slot": 229,
+        "label": "Ps. lxix. 33",
+        "destination": "Ps.69.33"
+      },
+      {
+        "slot": 235,
+        "label": "Ps. cvi. 46",
+        "destination": "Ps.106.46"
+      },
+      {
+        "slot": 237,
+        "label": "v. 22, 23",
+        "destination": "Gen.39.22-Gen.39.23"
+      },
+      {
+        "slot": 239,
+        "label": "Phil. i. 12, 13",
+        "destination": "Phil.1.12-Phil.1.13"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 118,
+        "label": "Luke viii. 27",
+        "before": "Luke.7.27",
+        "after": "Luke.8.27",
+        "reason": "Match source's printed chapter and the account of the demoniac."
+      },
+      {
+        "slot": 120,
+        "label": "29",
+        "before": "Luke.7.29",
+        "after": "Luke.8.29",
+        "reason": "Continue the preceding explicit citation of Luke chapter 8."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 5,
+        "destination": "Rom.8.37"
+      },
+      {
+        "slot": 13,
+        "destination": "Phil.2.7"
+      },
+      {
+        "slot": 13,
+        "destination": "Acts.10.38"
+      },
+      {
+        "slot": 13,
+        "destination": "John.3.35"
+      },
+      {
+        "slot": 50,
+        "destination": "Prov.3.14"
+      },
+      {
+        "slot": 60,
+        "destination": "Prov.22.29"
+      },
+      {
+        "slot": 110,
+        "destination": "Prov.31.30"
+      },
+      {
+        "slot": 117,
+        "destination": "Matt.5.28"
+      },
+      {
+        "slot": 121,
+        "destination": "Num.25.3"
+      },
+      {
+        "slot": 124,
+        "destination": "Job.2.3"
+      },
+      {
+        "slot": 124,
+        "destination": "1Sam.18.7"
+      },
+      {
+        "slot": 125,
+        "destination": "Dan.3.27"
+      },
+      {
+        "slot": 156,
+        "destination": "1Pet.2.11"
+      },
+      {
+        "slot": 166,
+        "destination": "Prov.4.15"
+      },
+      {
+        "slot": 181,
+        "destination": "2Sam.13.15"
+      },
+      {
+        "slot": 185,
+        "destination": "Prov.2.17"
+      },
+      {
+        "slot": 223,
+        "destination": "Ps.76.10"
+      },
+      {
+        "slot": 225,
+        "destination": "Isa.53.12"
+      },
+      {
+        "slot": 230,
+        "destination": "Heb.13.5"
+      }
+    ],
+    "action": "Preserve all reference occurrences; correct two mismatched destinations and separately record candidate allusions."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 240,
+    "whole_chapter_reference_anchors_and_destinations": 38,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 41 blocks; 14 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
