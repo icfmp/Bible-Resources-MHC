@@ -1,0 +1,309 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.43",
+  "scope": "Entire Genesis 43",
+  "reviewed_slot_range": [
+    1,
+    269
+  ],
+  "source_words_whitespace_count": 3692,
+  "source_blob": "d10dc3ac0296ba8d42b9c0297bb801943d2e2be0",
+  "previous_modern_blob": "a7ff672032415364c023f947dd0b4702d018b384",
+  "modern_blob": "da6d427d049cd0511df1fcd2181c2edc7b51e239",
+  "previous_preview_blob": "35c1b4b8485fc845764b985a85fc64d5a415f13a",
+  "preview_blob": "ab9961f20108a67be91f7f56c073f9138454ce24",
+  "method": "Contiguous paired comparison of Judah's pledge, Jacob's consent, restitution, prayer, reception and hospitality in Egypt; preserve theological applications and authorial conjectures.",
+  "changes": [
+    {
+      "slot": 5,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 47,
+      "before": "suitable food",
+      "after": "food sufficient for their needs",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 58,
+      "before": "conscience had recently struck him",
+      "after": "conscience had recently reproached him",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 93,
+      "before": "at the opening of their sacks",
+      "after": "at the mouths of their sacks",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 144,
+      "before": "at the opening of his sack",
+      "after": "at the mouth of his sack",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 159,
+      "before": "prepare for their hospitality",
+      "after": "prepare to receive them as guests",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 162,
+      "before": "at the opening of their sacks",
+      "after": "at the mouths of their sacks",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 170,
+      "before": " , a God in covenant with us and with them,",
+      "after": " (a God in covenant with us and with them)",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 231,
+      "before": "This is a very appropriate question",
+      "after": " This is a very appropriate question",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    },
+    {
+      "slot": 243,
+      "before": "Those who weep in a godly manner",
+      "after": "Those whose tears arise from grace",
+      "reason": "Contextual modernization preserving Henry's argument and resolving phrasing and punctuation."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 8,
+      "reading": "1707",
+      "status": "Preserve source heading chronology, although preceding Gen.42 heading reads 1706; no silent harmonization."
+    },
+    {
+      "slot": 157,
+      "reading": "steward in the secret",
+      "status": "Preserve Henry's explicit disagreement with conjecture."
+    },
+    {
+      "slot": 253,
+      "reading": "early distance between Jews and Gentiles",
+      "status": "Retain author's historical characterization without editorial endorsement."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-14",
+        "destination": "Gen.43.1-Gen.43.14"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 15",
+        "destination": "Gen.43.15-Gen.43.34"
+      },
+      {
+        "slot": 46,
+        "label": "v. 1, 2",
+        "destination": "Gen.43.1-Gen.43.2"
+      },
+      {
+        "slot": 53,
+        "label": "Hos. ii. 2",
+        "destination": "Hos.2.2"
+      },
+      {
+        "slot": 55,
+        "label": "v. 3",
+        "destination": "Gen.43.3"
+      },
+      {
+        "slot": 57,
+        "label": "v. 8, 9",
+        "destination": "Gen.43.8-Gen.43.9"
+      },
+      {
+        "slot": 59,
+        "label": "ch. xlii. 21",
+        "destination": "Gen.42.21"
+      },
+      {
+        "slot": 79,
+        "label": "v. 11",
+        "destination": "Gen.43.11"
+      },
+      {
+        "slot": 87,
+        "label": "Lam. iv. 9",
+        "destination": "Lam.4.9"
+      },
+      {
+        "slot": 89,
+        "label": "ch. xlii. 38",
+        "destination": "Gen.42.38"
+      },
+      {
+        "slot": 102,
+        "label": "v. 11",
+        "destination": "Gen.43.11"
+      },
+      {
+        "slot": 104,
+        "label": "ch. xxxvii. 25",
+        "destination": "Gen.37.25"
+      },
+      {
+        "slot": 107,
+        "label": "Prov. xxi. 14",
+        "destination": "Prov.21.14"
+      },
+      {
+        "slot": 111,
+        "label": "v. 14",
+        "destination": "Gen.43.14"
+      },
+      {
+        "slot": 118,
+        "label": "2 Sam. xv. 25, 26",
+        "destination": "2Sam.15.25-2Sam.15.26"
+      },
+      {
+        "slot": 158,
+        "label": "ch. xlv. 1",
+        "destination": "Gen.45.1"
+      },
+      {
+        "slot": 161,
+        "label": "v. 18",
+        "destination": "Gen.43.18"
+      },
+      {
+        "slot": 163,
+        "label": "v. 23",
+        "destination": "Gen.43.23"
+      },
+      {
+        "slot": 171,
+        "label": "v. 24",
+        "destination": "Gen.43.24"
+      },
+      {
+        "slot": 214,
+        "label": "v. 26",
+        "destination": "Gen.43.26"
+      },
+      {
+        "slot": 219,
+        "label": "v. 28",
+        "destination": "Gen.43.28"
+      },
+      {
+        "slot": 223,
+        "label": "ch. xxxvii. 10",
+        "destination": "Gen.37.10"
+      },
+      {
+        "slot": 240,
+        "label": "v. 29",
+        "destination": "Gen.43.29"
+      },
+      {
+        "slot": 242,
+        "label": "v. 30",
+        "destination": "Gen.43.30"
+      },
+      {
+        "slot": 246,
+        "label": "Jer. xiii. 17",
+        "destination": "Jer.13.17"
+      },
+      {
+        "slot": 250,
+        "label": "Matt. xxvi. 75",
+        "destination": "Matt.26.75"
+      },
+      {
+        "slot": 255,
+        "label": "v. 33",
+        "destination": "Gen.43.33"
+      },
+      {
+        "slot": 260,
+        "label": "v. 34",
+        "destination": "Gen.43.34"
+      },
+      {
+        "slot": 266,
+        "label": "Prov. xxiii. 1-3",
+        "destination": "Prov.23.1-Prov.23.3"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 47,
+        "destination": "John.6.27"
+      },
+      {
+        "slot": 48,
+        "destination": "Gal.6.10"
+      },
+      {
+        "slot": 83,
+        "destination": "Job.2.4"
+      },
+      {
+        "slot": 116,
+        "destination": "Acts.21.14"
+      },
+      {
+        "slot": 117,
+        "destination": "Isa.45.9"
+      },
+      {
+        "slot": 157,
+        "destination": "Amos.8.11"
+      },
+      {
+        "slot": 162,
+        "destination": "Ps.25.21"
+      },
+      {
+        "slot": 162,
+        "destination": "Ps.37.6"
+      },
+      {
+        "slot": 231,
+        "destination": "1Cor.15.31"
+      },
+      {
+        "slot": 234,
+        "destination": "Gen.37.35"
+      },
+      {
+        "slot": 241,
+        "destination": "Prov.29.26"
+      },
+      {
+        "slot": 263,
+        "destination": "Eccl.9.7"
+      }
+    ],
+    "action": "Preserve all explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 269,
+    "whole_chapter_reference_anchors_and_destinations": 29,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 36 blocks; 11 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
