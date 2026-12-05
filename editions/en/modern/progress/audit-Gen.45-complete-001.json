@@ -1,0 +1,385 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.45",
+  "scope": "Entire Genesis 45",
+  "reviewed_slot_range": [
+    1,
+    256
+  ],
+  "source_words_whitespace_count": 3884,
+  "source_blob": "626dfb3e92c37580392bc62b9ed515a8791aa32e",
+  "previous_modern_blob": "553db18e47451c26d6624687ec5c70445d411995",
+  "modern_blob": "a6d79f88225ab526b42833de54057372941ec1a2",
+  "previous_preview_blob": "50eb2c0e496bd33baefff9bd3bd313c24f1c9e53",
+  "preview_blob": "795ffb119f6075593812825b2cbf9e02e3166e62",
+  "method": "Contiguous paired comparison of Joseph's revelation, reconciliation, providential interpretation, invitation and gifts, peace and Jacob's joy. Preserve authorial distinction between evil intentions and God's good purposes.",
+  "changes": [
+    {
+      "slot": 7,
+      "before": "and following.",
+      "after": ", and following."
+    },
+    {
+      "slot": 92,
+      "before": "with a sincere heart",
+      "after": "with a true heart"
+    },
+    {
+      "slot": 99,
+      "before": "to lessen our view of the sins of others",
+      "after": "to put a more charitable construction on the sins of others"
+    },
+    {
+      "slot": 118,
+      "before": "before the appointed time",
+      "after": "before the time"
+    },
+    {
+      "slot": 155,
+      "before": "because, in his view, they were no more—Joseph gone and Benjamin going",
+      "after": "because, in his view, they were gone—Joseph gone and Benjamin going"
+    },
+    {
+      "slot": 168,
+      "before": "eat the richness of the land",
+      "after": "eat the fat of the land"
+    },
+    {
+      "slot": 187,
+      "before": "which was not better supplied than any other land",
+      "after": "which was now better supplied than any other land"
+    },
+    {
+      "slot": 188,
+      "before": "the richness of the land",
+      "after": "the fat of the land"
+    },
+    {
+      "slot": 194,
+      "before": "only possessions, mere clutter",
+      "after": "mere stuff, mere clutter"
+    },
+    {
+      "slot": 212,
+      "before": "to be dissatisfied with ourselves",
+      "after": "to quarrel with ourselves"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_045_TRANSCRIPTION_001.json",
+      "slot": 187
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 153,
+      "reading": "Benjamin about a year old",
+      "status": "Preserve author's chronological estimate; do not harmonize silently."
+    },
+    {
+      "slot": 155,
+      "reading": "Rachel in her husband Jacob",
+      "status": "Preserve rhetorical identification and scriptural echo."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-15",
+        "destination": "Gen.45.1-Gen.45.15"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 16-24",
+        "destination": "Gen.45.16-Gen.45.24"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 25",
+        "destination": "Gen.45.25-Gen.45.28"
+      },
+      {
+        "slot": 65,
+        "label": "v. 1",
+        "destination": "Gen.45.1"
+      },
+      {
+        "slot": 68,
+        "label": "v. 2",
+        "destination": "Gen.45.2"
+      },
+      {
+        "slot": 72,
+        "label": "Luke xv. 20",
+        "destination": "Luke.15.20"
+      },
+      {
+        "slot": 74,
+        "label": "Hos. xiv. 8, 9",
+        "destination": "Hos.14.8-Hos.14.9"
+      },
+      {
+        "slot": 83,
+        "label": "v. 4",
+        "destination": "Gen.45.4"
+      },
+      {
+        "slot": 94,
+        "label": "v. 5",
+        "destination": "Gen.45.5"
+      },
+      {
+        "slot": 102,
+        "label": "v. 6",
+        "destination": "Gen.45.6"
+      },
+      {
+        "slot": 104,
+        "label": "v. 8",
+        "destination": "Gen.45.8"
+      },
+      {
+        "slot": 107,
+        "label": "v. 5",
+        "destination": "Gen.45.5"
+      },
+      {
+        "slot": 109,
+        "label": "7",
+        "destination": "Gen.45.7"
+      },
+      {
+        "slot": 113,
+        "label": "Ps. cv. 17",
+        "destination": "Ps.105.17"
+      },
+      {
+        "slot": 117,
+        "label": "Eccl. iii. 11",
+        "destination": "Eccl.3.11"
+      },
+      {
+        "slot": 122,
+        "label": "v. 8",
+        "destination": "Gen.45.8"
+      },
+      {
+        "slot": 124,
+        "label": "Isa. x. 7",
+        "destination": "Isa.10.7"
+      },
+      {
+        "slot": 130,
+        "label": "v. 9",
+        "destination": "Gen.45.9"
+      },
+      {
+        "slot": 132,
+        "label": "v. 13",
+        "destination": "Gen.45.13"
+      },
+      {
+        "slot": 135,
+        "label": "v. 12",
+        "destination": "Gen.45.12"
+      },
+      {
+        "slot": 138,
+        "label": "v. 9",
+        "destination": "Gen.45.9"
+      },
+      {
+        "slot": 140,
+        "label": "v. 10",
+        "destination": "Gen.45.10"
+      },
+      {
+        "slot": 143,
+        "label": "v. 11",
+        "destination": "Gen.45.11"
+      },
+      {
+        "slot": 147,
+        "label": "Mark vii. 11",
+        "destination": "Mark.7.11"
+      },
+      {
+        "slot": 149,
+        "label": "1 Tim. v. 4",
+        "destination": "1Tim.5.4"
+      },
+      {
+        "slot": 151,
+        "label": "John xvii. 24",
+        "destination": "John.17.24"
+      },
+      {
+        "slot": 154,
+        "label": "v. 14",
+        "destination": "Gen.45.14"
+      },
+      {
+        "slot": 156,
+        "label": "v. 15",
+        "destination": "Gen.45.15"
+      },
+      {
+        "slot": 186,
+        "label": "v. 16",
+        "destination": "Gen.45.16"
+      },
+      {
+        "slot": 190,
+        "label": "v. 18",
+        "destination": "Gen.45.18"
+      },
+      {
+        "slot": 193,
+        "label": "v. 20",
+        "destination": "Gen.45.20"
+      },
+      {
+        "slot": 196,
+        "label": "v. 21",
+        "destination": "Gen.45.21"
+      },
+      {
+        "slot": 198,
+        "label": "v. 22",
+        "destination": "Gen.45.22"
+      },
+      {
+        "slot": 200,
+        "label": "v. 23",
+        "destination": "Gen.45.23"
+      },
+      {
+        "slot": 203,
+        "label": "v. 24",
+        "destination": "Gen.45.24"
+      },
+      {
+        "slot": 205,
+        "label": "ch. xlii. 22",
+        "destination": "Gen.42.22"
+      },
+      {
+        "slot": 237,
+        "label": "v. 26",
+        "destination": "Gen.45.26"
+      },
+      {
+        "slot": 241,
+        "label": "Ps. xxvii. 13",
+        "destination": "Ps.27.13"
+      },
+      {
+        "slot": 249,
+        "label": "v. 28",
+        "destination": "Gen.45.28"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 1,
+        "destination": "2Sam.23.4"
+      },
+      {
+        "slot": 1,
+        "destination": "Rom.11.15"
+      },
+      {
+        "slot": 87,
+        "destination": "Acts.9.5"
+      },
+      {
+        "slot": 89,
+        "destination": "Matt.14.27"
+      },
+      {
+        "slot": 92,
+        "destination": "Heb.10.22"
+      },
+      {
+        "slot": 98,
+        "destination": "Judg.14.14"
+      },
+      {
+        "slot": 111,
+        "destination": "Deut.32.9"
+      },
+      {
+        "slot": 118,
+        "destination": "Ezek.1.16-21"
+      },
+      {
+        "slot": 118,
+        "destination": "1Cor.4.5"
+      },
+      {
+        "slot": 119,
+        "destination": "Gen.49.24"
+      },
+      {
+        "slot": 120,
+        "destination": "Acts.2.23-38"
+      },
+      {
+        "slot": 155,
+        "destination": "Jer.31.15"
+      },
+      {
+        "slot": 194,
+        "destination": "John.14.2"
+      },
+      {
+        "slot": 195,
+        "destination": "Deut.4.6"
+      },
+      {
+        "slot": 201,
+        "destination": "Isa.32.8"
+      },
+      {
+        "slot": 207,
+        "destination": "John.13.34"
+      },
+      {
+        "slot": 209,
+        "destination": "Eph.2.14"
+      },
+      {
+        "slot": 211,
+        "destination": "Gen.42.21"
+      },
+      {
+        "slot": 212,
+        "destination": "Eph.4.32"
+      },
+      {
+        "slot": 254,
+        "destination": "Luke.2.29"
+      },
+      {
+        "slot": 256,
+        "destination": "Eccl.9.10"
+      }
+    ],
+    "action": "Preserve explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 256,
+    "whole_chapter_reference_anchors_and_destinations": 39,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 29 blocks; 9 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

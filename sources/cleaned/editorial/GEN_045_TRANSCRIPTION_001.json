@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "chapter": "Gen.45",
+  "source_blob": "13fa6cdd6b74fa91bfe976ab8122e5cfde3617b1",
+  "repaired_blob": "626dfb3e92c37580392bc62b9ed515a8791aa32e",
+  "repairs": [
+    {
+      "slot": 187,
+      "before": "as it was not better stocked",
+      "after": "as it was now better stocked",
+      "reason": "1828 page transcription reads now, consistent with Joseph's provision and subsequent paragraph. Existing not reverses intended contrast.",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/244"
+      ]
+    }
+  ],
+  "verification": "Search-visible transcription of 1828 page 244 corroborates now. Direct visual facsimile inspection and exact-edition collation pending. Candidate correction.",
+  "publication": false
+}
