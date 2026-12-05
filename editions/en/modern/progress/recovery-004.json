@@ -249,11 +249,11 @@
       "source_words_whitespace_count": 3603,
       "pinned_operational_words": 3556,
       "source_blob": "e6cd5dbfe9a01a0951c5b4a5ab07a152a3057b4f",
-      "target_blob": "344f4b3cc74ebdf36f4530492398ba57b71a32f8",
-      "preview_blob": "aa44f6582ec18e3b0730da3fcabab90c7e6dd88c",
+      "target_blob": "1cdc7cfede66a861df683861b75e26e166a3f0be",
+      "preview_blob": "8157502b4960267d1e914d06499e7d09c82c3d73",
       "slots": 202,
       "references": 38,
-      "modern_corrections": 8,
+      "modern_corrections": 10,
       "classic_corrections": 1,
       "status": "contextual comparison complete; independent acceptance pending"
     },
@@ -325,7 +325,7 @@
   ],
   "recovery_totals": {
     "source_words_whitespace_count": 59291,
-    "modern_corrections": 167,
+    "modern_corrections": 169,
     "classic_corrections": 28,
     "references_contextually_checked": 592,
     "contextually_reviewed_chapters": 12,

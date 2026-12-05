@@ -10,9 +10,9 @@
   "source_words_whitespace_count": 3603,
   "source_blob": "e6cd5dbfe9a01a0951c5b4a5ab07a152a3057b4f",
   "previous_modern_blob": "99cc7c3212b0448f07d2f7f0b0031585be6ff27b",
-  "modern_blob": "344f4b3cc74ebdf36f4530492398ba57b71a32f8",
+  "modern_blob": "1cdc7cfede66a861df683861b75e26e166a3f0be",
   "previous_preview_blob": "87730ca1876dd3041ef4b0c68ccbf32221c1bdc9",
-  "preview_blob": "aa44f6582ec18e3b0730da3fcabab90c7e6dd88c",
+  "preview_blob": "8157502b4960267d1e914d06499e7d09c82c3d73",
   "method": "Contiguous paired comparison of reconciliation, family, gifts, pace of journey, settlement and altar. Preserve alternative interpretations and distinction between much and all.",
   "changes": [
     {
@@ -62,6 +62,18 @@
       "before": "made actual ones",
       "after": "acknowledged it in deeds",
       "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    },
+    {
+      "slot": 141,
+      "before": "He adds, \"And ",
+      "after": "He adds, “And ",
+      "reason": "Match closing quotation mark in slot 144"
+    },
+    {
+      "slot": 145,
+      "before": "that is what the word means.",
+      "after": " that is what the word means.",
+      "reason": "Restore separating space after quotation"
     }
   ],
   "source_repairs": [
@@ -346,5 +358,10 @@
     "direct_facsimile_inspection": false,
     "repository_python_suite": false
   },
-  "publication": false
+  "publication": false,
+  "followup_verification": {
+    "previous_modern_blob": "344f4b3cc74ebdf36f4530492398ba57b71a32f8",
+    "previous_preview_blob": "aa44f6582ec18e3b0730da3fcabab90c7e6dd88c",
+    "reason": "Cohort-end typography check"
+  }
 }
