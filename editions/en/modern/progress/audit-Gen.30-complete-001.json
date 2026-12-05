@@ -1,0 +1,512 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.30",
+  "scope": "Entire Genesis 30",
+  "reviewed_slot_range": [
+    1,
+    353
+  ],
+  "source_words_whitespace_count": 5513,
+  "source_blob": "4c15a97d2651f400ac6841ed77ed51d074d0eb7c",
+  "previous_modern_blob": "8ad9b610ef012551dc33ae727e8d0c26dcdb571a",
+  "modern_blob": "dbc471b377d7e0f0521f8d52f56c7702b73fb368",
+  "previous_preview_blob": "9de6a1b0d2d59818433746d8f692a5d96fe7cece",
+  "preview_blob": "78f89b554cd9dbff6908f44d02942d5c27f0c1c2",
+  "method": "Contiguous paired comparison; preserve providence, covenant, household relationships, Henry's historical conjectures and distinction between his explanations and scientific knowledge.",
+  "changes": [
+    {
+      "slot": 11,
+      "before": "his livestock became very considerable",
+      "after": "his livestock became very numerous",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 63,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 82,
+      "before": "an honest man",
+      "after": "a plain, honest man",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 96,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 96,
+      "before": "have children in reputation",
+      "after": "be regarded as having children",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 134,
+      "before": "Abraham's descendants",
+      "after": "Abraham's seed",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 161,
+      "before": "Jacob should return to her room",
+      "after": "Jacob should return to Leah's room",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 169,
+      "before": "that his descendants would be as numerous as the stars of heaven, and that in one of his descendants, the Messiah",
+      "after": "that his seed would be as numerous as the stars of heaven, and that in one of his seed, the Messiah",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 180,
+      "before": "a list of expenses",
+      "after": "a financial burden",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 260,
+      "before": "his second term of service",
+      "after": "his second term of apprenticeship",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 266,
+      "before": "he stays temporarily in Haran",
+      "after": "he sojourns in Haran",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 271,
+      "before": "the offspring of the righteous",
+      "after": "the seed of the righteous",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 296,
+      "before": "less than Laban could offer without shame",
+      "after": "less than Laban could bring himself to offer without shame",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 319,
+      "before": "Such was Laban's suspicion",
+      "after": "Such was Laban's jealousy",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 319,
+      "before": "a laborer and a beggar",
+      "after": "a drudge and a beggar",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 339,
+      "before": "through the power of imagination",
+      "after": "through what Henry understood as the power of imagination",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_030_TRANSCRIPTION_001.json",
+      "slot": 319
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_030_TRANSCRIPTION_001.json",
+      "slot": 33
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 63,
+      "reading": "she had four more",
+      "status": "Historical page 191 confirms four; retain author's reading despite 1Sam.2.21."
+    },
+    {
+      "slot": 68,
+      "reading": "Faithful reproofs and products",
+      "status": "Probable are; modern already reads are; defer uncorroborated classic repair."
+    },
+    {
+      "slot": 314,
+      "reading": "Nekohim",
+      "status": "Historical page 194 reads Nekodim. Preserve pending exact collation of transliteration."
+    },
+    {
+      "slot": 343,
+      "reading": "his own, that were of one colour",
+      "status": "Possible source ambiguity; retain reading and current modern wording pending collation."
+    },
+    {
+      "slot": 85,
+      "reading": "Rev. iii. 7. Job xi. 10",
+      "status": "Existing composite OSIS target contains both references; verify renderer supports multi-target references during technical phase."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-8",
+        "destination": "Gen.30.1-Gen.30.8"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 9-13",
+        "destination": "Gen.30.9-Gen.30.13"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 14-21",
+        "destination": "Gen.30.14-Gen.30.21"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 22-24",
+        "destination": "Gen.30.22-Gen.30.24"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 25-34",
+        "destination": "Gen.30.25-Gen.30.34"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 35-43",
+        "destination": "Gen.30.35-Gen.30.43"
+      },
+      {
+        "slot": 14,
+        "label": "ch. xxviii. 3",
+        "destination": "Gen.28.3"
+      },
+      {
+        "slot": 33,
+        "label": "Dan. 7",
+        "destination": "Dan.7"
+      },
+      {
+        "slot": 47,
+        "label": "v. 1, 2",
+        "destination": "Gen.30.1-Gen.30.2"
+      },
+      {
+        "slot": 51,
+        "label": "v. 1",
+        "destination": "Gen.30.1"
+      },
+      {
+        "slot": 60,
+        "label": "Ps. cxxvii. 3",
+        "destination": "Ps.127.3"
+      },
+      {
+        "slot": 62,
+        "label": "1 Sam. i. 10",
+        "destination": "1Sam.1.10-1Sam.1.11"
+      },
+      {
+        "slot": 67,
+        "label": "v. 2",
+        "destination": "Gen.30.2"
+      },
+      {
+        "slot": 69,
+        "label": "Ps. cxli. 5",
+        "destination": "Ps.141.5"
+      },
+      {
+        "slot": 71,
+        "label": "Prov. xxvii. 5, 6",
+        "destination": "Prov.27.5-Prov.27.6"
+      },
+      {
+        "slot": 73,
+        "label": "Job ii. 10",
+        "destination": "Job.2.10"
+      },
+      {
+        "slot": 75,
+        "label": "1 Cor. vii. 16",
+        "destination": "1Cor.7.16"
+      },
+      {
+        "slot": 85,
+        "label": "Rev. iii. 7. Job xi. 10",
+        "destination": "Rev.3.7 Job.11.10"
+      },
+      {
+        "slot": 87,
+        "label": "xii. 14",
+        "destination": "Job.12.14"
+      },
+      {
+        "slot": 95,
+        "label": "v. 3",
+        "destination": "Gen.30.3-Gen.30.8"
+      },
+      {
+        "slot": 103,
+        "label": "v. 6",
+        "destination": "Gen.30.6"
+      },
+      {
+        "slot": 111,
+        "label": "v. 8",
+        "destination": "Gen.30.8"
+      },
+      {
+        "slot": 114,
+        "label": "v. 9",
+        "destination": "Gen.30.9"
+      },
+      {
+        "slot": 118,
+        "label": "1 Cor. vii. 15",
+        "destination": "1Cor.7.15"
+      },
+      {
+        "slot": 122,
+        "label": "v. 11",
+        "destination": "Gen.30.11"
+      },
+      {
+        "slot": 126,
+        "label": "Ps. cxxvii. 4, 5",
+        "destination": "Ps.127.4-Ps.127.5"
+      },
+      {
+        "slot": 133,
+        "label": "v. 13",
+        "destination": "Gen.30.13"
+      },
+      {
+        "slot": 160,
+        "label": "Deut. xxi. 15",
+        "destination": "Deut.21.15"
+      },
+      {
+        "slot": 164,
+        "label": "Cant. vii. 13",
+        "destination": "Song.7.13"
+      },
+      {
+        "slot": 166,
+        "label": "v. 17",
+        "destination": "Gen.30.17"
+      },
+      {
+        "slot": 179,
+        "label": "v. 20",
+        "destination": "Gen.30.20"
+      },
+      {
+        "slot": 181,
+        "label": "Ps. cxiii. 9",
+        "destination": "Ps.113.9"
+      },
+      {
+        "slot": 183,
+        "label": "v. 21",
+        "destination": "Gen.30.21"
+      },
+      {
+        "slot": 187,
+        "label": "ch. xxxiv",
+        "destination": "Gen.34.1-Gen.34.31"
+      },
+      {
+        "slot": 190,
+        "label": "v. 22",
+        "destination": "Gen.30.22"
+      },
+      {
+        "slot": 265,
+        "label": "v. 25",
+        "destination": "Gen.30.25"
+      },
+      {
+        "slot": 267,
+        "label": "Heb. xiii. 14",
+        "destination": "Heb.13.14"
+      },
+      {
+        "slot": 270,
+        "label": "v. 25, 26",
+        "destination": "Gen.30.25-Gen.30.26"
+      },
+      {
+        "slot": 273,
+        "label": "v. 27",
+        "destination": "Gen.30.27"
+      },
+      {
+        "slot": 286,
+        "label": "Jam. i. 7",
+        "destination": "Jas.1.7"
+      },
+      {
+        "slot": 290,
+        "label": "ch. xxxix. 23",
+        "destination": "Gen.39.23"
+      },
+      {
+        "slot": 293,
+        "label": "v. 28",
+        "destination": "Gen.30.28"
+      },
+      {
+        "slot": 298,
+        "label": "v. 30",
+        "destination": "Gen.30.30"
+      },
+      {
+        "slot": 309,
+        "label": "1 Tim. v. 8",
+        "destination": "1Tim.5.8"
+      },
+      {
+        "slot": 312,
+        "label": "v. 32, 33",
+        "destination": "Gen.30.32-Gen.30.33"
+      },
+      {
+        "slot": 316,
+        "label": "Amos i. 1",
+        "destination": "Amos.1.1"
+      },
+      {
+        "slot": 340,
+        "label": "v. 37-39",
+        "destination": "Gen.30.37-Gen.30.39"
+      },
+      {
+        "slot": 342,
+        "label": "Isa. xxviii. 26",
+        "destination": "Isa.28.26"
+      },
+      {
+        "slot": 344,
+        "label": "v. 40",
+        "destination": "Gen.30.40"
+      },
+      {
+        "slot": 346,
+        "label": "v. 41, 42",
+        "destination": "Gen.30.41-Gen.30.42"
+      },
+      {
+        "slot": 350,
+        "label": "v. 43",
+        "destination": "Gen.30.43"
+      },
+      {
+        "slot": 352,
+        "label": "ch. xxxi. 12",
+        "destination": "Gen.31.12"
+      }
+    ],
+    "removed": [
+      {
+        "slot": 33,
+        "label": "Dan. 7",
+        "destination": "Dan.7",
+        "reason": "Genesis 30:6 ends with the name Dan; 7 is the next verse number. Not a citation of Daniel. Preserve both textual tokens, remove only false-positive wrapper."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_false_positive": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 52,
+        "destination": "Matt.20.15"
+      },
+      {
+        "slot": 84,
+        "destination": "Matt.20.15"
+      },
+      {
+        "slot": 112,
+        "destination": "Heb.12.15"
+      },
+      {
+        "slot": 134,
+        "destination": "Prov.22.15"
+      },
+      {
+        "slot": 195,
+        "destination": "Ps.103.14"
+      },
+      {
+        "slot": 195,
+        "destination": "Isa.57.16"
+      },
+      {
+        "slot": 209,
+        "destination": "Phil.1.6"
+      },
+      {
+        "slot": 260,
+        "destination": "Ps.15.4"
+      },
+      {
+        "slot": 262,
+        "destination": "Matt.7.12"
+      },
+      {
+        "slot": 271,
+        "destination": "Ps.147.9"
+      },
+      {
+        "slot": 271,
+        "destination": "Ps.37.25"
+      },
+      {
+        "slot": 284,
+        "destination": "Eph.2.12"
+      },
+      {
+        "slot": 306,
+        "destination": "Ps.37.3"
+      },
+      {
+        "slot": 319,
+        "destination": "2Tim.1.12"
+      },
+      {
+        "slot": 345,
+        "destination": "Job.31.1"
+      },
+      {
+        "slot": 353,
+        "destination": "Job.8.7"
+      },
+      {
+        "slot": 353,
+        "destination": "Luke.16.10"
+      },
+      {
+        "slot": 353,
+        "destination": "Luke.16.12"
+      }
+    ],
+    "action": "Remove one false positive; all 51 genuine explicit references retained; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_unlink": true,
+    "nonempty_slots": 353,
+    "original_reference_occurrences_checked": 52,
+    "whole_chapter_reference_anchors_and_destinations": 51,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 37 blocks; 14 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

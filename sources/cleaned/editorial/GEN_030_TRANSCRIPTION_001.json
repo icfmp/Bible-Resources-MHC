@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "chapter": "Gen.30",
+  "source_blob": "7c78cffd3200f98e4b066102b1c108ec619a1012",
+  "repaired_blob": "4c15a97d2651f400ac6841ed77ed51d074d0eb7c",
+  "repairs": [
+    {
+      "slot": 319,
+      "before": "Laban's jealously",
+      "after": "Laban's jealousy",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/194"
+      ],
+      "reason": "Historical page transcription corroborates noun."
+    }
+  ],
+  "removed_false_positive_references": [
+    {
+      "slot": 33,
+      "label": "Dan. 7",
+      "destination": "Dan.7",
+      "reason": "Genesis 30:6 ends with the name Dan; 7 is the next verse number. Not a citation of Daniel. Preserve both textual tokens, remove only false-positive wrapper."
+    }
+  ],
+  "verification": "Wikisource historical reprint page 194 corroborates jealousy; verse boundary in Genesis 30:6–7 establishes false link. No direct visual facsimile inspection; candidate repairs pending exact-edition collation.",
+  "publication": false
+}
