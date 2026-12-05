@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "chapter": "Gen.28",
+  "source_blob": "7b3871cd2022a27dd56d935be3a8ea5e6845838a",
+  "repaired_blob": "ce42ccc743cb2ebc13be92d913c336b3c88185d1",
+  "repairs": [
+    {
+      "slot": 33,
+      "before": "as it if were",
+      "after": "as if it were",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/184"
+      ],
+      "reason": "Historical page transcription corroborates correction; exact edition collation pending."
+    },
+    {
+      "slot": 54,
+      "before": "which upon the Gentiles",
+      "after": "which comes upon the Gentiles",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/184"
+      ],
+      "reason": "Historical page transcription corroborates correction; exact edition collation pending."
+    },
+    {
+      "slot": 79,
+      "before": "now make his father's heir",
+      "after": "now made his father's heir",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/184"
+      ],
+      "reason": "Historical page transcription corroborates correction; exact edition collation pending."
+    },
+    {
+      "slot": 140,
+      "before": "known in heaven are executed on earth, and the actions and affairs of this earth are all known in heaven",
+      "after": "known in heaven",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/185"
+      ],
+      "reason": "Historical page transcription corroborates correction; exact edition collation pending."
+    }
+  ],
+  "verification": "Wikisource historical reprint page transcriptions, pages 184–185. No direct visual facsimile inspection; candidate repairs pending exact-edition collation.",
+  "publication": false
+}
