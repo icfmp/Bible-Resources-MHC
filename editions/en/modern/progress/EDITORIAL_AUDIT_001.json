@@ -236,36 +236,36 @@
   ],
   "next": {
     "chapter": "Gen.26",
-    "slot": 1,
-    "phase": "contextual review",
-    "note": "Continue recovery cohort 003."
+    "slot": 341,
+    "phase": "cohort verification",
+    "note": "All 11 chapter comparisons complete; verify recovery cohort 003 remotely before moving to Gen.27."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.25",
-    "reviewed_scope": "Entire Genesis 25",
+    "chapter": "Gen.26",
+    "reviewed_scope": "Entire Genesis 26",
     "reviewed_slot_range": [
       1,
-      405
+      341
     ],
-    "source_words_whitespace_count": 5743,
-    "modern_corrections": 20,
-    "classic_corrections": 3,
-    "references_contextually_checked": 65,
-    "whole_chapter_slots": 405,
-    "whole_chapter_reference_occurrences": 65,
-    "source_blob": "6fb6258e9e82e250edcb0e0bf1b980aec477bf5c",
-    "target_blob": "ab21b1ba12ec9055a6eb667c8c5746a6b80283ae",
-    "preview_blob": "cb0181f9c5d34b28796af2a9700184f9c5400ff5",
+    "source_words_whitespace_count": 4700,
+    "modern_corrections": 14,
+    "classic_corrections": 0,
+    "references_contextually_checked": 57,
+    "whole_chapter_slots": 341,
+    "whole_chapter_reference_occurrences": 57,
+    "source_blob": "3ca46d91bce53ace0f90b92554e853b7e9ed6b99",
+    "target_blob": "eb0961b48919ce0eab9adb21c379a2d83eb28018",
+    "preview_blob": "a7c3a7ec110c8f7474ef612e813b7737959804aa",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.25-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.26-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
       "chapter": "Gen.26",
-      "slot": 1,
-      "phase": "contextual review",
-      "note": "Continue recovery cohort 003."
+      "slot": 341,
+      "phase": "cohort verification",
+      "note": "All 11 chapter comparisons complete; verify recovery cohort 003 remotely before moving to Gen.27."
     }
   },
   "active_recovery_cohort": "recovery-003"

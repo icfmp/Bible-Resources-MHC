@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.26",
+  "scope": "Entire Genesis 26",
+  "reviewed_slot_range": [
+    1,
+    341
+  ],
+  "source_words_whitespace_count": 4700,
+  "source_blob": "3ca46d91bce53ace0f90b92554e853b7e9ed6b99",
+  "previous_modern_blob": "1176563431ba6da49dbd9027dcbfeeeed3986aec",
+  "modern_blob": "eb0961b48919ce0eab9adb21c379a2d83eb28018",
+  "previous_preview_blob": "e851003f1ba0279dfd67ec3afd60653105ab267c",
+  "preview_blob": "a7c3a7ec110c8f7474ef612e813b7737959804aa",
+  "method": "Contiguous paired contextual comparison of all 341 slots and 57 explicit references; restore covenant and typological vocabulary; retain historical authorial chronology.",
+  "changes": [
+    {
+      "slot": 28,
+      "before": "your descendants I will give",
+      "after": "your seed I will give",
+      "reason": "Preserve covenant vocabulary"
+    },
+    {
+      "slot": 30,
+      "before": "I will multiply your descendants like the stars of heaven, and I will give your descendants all these lands. Through your offspring all the nations of the earth will be blessed",
+      "after": "I will multiply your seed like the stars of heaven, and I will give your seed all these lands. In your seed all the nations of the earth will be blessed",
+      "reason": "Preserve repeated seed terminology and scriptural echo"
+    },
+    {
+      "slot": 34,
+      "before": "Was such a gift worth accepting",
+      "after": "Was such a grant worth accepting",
+      "reason": "Retain legal covenant imagery"
+    },
+    {
+      "slot": 34,
+      "before": "as a picture of the everlasting happiness of heaven",
+      "after": "as a type of the everlasting blessedness of heaven",
+      "reason": "Retain explicit typological language"
+    },
+    {
+      "slot": 57,
+      "before": "gained a good reputation with God and with people",
+      "after": "obtained a good report both with God and with people",
+      "reason": "Retain scriptural echo"
+    },
+    {
+      "slot": 72,
+      "before": " my wife, because, ",
+      "after": " my wife, lest, ",
+      "reason": "Restore syntactic relation of fear to consequence"
+    },
+    {
+      "slot": 73,
+      "before": "he thought,",
+      "after": "he said,",
+      "reason": "Retain source speech attribution"
+    },
+    {
+      "slot": 157,
+      "before": "multiply your descendants",
+      "after": "multiply your seed",
+      "reason": "Preserve covenant vocabulary"
+    },
+    {
+      "slot": 206,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Restore reference separator"
+    },
+    {
+      "slot": 240,
+      "before": "Rehoboth, meaning enlargement,",
+      "after": "Rehoboth, meaning enlargements,",
+      "reason": "Preserve plural gloss"
+    },
+    {
+      "slot": 246,
+      "before": "room to flourish",
+      "after": "enlargement",
+      "reason": "Retain explicit contrast with confinement"
+    },
+    {
+      "slot": 256,
+      "before": " God said to him; ",
+      "after": " God said to him, ",
+      "reason": "Improve quotation punctuation"
+    },
+    {
+      "slot": 307,
+      "before": "make less of injuries",
+      "after": "not magnify injuries",
+      "reason": "Clarify idiom without suppressing exhortation"
+    },
+    {
+      "slot": 341,
+      "before": "who had no true religion among them",
+      "after": "who had no religion among them",
+      "reason": "Do not add qualifier absent from classic"
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 103,
+      "reading": "nearly 100 years after that",
+      "status": "Historical chronology retained; compare printed edition separately."
+    },
+    {
+      "slot": 313,
+      "reading": "; present address to him",
+      "status": "Possible omitted possessive subject or numbering in classic; modern already supplies 'Their'. No unsupported source repair."
+    },
+    {
+      "slots": [
+        22,
+        62,
+        121,
+        264,
+        330
+      ],
+      "reading": "Heading chronology 1804, 1840, 1804, 1760, 1760",
+      "status": "Retained exactly pending historical edition collation."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1",
+        "destination": "Gen.26.1"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 2-5",
+        "destination": "Gen.26.2-Gen.26.5"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 6-11",
+        "destination": "Gen.26.6-Gen.26.11"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 12-14",
+        "destination": "Gen.26.12-Gen.26.14"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 14-17",
+        "destination": "Gen.26.14-Gen.26.17"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 18-23",
+        "destination": "Gen.26.18-Gen.26.23"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 24, 25",
+        "destination": "Gen.26.24-Gen.26.25"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 26-33",
+        "destination": "Gen.26.26-Gen.26.33"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 34, 35",
+        "destination": "Gen.26.34-Gen.26.35"
+      },
+      {
+        "slot": 33,
+        "label": "v. 1",
+        "destination": "Gen.26.1"
+      },
+      {
+        "slot": 37,
+        "label": "v. 2, 3",
+        "destination": "Gen.26.2-Gen.26.3"
+      },
+      {
+        "slot": 41,
+        "label": "ch. xlvi. 3, 4",
+        "destination": "Gen.46.3-Gen.46.4"
+      },
+      {
+        "slot": 50,
+        "label": "v. 3",
+        "destination": "Gen.26.3"
+      },
+      {
+        "slot": 52,
+        "label": "v. 3, 4",
+        "destination": "Gen.26.3-Gen.26.4"
+      },
+      {
+        "slot": 54,
+        "label": "v. 5",
+        "destination": "Gen.26.5"
+      },
+      {
+        "slot": 96,
+        "label": "v. 6",
+        "destination": "Gen.26.6"
+      },
+      {
+        "slot": 99,
+        "label": "v. 7",
+        "destination": "Gen.26.7"
+      },
+      {
+        "slot": 102,
+        "label": "ch. 20",
+        "destination": "Gen.20.1-Gen.20.18"
+      },
+      {
+        "slot": 104,
+        "label": "v. 8",
+        "destination": "Gen.26.8"
+      },
+      {
+        "slot": 109,
+        "label": "Prov. v. 18",
+        "destination": "Prov.5.18"
+      },
+      {
+        "slot": 111,
+        "label": "v. 9",
+        "destination": "Gen.26.9"
+      },
+      {
+        "slot": 113,
+        "label": "v. 10",
+        "destination": "Gen.26.10"
+      },
+      {
+        "slot": 115,
+        "label": "v. 11",
+        "destination": "Gen.26.11"
+      },
+      {
+        "slot": 117,
+        "label": "Ps. cv. 14, 15",
+        "destination": "Ps.105.14-Ps.105.15"
+      },
+      {
+        "slot": 166,
+        "label": "v. 12",
+        "destination": "Gen.26.12"
+      },
+      {
+        "slot": 172,
+        "label": "Isa. lxv. 13",
+        "destination": "Isa.65.13"
+      },
+      {
+        "slot": 175,
+        "label": "Ps. xxxvii. 19",
+        "destination": "Ps.37.19"
+      },
+      {
+        "slot": 179,
+        "label": "v. 14",
+        "destination": "Gen.26.14"
+      },
+      {
+        "slot": 184,
+        "label": "Eccl. v. 11",
+        "destination": "Eccl.5.11"
+      },
+      {
+        "slot": 188,
+        "label": "v. 14",
+        "destination": "Gen.26.14"
+      },
+      {
+        "slot": 191,
+        "label": "Prov. xxvii. 4",
+        "destination": "Prov.27.4"
+      },
+      {
+        "slot": 193,
+        "label": "Eccl. iv. 4",
+        "destination": "Eccl.4.4"
+      },
+      {
+        "slot": 197,
+        "label": "v. 15",
+        "destination": "Gen.26.15"
+      },
+      {
+        "slot": 199,
+        "label": "ch. xxi. 31, 32",
+        "destination": "Gen.21.31-Gen.21.32"
+      },
+      {
+        "slot": 201,
+        "label": "v. 16, 17",
+        "destination": "Gen.26.16-Gen.26.17"
+      },
+      {
+        "slot": 205,
+        "label": "v. 18",
+        "destination": "Gen.26.18"
+      },
+      {
+        "slot": 208,
+        "label": "v. 18",
+        "destination": "Gen.26.18"
+      },
+      {
+        "slot": 212,
+        "label": "v. 19",
+        "destination": "Gen.26.19"
+      },
+      {
+        "slot": 215,
+        "label": "Dan. xii. 4",
+        "destination": "Dan.12.4"
+      },
+      {
+        "slot": 218,
+        "label": "v. 20, 21",
+        "destination": "Gen.26.20-Gen.26.21"
+      },
+      {
+        "slot": 226,
+        "label": "Ps. cxx. 7",
+        "destination": "Ps.120.7"
+      },
+      {
+        "slot": 230,
+        "label": "Jer. xv. 10",
+        "destination": "Jer.15.10"
+      },
+      {
+        "slot": 233,
+        "label": "Ps. cxx. 6",
+        "destination": "Ps.120.6"
+      },
+      {
+        "slot": 236,
+        "label": "v. 22",
+        "destination": "Gen.26.22"
+      },
+      {
+        "slot": 238,
+        "label": "ch. xvi. 12",
+        "destination": "Gen.16.12"
+      },
+      {
+        "slot": 251,
+        "label": "v. 24",
+        "destination": "Gen.26.24"
+      },
+      {
+        "slot": 253,
+        "label": "v. 23",
+        "destination": "Gen.26.23"
+      },
+      {
+        "slot": 260,
+        "label": "v. 25",
+        "destination": "Gen.26.25"
+      },
+      {
+        "slot": 293,
+        "label": "v. 26",
+        "destination": "Gen.26.26"
+      },
+      {
+        "slot": 296,
+        "label": "Prov. xvi. 7",
+        "destination": "Prov.16.7"
+      },
+      {
+        "slot": 299,
+        "label": "v. 27",
+        "destination": "Gen.26.27"
+      },
+      {
+        "slot": 302,
+        "label": "v. 28, 29",
+        "destination": "Gen.26.28-Gen.26.29"
+      },
+      {
+        "slot": 312,
+        "label": "1 John i. 3",
+        "destination": "1John.1.3"
+      },
+      {
+        "slot": 316,
+        "label": "ch. xx. 7",
+        "destination": "Gen.20.7"
+      },
+      {
+        "slot": 319,
+        "label": "v. 30, 31",
+        "destination": "Gen.26.30-Gen.26.31"
+      },
+      {
+        "slot": 325,
+        "label": "v. 32, 33",
+        "destination": "Gen.26.32-Gen.26.33"
+      },
+      {
+        "slot": 338,
+        "label": "Heb. xii. 16",
+        "destination": "Heb.12.16"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 57,
+        "destination": "Heb.11.2"
+      },
+      {
+        "slot": 59,
+        "destination": "Gen.22.18"
+      },
+      {
+        "slot": 116,
+        "destination": "Prov.12.19"
+      },
+      {
+        "slot": 209,
+        "destination": "Jer.6.16"
+      },
+      {
+        "slot": 210,
+        "destination": "Deut.32.7"
+      },
+      {
+        "slot": 213,
+        "destination": "1Cor.3.10"
+      },
+      {
+        "slot": 231,
+        "destination": "Isa.9.6"
+      },
+      {
+        "slot": 237,
+        "destination": "1Thess.4.11"
+      },
+      {
+        "slot": 249,
+        "destination": "John.14.2"
+      },
+      {
+        "slot": 254,
+        "destination": "Ps.94.19"
+      },
+      {
+        "slot": 297,
+        "destination": "Prov.21.1"
+      },
+      {
+        "slot": 300,
+        "destination": "Matt.10.16"
+      },
+      {
+        "slot": 323,
+        "destination": "Rom.12.18"
+      }
+    ],
+    "action": "Preserve all existing 57 anchors and destinations; record candidates separately, no new references inserted."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 341,
+    "whole_chapter_reference_anchors_and_destinations": 57,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact mapping of 61 blocks; 18 editorial headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
