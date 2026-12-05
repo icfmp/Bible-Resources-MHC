@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Gen.33",
+  "source_blob": "5181560b6e4f43841f46da7862a305cf78d134ee",
+  "repaired_blob": "e6cd5dbfe9a01a0951c5b4a5ab07a152a3057b4f",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 110,
+      "label": "Ps. cxxviii. 3",
+      "before": "Ps.128.2",
+      "after": "Ps.128.3",
+      "reason": "Match source's explicit anchor. Ps.127.3 is the literal echo; defer any change to the printed citation until exact-edition collation."
+    }
+  ],
+  "verification": "Anchor/destination inconsistency; no textual change. 1828 chapter transcription search did not expose the full citation.",
+  "publication": false
+}

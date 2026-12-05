@@ -123,27 +123,27 @@
   },
   "base_audit_commit": "eaa55266bee899069fdf501d9f186668406bb2e9",
   "partial_checkpoint": {
-    "chapter": "Gen.32",
-    "reviewed_scope": "Entire Genesis 32",
+    "chapter": "Gen.33",
+    "reviewed_scope": "Entire Genesis 33",
     "reviewed_slot_range": [
       1,
-      413
+      202
     ],
-    "source_words_whitespace_count": 6614,
-    "modern_corrections": 20,
-    "classic_corrections": 4,
-    "references_contextually_checked": 66,
-    "whole_chapter_slots": 413,
-    "whole_chapter_reference_occurrences": 66,
-    "source_blob": "2c3edec6fa46c5aee6fa1a60f59c8da327993e28",
-    "target_blob": "01791c6270069fb5219e04a5fcca488846f0a5e5",
-    "preview_blob": "b86c96a3ae2a2b7e7cf52ca981993bcaa9069a6b",
+    "source_words_whitespace_count": 3603,
+    "modern_corrections": 8,
+    "classic_corrections": 1,
+    "references_contextually_checked": 38,
+    "whole_chapter_slots": 202,
+    "whole_chapter_reference_occurrences": 38,
+    "source_blob": "e6cd5dbfe9a01a0951c5b4a5ab07a152a3057b4f",
+    "target_blob": "344f4b3cc74ebdf36f4530492398ba57b71a32f8",
+    "preview_blob": "aa44f6582ec18e3b0730da3fcabab90c7e6dd88c",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.32-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.33-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.33",
+      "chapter": "Gen.34",
       "slot": 1,
       "phase": "contextual review",
       "note": "Continue recovery cohort 004."
@@ -159,7 +159,7 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.33",
+    "chapter": "Gen.34",
     "slot": 1,
     "phase": "contextual review",
     "note": "Continue recovery cohort 004."
@@ -243,14 +243,27 @@
       "modern_corrections": 20,
       "classic_corrections": 4,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Gen.33",
+      "source_words_whitespace_count": 3603,
+      "pinned_operational_words": 3556,
+      "source_blob": "e6cd5dbfe9a01a0951c5b4a5ab07a152a3057b4f",
+      "target_blob": "344f4b3cc74ebdf36f4530492398ba57b71a32f8",
+      "preview_blob": "aa44f6582ec18e3b0730da3fcabab90c7e6dd88c",
+      "slots": 202,
+      "references": 38,
+      "modern_corrections": 8,
+      "classic_corrections": 1,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 35573,
-    "modern_corrections": 111,
-    "classic_corrections": 23,
-    "references_contextually_checked": 368,
-    "contextually_reviewed_chapters": 6,
+    "source_words_whitespace_count": 39176,
+    "modern_corrections": 119,
+    "classic_corrections": 24,
+    "references_contextually_checked": 406,
+    "contextually_reviewed_chapters": 7,
     "accepted_chapters": 0,
     "removed_false_positive_references": 1
   }

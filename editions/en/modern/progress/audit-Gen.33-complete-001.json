@@ -1,0 +1,350 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.33",
+  "scope": "Entire Genesis 33",
+  "reviewed_slot_range": [
+    1,
+    202
+  ],
+  "source_words_whitespace_count": 3603,
+  "source_blob": "e6cd5dbfe9a01a0951c5b4a5ab07a152a3057b4f",
+  "previous_modern_blob": "99cc7c3212b0448f07d2f7f0b0031585be6ff27b",
+  "modern_blob": "344f4b3cc74ebdf36f4530492398ba57b71a32f8",
+  "previous_preview_blob": "87730ca1876dd3041ef4b0c68ccbf32221c1bdc9",
+  "preview_blob": "aa44f6582ec18e3b0730da3fcabab90c7e6dd88c",
+  "method": "Contiguous paired comparison of reconciliation, family, gifts, pace of journey, settlement and altar. Preserve alternative interpretations and distinction between much and all.",
+  "changes": [
+    {
+      "slot": 3,
+      "before": "makes even his enemies be at peace",
+      "after": "makes even his enemies to be at peace",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    },
+    {
+      "slot": 14,
+      "before": "meeting with Esau. (",
+      "after": "meeting with Esau (",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    },
+    {
+      "slot": 70,
+      "before": "all this company",
+      "after": "all this herd",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    },
+    {
+      "slot": 95,
+      "before": "Consider Jacob's household",
+      "after": "Consider Jacob's accompanying household",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    },
+    {
+      "slot": 136,
+      "before": "it was a sign for good to him",
+      "after": "it was a favorable sign to him",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    },
+    {
+      "slot": 144,
+      "before": "all,\"",
+      "after": "all,”",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    },
+    {
+      "slot": 153,
+      "before": "This bone that had been broken, being well set, became stronger than ever",
+      "after": "The broken bone, once well set, became stronger than ever",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    },
+    {
+      "slot": 194,
+      "before": "made actual ones",
+      "after": "acknowledged it in deeds",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_033_TRANSCRIPTION_001.json",
+      "slot": 110
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 110,
+      "reading": "Ps. cxxviii. 3",
+      "status": "Retain original anchor; literal phrase echoes Ps.127.3. Verify printed edition before emendation."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "Prov. xvi. 7",
+        "destination": "Prov.16.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1-4",
+        "destination": "Gen.33.1-Gen.33.4"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 5-7",
+        "destination": "Gen.33.5-Gen.33.7"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 8-11",
+        "destination": "Gen.33.8-Gen.33.11"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 12-15",
+        "destination": "Gen.33.12-Gen.33.15"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 16-20",
+        "destination": "Gen.33.16-Gen.33.20"
+      },
+      {
+        "slot": 26,
+        "label": "v. 1",
+        "destination": "Gen.33.1"
+      },
+      {
+        "slot": 29,
+        "label": "1 Sam. i. 18",
+        "destination": "1Sam.1.18"
+      },
+      {
+        "slot": 31,
+        "label": "Hab. ii. 1",
+        "destination": "Hab.2.1"
+      },
+      {
+        "slot": 34,
+        "label": "v. 1, 2",
+        "destination": "Gen.33.1-Gen.33.2"
+      },
+      {
+        "slot": 38,
+        "label": "v. 3",
+        "destination": "Gen.33.3"
+      },
+      {
+        "slot": 41,
+        "label": "ch. iv. 7",
+        "destination": "Gen.4.7"
+      },
+      {
+        "slot": 44,
+        "label": "v. 4",
+        "destination": "Gen.33.4"
+      },
+      {
+        "slot": 50,
+        "label": "ch. xxxii. 5, 6",
+        "destination": "Gen.32.5-Gen.32.6"
+      },
+      {
+        "slot": 54,
+        "label": "1 Sam. xxvi. 21",
+        "destination": "1Sam.26.21"
+      },
+      {
+        "slot": 56,
+        "label": "25",
+        "destination": "1Sam.26.25"
+      },
+      {
+        "slot": 58,
+        "label": "Acts ix. 21, 22",
+        "destination": "Acts.9.21-Acts.9.22"
+      },
+      {
+        "slot": 96,
+        "label": "v. 5-7",
+        "destination": "Gen.33.5-Gen.33.7"
+      },
+      {
+        "slot": 100,
+        "label": "ch. xxxii. 5",
+        "destination": "Gen.32.5"
+      },
+      {
+        "slot": 107,
+        "label": "3 John 6",
+        "destination": "3John.1.6"
+      },
+      {
+        "slot": 110,
+        "label": "Ps. cxxviii. 3",
+        "destination": "Ps.128.2"
+      },
+      {
+        "slot": 112,
+        "label": "cxii. 9",
+        "destination": "Ps.112.9"
+      },
+      {
+        "slot": 114,
+        "label": "cvii. 41",
+        "destination": "Ps.107.41"
+      },
+      {
+        "slot": 116,
+        "label": "v. 6, 7",
+        "destination": "Gen.33.6-Gen.33.7"
+      },
+      {
+        "slot": 120,
+        "label": "v. 9",
+        "destination": "Gen.33.9"
+      },
+      {
+        "slot": 131,
+        "label": "v. 10, 11",
+        "destination": "Gen.33.10-Gen.33.11"
+      },
+      {
+        "slot": 133,
+        "label": "ch. xxxii. 20",
+        "destination": "Gen.32.20"
+      },
+      {
+        "slot": 140,
+        "label": "Deut. viii. 18",
+        "destination": "Deut.8.18"
+      },
+      {
+        "slot": 146,
+        "label": "1 Cor. iii. 22",
+        "destination": "1Cor.3.22"
+      },
+      {
+        "slot": 149,
+        "label": "Phil. iv. 18",
+        "destination": "Phil.4.18"
+      },
+      {
+        "slot": 152,
+        "label": "v. 12",
+        "destination": "Gen.33.12"
+      },
+      {
+        "slot": 154,
+        "label": "v. 13, 14",
+        "destination": "Gen.33.13-Gen.33.14"
+      },
+      {
+        "slot": 156,
+        "label": "Isa. xl. 11",
+        "destination": "Isa.40.11"
+      },
+      {
+        "slot": 158,
+        "label": "v. 15",
+        "destination": "Gen.33.15"
+      },
+      {
+        "slot": 179,
+        "label": "v. 16",
+        "destination": "Gen.33.16"
+      },
+      {
+        "slot": 185,
+        "label": "Deut. xxvi. 5",
+        "destination": "Deut.26.5"
+      },
+      {
+        "slot": 191,
+        "label": "v. 19",
+        "destination": "Gen.33.19"
+      },
+      {
+        "slot": 193,
+        "label": "v. 20",
+        "destination": "Gen.33.20"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 110,
+        "label": "Ps. cxxviii. 3",
+        "before": "Ps.128.2",
+        "after": "Ps.128.3",
+        "reason": "Match source's explicit anchor. Ps.127.3 is the literal echo; defer any change to the printed citation until exact-edition collation."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 30,
+        "destination": "1Pet.5.7"
+      },
+      {
+        "slot": 30,
+        "destination": "Ps.112.7"
+      },
+      {
+        "slot": 42,
+        "destination": "Prov.17.9"
+      },
+      {
+        "slot": 59,
+        "destination": "Ps.50.15"
+      },
+      {
+        "slot": 105,
+        "destination": "Ps.25.15"
+      },
+      {
+        "slot": 109,
+        "destination": "Ps.127.3"
+      },
+      {
+        "slot": 127,
+        "destination": "Gen.27.39-Gen.27.40"
+      },
+      {
+        "slot": 136,
+        "destination": "Ps.86.17"
+      },
+      {
+        "slot": 145,
+        "destination": "1Cor.3.23"
+      },
+      {
+        "slot": 153,
+        "destination": "Deut.32.4"
+      },
+      {
+        "slot": 161,
+        "destination": "Gal.6.12"
+      },
+      {
+        "slot": 163,
+        "destination": "Isa.33.2"
+      },
+      {
+        "slot": 186,
+        "destination": "Isa.51.1"
+      }
+    ],
+    "action": "Preserve all reference occurrences; correct mismatched destination; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 202,
+    "whole_chapter_reference_anchors_and_destinations": 38,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 27 blocks; 12 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
