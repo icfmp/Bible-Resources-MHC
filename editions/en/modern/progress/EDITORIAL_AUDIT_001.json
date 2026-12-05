@@ -46,7 +46,7 @@
         "range": "Gen.39–Exod.2",
         "chapters": 14,
         "source_words": 59213,
-        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+        "editorial_status": "same-editor contextual comparison in progress"
       },
       {
         "cohort": 6,
@@ -237,39 +237,19 @@
   "next": {
     "chapter": "Gen.39",
     "slot": 1,
-    "phase": "next cohort preparation",
-    "note": "Prepare recovery cohort 005 using the pinned consecutive complete article rule. Cohort 004 acceptance remains pending."
+    "phase": "contextual review",
+    "note": "Start recovery cohort 005."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.38",
-    "reviewed_scope": "Entire Genesis 38",
-    "reviewed_slot_range": [
-      1,
-      216
-    ],
-    "source_words_whitespace_count": 3475,
-    "modern_corrections": 7,
-    "classic_corrections": 0,
-    "references_contextually_checked": 24,
-    "whole_chapter_slots": 216,
-    "whole_chapter_reference_occurrences": 24,
-    "source_blob": "e899ceda834fbf6b397e8274e2fbc8089dbb4f81",
-    "target_blob": "c53976585b60db81d027383ac1eb12b76fe112c7",
-    "preview_blob": "8b08f9d8d82436948b0bdaa47d4e845faf667bdf",
-    "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.38-complete-001.json"
-    ],
-    "status": "contextual comparison complete; independent acceptance pending",
+    "cohort": "recovery-005",
+    "status": "prepared; no contextual comparison recorded",
     "next": {
       "chapter": "Gen.39",
       "slot": 1,
-      "phase": "next cohort preparation",
-      "note": "Prepare recovery cohort 005 using the pinned consecutive complete article rule. Cohort 004 acceptance remains pending."
-    },
-    "cohort": "recovery-004",
-    "cohort_status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending",
-    "verification_receipt": "editions/en/modern/progress/recovery-004-verification.json"
+      "phase": "contextual review",
+      "note": "Start recovery cohort 005."
+    }
   },
-  "active_recovery_cohort": "recovery-004"
+  "active_recovery_cohort": "recovery-005"
 }
