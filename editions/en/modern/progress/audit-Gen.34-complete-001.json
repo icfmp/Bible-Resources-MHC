@@ -1,0 +1,324 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.34",
+  "scope": "Entire Genesis 34",
+  "reviewed_slot_range": [
+    1,
+    207
+  ],
+  "source_words_whitespace_count": 4150,
+  "source_blob": "0adf3f426b73e684b97e8f8bfdc2dbcd9190afea",
+  "previous_modern_blob": "172a2cdeb3ace74053f0bb839f53eff52ba0a4c4",
+  "modern_blob": "fcede1b69a61dcc8c910dbeeb4bd3e449df78bb8",
+  "previous_preview_blob": "df0592d7d5789cacf528ca8c8e129356eabb9309",
+  "preview_blob": "36f50060348a9b0db02b94e48fa551f0fd25f908",
+  "method": "Contiguous paired comparison of Dinah's violation, marriage negotiations, religious deceit and Jacob's condemnation of revenge. Historical authorial judgments are preserved as Henry's views, not editorial endorsement. Restored a sentence omitted from modern slot 177.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "does not necessarily break",
+      "after": "does not break",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 20,
+      "before": "at the time of this trouble",
+      "after": "when, in Henry's account, she occasioned so much trouble",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 34,
+      "before": "a slave to his own desires",
+      "after": "a slave to his own lusts",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 58,
+      "before": "committed an outrage in Israel",
+      "after": "committed folly in Israel",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 78,
+      "before": "an outrage in Israel",
+      "after": "folly in Israel",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 86,
+      "before": "an outrage in Israel",
+      "after": "folly in Israel",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 106,
+      "before": "practice of true religion",
+      "after": "practice of religion",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 171,
+      "before": "murdering the people of Shechem",
+      "after": "slaughtering the people of Shechem",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 172,
+      "before": "descendants of Esau",
+      "after": "the seed of Esau",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 176,
+      "before": "committed an outrage against Israel",
+      "after": "committed folly against Israel",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 177,
+      "before": "we ought to consider who the tempter was.",
+      "after": "we ought to consider who the tempter was. It was true that Shechem had done wrong, but he was endeavoring to make amends for it and was as honest and honorable,",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 192,
+      "before": "hardship of circumcision",
+      "after": "penance of circumcision",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    },
+    {
+      "slot": 205,
+      "before": "cut off the inheritance",
+      "after": "cut off the entailed inheritance",
+      "reason": "Contextual modernization preserving Henry's historical argument and explicit theology"
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 20,
+      "reading": "occasioned so much mischief",
+      "status": "Preserve historical authorial attribution, explicitly distinguish from editorial judgment; review sensitive framing independently."
+    },
+    {
+      "slot": 177,
+      "reading": "Shechem had done ill; but he was endeavouring to atone for it",
+      "status": "Modern omission restored, not an editorial endorsement of Henry's evaluation."
+    },
+    {
+      "slot": 123,
+      "reading": "it is",
+      "status": "KJV wording retained in classic; no correction."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Gen.34.1-Gen.34.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6-19",
+        "destination": "Gen.34.6-Gen.34.19"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 20-24",
+        "destination": "Gen.34.20-Gen.34.24"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 25-31.",
+        "destination": "Gen.34.25-Gen.34.31"
+      },
+      {
+        "slot": 23,
+        "label": "v. 1",
+        "destination": "Gen.34.1"
+      },
+      {
+        "slot": 31,
+        "label": "v. 2",
+        "destination": "Gen.34.2"
+      },
+      {
+        "slot": 37,
+        "label": "Tit. ii. 5",
+        "destination": "Titus.2.5"
+      },
+      {
+        "slot": 39,
+        "label": "2 Sam. xiii. 15",
+        "destination": "2Sam.13.15"
+      },
+      {
+        "slot": 41,
+        "label": "v. 4",
+        "destination": "Gen.34.4"
+      },
+      {
+        "slot": 43,
+        "label": "v. 5",
+        "destination": "Gen.34.5"
+      },
+      {
+        "slot": 47,
+        "label": "Ps. xxxix. 1, 2",
+        "destination": "Ps.39.1-Ps.39.2"
+      },
+      {
+        "slot": 80,
+        "label": "v. 7",
+        "destination": "Gen.34.7"
+      },
+      {
+        "slot": 87,
+        "label": "2 Sam. xiii. 12",
+        "destination": "2Sam.13.12"
+      },
+      {
+        "slot": 93,
+        "label": "v. 11, 12",
+        "destination": "Gen.34.11-Gen.34.12"
+      },
+      {
+        "slot": 95,
+        "label": "v. 9, 10",
+        "destination": "Gen.34.9-Gen.34.10"
+      },
+      {
+        "slot": 101,
+        "label": "v. 14",
+        "destination": "Gen.34.14"
+      },
+      {
+        "slot": 105,
+        "label": "v. 15, 16",
+        "destination": "Gen.34.15-Gen.34.16"
+      },
+      {
+        "slot": 136,
+        "label": "v. 18, 19",
+        "destination": "Gen.34.18-Gen.34.19"
+      },
+      {
+        "slot": 138,
+        "label": "Zech. viii. 23",
+        "destination": "Zech.8.23"
+      },
+      {
+        "slot": 142,
+        "label": "v. 23",
+        "destination": "Gen.34.23"
+      },
+      {
+        "slot": 180,
+        "label": "v. 16",
+        "destination": "Gen.34.16"
+      },
+      {
+        "slot": 185,
+        "label": "v. 26",
+        "destination": "Gen.34.26"
+      },
+      {
+        "slot": 187,
+        "label": "v. 17",
+        "destination": "Gen.34.17"
+      },
+      {
+        "slot": 191,
+        "label": "v. 27",
+        "destination": "Gen.34.27"
+      },
+      {
+        "slot": 195,
+        "label": "v. 23",
+        "destination": "Gen.34.23"
+      },
+      {
+        "slot": 198,
+        "label": "v. 30",
+        "destination": "Gen.34.30"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 1,
+        "destination": "Eccl.9.11"
+      },
+      {
+        "slot": 38,
+        "destination": "Prov.17.14"
+      },
+      {
+        "slot": 38,
+        "destination": "Jas.3.5"
+      },
+      {
+        "slot": 49,
+        "destination": "Esth.1.22"
+      },
+      {
+        "slot": 49,
+        "destination": "1Tim.3.4"
+      },
+      {
+        "slot": 107,
+        "destination": "Prov.11.30"
+      },
+      {
+        "slot": 108,
+        "destination": "Acts.8.21"
+      },
+      {
+        "slot": 109,
+        "destination": "Matt.15.26"
+      },
+      {
+        "slot": 139,
+        "destination": "Deut.30.6"
+      },
+      {
+        "slot": 145,
+        "destination": "Isa.5.8"
+      },
+      {
+        "slot": 145,
+        "destination": "1Tim.6.5"
+      },
+      {
+        "slot": 179,
+        "destination": "Judg.19.25-26"
+      },
+      {
+        "slot": 179,
+        "destination": "Num.16.22"
+      },
+      {
+        "slot": 182,
+        "destination": "Gen.49.7"
+      },
+      {
+        "slot": 203,
+        "destination": "Eccl.10.1"
+      }
+    ],
+    "action": "Preserve all reference occurrences; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 207,
+    "whole_chapter_reference_anchors_and_destinations": 26,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 32 blocks; 8 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
