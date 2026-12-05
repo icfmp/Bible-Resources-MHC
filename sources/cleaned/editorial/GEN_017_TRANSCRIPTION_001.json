@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "chapter": "Gen.17",
+  "source_blob": "6c2fce754d0b0d2ff022cd42c0280cc5a1fb33cd",
+  "repaired_blob": "49f0a0f6e2693580c16c50c64985cc1c69c8fabf",
+  "repairs": [
+    {
+      "slot": 196,
+      "before": "by the Spirit of Christ's seed",
+      "after": "by the Spirit, to Christ's seed",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_17",
+        "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Genesis.pdf#page=87"
+      ],
+      "reason": "1828 transcription and historical printed PDF text layer agree; digital baseline variant changes recipient into genitive."
+    },
+    {
+      "slot": 226,
+      "before": "Christ having not yet offered himself to us",
+      "after": "Christ having not yet offered himself for us",
+      "witnesses": [
+        "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Genesis.pdf#page=87"
+      ],
+      "reason": "Historical printed PDF text layer reads for us; Wesley's derivative notes independently attest the wording, but are not an independent Henry edition. Direct raster collation pending."
+    }
+  ],
+  "verification": "1828 Wikisource search-visible transcription and historical printed PDF text layer, lines corresponding to printed page 107. PDF screenshot for zero-indexed page 86 returned an access error. Exact edition collation and visual inspection remain pending. Digital CCEL-related witnesses reproduce baseline readings. Candidate Markdown only.",
+  "publication": false
+}

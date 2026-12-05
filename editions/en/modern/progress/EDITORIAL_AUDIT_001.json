@@ -235,37 +235,37 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.17",
+    "chapter": "Gen.18",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue Genesis 17 within recovery cohort 003."
+    "note": "Continue Genesis 18 within recovery cohort 003."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.16",
-    "reviewed_scope": "Entire Genesis 16",
+    "chapter": "Gen.17",
+    "reviewed_scope": "Entire Genesis 17",
     "reviewed_slot_range": [
       1,
-      322
+      383
     ],
-    "source_words_whitespace_count": 4435,
-    "modern_corrections": 81,
-    "classic_corrections": 0,
-    "references_contextually_checked": 52,
-    "whole_chapter_slots": 322,
-    "whole_chapter_reference_occurrences": 52,
-    "source_blob": "4dfdb57fbde150ef077a6b3eb3c033a301c8234c",
-    "target_blob": "33c5b2bf2c054778f30ae3ff27753365d13b3fab",
-    "preview_blob": "c87109d4d335779807efd7df82d971f72f2176a7",
+    "source_words_whitespace_count": 5213,
+    "modern_corrections": 77,
+    "classic_corrections": 2,
+    "references_contextually_checked": 77,
+    "whole_chapter_slots": 383,
+    "whole_chapter_reference_occurrences": 77,
+    "source_blob": "49f0a0f6e2693580c16c50c64985cc1c69c8fabf",
+    "target_blob": "175ef34437c1a410acf6a64ea97d065d31866045",
+    "preview_blob": "874dc84eafcb3040bdfcaa8c44114c9812cbda16",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.16-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.17-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.17",
+      "chapter": "Gen.18",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Continue Genesis 17 within recovery cohort 003."
+      "note": "Continue Genesis 18 within recovery cohort 003."
     }
   },
   "active_recovery_cohort": "recovery-003"

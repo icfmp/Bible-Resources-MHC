@@ -1,0 +1,1015 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.17",
+  "scope": "Entire Genesis 17",
+  "reviewed_slot_range": [
+    1,
+    383
+  ],
+  "source_words_whitespace_count": 5213,
+  "source_blob": "49f0a0f6e2693580c16c50c64985cc1c69c8fabf",
+  "previous_modern_blob": "daf965eee334f3bd7f80e3f36fd56b48d3427708",
+  "modern_blob": "175ef34437c1a410acf6a64ea97d065d31866045",
+  "previous_preview_blob": "3407ae2aa1386289c5e1f2a1b7d4ed07e10e8398",
+  "preview_blob": "874dc84eafcb3040bdfcaa8c44114c9812cbda16",
+  "method": "Compared every paired slot in contiguous expositions including covenant continuity, all-sufficiency of God, circumcision, sacraments, physical and spiritual seed, promise to Isaac, and prayer for Ishmael. Preserve Henry's distinctive covenant and paedobaptist claims without harmonization. Candidate historical source repairs documented before modern edits. Exact preview paragraph mapping.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "the articles of agreement settled and concluded in covenant",
+      "after": "the terms of the covenant agreed upon and concluded",
+      "reason": "Natural legal idiom"
+    },
+    {
+      "slot": 15,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Retain covenant motif"
+    },
+    {
+      "slot": 45,
+      "before": "had been interrupted",
+      "after": "had ceased for a time",
+      "reason": "Historical intermitted"
+    },
+    {
+      "slot": 45,
+      "before": "they have suitable food",
+      "after": "they have food sufficient for their needs",
+      "reason": "Historical convenient food"
+    },
+    {
+      "slot": 45,
+      "before": "the comforts we sinfully anticipate",
+      "after": "the comforts we sinfully try to obtain ahead of God's time",
+      "reason": "Historical anticipate"
+    },
+    {
+      "slot": 61,
+      "before": "It was as one overcome",
+      "after": "He fell as one overcome",
+      "reason": "Clarify subject"
+    },
+    {
+      "slot": 67,
+      "before": "Or it was as one ashamed",
+      "after": "Or he fell as one ashamed",
+      "reason": "Clarify subject"
+    },
+    {
+      "slot": 75,
+      "before": "This honor have all his saints.",
+      "after": "This honor belongs to all his saints.",
+      "reason": "Modern syntax"
+    },
+    {
+      "slot": 75,
+      "before": "must set themselves to give glory",
+      "after": "must devote themselves to giving glory",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 90,
+      "before": "the name of God mostly used throughout the book of Job",
+      "after": "the name of God most often used throughout the book of Job",
+      "reason": "Clarify frequency"
+    },
+    {
+      "slot": 101,
+      "before": "and ",
+      "after": " and ",
+      "reason": "Preserve separator following citation"
+    },
+    {
+      "slot": 115,
+      "before": "our widest desires",
+      "after": "our greatest desires",
+      "reason": "Historical enlarged"
+    },
+    {
+      "slot": 122,
+      "before": "in this the covenant of grace is well ordered, that sincerity is our gospel perfection",
+      "after": "in this respect the covenant of grace is well ordered: sincerity is our perfection under the gospel",
+      "reason": "Clarify syntax, retain theological claim"
+    },
+    {
+      "slot": 122,
+      "before": "to be religious is to walk before God in our integrity",
+      "after": "to live a life of faith is to walk before God with integrity",
+      "reason": "Historical religious"
+    },
+    {
+      "slot": 128,
+      "before": "the condition of our interest in his all-sufficiency",
+      "after": "the condition of our share in his all-sufficiency",
+      "reason": "Historical interest"
+    },
+    {
+      "slot": 137,
+      "before": "introduced with solemnity:",
+      "after": "introduced with solemnity: “",
+      "reason": "Opening quotation"
+    },
+    {
+      "slot": 139,
+      "before": "says the great God, “behold",
+      "after": "” says the great God, “behold",
+      "reason": "Closing first quotation"
+    },
+    {
+      "slot": 148,
+      "before": "his offspring according to the flesh",
+      "after": "his seed according to the flesh",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 148,
+      "before": "the event answered to it",
+      "after": "the outcome fulfilled it",
+      "reason": "Historical event"
+    },
+    {
+      "slot": 148,
+      "before": "from any one man at an equal distance with him from Noah",
+      "after": "from any other man as many generations removed from Noah as he was",
+      "reason": "Clarify genealogical distance"
+    },
+    {
+      "slot": 148,
+      "before": "his spiritual offspring",
+      "after": "his spiritual seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 157,
+      "before": "a high father",
+      "after": "an exalted father",
+      "reason": "Clarify historical name gloss"
+    },
+    {
+      "slot": 160,
+      "before": "This was to put honor upon him.",
+      "after": "This was to honor him.",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 169,
+      "before": "Believers are named from Christ",
+      "after": "Believers derive their name from Christ",
+      "reason": "Historical named from"
+    },
+    {
+      "slot": 171,
+      "before": "a high father",
+      "after": "an exalted father",
+      "reason": "Consistent name gloss"
+    },
+    {
+      "slot": 177,
+      "before": "your offspring after you in their generations for an everlasting covenant, to be a God to you and to your offspring after you",
+      "after": "your seed after you throughout their generations for an everlasting covenant, to be a God to you and to your seed after you",
+      "reason": "Covenant motif and syntax"
+    },
+    {
+      "slot": 179,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 181,
+      "before": "You will therefore keep my covenant, you and your offspring",
+      "after": "You must therefore keep my covenant, you and your seed",
+      "reason": "Preserve command"
+    },
+    {
+      "slot": 185,
+      "before": "which you will keep, between me and you and your offspring after you: every male child among you will be circumcised",
+      "after": "which you must keep, between me and you and your seed after you: every male child among you must be circumcised",
+      "reason": "Preserve command"
+    },
+    {
+      "slot": 187,
+      "before": "You will circumcise",
+      "after": "You must circumcise",
+      "reason": "Preserve command"
+    },
+    {
+      "slot": 189,
+      "before": "will be circumcised among you",
+      "after": "must be circumcised among you",
+      "reason": "Preserve command"
+    },
+    {
+      "slot": 191,
+      "before": "your offspring",
+      "after": "your seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 196,
+      "before": "with his offspring after him, not only his offspring according to the flesh but his spiritual offspring",
+      "after": "with his seed after him, not only his seed according to the flesh but his spiritual seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 196,
+      "before": "its counsels",
+      "after": "its purposes",
+      "reason": "Historical counsels"
+    },
+    {
+      "slot": 196,
+      "before": "the offspring of believers",
+      "after": "the seed of believers",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 196,
+      "before": "Christ's offspring",
+      "after": "Christ's seed",
+      "reason": "Covenant motif; modern already reflects candidate source repair"
+    },
+    {
+      "slot": 199,
+      "before": "A person need desire no more than this to make him happy.",
+      "after": "A person need desire nothing more than this for happiness.",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 201,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 205,
+      "before": "the grant of it answered to the vast extent and scope of that promise that God would be a God to them",
+      "after": "the grant of it corresponded to the vast scope of that promise: that God would be a God to them",
+      "reason": "Clarify syntax"
+    },
+    {
+      "slot": 207,
+      "before": "Abraham's offspring according to the flesh",
+      "after": "Abraham's seed according to the flesh",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 207,
+      "before": "his spiritual offspring",
+      "after": "his spiritual seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 213,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 217,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 217,
+      "before": "these promises looked further to another Canaan, which they must still expect",
+      "after": "these promises pointed beyond it to another Canaan, which they must still await",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 219,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 219,
+      "before": "as they should at any time afterward be intimated and made known to them",
+      "after": "as these might afterward be communicated and made known to them",
+      "reason": "Historical intimated"
+    },
+    {
+      "slot": 220,
+      "before": "obligated to do the whole law",
+      "after": "obligated to keep the whole law",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 226,
+      "before": "It was peculiar to males",
+      "after": "It was specific to males",
+      "reason": "Historical peculiar"
+    },
+    {
+      "slot": 226,
+      "before": "it is by ordinary generation that sin is propagated",
+      "after": "sin is transmitted through ordinary human procreation",
+      "reason": "Clarify generation"
+    },
+    {
+      "slot": 226,
+      "before": "the promised offspring who would come from the loins of Abraham",
+      "after": "the promised seed who would descend from Abraham",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 226,
+      "before": "Christ not having yet offered himself to us",
+      "after": "Christ not having yet offered himself for us",
+      "reason": "Candidate historical source reading"
+    },
+    {
+      "slot": 226,
+      "before": "This honor God put upon a less presentable part",
+      "after": "God bestowed this honor on a less presentable part",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 238,
+      "before": "you will not call her name Sarai",
+      "after": "you must not call her name Sarai",
+      "reason": "Preserve command"
+    },
+    {
+      "slot": 253,
+      "before": "you will call his name Isaac",
+      "after": "you shall call his name Isaac",
+      "reason": "Preserve naming directive"
+    },
+    {
+      "slot": 255,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 264,
+      "before": "that son in whom the promise made to him that he would be the father of many nations would be fulfilled",
+      "after": "the son in whom God's promise that Abraham would be the father of many nations would be fulfilled",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 269,
+      "before": "makes fruitful and adds no sorrow with it",
+      "after": "makes fruitful and adds no sorrow to the blessing",
+      "reason": "Clarify antecedent"
+    },
+    {
+      "slot": 290,
+      "before": "or signifies that from her",
+      "after": "or signifying that from her",
+      "reason": "Restore syntactic parallel"
+    },
+    {
+      "slot": 297,
+      "before": "the joy of possession",
+      "after": "the joy of enjoying the fulfillment",
+      "reason": "Historical fruition"
+    },
+    {
+      "slot": 299,
+      "before": "He expressed great admiration",
+      "after": "He expressed great wonder",
+      "reason": "Historical admiration"
+    },
+    {
+      "slot": 302,
+      "before": "did not stagger at the promise",
+      "after": "did not waver at the promise",
+      "reason": "Consistent modern idiom"
+    },
+    {
+      "slot": 306,
+      "before": "a favor all the more affecting and obliging because it was extremely surprising",
+      "after": "a favor all the more moving and calling forth gratitude because it was so surprising",
+      "reason": "Historical obliging"
+    },
+    {
+      "slot": 312,
+      "before": "he puts up this petition",
+      "after": "he offers this petition",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 312,
+      "before": "to be humbly free with him",
+      "after": "to speak freely and humbly with him",
+      "reason": "Clarify freedom in prayer"
+    },
+    {
+      "slot": 314,
+      "before": "Whatever concerns and fears us should be spread before God in prayer.",
+      "after": "Whatever we are concerned or fearful about should be laid before God in prayer.",
+      "reason": "Repair faulty idiom"
+    },
+    {
+      "slot": 316,
+      "before": "still bears him upon his heart",
+      "after": "still carries him in his heart",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 330,
+      "before": "They will be considerable:",
+      "after": "They will be people of consequence:",
+      "reason": "Historical considerable"
+    },
+    {
+      "slot": 332,
+      "before": "the visible church did not proceed from his loins",
+      "after": "the visible church did not descend from him",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 332,
+      "before": "the covenant was not lodged in his family",
+      "after": "the covenant was not entrusted to his family",
+      "reason": "Historical lodged"
+    },
+    {
+      "slot": 337,
+      "before": "the promised offspring",
+      "after": "the promised seed",
+      "reason": "Covenant motif"
+    },
+    {
+      "slot": 337,
+      "before": "but in that which was equivalent, indeed in that which was better in every way",
+      "after": "but with an equivalent answer, indeed one better in every way",
+      "reason": "Natural syntax"
+    },
+    {
+      "slot": 345,
+      "before": "He bestows the covenant upon that child by inheritance",
+      "after": "He passes the covenant on to that child as an inheritance",
+      "reason": "Historical entails"
+    },
+    {
+      "slot": 351,
+      "before": "its several limitations and remaining provisions",
+      "after": "its various limitations and provisions for succession",
+      "reason": "Historical legal remainders"
+    },
+    {
+      "slot": 375,
+      "before": "God's will was not only a law to him but a reason",
+      "after": "God's will was not only a law to him but also his reason for obeying",
+      "reason": "Clarify reason"
+    },
+    {
+      "slot": 382,
+      "before": "whatever they may prove to be afterward",
+      "after": "whatever they may turn out to be later",
+      "reason": "Natural idiom"
+    },
+    {
+      "slot": 382,
+      "before": "so strange a thing done religiously might be turned to his reproach",
+      "after": "performing such an unusual act as a religious duty might be used to discredit him",
+      "reason": "Historical reproach"
+    },
+    {
+      "slot": 316,
+      "before": "a son by Sarah, whom he so much desired",
+      "after": "the son by Sarah he had so greatly desired",
+      "reason": "Clarify that the desired person is the son."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_017_TRANSCRIPTION_001.json",
+      "slot": 196
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_017_TRANSCRIPTION_001.json",
+      "slot": 226
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 96,
+      "reading": "El-shaddai",
+      "status": "Retain both historical etymological proposals and their qualifications; not modern linguistic claims."
+    },
+    {
+      "slot": 168,
+      "reading": "Jer. xxii. 28",
+      "status": "Authorial citation preserved. Coniah occurs also in Jer.22:24."
+    },
+    {
+      "slot": 196,
+      "reading": "by the Spirit of Christ's seed",
+      "status": "Candidate historical repair, see receipt; modern already had recipient reading."
+    },
+    {
+      "slot": 226,
+      "reading": "In our kingdom, the oath of allegiance is required only from men",
+      "status": "Preserve author's historical context; not current law. Candidate source repair to offered himself for us documented separately."
+    },
+    {
+      "slot": 280,
+      "reading": "the same letter being added",
+      "status": "Retain historical explanation of name change without correcting author's linguistic claim."
+    },
+    {
+      "slot": 382,
+      "reading": "children of believing parents ... privileges of the visible church",
+      "status": "Preserve authorial paedobaptist ecclesiology; no theological adaptation."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ch. xv. 18",
+        "destination": "Gen.15.18"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1",
+        "destination": "Gen.17.1"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 3",
+        "destination": "Gen.17.3"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 1",
+        "destination": "Gen.17.1"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 4",
+        "destination": "Gen.17.4"
+      },
+      {
+        "slot": 12,
+        "label": "6",
+        "destination": "Gen.17.6"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 5",
+        "destination": "Gen.17.5"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 7, 8",
+        "destination": "Gen.17.7-Gen.17.8"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 9-14",
+        "destination": "Gen.17.9-Gen.17.14"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 15, 16",
+        "destination": "Gen.17.15-Gen.17.16"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 17",
+        "destination": "Gen.17.17"
+      },
+      {
+        "slot": 24,
+        "label": "ver. 18",
+        "destination": "Gen.17.18"
+      },
+      {
+        "slot": 26,
+        "label": "ver. 19-22",
+        "destination": "Gen.17.19-Gen.17.22"
+      },
+      {
+        "slot": 28,
+        "label": "ver. 23",
+        "destination": "Gen.17.23-Gen.17.27"
+      },
+      {
+        "slot": 46,
+        "label": "Deut. xxxii. 36",
+        "destination": "Deut.32.36"
+      },
+      {
+        "slot": 48,
+        "label": "John xi. 6, 15",
+        "destination": "John.11.6 John.11.15"
+      },
+      {
+        "slot": 51,
+        "label": "Isa. liv. 1",
+        "destination": "Isa.54.1"
+      },
+      {
+        "slot": 60,
+        "label": "v. 3",
+        "destination": "Gen.17.3"
+      },
+      {
+        "slot": 62,
+        "label": "Dan. viii. 17",
+        "destination": "Dan.8.17"
+      },
+      {
+        "slot": 64,
+        "label": "x. 9, 15",
+        "destination": "Dan.10.9 Dan.10.15"
+      },
+      {
+        "slot": 66,
+        "label": "Rev. i. 17",
+        "destination": "Rev.1.17"
+      },
+      {
+        "slot": 71,
+        "label": "Prov. vi. 22",
+        "destination": "Prov.6.22"
+      },
+      {
+        "slot": 74,
+        "label": "John xiv. 26",
+        "destination": "John.14.26"
+      },
+      {
+        "slot": 77,
+        "label": "v. 1",
+        "destination": "Gen.17.1"
+      },
+      {
+        "slot": 83,
+        "label": "Exod. vi. 3",
+        "destination": "Exod.6.3"
+      },
+      {
+        "slot": 85,
+        "label": "ch. xxviii. 3",
+        "destination": "Gen.28.3"
+      },
+      {
+        "slot": 87,
+        "label": "xliii. 14",
+        "destination": "Gen.43.14"
+      },
+      {
+        "slot": 89,
+        "label": "xlviii. 3",
+        "destination": "Gen.48.3"
+      },
+      {
+        "slot": 100,
+        "label": "Isa. xiii. 6",
+        "destination": "Isa.13.6"
+      },
+      {
+        "slot": 102,
+        "label": "Joel i. 15",
+        "destination": "Joel.1.15"
+      },
+      {
+        "slot": 116,
+        "label": "Ps. xvi. 5, 6",
+        "destination": "Ps.16.5-Ps.16.6"
+      },
+      {
+        "slot": 118,
+        "label": "lxxiii. 25",
+        "destination": "Ps.73.25"
+      },
+      {
+        "slot": 125,
+        "label": "1 Sam. ii. 30",
+        "destination": "1Sam.2.30"
+      },
+      {
+        "slot": 140,
+        "label": "v. 2",
+        "destination": "Gen.17.2"
+      },
+      {
+        "slot": 153,
+        "label": "Rom. iv. 16, 17",
+        "destination": "Rom.4.16-Rom.4.17"
+      },
+      {
+        "slot": 162,
+        "label": "Isa. lxii. 2",
+        "destination": "Isa.62.2"
+      },
+      {
+        "slot": 164,
+        "label": "Rev. ii. 17",
+        "destination": "Rev.2.17"
+      },
+      {
+        "slot": 168,
+        "label": "Jer. xxii. 28",
+        "destination": "Jer.22.28"
+      },
+      {
+        "slot": 170,
+        "label": "Eph. iii. 15",
+        "destination": "Eph.3.15"
+      },
+      {
+        "slot": 172,
+        "label": "Rom. iv. 17",
+        "destination": "Rom.4.17"
+      },
+      {
+        "slot": 198,
+        "label": "v. 7, 8",
+        "destination": "Gen.17.7-Gen.17.8"
+      },
+      {
+        "slot": 200,
+        "label": "v. 8",
+        "destination": "Gen.17.8"
+      },
+      {
+        "slot": 202,
+        "label": "ch. xv. 18",
+        "destination": "Gen.15.18"
+      },
+      {
+        "slot": 204,
+        "label": "Heb. iv. 9",
+        "destination": "Heb.4.9"
+      },
+      {
+        "slot": 206,
+        "label": "Heb. xi. 16",
+        "destination": "Heb.11.16"
+      },
+      {
+        "slot": 208,
+        "label": "Eph. i. 14",
+        "destination": "Eph.1.14"
+      },
+      {
+        "slot": 212,
+        "label": "Acts vii. 8",
+        "destination": "Acts.7.8"
+      },
+      {
+        "slot": 214,
+        "label": "v. 9, 10",
+        "destination": "Gen.17.9-Gen.17.10"
+      },
+      {
+        "slot": 216,
+        "label": "Rom. iv. 11",
+        "destination": "Rom.4.11"
+      },
+      {
+        "slot": 218,
+        "label": "Heb. iv. 8",
+        "destination": "Heb.4.8"
+      },
+      {
+        "slot": 221,
+        "label": "Gal. v. 3",
+        "destination": "Gal.5.3"
+      },
+      {
+        "slot": 223,
+        "label": "Heb. ix. 22",
+        "destination": "Heb.9.22"
+      },
+      {
+        "slot": 225,
+        "label": "Exod. xxiv. 8",
+        "destination": "Exod.24.8"
+      },
+      {
+        "slot": 227,
+        "label": "1 Cor. xii. 23, 24",
+        "destination": "1Cor.12.23-1Cor.12.24"
+      },
+      {
+        "slot": 229,
+        "label": "v. 12, 13",
+        "destination": "Gen.17.12-Gen.17.13"
+      },
+      {
+        "slot": 231,
+        "label": "Gal. iii. 14",
+        "destination": "Gal.3.14"
+      },
+      {
+        "slot": 233,
+        "label": "v. 14",
+        "destination": "Gen.17.14"
+      },
+      {
+        "slot": 235,
+        "label": "Exod. iv. 24, 25",
+        "destination": "Exod.4.24-Exod.4.25"
+      },
+      {
+        "slot": 266,
+        "label": "v. 16",
+        "destination": "Gen.17.16"
+      },
+      {
+        "slot": 279,
+        "label": "v. 15",
+        "destination": "Gen.17.15"
+      },
+      {
+        "slot": 292,
+        "label": "v. 17",
+        "destination": "Gen.17.17"
+      },
+      {
+        "slot": 298,
+        "label": "John viii. 56",
+        "destination": "John.8.56"
+      },
+      {
+        "slot": 303,
+        "label": "Rom. iv. 20",
+        "destination": "Rom.4.20"
+      },
+      {
+        "slot": 307,
+        "label": "Ps. cxxvi. 1, 2",
+        "destination": "Ps.126.1-Ps.126.2"
+      },
+      {
+        "slot": 311,
+        "label": "v. 18",
+        "destination": "Gen.17.18"
+      },
+      {
+        "slot": 313,
+        "label": "Phil. iv. 6",
+        "destination": "Phil.4.6"
+      },
+      {
+        "slot": 315,
+        "label": "Job i. 5",
+        "destination": "Job.1.5"
+      },
+      {
+        "slot": 319,
+        "label": "v. 20)",
+        "destination": "Gen.17.20"
+      },
+      {
+        "slot": 329,
+        "label": "ch. i. 28",
+        "destination": "Gen.1.28"
+      },
+      {
+        "slot": 334,
+        "label": "v. 19",
+        "destination": "Gen.17.19"
+      },
+      {
+        "slot": 336,
+        "label": "21",
+        "destination": "Gen.17.21"
+      },
+      {
+        "slot": 340,
+        "label": "Heb. vi. 18",
+        "destination": "Heb.6.18"
+      },
+      {
+        "slot": 348,
+        "label": "Rom. ix. 8",
+        "destination": "Rom.9.8"
+      },
+      {
+        "slot": 350,
+        "label": "18",
+        "destination": "Rom.9.18"
+      },
+      {
+        "slot": 377,
+        "label": "v. 23",
+        "destination": "Gen.17.23"
+      },
+      {
+        "slot": 379,
+        "label": "26",
+        "destination": "Gen.17.26"
+      },
+      {
+        "slot": 381,
+        "label": "Ps. cxix. 60",
+        "destination": "Ps.119.60"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 1,
+        "destination": "Jas.2.23"
+      },
+      {
+        "slot": 1,
+        "destination": "Ps.25.14"
+      },
+      {
+        "slot": 1,
+        "destination": "2Cor.1.3"
+      },
+      {
+        "slot": 1,
+        "destination": "Rom.4.11"
+      },
+      {
+        "slot": 3,
+        "destination": "Heb.6.18"
+      },
+      {
+        "slot": 75,
+        "destination": "Ps.149.9"
+      },
+      {
+        "slot": 75,
+        "destination": "1John.1.6"
+      },
+      {
+        "slot": 75,
+        "destination": "Ps.99.5"
+      },
+      {
+        "slot": 122,
+        "destination": "Ps.16.8"
+      },
+      {
+        "slot": 122,
+        "destination": "Prov.23.17"
+      },
+      {
+        "slot": 197,
+        "destination": "2Pet.1.4"
+      },
+      {
+        "slot": 209,
+        "destination": "1John.3.2"
+      },
+      {
+        "slot": 226,
+        "destination": "1Cor.11.3"
+      },
+      {
+        "slot": 226,
+        "destination": "Rom.2.29"
+      },
+      {
+        "slot": 269,
+        "destination": "Prov.10.22"
+      },
+      {
+        "slot": 290,
+        "destination": "Rev.1.5"
+      },
+      {
+        "slot": 345,
+        "destination": "Eccl.2.2"
+      },
+      {
+        "slot": 347,
+        "destination": "Eph.1.5"
+      },
+      {
+        "slot": 317,
+        "destination": "Isa.45.19"
+      },
+      {
+        "slot": 382,
+        "destination": "Josh.24.15"
+      },
+      {
+        "slot": 382,
+        "destination": "Gen.34.25"
+      },
+      {
+        "slot": 383,
+        "destination": "Gal.1.16"
+      }
+    ],
+    "action": "Preserve all 77 explicit anchors and destinations; unlinked quotation/allusion candidates recorded only."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 383,
+    "whole_chapter_reference_anchors_and_destinations": 77,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact paragraph mapping; all 19 editorial headings retained. Repository renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
