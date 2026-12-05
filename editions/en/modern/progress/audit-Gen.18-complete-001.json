@@ -1,0 +1,829 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.18",
+  "scope": "Entire Genesis 18",
+  "reviewed_slot_range": [
+    1,
+    433
+  ],
+  "source_words_whitespace_count": 6165,
+  "source_blob": "20f3a4fdeafec389a651bacc20742a6635694d55",
+  "previous_modern_blob": "c044c75d49f09f9b23b4a1a06ff35f945ab68e58",
+  "modern_blob": "dd42ef33ea2f23483844f877d91fbe29a45cf2fd",
+  "previous_preview_blob": "962664e13ff506028e255b59c78a6a7d35b8f472",
+  "preview_blob": "4afaeb26259808646376422084525451f3357d7e",
+  "method": "Contiguous paired comparison; preserve alternative identifications of the visitors, Sarah's faith and unbelief, hospitality, divine justice, and intercession. Existing paragraphs and headings retained.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "the kind hospitality with which he received that visit",
+      "after": "the warm hospitality with which Abraham received him",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 26,
+      "before": "you may refresh your hearts",
+      "after": "you may refresh yourselves",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 44,
+      "before": "in whom he has first raised the expectation of him",
+      "after": "in whom he has first awakened an expectation of his coming",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 51,
+      "before": "ready to entertain strangers",
+      "after": "ready to welcome strangers",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 52,
+      "before": "How Abraham entertained these strangers",
+      "after": "How Abraham welcomed these strangers",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 56,
+      "before": "a great ornament to piety",
+      "after": "a great adornment of piety",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 61,
+      "before": "of our times",
+      "after": "of Henry's own times",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 61,
+      "before": "deceptive food",
+      "after": "deceptive fare",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 61,
+      "before": "Hearty friendship will stoop to anything but sin.",
+      "after": "Sincere friendship will humble itself for anything but sin.",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 87,
+      "before": "it had ceased to be with Sarah according to the manner of women",
+      "after": "Sarah had ceased to have her monthly periods",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 98,
+      "before": "has angels' rewards",
+      "after": "receives the reward of entertaining angels",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 107,
+      "before": "they gave Abraham enough indication",
+      "after": "they made it sufficiently clear to Abraham",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 109,
+      "before": "say the angels.",
+      "after": "say the angels. “",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 111,
+      "before": "says Abraham.",
+      "after": "” says Abraham.",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 121,
+      "before": " “and visit you",
+      "after": " and visit you",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 127,
+      "before": "as that by whose virtue Isaac was born",
+      "after": "as the promise by whose power Isaac was born",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 127,
+      "before": "Abraham's spiritual offspring",
+      "after": "Abraham's spiritual seed",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 135,
+      "before": "was her age:",
+      "after": "was her age: “",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 137,
+      "before": " “and am past childbearing",
+      "after": " and am past childbearing",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 137,
+      "before": "and” (which increases the difficulty)",
+      "after": "and (which increases the difficulty)",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 139,
+      "before": "Observe here",
+      "after": "” Observe here",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 147,
+      "before": "Human improbability often sets itself in opposition to the divine promise.",
+      "after": "What seems humanly improbable often appears to contradict the divine promise.",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 147,
+      "before": "The objections of the senses",
+      "after": "Objections based on what our senses tell us",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 147,
+      "before": "when secondary causes frown",
+      "after": "when secondary causes seem unfavorable",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 157,
+      "before": "let sin remain upon them",
+      "after": "allow them to continue in sin without reproof",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 163,
+      "before": "He justly takes it ill that the objections of the senses should be set in opposition to his promise",
+      "after": "He is rightly displeased when objections based on our senses are set against his promise",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 180,
+      "before": "a withdrawal of her distrust",
+      "after": "a renunciation of her distrust",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 218,
+      "before": "seemed to overlook sinners",
+      "after": "seemed to overlook the sins of sinners",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 231,
+      "before": "pay them his utmost respects",
+      "after": "show them the greatest respect",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 237,
+      "before": "as the man of his counsel",
+      "after": "as one privy to his counsel",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 248,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 268,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 270,
+      "before": "His servants were instructed in the faith.",
+      "after": "His servants were catechized.",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 272,
+      "before": "made it his care and business to promote practical religion",
+      "after": "made it his concern and responsibility to promote the practice of true religion",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 276,
+      "before": "had an eye to posterity",
+      "after": "had future generations in view",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 286,
+      "before": "The iniquity of Sodom was crying iniquity",
+      "after": "Sodom's wickedness cried out for judgment",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 289,
+      "before": "upon report, common rumor",
+      "after": "on the basis of reports, common rumor",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 334,
+      "before": "provides us with matter for prayer",
+      "after": "gives us subjects for prayer",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 350,
+      "before": "whose insincere conduct",
+      "after": "whose dishonorable conduct",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 355,
+      "before": "He exercises faith particularly in the righteousness of God",
+      "after": "His faith rests particularly on God's righteousness",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 368,
+      "before": "Common calamities are quite a different thing to the righteous from what they are to the wicked",
+      "after": "The same calamities mean quite different things to the righteous and the wicked",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 375,
+      "before": "He gives charge to all",
+      "after": "He issues commands to all",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 410,
+      "before": "all his influence at the throne of grace",
+      "after": "every privilege he had at the throne of grace",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 413,
+      "before": "He advanced upon God's concessions",
+      "after": "He made further requests in response to God's concessions",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 429,
+      "before": "The visions of God must not be constant",
+      "after": "Visions of God are not to be continual",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 119,
+      "before": "):",
+      "after": "): “",
+      "reason": "Restore opening quotation"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_018_TRANSCRIPTION_001.json",
+      "slot": 283
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_018_TRANSCRIPTION_001.json",
+      "slot": 364
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_018_TRANSCRIPTION_001.json",
+      "slot": 400
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 414,
+      "reading": "it there were",
+      "status": "Likely if; modern already reads if. Leave candidate unmodified pending additional textual collation."
+    },
+    {
+      "slot": 236,
+      "reading": "ch. xvii.",
+      "status": "Existing destination ends at verse 23 although whole chapter has 27 verses; flag for range policy, retain anchor."
+    },
+    {
+      "slot": 103,
+      "reading": "modest usage",
+      "status": "Preserve author's historical social interpretation."
+    },
+    {
+      "slot": 224,
+      "reading": "Whether the third was the Lord",
+      "status": "Retain author's uncertainty and alternative interpretations."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-8",
+        "destination": "Gen.18.1-Gen.18.8"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 9-15",
+        "destination": "Gen.18.9-Gen.18.15"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 16-22",
+        "destination": "Gen.18.16-Gen.18.22"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 23",
+        "destination": "Gen.18.23-Gen.18.33"
+      },
+      {
+        "slot": 41,
+        "label": "v. 1",
+        "destination": "Gen.18.1"
+      },
+      {
+        "slot": 45,
+        "label": "v. 3",
+        "destination": "Gen.18.3"
+      },
+      {
+        "slot": 48,
+        "label": "v. 13",
+        "destination": "Gen.18.13"
+      },
+      {
+        "slot": 50,
+        "label": "Heb. xiii. 2",
+        "destination": "Heb.13.2"
+      },
+      {
+        "slot": 57,
+        "label": "v. 3, 4",
+        "destination": "Gen.18.3-Gen.18.4"
+      },
+      {
+        "slot": 60,
+        "label": "Prov. xxiii. 6, 7",
+        "destination": "Prov.23.6-Prov.23.7"
+      },
+      {
+        "slot": 62,
+        "label": "Jam. ii. 21",
+        "destination": "Jas.2.21"
+      },
+      {
+        "slot": 64,
+        "label": "26",
+        "destination": "Jas.2.26"
+      },
+      {
+        "slot": 68,
+        "label": "Job xxxi. 17",
+        "destination": "Job.31.17"
+      },
+      {
+        "slot": 99,
+        "label": "Matt. x. 41",
+        "destination": "Matt.10.41"
+      },
+      {
+        "slot": 102,
+        "label": "Heb. xi. 11",
+        "destination": "Heb.11.11"
+      },
+      {
+        "slot": 104,
+        "label": "v. 9",
+        "destination": "Gen.18.9"
+      },
+      {
+        "slot": 113,
+        "label": "Tit. ii. 5",
+        "destination": "Titus.2.5"
+      },
+      {
+        "slot": 115,
+        "label": "Luke ii. 8",
+        "destination": "Luke.2.8"
+      },
+      {
+        "slot": 118,
+        "label": "v. 10",
+        "destination": "Gen.18.10"
+      },
+      {
+        "slot": 124,
+        "label": "v. 14",
+        "destination": "Gen.18.14"
+      },
+      {
+        "slot": 126,
+        "label": "Rom. ix. 9",
+        "destination": "Rom.9.9"
+      },
+      {
+        "slot": 128,
+        "label": "1 Pet. i. 23",
+        "destination": "1Pet.1.23"
+      },
+      {
+        "slot": 132,
+        "label": "v. 12",
+        "destination": "Gen.18.12"
+      },
+      {
+        "slot": 134,
+        "label": "ch. xvii. 17",
+        "destination": "Gen.17.17"
+      },
+      {
+        "slot": 142,
+        "label": "1 Pet. iii. 6",
+        "destination": "1Pet.3.6"
+      },
+      {
+        "slot": 146,
+        "label": "Eph. v. 33",
+        "destination": "Eph.5.33"
+      },
+      {
+        "slot": 150,
+        "label": "Heb. xi. 11",
+        "destination": "Heb.11.11"
+      },
+      {
+        "slot": 154,
+        "label": "v. 13, 14",
+        "destination": "Gen.18.13-Gen.18.14"
+      },
+      {
+        "slot": 156,
+        "label": "Luke x. 40, 41",
+        "destination": "Luke.10.40-Luke.10.41"
+      },
+      {
+        "slot": 162,
+        "label": "Eccl. vii. 6",
+        "destination": "Eccl.7.6"
+      },
+      {
+        "slot": 164,
+        "label": "Luke i. 18",
+        "destination": "Luke.1.18"
+      },
+      {
+        "slot": 173,
+        "label": "v. 15",
+        "destination": "Gen.18.15"
+      },
+      {
+        "slot": 181,
+        "label": "Isa. lvii. 11",
+        "destination": "Isa.57.11"
+      },
+      {
+        "slot": 211,
+        "label": "ch. xix. 13",
+        "destination": "Gen.19.13"
+      },
+      {
+        "slot": 215,
+        "label": "v. 16",
+        "destination": "Gen.18.16"
+      },
+      {
+        "slot": 217,
+        "label": "Exod. xiv. 24",
+        "destination": "Exod.14.24"
+      },
+      {
+        "slot": 221,
+        "label": "v. 22",
+        "destination": "Gen.18.22"
+      },
+      {
+        "slot": 223,
+        "label": "ch. xix. 1",
+        "destination": "Gen.19.1"
+      },
+      {
+        "slot": 225,
+        "label": "v. 23",
+        "destination": "Gen.18.23"
+      },
+      {
+        "slot": 232,
+        "label": "3 John 6",
+        "destination": "3John.1.6"
+      },
+      {
+        "slot": 236,
+        "label": "ch. xvii.",
+        "destination": "Gen.17.1-Gen.17.23"
+      },
+      {
+        "slot": 239,
+        "label": "v. 17-19",
+        "destination": "Gen.18.17-Gen.18.19"
+      },
+      {
+        "slot": 241,
+        "label": "Prov. xiii. 20",
+        "destination": "Prov.13.20"
+      },
+      {
+        "slot": 253,
+        "label": "Ps. xxv. 14",
+        "destination": "Ps.25.14"
+      },
+      {
+        "slot": 255,
+        "label": "Prov. iii. 32",
+        "destination": "Prov.3.32"
+      },
+      {
+        "slot": 257,
+        "label": "Hos. xiv. 9",
+        "destination": "Hos.14.9"
+      },
+      {
+        "slot": 259,
+        "label": "Ps. cvii. 43",
+        "destination": "Ps.107.43"
+      },
+      {
+        "slot": 265,
+        "label": "v. 19",
+        "destination": "Gen.18.19"
+      },
+      {
+        "slot": 279,
+        "label": "Matt. xiii. 12",
+        "destination": "Matt.13.12"
+      },
+      {
+        "slot": 281,
+        "label": "xxv. 29",
+        "destination": "Matt.25.29"
+      },
+      {
+        "slot": 285,
+        "label": "v. 20",
+        "destination": "Gen.18.20"
+      },
+      {
+        "slot": 288,
+        "label": "v. 21",
+        "destination": "Gen.18.21"
+      },
+      {
+        "slot": 290,
+        "label": "Isa. lix. 16",
+        "destination": "Isa.59.16"
+      },
+      {
+        "slot": 337,
+        "label": "v. 23",
+        "destination": "Gen.18.23"
+      },
+      {
+        "slot": 341,
+        "label": "Jer. xxx. 21",
+        "destination": "Jer.30.21"
+      },
+      {
+        "slot": 346,
+        "label": "Job xxxi. 37",
+        "destination": "Job.31.37"
+      },
+      {
+        "slot": 348,
+        "label": "Lev. x. 3",
+        "destination": "Lev.10.3"
+      },
+      {
+        "slot": 351,
+        "label": "v. 26",
+        "destination": "Gen.18.26"
+      },
+      {
+        "slot": 358,
+        "label": "v. 23",
+        "destination": "Gen.18.23"
+      },
+      {
+        "slot": 361,
+        "label": "v. 25",
+        "destination": "Gen.18.25"
+      },
+      {
+        "slot": 363,
+        "label": "Rom. iii. 5, 6",
+        "destination": "Rom.3.5-Rom.3.6"
+      },
+      {
+        "slot": 367,
+        "label": "v. 25",
+        "destination": "Gen.18.25"
+      },
+      {
+        "slot": 369,
+        "label": "Isa. xxvii. 7",
+        "destination": "Isa.27.7"
+      },
+      {
+        "slot": 374,
+        "label": "Rom. iii. 5, 6",
+        "destination": "Rom.3.5-Rom.3.6"
+      },
+      {
+        "slot": 376,
+        "label": "Job xxxiv. 10, 11",
+        "destination": "Job.34.10-Job.34.11"
+      },
+      {
+        "slot": 380,
+        "label": "v. 27",
+        "destination": "Gen.18.27"
+      },
+      {
+        "slot": 384,
+        "label": "v. 31",
+        "destination": "Gen.18.31"
+      },
+      {
+        "slot": 390,
+        "label": "2 Sam. vii. 18",
+        "destination": "2Sam.7.18"
+      },
+      {
+        "slot": 395,
+        "label": "v. 30",
+        "destination": "Gen.18.30"
+      },
+      {
+        "slot": 397,
+        "label": "v. 32",
+        "destination": "Gen.18.32"
+      },
+      {
+        "slot": 403,
+        "label": "Ps. lxxx. 4",
+        "destination": "Ps.80.4"
+      },
+      {
+        "slot": 407,
+        "label": "Prov. xv. 8",
+        "destination": "Prov.15.8"
+      },
+      {
+        "slot": 412,
+        "label": "v. 24",
+        "destination": "Gen.18.24"
+      },
+      {
+        "slot": 417,
+        "label": "Luke xiii. 9",
+        "destination": "Luke.13.9"
+      },
+      {
+        "slot": 419,
+        "label": "Jer. vii. 16",
+        "destination": "Jer.7.16"
+      },
+      {
+        "slot": 421,
+        "label": "xi. 14",
+        "destination": "Jer.11.14"
+      },
+      {
+        "slot": 423,
+        "label": "xiv. 11",
+        "destination": "Jer.14.11"
+      },
+      {
+        "slot": 426,
+        "label": "v. 33",
+        "destination": "Gen.18.33"
+      },
+      {
+        "slot": 430,
+        "label": "Isa. lix. 1. 2",
+        "destination": "Isa.59.1-Isa.59.2"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 39,
+        "destination": "John.1.14"
+      },
+      {
+        "slot": 58,
+        "destination": "2Cor.9.7"
+      },
+      {
+        "slot": 61,
+        "destination": "Prov.23.3"
+      },
+      {
+        "slot": 61,
+        "destination": "John.13.14"
+      },
+      {
+        "slot": 61,
+        "destination": "Luke.14.11"
+      },
+      {
+        "slot": 66,
+        "destination": "Heb.13.16"
+      },
+      {
+        "slot": 125,
+        "destination": "Luke.24.25"
+      },
+      {
+        "slot": 125,
+        "destination": "Isa.28.10"
+      },
+      {
+        "slot": 152,
+        "destination": "Mark.9.24"
+      },
+      {
+        "slot": 157,
+        "destination": "Lev.19.17"
+      },
+      {
+        "slot": 185,
+        "destination": "Prov.28.13"
+      },
+      {
+        "slot": 212,
+        "destination": "Ps.94.1"
+      },
+      {
+        "slot": 235,
+        "destination": "1Sam.2.30"
+      },
+      {
+        "slot": 350,
+        "destination": "Ezek.18.23"
+      },
+      {
+        "slot": 353,
+        "destination": "Matt.23.8"
+      },
+      {
+        "slot": 355,
+        "destination": "Jas.5.15"
+      },
+      {
+        "slot": 355,
+        "destination": "Job.23.4"
+      },
+      {
+        "slot": 389,
+        "destination": "Heb.4.16"
+      },
+      {
+        "slot": 399,
+        "destination": "Hos.11.9"
+      },
+      {
+        "slot": 409,
+        "destination": "Exod.28.38"
+      },
+      {
+        "slot": 414,
+        "destination": "Gen.32.28"
+      }
+    ],
+    "action": "Preserve all 79 explicit anchors and destinations; record candidates only."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 433,
+    "whole_chapter_reference_anchors_and_destinations": 79,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact mapping of 71 blocks and 22 editorial headings; renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

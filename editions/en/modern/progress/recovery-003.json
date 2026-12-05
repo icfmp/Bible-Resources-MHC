@@ -115,30 +115,30 @@
   },
   "base_audit_commit": "ca218117602b525454678da17df29f55606424b1",
   "partial_checkpoint": {
-    "chapter": "Gen.17",
-    "reviewed_scope": "Entire Genesis 17",
+    "chapter": "Gen.18",
+    "reviewed_scope": "Entire Genesis 18",
     "reviewed_slot_range": [
       1,
-      383
+      433
     ],
-    "source_words_whitespace_count": 5213,
-    "modern_corrections": 77,
-    "classic_corrections": 2,
-    "references_contextually_checked": 77,
-    "whole_chapter_slots": 383,
-    "whole_chapter_reference_occurrences": 77,
-    "source_blob": "49f0a0f6e2693580c16c50c64985cc1c69c8fabf",
-    "target_blob": "175ef34437c1a410acf6a64ea97d065d31866045",
-    "preview_blob": "874dc84eafcb3040bdfcaa8c44114c9812cbda16",
+    "source_words_whitespace_count": 6165,
+    "modern_corrections": 46,
+    "classic_corrections": 3,
+    "references_contextually_checked": 79,
+    "whole_chapter_slots": 433,
+    "whole_chapter_reference_occurrences": 79,
+    "source_blob": "20f3a4fdeafec389a651bacc20742a6635694d55",
+    "target_blob": "dd42ef33ea2f23483844f877d91fbe29a45cf2fd",
+    "preview_blob": "4afaeb26259808646376422084525451f3357d7e",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.17-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.18-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.18",
+      "chapter": "Gen.19",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Continue Genesis 18 within recovery cohort 003."
+      "note": "Continue recovery cohort 003."
     }
   },
   "completed_chapters": [],
@@ -151,10 +151,10 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.18",
+    "chapter": "Gen.19",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue Genesis 18 within recovery cohort 003."
+    "note": "Continue recovery cohort 003."
   },
   "contextually_reviewed_chapters": [
     {
@@ -182,14 +182,27 @@
       "modern_corrections": 77,
       "classic_corrections": 2,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Gen.18",
+      "source_words_whitespace_count": 6165,
+      "pinned_operational_words": 6054,
+      "source_blob": "20f3a4fdeafec389a651bacc20742a6635694d55",
+      "target_blob": "dd42ef33ea2f23483844f877d91fbe29a45cf2fd",
+      "preview_blob": "4afaeb26259808646376422084525451f3357d7e",
+      "slots": 433,
+      "references": 79,
+      "modern_corrections": 46,
+      "classic_corrections": 3,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 9648,
-    "modern_corrections": 158,
-    "classic_corrections": 2,
-    "references_contextually_checked": 129,
-    "contextually_reviewed_chapters": 2,
+    "source_words_whitespace_count": 15813,
+    "modern_corrections": 204,
+    "classic_corrections": 5,
+    "references_contextually_checked": 208,
+    "contextually_reviewed_chapters": 3,
     "accepted_chapters": 0
   }
 }

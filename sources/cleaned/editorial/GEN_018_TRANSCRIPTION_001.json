@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "chapter": "Gen.18",
+  "source_blob": "b792c569ab0f0126ec350219570e7042fa803041",
+  "repaired_blob": "20f3a4fdeafec389a651bacc20742a6635694d55",
+  "repairs": [
+    {
+      "slot": 283,
+      "before": "makes known to him purpose concerning Sodom",
+      "after": "makes known to him his purpose concerning Sodom",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_18"
+      ],
+      "reason": "1828 transcription search result supplies his."
+    },
+    {
+      "slot": 364,
+      "before": "a distinction with be made",
+      "after": "a distinction will be made",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_18",
+        "https://www.ccel.org/h/henry/mhc2/MHC01018.HTM",
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/145"
+      ],
+      "reason": "Multiple text witnesses read will."
+    },
+    {
+      "slot": 400,
+      "before": "whoever he may seem",
+      "after": "however he may seem",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_18"
+      ],
+      "reason": "1828 transcription corroborates however."
+    }
+  ],
+  "verification": "Search-visible 1828 Wikisource transcription and CCEL; direct Wikisource access failed. No raster or exact-edition collation. Candidate only.",
+  "publication": false
+}
