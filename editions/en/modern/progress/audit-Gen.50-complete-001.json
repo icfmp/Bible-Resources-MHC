@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.50",
+  "scope": "Entire Genesis 50",
+  "reviewed_slot_range": [
+    1,
+    212
+  ],
+  "source_words_whitespace_count": 3858,
+  "source_blob": "8f80112a2451c66ecf171fdf5cf1019e2c95858e",
+  "previous_modern_blob": "7957c60371569495f6f786b47012ade512b62092",
+  "modern_blob": "eab6a7e1be3257c25a5f4520a07fa983cf8e82b4",
+  "previous_preview_blob": "0fc9241cac2ca1bfb26dcc9b7e1a2b8dfb747251",
+  "preview_blob": "2f298aca4746a013535c1f0cca286531edfc1d01",
+  "method": "Contiguous paired comparison of Jacob's funeral, reconciliation, providence and human responsibility, Joseph's death and hope of resurrection; preserve author's historical customs, qualified conjectures and chronology.",
+  "changes": [
+    {
+      "slot": 27,
+      "before": "a constant expense to his son Joseph",
+      "after": "a constant charge upon his son Joseph",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 29,
+      "before": "they will very soon become offensive",
+      "after": "they will very soon become foul",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 88,
+      "before": "forgive the offense of your brothers",
+      "after": "forgive the trespass of your brothers",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 88,
+      "before": "forgive the offense of the servants",
+      "after": "forgive the trespass of the servants",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 102,
+      "before": "the preservation of many people's lives",
+      "after": "the saving of many people's lives",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 115,
+      "before": "Forgive the offense.",
+      "after": "Forgive the trespass.",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 118,
+      "before": "unless they prepared themselves to receive it in this way",
+      "after": "unless they thus qualified themselves for it",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 141,
+      "before": "He takes a gentler view of their offense",
+      "after": "He mitigates their fault",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 147,
+      "before": "God's purpose will stand",
+      "after": "God's counsel will stand",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    },
+    {
+      "slot": 185,
+      "before": "declared in the presence",
+      "after": "made known in the presence",
+      "reason": "Contextual comparison: preserve biblical echoes and Henry's distinctions between repentance, forgiveness, and divine providence."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 31,
+      "reading": "forty days and thirty days more",
+      "status": "Preserve author's account of mourning and attributed embalming technique."
+    },
+    {
+      "slot": 118,
+      "reading": "qualified themselves for it",
+      "status": "Preserve authorial wording concerning repentance and reception of kindness, not a new editorial theological proposition."
+    },
+    {
+      "slot": 202,
+      "reading": "almost 200 years",
+      "status": "Preserve source's chronological estimate, not harmonized."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-6",
+        "destination": "Gen.50.1-Gen.50.6"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 7-14",
+        "destination": "Gen.50.7-Gen.50.14"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 15-21",
+        "destination": "Gen.50.15-Gen.50.21"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 22-26",
+        "destination": "Gen.50.22-Gen.50.26"
+      },
+      {
+        "slot": 26,
+        "label": "v. 1",
+        "destination": "Gen.50.1"
+      },
+      {
+        "slot": 28,
+        "label": "v. 2",
+        "destination": "Gen.50.2"
+      },
+      {
+        "slot": 30,
+        "label": "v. 3",
+        "destination": "Gen.50.3"
+      },
+      {
+        "slot": 34,
+        "label": "v. 4-6",
+        "destination": "Gen.50.4-Gen.50.6"
+      },
+      {
+        "slot": 36,
+        "label": "v. 5",
+        "destination": "Gen.50.5"
+      },
+      {
+        "slot": 40,
+        "label": "v. 6",
+        "destination": "Gen.50.6"
+      },
+      {
+        "slot": 45,
+        "label": "Matt. viii. 22",
+        "destination": "Matt.8.22"
+      },
+      {
+        "slot": 70,
+        "label": "ch. xliii. 32",
+        "destination": "Gen.43.32"
+      },
+      {
+        "slot": 74,
+        "label": "Acts viii. 2",
+        "destination": "Acts.8.2"
+      },
+      {
+        "slot": 76,
+        "label": "Luke vii. 12",
+        "destination": "Luke.7.12"
+      },
+      {
+        "slot": 78,
+        "label": "v. 10, 11",
+        "destination": "Gen.50.10-Gen.50.11"
+      },
+      {
+        "slot": 105,
+        "label": "v. 15",
+        "destination": "Gen.50.15"
+      },
+      {
+        "slot": 109,
+        "label": "ch. iv. 14",
+        "destination": "Gen.4.14"
+      },
+      {
+        "slot": 111,
+        "label": "v. 17",
+        "destination": "Gen.50.17"
+      },
+      {
+        "slot": 113,
+        "label": "v. 18",
+        "destination": "Gen.50.18"
+      },
+      {
+        "slot": 119,
+        "label": "v. 16",
+        "destination": "Gen.50.16"
+      },
+      {
+        "slot": 123,
+        "label": "v. 17",
+        "destination": "Gen.50.17"
+      },
+      {
+        "slot": 130,
+        "label": "v. 17",
+        "destination": "Gen.50.17"
+      },
+      {
+        "slot": 134,
+        "label": "v. 19",
+        "destination": "Gen.50.19"
+      },
+      {
+        "slot": 140,
+        "label": "Rom. xii. 19",
+        "destination": "Rom.12.19"
+      },
+      {
+        "slot": 142,
+        "label": "v. 20",
+        "destination": "Gen.50.20"
+      },
+      {
+        "slot": 148,
+        "label": "Isa. x. 7",
+        "destination": "Isa.10.7"
+      },
+      {
+        "slot": 150,
+        "label": "Acts ii. 23",
+        "destination": "Acts.2.23"
+      },
+      {
+        "slot": 153,
+        "label": "v. 21",
+        "destination": "Gen.50.21"
+      },
+      {
+        "slot": 178,
+        "label": "v. 22",
+        "destination": "Gen.50.22"
+      },
+      {
+        "slot": 181,
+        "label": "v. 23",
+        "destination": "Gen.50.23"
+      },
+      {
+        "slot": 183,
+        "label": "Ps. cxxviii. 6",
+        "destination": "Ps.128.6"
+      },
+      {
+        "slot": 187,
+        "label": "v. 24",
+        "destination": "Gen.50.24"
+      },
+      {
+        "slot": 189,
+        "label": "ch. xlviii. 21",
+        "destination": "Gen.48.21"
+      },
+      {
+        "slot": 199,
+        "label": "ch. xv. 13, 14",
+        "destination": "Gen.15.13-Gen.15.14"
+      },
+      {
+        "slot": 201,
+        "label": "v. 25",
+        "destination": "Gen.50.25"
+      },
+      {
+        "slot": 204,
+        "label": "Heb. xi. 22",
+        "destination": "Heb.11.22"
+      },
+      {
+        "slot": 207,
+        "label": "v. 26",
+        "destination": "Gen.50.26"
+      },
+      {
+        "slot": 211,
+        "label": "Josh. xxiv. 32",
+        "destination": "Josh.24.32"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 29,
+        "destination": "John.11.39"
+      },
+      {
+        "slot": 32,
+        "destination": "Rom.12.15"
+      },
+      {
+        "slot": 33,
+        "destination": "Heb.13.3"
+      },
+      {
+        "slot": 68,
+        "destination": "1Kgs.14.31"
+      },
+      {
+        "slot": 72,
+        "destination": "Matt.26.8"
+      },
+      {
+        "slot": 79,
+        "destination": "Acts.8.2"
+      },
+      {
+        "slot": 108,
+        "destination": "Ps.53.5"
+      },
+      {
+        "slot": 110,
+        "destination": "1John.3.21"
+      },
+      {
+        "slot": 114,
+        "destination": "Gen.37.9"
+      },
+      {
+        "slot": 138,
+        "destination": "Acts.10.26"
+      },
+      {
+        "slot": 147,
+        "destination": "Prov.19.21"
+      },
+      {
+        "slot": 154,
+        "destination": "Rom.12.21"
+      },
+      {
+        "slot": 179,
+        "destination": "Exod.20.12"
+      },
+      {
+        "slot": 190,
+        "destination": "2Cor.1.4"
+      }
+    ],
+    "action": "Preserve explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 212,
+    "whole_chapter_reference_anchors_and_destinations": 38,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 37 blocks; 9 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

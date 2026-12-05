@@ -235,37 +235,37 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.50",
+    "chapter": "Exod.1",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue recovery cohort 005."
+    "note": "Continue recovery cohort 005; Genesis contextual comparison through chapter 50 is complete except cohort 001's outstanding recovery."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.49",
-    "reviewed_scope": "Entire Genesis 49",
+    "chapter": "Gen.50",
+    "reviewed_scope": "Entire Genesis 50",
     "reviewed_slot_range": [
       1,
-      474
+      212
     ],
-    "source_words_whitespace_count": 7349,
-    "modern_corrections": 22,
-    "classic_corrections": 1,
-    "references_contextually_checked": 74,
-    "whole_chapter_slots": 474,
-    "whole_chapter_reference_occurrences": 74,
-    "source_blob": "821f20f985dfde8474d8d67d405544b7b3d05b12",
-    "target_blob": "e9148c4472d6cb37483e43e060c1ea8690217c4c",
-    "preview_blob": "48ca99e6a2729876b0fe7c44118d67f9f33cb62c",
+    "source_words_whitespace_count": 3858,
+    "modern_corrections": 10,
+    "classic_corrections": 0,
+    "references_contextually_checked": 38,
+    "whole_chapter_slots": 212,
+    "whole_chapter_reference_occurrences": 38,
+    "source_blob": "8f80112a2451c66ecf171fdf5cf1019e2c95858e",
+    "target_blob": "eab6a7e1be3257c25a5f4520a07fa983cf8e82b4",
+    "preview_blob": "2f298aca4746a013535c1f0cca286531edfc1d01",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.49-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.50-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.50",
+      "chapter": "Exod.1",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Continue recovery cohort 005."
+      "note": "Continue recovery cohort 005; Genesis contextual comparison through chapter 50 is complete except cohort 001's outstanding recovery."
     }
   },
   "active_recovery_cohort": "recovery-005"
