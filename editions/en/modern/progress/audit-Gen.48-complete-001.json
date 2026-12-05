@@ -1,0 +1,429 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.48",
+  "scope": "Entire Genesis 48",
+  "reviewed_slot_range": [
+    1,
+    231
+  ],
+  "source_words_whitespace_count": 3495,
+  "source_blob": "d580706f6b6cab53e7cb36ce81b3073381248bbd",
+  "previous_modern_blob": "f7aa6b4cedf09a6f18ecae9ac57cd18153954910",
+  "modern_blob": "333328c628d212aa92c515c829abfb837d25ac6f",
+  "previous_preview_blob": "575f1ddbdcdb475b968ae280bca9dbecaf78a30c",
+  "preview_blob": "e06626cd37ba490a64fa16224b7b7306d3995c4a",
+  "method": "Contiguous paired comparison of Jacob's illness, adoption and blessing, covenant, crossed hands, free grace and land inheritance; preserve Henry's covenantal and typological theology as his own.",
+  "changes": [
+    {
+      "slot": 28,
+      "before": "your descendants after you",
+      "after": "your seed after you",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 55,
+      "before": "declaration of adoption",
+      "after": "charter of adoption",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 75,
+      "before": "When making arrangements",
+      "after": "When making settlements",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 100,
+      "before": "your descendants",
+      "after": "your seed",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 128,
+      "before": "his descendants",
+      "after": "his seed",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 158,
+      "before": "your descendants",
+      "after": "your seed",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 166,
+      "before": "your descendants",
+      "after": "your seed",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 167,
+      "before": "our descendants also in covenant",
+      "after": "our seed also in covenant",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 175,
+      "before": "never lacked suitable food",
+      "after": "never lacked food sufficient for our needs",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 189,
+      "before": "appointed ordinances",
+      "after": "instituted ordinances",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    },
+    {
+      "slot": 213,
+      "before": "a picture of the preference",
+      "after": "a type of the preference",
+      "reason": "Contextual comparison: maintain the covenant vocabulary, historical authorial theology and figurative terminology."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_048_REFERENCE_001.json",
+      "slot": 202
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_048_REFERENCE_001.json",
+      "slot": 204
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 201,
+      "reading": "he know what he did",
+      "status": "Probable grammatical/transcription defect; modern reads knew, classic unchanged pending corroboration."
+    },
+    {
+      "slot": 71,
+      "reading": "about twenty-one years old",
+      "status": "Preserve author's age estimate."
+    },
+    {
+      "slot": 167,
+      "reading": "our seed also in covenant",
+      "status": "Preserve Henry's explicit covenant theology; do not harmonize to later denominational views."
+    },
+    {
+      "slot": 229,
+      "reading": "retook them by the sword",
+      "status": "Preserve author's qualified conjecture, not a separately established historical event."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Gen.48.1-Gen.48.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3-7",
+        "destination": "Gen.48.3-Gen.48.7"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 8-16",
+        "destination": "Gen.48.8-Gen.48.16"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 17-20",
+        "destination": "Gen.48.17-Gen.48.20"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 21, 22",
+        "destination": "Gen.48.21-Gen.48.22"
+      },
+      {
+        "slot": 46,
+        "label": "v. 1",
+        "destination": "Gen.48.1"
+      },
+      {
+        "slot": 49,
+        "label": "v. 2",
+        "destination": "Gen.48.2"
+      },
+      {
+        "slot": 58,
+        "label": "v. 3",
+        "destination": "Gen.48.3"
+      },
+      {
+        "slot": 60,
+        "label": "v. 4",
+        "destination": "Gen.48.4"
+      },
+      {
+        "slot": 62,
+        "label": "Heb. xi. 21",
+        "destination": "Heb.11.21"
+      },
+      {
+        "slot": 66,
+        "label": "v. 5",
+        "destination": "Gen.48.5"
+      },
+      {
+        "slot": 68,
+        "label": "v. 16",
+        "destination": "Gen.48.16"
+      },
+      {
+        "slot": 72,
+        "label": "Heb. xi. 24-26",
+        "destination": "Heb.11.24-Heb.11.26"
+      },
+      {
+        "slot": 74,
+        "label": "v. 6",
+        "destination": "Gen.48.6"
+      },
+      {
+        "slot": 76,
+        "label": "v. 7",
+        "destination": "Gen.48.7"
+      },
+      {
+        "slot": 78,
+        "label": "ch. xxxv. 19",
+        "destination": "Gen.35.19"
+      },
+      {
+        "slot": 80,
+        "label": "Num. xxvii. 13",
+        "destination": "Num.27.13"
+      },
+      {
+        "slot": 136,
+        "label": "Heb. xi. 21",
+        "destination": "Heb.11.21"
+      },
+      {
+        "slot": 139,
+        "label": "v. 10",
+        "destination": "Gen.48.10"
+      },
+      {
+        "slot": 142,
+        "label": "Eccl. xii. 3",
+        "destination": "Eccl.12.3"
+      },
+      {
+        "slot": 148,
+        "label": "v. 10",
+        "destination": "Gen.48.10"
+      },
+      {
+        "slot": 150,
+        "label": "Prov. xvii. 6",
+        "destination": "Prov.17.6"
+      },
+      {
+        "slot": 154,
+        "label": "v. 11",
+        "destination": "Gen.48.11"
+      },
+      {
+        "slot": 160,
+        "label": "v. 9",
+        "destination": "Gen.48.9"
+      },
+      {
+        "slot": 169,
+        "label": "v. 3",
+        "destination": "Gen.48.3"
+      },
+      {
+        "slot": 171,
+        "label": "v. 15, 16",
+        "destination": "Gen.48.15-Gen.48.16"
+      },
+      {
+        "slot": 174,
+        "label": "v. 15",
+        "destination": "Gen.48.15"
+      },
+      {
+        "slot": 179,
+        "label": "v. 16",
+        "destination": "Gen.48.16"
+      },
+      {
+        "slot": 183,
+        "label": "2 Tim. iv. 18",
+        "destination": "2Tim.4.18"
+      },
+      {
+        "slot": 186,
+        "label": "v. 15",
+        "destination": "Gen.48.15"
+      },
+      {
+        "slot": 191,
+        "label": "ch. xvii. 1",
+        "destination": "Gen.17.1"
+      },
+      {
+        "slot": 196,
+        "label": "v. 12, 13",
+        "destination": "Gen.48.12-Gen.48.13"
+      },
+      {
+        "slot": 198,
+        "label": "v. 14",
+        "destination": "Gen.48.14"
+      },
+      {
+        "slot": 200,
+        "label": "v. 17, 18",
+        "destination": "Gen.48.17-Gen.48.18"
+      },
+      {
+        "slot": 202,
+        "label": "Num. i. 32, 33, 35",
+        "destination": "Num.1.32-Num.1.33 Num.1.35 Num.2.18"
+      },
+      {
+        "slot": 204,
+        "label": "ii. 18, 20",
+        "destination": "Num.2.20"
+      },
+      {
+        "slot": 206,
+        "label": "Ps. lxxx. 2",
+        "destination": "Ps.80.2"
+      },
+      {
+        "slot": 210,
+        "label": "1 Sam. xvi. 7",
+        "destination": "1Sam.16.7"
+      },
+      {
+        "slot": 212,
+        "label": "Deut. xxi. 17",
+        "destination": "Deut.21.17"
+      },
+      {
+        "slot": 214,
+        "label": "Gal. iv. 27",
+        "destination": "Gal.4.27"
+      },
+      {
+        "slot": 218,
+        "label": "v. 21",
+        "destination": "Gen.48.21"
+      },
+      {
+        "slot": 220,
+        "label": "ch. l. 24",
+        "destination": "Gen.50.24"
+      },
+      {
+        "slot": 224,
+        "label": "v. 22",
+        "destination": "Gen.48.22"
+      },
+      {
+        "slot": 228,
+        "label": "Josh. xxiv. 32",
+        "destination": "Josh.24.32"
+      },
+      {
+        "slot": 230,
+        "label": "John iv. 5",
+        "destination": "John.4.5"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 202,
+        "label": "Num. i. 32, 33, 35",
+        "before": "Num.1.32-Num.1.33 Num.1.35 Num.2.18",
+        "after": "Num.1.32-Num.1.33 Num.1.35",
+        "reason": "The explicit anchor lists chapter 1 verses 32, 33, 35 only."
+      },
+      {
+        "slot": 204,
+        "label": "ii. 18, 20",
+        "before": "Num.2.20",
+        "after": "Num.2.18 Num.2.20",
+        "reason": "The next explicit anchor lists chapter 2 verses 18 and 20; relocate the misplaced first destination."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 1,
+        "destination": "John.3.8"
+      },
+      {
+        "slot": 47,
+        "destination": "Prov.3.17"
+      },
+      {
+        "slot": 47,
+        "destination": "Gen.17.18"
+      },
+      {
+        "slot": 50,
+        "destination": "2Tim.1.6"
+      },
+      {
+        "slot": 52,
+        "destination": "Prov.24.10"
+      },
+      {
+        "slot": 54,
+        "destination": "Prov.18.14"
+      },
+      {
+        "slot": 144,
+        "destination": "Eccl.11.9"
+      },
+      {
+        "slot": 145,
+        "destination": "Job.31.7"
+      },
+      {
+        "slot": 167,
+        "destination": "Acts.2.39"
+      },
+      {
+        "slot": 175,
+        "destination": "Prov.30.8"
+      },
+      {
+        "slot": 209,
+        "destination": "1Cor.1.27"
+      },
+      {
+        "slot": 209,
+        "destination": "1Sam.2.8"
+      },
+      {
+        "slot": 223,
+        "destination": "1Thess.4.13"
+      }
+    ],
+    "action": "Preserve all occurrences; correct the two misplaced/incomplete destinations and record candidates separately."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 231,
+    "whole_chapter_reference_anchors_and_destinations": 45,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 29 blocks; 10 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

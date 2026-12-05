@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "chapter": "Gen.48",
+  "source_blob": "596ca359bd43d27f5bb187b56d8d0e6312bc6d87",
+  "repaired_blob": "d580706f6b6cab53e7cb36ce81b3073381248bbd",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 202,
+      "label": "Num. i. 32, 33, 35",
+      "before": "Num.1.32-Num.1.33 Num.1.35 Num.2.18",
+      "after": "Num.1.32-Num.1.33 Num.1.35",
+      "reason": "The explicit anchor lists chapter 1 verses 32, 33, 35 only."
+    },
+    {
+      "slot": 204,
+      "label": "ii. 18, 20",
+      "before": "Num.2.20",
+      "after": "Num.2.18 Num.2.20",
+      "reason": "The next explicit anchor lists chapter 2 verses 18 and 20; relocate the misplaced first destination."
+    }
+  ],
+  "verification": "Match both explicit consecutive anchors to their stated verses; composite rendering remains pending. No source text changes.",
+  "publication": false
+}
