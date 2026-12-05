@@ -235,20 +235,37 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.27",
+    "chapter": "Gen.28",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Start full recovery cohort 004; no partial checkpoint may be marked accepted."
+    "note": "Continue recovery cohort 004."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "cohort": "recovery-004",
-    "status": "prepared; no contextual comparison recorded",
+    "chapter": "Gen.27",
+    "reviewed_scope": "Entire Genesis 27",
+    "reviewed_slot_range": [
+      1,
+      448
+    ],
+    "source_words_whitespace_count": 6768,
+    "modern_corrections": 20,
+    "classic_corrections": 5,
+    "references_contextually_checked": 68,
+    "whole_chapter_slots": 448,
+    "whole_chapter_reference_occurrences": 68,
+    "source_blob": "68ccb9132ea385ccf4d8424c31fb4e8c5ff76958",
+    "target_blob": "6c7a748236016fccbcfbb28460290fea997d6291",
+    "preview_blob": "f90914a6dc3b74e8f238e3183cfd3ca5d9ffce4a",
+    "audit_receipts": [
+      "editions/en/modern/progress/audit-Gen.27-complete-001.json"
+    ],
+    "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.27",
+      "chapter": "Gen.28",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Start full recovery cohort 004; no partial checkpoint may be marked accepted."
+      "note": "Continue recovery cohort 004."
     }
   },
   "active_recovery_cohort": "recovery-004"

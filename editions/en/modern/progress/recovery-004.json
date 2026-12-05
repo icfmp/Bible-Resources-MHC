@@ -122,7 +122,33 @@
     "next_cohort_start": "Gen.39"
   },
   "base_audit_commit": "eaa55266bee899069fdf501d9f186668406bb2e9",
-  "partial_checkpoint": null,
+  "partial_checkpoint": {
+    "chapter": "Gen.27",
+    "reviewed_scope": "Entire Genesis 27",
+    "reviewed_slot_range": [
+      1,
+      448
+    ],
+    "source_words_whitespace_count": 6768,
+    "modern_corrections": 20,
+    "classic_corrections": 5,
+    "references_contextually_checked": 68,
+    "whole_chapter_slots": 448,
+    "whole_chapter_reference_occurrences": 68,
+    "source_blob": "68ccb9132ea385ccf4d8424c31fb4e8c5ff76958",
+    "target_blob": "6c7a748236016fccbcfbb28460290fea997d6291",
+    "preview_blob": "f90914a6dc3b74e8f238e3183cfd3ca5d9ffce4a",
+    "audit_receipts": [
+      "editions/en/modern/progress/audit-Gen.27-complete-001.json"
+    ],
+    "status": "contextual comparison complete; independent acceptance pending",
+    "next": {
+      "chapter": "Gen.28",
+      "slot": 1,
+      "phase": "contextual review",
+      "note": "Continue recovery cohort 004."
+    }
+  },
   "completed_chapters": [],
   "requirements": [
     "Review full contiguous paragraphs for faithful, idiomatic contemporary English, not lexical substitutions; preserve authorial content and theology.",
@@ -133,18 +159,32 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.27",
+    "chapter": "Gen.28",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Start full recovery cohort 004; no partial checkpoint may be marked accepted."
+    "note": "Continue recovery cohort 004."
   },
-  "contextually_reviewed_chapters": [],
+  "contextually_reviewed_chapters": [
+    {
+      "chapter": "Gen.27",
+      "source_words_whitespace_count": 6768,
+      "pinned_operational_words": 6678,
+      "source_blob": "68ccb9132ea385ccf4d8424c31fb4e8c5ff76958",
+      "target_blob": "6c7a748236016fccbcfbb28460290fea997d6291",
+      "preview_blob": "f90914a6dc3b74e8f238e3183cfd3ca5d9ffce4a",
+      "slots": 448,
+      "references": 68,
+      "modern_corrections": 20,
+      "classic_corrections": 5,
+      "status": "contextual comparison complete; independent acceptance pending"
+    }
+  ],
   "recovery_totals": {
-    "source_words_whitespace_count": 0,
-    "modern_corrections": 0,
-    "classic_corrections": 0,
-    "references_contextually_checked": 0,
-    "contextually_reviewed_chapters": 0,
+    "source_words_whitespace_count": 6768,
+    "modern_corrections": 20,
+    "classic_corrections": 5,
+    "references_contextually_checked": 68,
+    "contextually_reviewed_chapters": 1,
     "accepted_chapters": 0
   }
 }

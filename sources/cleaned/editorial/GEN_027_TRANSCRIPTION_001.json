@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "chapter": "Gen.27",
+  "source_blob": "88b9f5a3e0b28017509698a74bc008468c301d18",
+  "repaired_blob": "68ccb9132ea385ccf4d8424c31fb4e8c5ff76958",
+  "repairs": [
+    {
+      "slot": 123,
+      "before": "Prov. xxiii. 32",
+      "after": "Prov. xxiii. 3",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/180"
+      ],
+      "reason": "Historical page transcription corroborates candidate; exact edition collation pending."
+    },
+    {
+      "slot": 246,
+      "before": "Cursed by every one",
+      "after": "Cursed be every one",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/181"
+      ],
+      "reason": "Historical page transcription corroborates candidate; exact edition collation pending."
+    },
+    {
+      "slot": 399,
+      "before": "the great difference in that",
+      "after": "the great difference is that",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/182"
+      ],
+      "reason": "Historical page transcription corroborates candidate; exact edition collation pending."
+    },
+    {
+      "slot": 443,
+      "before": "would by sacrificed",
+      "after": "would be sacrificed",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/183"
+      ],
+      "reason": "Historical page transcription corroborates candidate; exact edition collation pending."
+    },
+    {
+      "slot": 446,
+      "before": "Isaac saw as uneasy as he was to Esau's",
+      "after": "Isaac was as uneasy as she was, at Esau's",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/183"
+      ],
+      "reason": "Historical page transcription corroborates candidate; exact edition collation pending."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "slot": 123,
+      "before": "Prov.23.32",
+      "after": "Prov.23.3",
+      "reason": "Corrected historical citation and exact quoted phrase."
+    }
+  ],
+  "verification": "Wikisource historical reprint page transcriptions, pages 180–183; no direct facsimile inspection. Candidate corrections, not certified edition collation.",
+  "publication": false
+}

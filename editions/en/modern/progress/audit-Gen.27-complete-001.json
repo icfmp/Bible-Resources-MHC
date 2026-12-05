@@ -1,0 +1,616 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.27",
+  "scope": "Entire Genesis 27",
+  "reviewed_slot_range": [
+    1,
+    448
+  ],
+  "source_words_whitespace_count": 6768,
+  "source_blob": "68ccb9132ea385ccf4d8424c31fb4e8c5ff76958",
+  "previous_modern_blob": "46077b58550bf23bc9e12f7faee8f7d01bc18567",
+  "modern_blob": "6c7a748236016fccbcfbb28460290fea997d6291",
+  "previous_preview_blob": "c846956544247ecf067dda49d23596e496ccddf3",
+  "preview_blob": "f90914a6dc3b74e8f238e3183cfd3ca5d9ffce4a",
+  "method": "Contiguous paired comparison; preserve election, providence, condemnation of deceit, covenant theology including infant baptism as the author's position, and historical interpretation.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "with its deeper spiritual significance",
+      "after": "with its typological significance",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 3,
+      "before": "their power and privileges",
+      "after": "the power and privileges of religion",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 13,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 38,
+      "before": "pass on to Esau his eldest son",
+      "after": "pass on to Esau, his eldest son,",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 43,
+      "before": "must not become unforgiving toward them",
+      "after": "must not be implacable toward them",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 59,
+      "before": "pronounce the blessing with liveliness",
+      "after": "pronounce the blessing with vigor",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 110,
+      "before": "error personae",
+      "after": "error personæ",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 122,
+      "before": "possible for them to deceive us",
+      "after": "possible for us to be deceived by them",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 123,
+      "before": "Prov. 23:32",
+      "after": "Prov. 23:3",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 126,
+      "before": "put the beast upon the man",
+      "after": "assume the appearance of a beast",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 197,
+      "before": "this honest man",
+      "after": "this plain, honest man",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 206,
+      "before": "the ambiguous statement",
+      "after": "the equivocation",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 234,
+      "before": "What excuses Rebekah's and Jacob's offense in some small degree",
+      "after": "What mitigates Rebekah's and Jacob's offense in some small degree",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 245,
+      "before": "influence with God and a great interest in heaven",
+      "after": "prevailing with God and a great interest in heaven",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 253,
+      "before": "this highest branch of his family",
+      "after": "this highest branch of his family tree",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 266,
+      "before": "( ",
+      "after": "(",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 320,
+      "before": "obtained it secretly",
+      "after": "obtained it surreptitiously",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 354,
+      "before": "that will be their sentence",
+      "after": "that will be their doom",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 435,
+      "before": "Jacob or his descendants",
+      "after": "Jacob or his seed",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    },
+    {
+      "slot": 448,
+      "before": "all our comfort is not lodged in one hand",
+      "after": "not all our comfort rests in one person's hands",
+      "reason": "Contextual comparison and preservation of authorial meaning"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_027_TRANSCRIPTION_001.json",
+      "slot": 123
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_027_TRANSCRIPTION_001.json",
+      "slot": 246
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_027_TRANSCRIPTION_001.json",
+      "slot": 399
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_027_TRANSCRIPTION_001.json",
+      "slot": 443
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_027_TRANSCRIPTION_001.json",
+      "slot": 446
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 236,
+      "reading": "He embraced him",
+      "status": "Historical page 181 reads He kissed him and adds v.26. Possible edition variant; retain classic baseline."
+    },
+    {
+      "slot": 399,
+      "reading": "Esau's blessing",
+      "status": "Retain author's reading of Gen.27.39 and historical interpretation without harmonizing with other translations."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "Heb. xii. 16, 17",
+        "destination": "Heb.12.16-Heb.12.17"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1-5",
+        "destination": "Gen.27.1-Gen.27.5"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 6-17",
+        "destination": "Gen.27.6-Gen.27.17"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 18-29",
+        "destination": "Gen.27.18-Gen.27.29"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 30-40",
+        "destination": "Gen.27.30-Gen.27.40"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 41",
+        "destination": "Gen.27.41-Gen.27.46"
+      },
+      {
+        "slot": 39,
+        "label": "1 Sam. xvi. 6, 7",
+        "destination": "1Sam.16.6-1Sam.16.7"
+      },
+      {
+        "slot": 42,
+        "label": "v. 1",
+        "destination": "Gen.27.1"
+      },
+      {
+        "slot": 45,
+        "label": "v. 2",
+        "destination": "Gen.27.2"
+      },
+      {
+        "slot": 51,
+        "label": "Josh. xiii. 1",
+        "destination": "Josh.13.1"
+      },
+      {
+        "slot": 58,
+        "label": "v. 3, 4",
+        "destination": "Gen.27.3-Gen.27.4"
+      },
+      {
+        "slot": 60,
+        "label": "ch. xxv. 28",
+        "destination": "Gen.25.28"
+      },
+      {
+        "slot": 66,
+        "label": "Ps. ciii. 1",
+        "destination": "Ps.103.1"
+      },
+      {
+        "slot": 68,
+        "label": "Eccl. ix. 10",
+        "destination": "Eccl.9.10"
+      },
+      {
+        "slot": 112,
+        "label": "v. 12",
+        "destination": "Gen.27.12"
+      },
+      {
+        "slot": 115,
+        "label": "Deut. xxvii. 18",
+        "destination": "Deut.27.18"
+      },
+      {
+        "slot": 117,
+        "label": "Job xii. 16",
+        "destination": "Job.12.16"
+      },
+      {
+        "slot": 123,
+        "label": "Prov. xxiii. 32",
+        "destination": "Prov.23.32"
+      },
+      {
+        "slot": 125,
+        "label": "v. 16",
+        "destination": "Gen.27.16"
+      },
+      {
+        "slot": 130,
+        "label": "v. 13",
+        "destination": "Gen.27.13"
+      },
+      {
+        "slot": 137,
+        "label": "Prov. xxvi. 2",
+        "destination": "Prov.26.2"
+      },
+      {
+        "slot": 199,
+        "label": "Ps. lviii. 3",
+        "destination": "Ps.58.3"
+      },
+      {
+        "slot": 201,
+        "label": "Jer. ix. 5",
+        "destination": "Jer.9.5"
+      },
+      {
+        "slot": 203,
+        "label": "v. 19",
+        "destination": "Gen.27.19"
+      },
+      {
+        "slot": 209,
+        "label": "v. 24",
+        "destination": "Gen.27.24"
+      },
+      {
+        "slot": 219,
+        "label": "v. 20",
+        "destination": "Gen.27.20"
+      },
+      {
+        "slot": 228,
+        "label": "v. 22",
+        "destination": "Gen.27.22"
+      },
+      {
+        "slot": 233,
+        "label": "v. 23",
+        "destination": "Gen.27.23"
+      },
+      {
+        "slot": 235,
+        "label": "v. 26-29",
+        "destination": "Gen.27.26-Gen.27.29"
+      },
+      {
+        "slot": 238,
+        "label": "Ps. ii. 12",
+        "destination": "Ps.2.12"
+      },
+      {
+        "slot": 242,
+        "label": "v. 28",
+        "destination": "Gen.27.28"
+      },
+      {
+        "slot": 244,
+        "label": "v. 29",
+        "destination": "Gen.27.29"
+      },
+      {
+        "slot": 254,
+        "label": "Num. xxiv. 19",
+        "destination": "Num.24.19"
+      },
+      {
+        "slot": 261,
+        "label": "v. 17",
+        "destination": "Num.24.17"
+      },
+      {
+        "slot": 263,
+        "label": "ch. xlix. 10",
+        "destination": "Gen.49.10"
+      },
+      {
+        "slot": 267,
+        "label": "ch. xii. 3",
+        "destination": "Gen.12.3"
+      },
+      {
+        "slot": 272,
+        "label": "ch. xxviii. 4",
+        "destination": "Gen.28.4"
+      },
+      {
+        "slot": 274,
+        "label": "Num. xxiv. 9",
+        "destination": "Num.24.9"
+      },
+      {
+        "slot": 317,
+        "label": "Heb. xii. 17",
+        "destination": "Heb.12.17"
+      },
+      {
+        "slot": 319,
+        "label": "v. 31",
+        "destination": "Gen.27.31"
+      },
+      {
+        "slot": 322,
+        "label": "v. 34",
+        "destination": "Gen.27.34"
+      },
+      {
+        "slot": 324,
+        "label": "v. 38",
+        "destination": "Gen.27.38"
+      },
+      {
+        "slot": 331,
+        "label": "v. 33",
+        "destination": "Gen.27.33"
+      },
+      {
+        "slot": 337,
+        "label": "Heb. xi. 20",
+        "destination": "Heb.11.20"
+      },
+      {
+        "slot": 340,
+        "label": "Rom. ix. 16",
+        "destination": "Rom.9.16"
+      },
+      {
+        "slot": 343,
+        "label": "v. 11",
+        "destination": "Rom.9.11"
+      },
+      {
+        "slot": 347,
+        "label": "v. 31",
+        "destination": "Rom.9.31"
+      },
+      {
+        "slot": 351,
+        "label": "v. 32",
+        "destination": "Rom.9.32"
+      },
+      {
+        "slot": 353,
+        "label": "Matt. xi. 12",
+        "destination": "Matt.11.12"
+      },
+      {
+        "slot": 355,
+        "label": "v. 36",
+        "destination": "Gen.27.36"
+      },
+      {
+        "slot": 357,
+        "label": "v. 41",
+        "destination": "Gen.27.41"
+      },
+      {
+        "slot": 359,
+        "label": "Prov. i. 28",
+        "destination": "Prov.1.28"
+      },
+      {
+        "slot": 361,
+        "label": "Luke xiii. 25-27",
+        "destination": "Luke.13.25-Luke.13.27"
+      },
+      {
+        "slot": 367,
+        "label": "v. 34",
+        "destination": "Gen.27.34"
+      },
+      {
+        "slot": 370,
+        "label": "v. 36",
+        "destination": "Gen.27.36"
+      },
+      {
+        "slot": 372,
+        "label": "Luke xiii. 24",
+        "destination": "Luke.13.24"
+      },
+      {
+        "slot": 374,
+        "label": "Ps. iv. 6",
+        "destination": "Ps.4.6"
+      },
+      {
+        "slot": 379,
+        "label": "v. 39, 40",
+        "destination": "Gen.27.39-Gen.27.40"
+      },
+      {
+        "slot": 384,
+        "label": "v. 29",
+        "destination": "Gen.27.29"
+      },
+      {
+        "slot": 388,
+        "label": "2 Kings viii. 20",
+        "destination": "2Kgs.8.20"
+      },
+      {
+        "slot": 390,
+        "label": "22",
+        "destination": "2Kgs.8.22"
+      },
+      {
+        "slot": 398,
+        "label": "v. 28",
+        "destination": "Gen.27.28"
+      },
+      {
+        "slot": 402,
+        "label": "v. 27",
+        "destination": "Gen.27.27"
+      },
+      {
+        "slot": 426,
+        "label": "v. 41",
+        "destination": "Gen.27.41"
+      },
+      {
+        "slot": 434,
+        "label": "v. 40",
+        "destination": "Gen.27.40"
+      },
+      {
+        "slot": 438,
+        "label": "v. 42",
+        "destination": "Gen.27.42"
+      },
+      {
+        "slot": 442,
+        "label": "v. 45",
+        "destination": "Gen.27.45"
+      },
+      {
+        "slot": 445,
+        "label": "v. 46",
+        "destination": "Gen.27.46"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 123,
+        "before": "Prov.23.32",
+        "after": "Prov.23.3",
+        "reason": "Corrected historical citation and exact quoted phrase."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 50,
+        "destination": "Eccl.9.10"
+      },
+      {
+        "slot": 53,
+        "destination": "Matt.24.44"
+      },
+      {
+        "slot": 62,
+        "destination": "Heb.7.7"
+      },
+      {
+        "slot": 109,
+        "destination": "Isa.44.20"
+      },
+      {
+        "slot": 124,
+        "destination": "Rom.8.29"
+      },
+      {
+        "slot": 133,
+        "destination": "Gal.3.13"
+      },
+      {
+        "slot": 222,
+        "destination": "John.1.47"
+      },
+      {
+        "slot": 223,
+        "destination": "1Cor.10.12"
+      },
+      {
+        "slot": 236,
+        "destination": "Song.1.2"
+      },
+      {
+        "slot": 328,
+        "destination": "Matt.7.22"
+      },
+      {
+        "slot": 338,
+        "destination": "Matt.20.15"
+      },
+      {
+        "slot": 354,
+        "destination": "1Tim.2.8"
+      },
+      {
+        "slot": 358,
+        "destination": "Isa.55.6"
+      },
+      {
+        "slot": 363,
+        "destination": "Luke.19.42"
+      },
+      {
+        "slot": 371,
+        "destination": "Prov.21.25"
+      },
+      {
+        "slot": 427,
+        "destination": "Jude.1.11"
+      },
+      {
+        "slot": 439,
+        "destination": "Eccl.10.20"
+      },
+      {
+        "slot": 443,
+        "destination": "Eccl.10.4"
+      },
+      {
+        "slot": 446,
+        "destination": "2Cor.6.14"
+      }
+    ],
+    "action": "Preserve all reference occurrences; record candidate allusions separately."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 448,
+    "whole_chapter_reference_anchors_and_destinations": 68,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 56 blocks; 17 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
