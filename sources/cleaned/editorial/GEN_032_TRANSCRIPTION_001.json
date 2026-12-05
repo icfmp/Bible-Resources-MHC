@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "chapter": "Gen.32",
+  "source_blob": "45b40acdbe5774294f53179f2b8a8f2c1825fa5a",
+  "repaired_blob": "2c3edec6fa46c5aee6fa1a60f59c8da327993e28",
+  "repairs": [
+    {
+      "slot": 71,
+      "before": "against it",
+      "after": "against us",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_32"
+      ],
+      "reason": "Reading corroborated by the historical transcription; exact-edition collation pending."
+    },
+    {
+      "slot": 145,
+      "before": "when were are",
+      "after": "when we are",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_32"
+      ],
+      "reason": "Reading corroborated by the historical transcription; exact-edition collation pending."
+    },
+    {
+      "slot": 166,
+      "before": "and inexhaustible spring",
+      "after": "an inexhaustible spring",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_32"
+      ],
+      "reason": "Reading corroborated by the historical transcription; exact-edition collation pending."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "slot": 205,
+      "label": "ch. xvii. 7",
+      "before": "Gen.17.17",
+      "after": "Gen.17.7",
+      "reason": "Match explicit printed anchor and contextual covenant promise; no textual alteration."
+    }
+  ],
+  "verification": "1828 historical transcription consulted; no direct visual facsimile inspection.",
+  "publication": false
+}
