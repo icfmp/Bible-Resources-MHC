@@ -32,7 +32,7 @@
         "range": "Gen.16–26",
         "chapters": 11,
         "source_words": 57304,
-        "editorial_status": "same-editor contextual comparison in progress"
+        "editorial_status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending"
       },
       {
         "cohort": 4,
@@ -235,10 +235,10 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.26",
-    "slot": 341,
-    "phase": "cohort verification",
-    "note": "All 11 chapter comparisons complete; verify recovery cohort 003 remotely before moving to Gen.27."
+    "chapter": "Gen.27",
+    "slot": 1,
+    "phase": "next cohort preparation",
+    "note": "Prepare recovery cohort 004 using the pinned consecutive complete article rule. Cohort 003 acceptance remains pending."
   },
   "publication": false,
   "recovery_checkpoint": {
@@ -262,11 +262,14 @@
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.26",
-      "slot": 341,
-      "phase": "cohort verification",
-      "note": "All 11 chapter comparisons complete; verify recovery cohort 003 remotely before moving to Gen.27."
-    }
+      "chapter": "Gen.27",
+      "slot": 1,
+      "phase": "next cohort preparation",
+      "note": "Prepare recovery cohort 004 using the pinned consecutive complete article rule. Cohort 003 acceptance remains pending."
+    },
+    "cohort": "recovery-003",
+    "cohort_status": "same-editor contextual comparison and remote consistency checks complete; independent acceptance pending",
+    "verification_receipt": "editions/en/modern/progress/recovery-003-verification.json"
   },
   "active_recovery_cohort": "recovery-003"
 }
