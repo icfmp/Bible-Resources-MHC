@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "chapter": "Gen.19",
+  "source_blob": "49860f9ff2cd70ae06526ff113e2bd41fb61c209",
+  "repaired_blob": "e8f37793e235921e0bf45f6520967b2880632683",
+  "repairs": [
+    {
+      "slot": 33,
+      "before": "their refusal did not make him more importunate",
+      "after": "their refusal did but make him more importunate",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_19",
+        "https://literature.my-french.com/an-exposition-of-the-old-and-new-testament-1828/25"
+      ],
+      "reason": "1828 transcription corroborates affirmative reading, consistent with verse 3."
+    },
+    {
+      "slot": 143,
+      "before": "it they would",
+      "after": "if they would",
+      "witnesses": [
+        "https://literature.my-french.com/an-exposition-of-the-old-and-new-testament-1828/25"
+      ],
+      "reason": "1828 transcription mirror corroborates if."
+    },
+    {
+      "slot": 184,
+      "before": "it the angels had not",
+      "after": "if the angels had not",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/148"
+      ],
+      "reason": "1828 page transcription corroborates if."
+    }
+  ],
+  "verification": "Search-visible 1828 chapter and page transcriptions, plus a mirror of that edition; no raster or exact-edition collation. Candidate only.",
+  "publication": false
+}

@@ -1,0 +1,753 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.19",
+  "scope": "Entire Genesis 19",
+  "reviewed_slot_range": [
+    1,
+    403
+  ],
+  "source_words_whitespace_count": 6823,
+  "source_blob": "e8f37793e235921e0bf45f6520967b2880632683",
+  "previous_modern_blob": "783a4a6cd9e248abb017bee24d8f08df1f104432",
+  "modern_blob": "42bb13631e7421509e83655d3c78be2e498b7f68",
+  "previous_preview_blob": "c010f477f8d927b92ec819e297461c48fa09ad55",
+  "preview_blob": "f3e52b494e859969cf5de16b2cb87e7df7a06538",
+  "method": "Contiguous paired comparison; preserve author's interpretation of judgment, grace, Lot's failure, and historical conjectures without making them present-day geographic claims.",
+  "changes": [
+    {
+      "slot": 13,
+      "before": "a general account of the event",
+      "after": "a general recounting of the story",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 33,
+      "before": "Lot clearly distinguished himself from the rest of his neighbors on this occasion.",
+      "after": "Lot clearly distinguished himself from the rest of his neighbors on this occasion, which plainly marked him out.",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 33,
+      "before": "their refusal did not discourage him from insisting",
+      "after": "their refusal only made him more insistent",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 37,
+      "before": "considering it well spent on such guests",
+      "after": "considering it well worth the expense for such guests",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 78,
+      "before": "was, most unnatural",
+      "after": "was most unnatural",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 82,
+      "before": "any spark of virtue and natural conscience",
+      "after": "any spark of virtue and any remnants of natural light and conscience",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 84,
+      "before": "intrigue and persuasion",
+      "after": "scheming and coaxing",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 97,
+      "before": "to complete their wickedness they turned against him",
+      "after": "to complete their wickedness and fill up its measure they turned against him",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 99,
+      "before": "press against them until they have silenced and seared them",
+      "after": "press hard upon them until they have seared and completely silenced them",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 108,
+      "before": "pulled into a place of perfect safety",
+      "after": "pulled into a house of perfect safety",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 115,
+      "before": "a pledge of their utter destruction",
+      "after": "a foretaste of their utter destruction",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 156,
+      "before": "lest you be consumed in the punishment of the city",
+      "after": "lest you be consumed in the city's iniquity",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 191,
+      "before": "make the best of his way",
+      "after": "hurry on his way",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 194,
+      "before": "by the instinct of self-preservation",
+      "after": "by the law of self-preservation",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 210,
+      "before": "Therefore, he hoped, it was not as bad as the others.",
+      "after": "Therefore, it was to be hoped, it was not as bad as the others.",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 214,
+      "before": "Zoar was spared to grant his request.",
+      "after": "Zoar was spared to satisfy him.",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 252,
+      "before": "remains to this day",
+      "after": "remained in Henry's day",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 255,
+      "before": "Travelers say it is about",
+      "after": "Travelers of Henry's time reported that it was about",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 255,
+      "before": "has no living creatures in it, is not disturbed by the wind, has an offensive smell, and that things do not easily sink in it",
+      "after": "had no living creatures in it, was not disturbed by the wind, had an offensive smell, and that things did not easily sink in it",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 279,
+      "before": "the place of the condemned",
+      "after": "the place of the damned",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 303,
+      "before": "a mineral substance that would last indefinitely",
+      "after": "a metallic substance that would last perpetually",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 314,
+      "before": "their discussion of it",
+      "after": "their consultation concerning it",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 337,
+      "before": "their relationship with God and their intercessions with him",
+      "after": "the godly people's relationship with God and intercessions with him",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 356,
+      "before": "preserve offspring from our father",
+      "after": "preserve our father's seed",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 362,
+      "before": "preserve offspring from our father",
+      "after": "preserve our father's seed",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 377,
+      "before": "had foolishly prescribed to God",
+      "after": "had foolishly dictated to God",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 377,
+      "before": "They will suffer from their own choices.",
+      "after": "They will be beaten with their own rod.",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 381,
+      "before": "holy offspring",
+      "after": "holy seed",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 381,
+      "before": "Lot was descended from Terah's elder son, who separated from the rest of Shem's descendants as Abraham did, and had now been remarkably delivered from Sodom.",
+      "after": "Lot was descended from Terah's elder son, who separated from the rest of Shem's descendants as Abraham did, and Lot had now been remarkably delivered from Sodom.",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 381,
+      "before": "would excuse the irregularity",
+      "after": "would excuse the wrongdoing",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 388,
+      "before": "shamefully overtaken in the mountain",
+      "after": "shamefully overtaken by sin on the mountain",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 393,
+      "before": "was surprised into sin and shame",
+      "after": "was caught off guard and drawn into sin and shame",
+      "reason": "Contextual modernization preserving meaning"
+    },
+    {
+      "slot": 397,
+      "before": "successful births",
+      "after": "births with favorable outcomes",
+      "reason": "Contextual modernization preserving meaning"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_019_TRANSCRIPTION_001.json",
+      "slot": 33
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_019_TRANSCRIPTION_001.json",
+      "slot": 143
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_019_TRANSCRIPTION_001.json",
+      "slot": 184
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 209,
+      "reading": "it is not?",
+      "status": "Probable transposition; retain classical source pending witness verification."
+    },
+    {
+      "slot": 381,
+      "reading": "descend form their father",
+      "status": "Probable transposition; retain pending corroboration."
+    },
+    {
+      "slot": 252,
+      "reading": "Dead Sea origin and properties",
+      "status": "Historical description attributed to Henry's time; not corrected to modern geography."
+    },
+    {
+      "slot": 303,
+      "reading": "metallic substance",
+      "status": "Retain historical description, no scientific reinterpretation."
+    },
+    {
+      "slot": 381,
+      "reading": "Allix's proposal",
+      "status": "Preserve explicit attribution and conjectural character."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "2 Pet. ii. 6-8",
+        "destination": "2Pet.2.6-2Pet.2.8"
+      },
+      {
+        "slot": 4,
+        "label": "ch. xviii",
+        "destination": "Gen.18.1-Gen.18.33"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 1-3",
+        "destination": "Gen.19.1-Gen.19.3"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 4-11",
+        "destination": "Gen.19.4-Gen.19.11"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 12-23",
+        "destination": "Gen.19.12-Gen.19.23"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 24-26",
+        "destination": "Gen.19.24-Gen.19.26"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 27-29",
+        "destination": "Gen.19.27-Gen.19.29"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 30",
+        "destination": "Gen.19.30-Gen.19.38"
+      },
+      {
+        "slot": 30,
+        "label": "Matt. x. 11",
+        "destination": "Matt.10.11"
+      },
+      {
+        "slot": 36,
+        "label": "v. 3",
+        "destination": "Gen.19.3"
+      },
+      {
+        "slot": 70,
+        "label": "v. 4",
+        "destination": "Gen.19.4"
+      },
+      {
+        "slot": 72,
+        "label": "Isa. i. 5-7",
+        "destination": "Isa.1.5-Isa.1.7"
+      },
+      {
+        "slot": 77,
+        "label": "ch. xiii. 13",
+        "destination": "Gen.13.13"
+      },
+      {
+        "slot": 81,
+        "label": "Rom. i. 26, 27",
+        "destination": "Rom.1.26-Rom.1.27"
+      },
+      {
+        "slot": 83,
+        "label": "Jude 7",
+        "destination": "Jude.1.7"
+      },
+      {
+        "slot": 86,
+        "label": "Isa. iii. 9",
+        "destination": "Isa.3.9"
+      },
+      {
+        "slot": 88,
+        "label": "Jer. vi. 15",
+        "destination": "Jer.6.15"
+      },
+      {
+        "slot": 90,
+        "label": "v. 6",
+        "destination": "Gen.19.6"
+      },
+      {
+        "slot": 94,
+        "label": "v. 7",
+        "destination": "Gen.19.7"
+      },
+      {
+        "slot": 96,
+        "label": "v. 8",
+        "destination": "Gen.19.8"
+      },
+      {
+        "slot": 98,
+        "label": "v. 9",
+        "destination": "Gen.19.9"
+      },
+      {
+        "slot": 100,
+        "label": "Prov. xxix. 1",
+        "destination": "Prov.29.1"
+      },
+      {
+        "slot": 102,
+        "label": "2 Chron. xxxvi. 16",
+        "destination": "2Chr.36.16"
+      },
+      {
+        "slot": 104,
+        "label": "2 Chron. xxv. 16",
+        "destination": "2Chr.25.16"
+      },
+      {
+        "slot": 107,
+        "label": "v. 10",
+        "destination": "Gen.19.10"
+      },
+      {
+        "slot": 110,
+        "label": "v. 11",
+        "destination": "Gen.19.11"
+      },
+      {
+        "slot": 112,
+        "label": "Job v. 14, 15",
+        "destination": "Job.5.14-Job.5.15"
+      },
+      {
+        "slot": 116,
+        "label": "Rom. xi. 8, 9",
+        "destination": "Rom.11.8-Rom.11.9"
+      },
+      {
+        "slot": 138,
+        "label": "v. 13",
+        "destination": "Gen.19.13"
+      },
+      {
+        "slot": 141,
+        "label": "Ps. lxxviii. 49",
+        "destination": "Ps.78.49"
+      },
+      {
+        "slot": 144,
+        "label": "v. 12",
+        "destination": "Gen.19.12"
+      },
+      {
+        "slot": 149,
+        "label": "v. 14",
+        "destination": "Gen.19.14"
+      },
+      {
+        "slot": 178,
+        "label": "Ezek. xiv. 14",
+        "destination": "Ezek.14.14"
+      },
+      {
+        "slot": 180,
+        "label": "v. 15",
+        "destination": "Gen.19.15"
+      },
+      {
+        "slot": 183,
+        "label": "v. 16",
+        "destination": "Gen.19.16"
+      },
+      {
+        "slot": 187,
+        "label": "Jude 23",
+        "destination": "Jude.1.23"
+      },
+      {
+        "slot": 193,
+        "label": "v. 17",
+        "destination": "Gen.19.17"
+      },
+      {
+        "slot": 203,
+        "label": "ch. xiv. 2",
+        "destination": "Gen.14.2"
+      },
+      {
+        "slot": 205,
+        "label": "xix. 18-20",
+        "destination": "Gen.19.18-Gen.19.20"
+      },
+      {
+        "slot": 213,
+        "label": "v. 21, 22",
+        "destination": "Gen.19.21-Gen.19.22"
+      },
+      {
+        "slot": 217,
+        "label": "Rev. vii. 3",
+        "destination": "Rev.7.3"
+      },
+      {
+        "slot": 219,
+        "label": "Ezek. ix. 4",
+        "destination": "Ezek.9.4"
+      },
+      {
+        "slot": 239,
+        "label": "v. 24",
+        "destination": "Gen.19.24"
+      },
+      {
+        "slot": 241,
+        "label": "Job xxxi. 3",
+        "destination": "Job.31.3"
+      },
+      {
+        "slot": 245,
+        "label": "Ps. xi. 6",
+        "destination": "Ps.11.6"
+      },
+      {
+        "slot": 247,
+        "label": "Job xviii. 15",
+        "destination": "Job.18.15"
+      },
+      {
+        "slot": 251,
+        "label": "v. 25",
+        "destination": "Gen.19.25"
+      },
+      {
+        "slot": 254,
+        "label": "Num. xxxiv. 12",
+        "destination": "Num.34.12"
+      },
+      {
+        "slot": 258,
+        "label": "Jude 7",
+        "destination": "Jude.1.7"
+      },
+      {
+        "slot": 260,
+        "label": "Ps. lxxxiii. 15",
+        "destination": "Ps.83.15"
+      },
+      {
+        "slot": 262,
+        "label": "Deut. xxix. 23",
+        "destination": "Deut.29.23"
+      },
+      {
+        "slot": 264,
+        "label": "Isa. xiii. 19",
+        "destination": "Isa.13.19"
+      },
+      {
+        "slot": 266,
+        "label": "Jer. xlix. 17, 18",
+        "destination": "Jer.49.17-Jer.49.18"
+      },
+      {
+        "slot": 268,
+        "label": "Zep. ii. 9",
+        "destination": "Zeph.2.9"
+      },
+      {
+        "slot": 272,
+        "label": "Jude 7",
+        "destination": "Jude.1.7"
+      },
+      {
+        "slot": 276,
+        "label": "2 Pet. ii. 6",
+        "destination": "2Pet.2.6"
+      },
+      {
+        "slot": 278,
+        "label": "Matt. x. 15",
+        "destination": "Matt.10.15"
+      },
+      {
+        "slot": 283,
+        "label": "Luke xvii. 32",
+        "destination": "Luke.17.32"
+      },
+      {
+        "slot": 287,
+        "label": "Ezek. iii. 18",
+        "destination": "Ezek.3.18"
+      },
+      {
+        "slot": 289,
+        "label": "20",
+        "destination": "Ezek.3.20"
+      },
+      {
+        "slot": 294,
+        "label": "Isa. lxvi. 24",
+        "destination": "Isa.66.24"
+      },
+      {
+        "slot": 296,
+        "label": "Luke xvii. 31, 32",
+        "destination": "Luke.17.31-Luke.17.32"
+      },
+      {
+        "slot": 301,
+        "label": "Heb. iv. 1",
+        "destination": "Heb.4.1"
+      },
+      {
+        "slot": 304,
+        "label": "Rom. xi. 22",
+        "destination": "Rom.11.22"
+      },
+      {
+        "slot": 306,
+        "label": "Phil. iii. 13, 14",
+        "destination": "Phil.3.13-Phil.3.14"
+      },
+      {
+        "slot": 316,
+        "label": "v. 27",
+        "destination": "Gen.19.27"
+      },
+      {
+        "slot": 320,
+        "label": "Hab. ii. 1",
+        "destination": "Hab.2.1"
+      },
+      {
+        "slot": 322,
+        "label": "Ps. v. 3",
+        "destination": "Ps.5.3"
+      },
+      {
+        "slot": 326,
+        "label": "v. 28",
+        "destination": "Gen.19.28"
+      },
+      {
+        "slot": 329,
+        "label": "Rev. xix. 3",
+        "destination": "Rev.19.3"
+      },
+      {
+        "slot": 332,
+        "label": "v. 29",
+        "destination": "Gen.19.29"
+      },
+      {
+        "slot": 338,
+        "label": "Exod. xxxii. 13",
+        "destination": "Exod.32.13"
+      },
+      {
+        "slot": 342,
+        "label": "Isa. lxiii. 11",
+        "destination": "Isa.63.11"
+      },
+      {
+        "slot": 376,
+        "label": "v. 30",
+        "destination": "Gen.19.30"
+      },
+      {
+        "slot": 380,
+        "label": "v. 31, 32",
+        "destination": "Gen.19.31-Gen.19.32"
+      },
+      {
+        "slot": 382,
+        "label": "ch. xxxix. 11",
+        "destination": "Gen.39.11"
+      },
+      {
+        "slot": 385,
+        "label": "v. 33",
+        "destination": "Gen.19.33"
+      },
+      {
+        "slot": 396,
+        "label": "Ps. lxxxiii. 8",
+        "destination": "Ps.83.8"
+      },
+      {
+        "slot": 398,
+        "label": "Matt. i. 3",
+        "destination": "Matt.1.3"
+      },
+      {
+        "slot": 400,
+        "label": "5",
+        "destination": "Matt.1.5"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 97,
+        "destination": "Rom.3.8"
+      },
+      {
+        "slot": 99,
+        "destination": "1Tim.4.2"
+      },
+      {
+        "slot": 108,
+        "destination": "Prov.11.25"
+      },
+      {
+        "slot": 114,
+        "destination": "Exod.8.19"
+      },
+      {
+        "slot": 147,
+        "destination": "Jude.1.23"
+      },
+      {
+        "slot": 152,
+        "destination": "Jonah.3.4"
+      },
+      {
+        "slot": 190,
+        "destination": "Eph.2.8"
+      },
+      {
+        "slot": 194,
+        "destination": "Phil.2.12"
+      },
+      {
+        "slot": 214,
+        "destination": "Jas.5.16"
+      },
+      {
+        "slot": 234,
+        "destination": "Isa.57.1"
+      },
+      {
+        "slot": 236,
+        "destination": "Job.31.23"
+      },
+      {
+        "slot": 240,
+        "destination": "John.5.22"
+      },
+      {
+        "slot": 279,
+        "destination": "Rev.20.10"
+      },
+      {
+        "slot": 279,
+        "destination": "Heb.10.31"
+      },
+      {
+        "slot": 293,
+        "destination": "Rom.5.14"
+      },
+      {
+        "slot": 299,
+        "destination": "Heb.10.39"
+      },
+      {
+        "slot": 383,
+        "destination": "2Cor.2.11"
+      },
+      {
+        "slot": 389,
+        "destination": "1Cor.10.12"
+      },
+      {
+        "slot": 390,
+        "destination": "Eph.6.16"
+      }
+    ],
+    "action": "Preserve all 80 anchors and destinations; record candidates only."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 403,
+    "whole_chapter_reference_anchors_and_destinations": 80,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Rejoined orphan opening asterisk with Then after editorial heading; exact 75 modern paragraph blocks and 21 editorial headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
