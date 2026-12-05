@@ -32,7 +32,7 @@
         "range": "Gen.16–26",
         "chapters": 11,
         "source_words": 57304,
-        "editorial_status": "requires re-audit; previous production metrics are not acceptance evidence"
+        "editorial_status": "recovery scope pinned; contextual review pending"
       },
       {
         "cohort": 4,
@@ -237,37 +237,19 @@
   "next": {
     "chapter": "Gen.16",
     "slot": 1,
-    "phase": "next cohort preparation",
-    "note": "Prepare recovery cohort 003 using the pinned consecutive complete article rule. Cohort 002 acceptance remains pending."
+    "phase": "contextual review",
+    "note": "Begin Genesis 16 within recovery cohort 003."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.15",
-    "reviewed_scope": "Entire Genesis 15",
-    "reviewed_slot_range": [
-      1,
-      500
-    ],
-    "source_words_whitespace_count": 6968,
-    "modern_corrections": 90,
-    "classic_corrections": 4,
-    "references_contextually_checked": 103,
-    "whole_chapter_slots": 500,
-    "whole_chapter_reference_occurrences": 103,
-    "corrected_reference_destinations": 1,
-    "source_blob": "12db1b944c1a4560262a0f9a7f8d77fc5f4e7157",
-    "target_blob": "168e40dc4fe5f66fae68955604138a0d433e43de",
-    "preview_blob": "0aaa90f8555e055348c0995e01997b816d8a3f5f",
-    "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.15-complete-001.json"
-    ],
-    "status": "contextual comparison complete; independent acceptance pending",
+    "cohort": "recovery-003",
+    "status": "scope pinned; contextual review not started",
     "next": {
       "chapter": "Gen.16",
       "slot": 1,
-      "phase": "next cohort preparation",
-      "note": "Prepare recovery cohort 003 using the pinned consecutive complete article rule. Cohort 002 acceptance remains pending."
+      "phase": "contextual review",
+      "note": "Begin Genesis 16 within recovery cohort 003."
     }
   },
-  "active_recovery_cohort": "recovery-002"
+  "active_recovery_cohort": "recovery-003"
 }
