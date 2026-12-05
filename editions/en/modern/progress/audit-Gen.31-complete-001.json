@@ -1,0 +1,625 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.31",
+  "scope": "Entire Genesis 31",
+  "reviewed_slot_range": [
+    1,
+    464
+  ],
+  "source_words_whitespace_count": 7119,
+  "source_blob": "896ee15d356bdbb540631c8ac7e3b867f20d8139",
+  "previous_modern_blob": "c281d3ad637c1dee95ccafb59a093b67000b186b",
+  "modern_blob": "2d2d892f251c03b55241c4137365a67b383dd77a",
+  "previous_preview_blob": "6fc89efc1e8c6e9623e2ae3ede88860e2e080e23",
+  "preview_blob": "bf82dcdb1e7d0b6622ca24536ac0af306a25bc6d",
+  "method": "Contiguous paired comparison including Jacob's flight, accusations, faithful service, and covenant. Preserve biblical echoes, hypotheses and theology.",
+  "changes": [
+    {
+      "slot": 11,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 70,
+      "before": ", that ",
+      "after": ", ",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 71,
+      "before": "is,",
+      "after": "are",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 72,
+      "before": " they are ours",
+      "after": " ours",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 106,
+      "before": "animals of his color",
+      "after": "animals of the color assigned to him",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 143,
+      "before": "Jacob's descendants",
+      "after": "Jacob's seed",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 145,
+      "before": "making those honest in the outcome who are not so in their intentions",
+      "after": "bringing about honest outcomes from people whose intentions are dishonest",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 153,
+      "before": "their portions",
+      "after": "their marriage portions",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 188,
+      "before": "Jacob's descendants",
+      "after": "Jacob's seed",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 242,
+      "before": "the customary condition of women",
+      "after": "my monthly period",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 268,
+      "before": "all wicked instruments in a chain",
+      "after": "all instruments of wickedness in chains",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 291,
+      "before": "generous rewarder",
+      "after": "bountiful rewarder",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 328,
+      "before": "took none of what he was not allowed to eat for his own food",
+      "after": "ate nothing that he was not allowed to take",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 330,
+      "before": "People of business who intend to make something of it",
+      "after": "People who intend to succeed in their work",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 335,
+      "before": "without portions",
+      "after": "without marriage portions",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 338,
+      "before": "the fear of Isaac",
+      "after": "the Fear of Isaac",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 338,
+      "before": "as his fear and his dread",
+      "after": "as his Fear and his Dread",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 397,
+      "before": "the fear of his father Isaac",
+      "after": "the Fear of his father Isaac",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 454,
+      "before": "the fear of his father Isaac",
+      "after": "the Fear of his father Isaac",
+      "reason": "Contextual modernization preserving authorial meaning"
+    },
+    {
+      "slot": 460,
+      "before": "angry conversation",
+      "after": "heated dispute",
+      "reason": "Contextual modernization preserving authorial meaning"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_031_TRANSCRIPTION_001.json",
+      "slot": 111
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_031_TRANSCRIPTION_001.json",
+      "slot": 120
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_031_TRANSCRIPTION_001.json",
+      "slot": 201
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_031_TRANSCRIPTION_001.json",
+      "slot": 291
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_031_TRANSCRIPTION_001.json",
+      "slot": 320
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_031_TRANSCRIPTION_001.json",
+      "slot": 423
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_031_TRANSCRIPTION_001.json",
+      "slot": 441
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_031_TRANSCRIPTION_001.json",
+      "slot": 451
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 433,
+      "reading": "let his be a restraint",
+      "witness": "let this be a restraint",
+      "status": "deferred; variant needs exact-edition collation"
+    },
+    {
+      "slot": 409,
+      "reading": "vain-glorious say",
+      "status": "possible typo; deferred"
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-16",
+        "destination": "Gen.31.1-Gen.31.16"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 17-21",
+        "destination": "Gen.31.17-Gen.31.21"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 22-25",
+        "destination": "Gen.31.22-Gen.31.25"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 26-42",
+        "destination": "Gen.31.26-Gen.31.42"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 43",
+        "destination": "Gen.31.43-Gen.31.55"
+      },
+      {
+        "slot": 76,
+        "label": "v. 1",
+        "destination": "Gen.31.1"
+      },
+      {
+        "slot": 86,
+        "label": "ch. xxx. 35, 36",
+        "destination": "Gen.30.35-Gen.30.36"
+      },
+      {
+        "slot": 88,
+        "label": "Eccl. iv. 4",
+        "destination": "Eccl.4.4"
+      },
+      {
+        "slot": 91,
+        "label": "Prov. xxvii. 4",
+        "destination": "Prov.27.4"
+      },
+      {
+        "slot": 94,
+        "label": "v. 2",
+        "destination": "Gen.31.2"
+      },
+      {
+        "slot": 96,
+        "label": "5",
+        "destination": "Gen.31.5"
+      },
+      {
+        "slot": 99,
+        "label": "Prov. xxiii. 6",
+        "destination": "Prov.23.6"
+      },
+      {
+        "slot": 103,
+        "label": "v. 3",
+        "destination": "Gen.31.3"
+      },
+      {
+        "slot": 105,
+        "label": "v. 10-13",
+        "destination": "Gen.31.10-Gen.31.13"
+      },
+      {
+        "slot": 107,
+        "label": "v. 10",
+        "destination": "Gen.31.10"
+      },
+      {
+        "slot": 109,
+        "label": "v. 11",
+        "destination": "Gen.31.11"
+      },
+      {
+        "slot": 113,
+        "label": "v. 13",
+        "destination": "Gen.31.13"
+      },
+      {
+        "slot": 123,
+        "label": "v. 13",
+        "destination": "Gen.31.13"
+      },
+      {
+        "slot": 131,
+        "label": "v. 4",
+        "destination": "Gen.31.4"
+      },
+      {
+        "slot": 133,
+        "label": "Prov. xxxi. 11",
+        "destination": "Prov.31.11"
+      },
+      {
+        "slot": 135,
+        "label": "v. 6",
+        "destination": "Gen.31.6"
+      },
+      {
+        "slot": 137,
+        "label": "v. 7",
+        "destination": "Gen.31.7"
+      },
+      {
+        "slot": 142,
+        "label": "v. 9",
+        "destination": "Gen.31.9"
+      },
+      {
+        "slot": 144,
+        "label": "Heb. vi. 10",
+        "destination": "Heb.6.10"
+      },
+      {
+        "slot": 147,
+        "label": "Prov. xiii. 22",
+        "destination": "Prov.13.22"
+      },
+      {
+        "slot": 149,
+        "label": "v. 13",
+        "destination": "Gen.31.13"
+      },
+      {
+        "slot": 152,
+        "label": "v. 14-16",
+        "destination": "Gen.31.14-Gen.31.16"
+      },
+      {
+        "slot": 171,
+        "label": "v. 19",
+        "destination": "Gen.31.19"
+      },
+      {
+        "slot": 174,
+        "label": "v. 18",
+        "destination": "Gen.31.18"
+      },
+      {
+        "slot": 178,
+        "label": "v. 19",
+        "destination": "Gen.31.19"
+      },
+      {
+        "slot": 186,
+        "label": "Isa. xlvi. 1, 2",
+        "destination": "Isa.46.1-Isa.46.2"
+      },
+      {
+        "slot": 189,
+        "label": "v. 23",
+        "destination": "Gen.31.23"
+      },
+      {
+        "slot": 193,
+        "label": "v. 24",
+        "destination": "Gen.31.24"
+      },
+      {
+        "slot": 195,
+        "label": "ch. xxiv. 50",
+        "destination": "Gen.24.50"
+      },
+      {
+        "slot": 197,
+        "label": "Exod. xv. 9",
+        "destination": "Exod.15.9"
+      },
+      {
+        "slot": 200,
+        "label": "Job xxxiii. 15, 16",
+        "destination": "Job.33.15-Job.33.16"
+      },
+      {
+        "slot": 202,
+        "label": "Esth. ix. 1",
+        "destination": "Esth.9.1"
+      },
+      {
+        "slot": 247,
+        "label": "v. 25",
+        "destination": "Gen.31.25"
+      },
+      {
+        "slot": 251,
+        "label": "v. 27, 28",
+        "destination": "Gen.31.27-Gen.31.28"
+      },
+      {
+        "slot": 255,
+        "label": "ch. xxiv. 60",
+        "destination": "Gen.24.60"
+      },
+      {
+        "slot": 257,
+        "label": "v. 26",
+        "destination": "Gen.31.26"
+      },
+      {
+        "slot": 259,
+        "label": "v. 29",
+        "destination": "Gen.31.29"
+      },
+      {
+        "slot": 270,
+        "label": "v. 30",
+        "destination": "Gen.31.30"
+      },
+      {
+        "slot": 275,
+        "label": "v. 31",
+        "destination": "Gen.31.31"
+      },
+      {
+        "slot": 277,
+        "label": "Luke xvi. 10",
+        "destination": "Luke.16.10"
+      },
+      {
+        "slot": 279,
+        "label": "v. 32",
+        "destination": "Gen.31.32"
+      },
+      {
+        "slot": 284,
+        "label": "v. 33-35",
+        "destination": "Gen.31.33-Gen.31.35"
+      },
+      {
+        "slot": 287,
+        "label": "Judg. xviii. 24",
+        "destination": "Judg.18.24"
+      },
+      {
+        "slot": 290,
+        "label": "Job xxiii. 3",
+        "destination": "Job.23.3"
+      },
+      {
+        "slot": 321,
+        "label": "v. 36, 37",
+        "destination": "Gen.31.36-Gen.31.37"
+      },
+      {
+        "slot": 324,
+        "label": "Heb. xiii. 18",
+        "destination": "Heb.13.18"
+      },
+      {
+        "slot": 327,
+        "label": "v. 38-40",
+        "destination": "Gen.31.38-Gen.31.40"
+      },
+      {
+        "slot": 329,
+        "label": "v. 40",
+        "destination": "Gen.31.40"
+      },
+      {
+        "slot": 332,
+        "label": "v. 39",
+        "destination": "Gen.31.39"
+      },
+      {
+        "slot": 334,
+        "label": "v. 41",
+        "destination": "Gen.31.41"
+      },
+      {
+        "slot": 337,
+        "label": "v. 42",
+        "destination": "Gen.31.42"
+      },
+      {
+        "slot": 404,
+        "label": "v. 43",
+        "destination": "Gen.31.43"
+      },
+      {
+        "slot": 408,
+        "label": "v. 15",
+        "destination": "Gen.31.15"
+      },
+      {
+        "slot": 410,
+        "label": "1 Sam. xxv. 11",
+        "destination": "1Sam.25.11"
+      },
+      {
+        "slot": 415,
+        "label": "v. 50",
+        "destination": "Gen.31.50"
+      },
+      {
+        "slot": 417,
+        "label": "v. 52",
+        "destination": "Gen.31.52"
+      },
+      {
+        "slot": 420,
+        "label": "v. 45",
+        "destination": "Gen.31.45"
+      },
+      {
+        "slot": 422,
+        "label": "v. 46",
+        "destination": "Gen.31.46"
+      },
+      {
+        "slot": 424,
+        "label": "v. 54",
+        "destination": "Gen.31.54"
+      },
+      {
+        "slot": 426,
+        "label": "v. 46",
+        "destination": "Gen.31.46"
+      },
+      {
+        "slot": 428,
+        "label": "v. 54",
+        "destination": "Gen.31.54"
+      },
+      {
+        "slot": 430,
+        "label": "v. 49",
+        "destination": "Gen.31.49"
+      },
+      {
+        "slot": 434,
+        "label": "v. 53",
+        "destination": "Gen.31.53"
+      },
+      {
+        "slot": 444,
+        "label": "v. 47, 48",
+        "destination": "Gen.31.47-Gen.31.48"
+      },
+      {
+        "slot": 448,
+        "label": "v. 49",
+        "destination": "Gen.31.49"
+      },
+      {
+        "slot": 457,
+        "label": "Eccl. ix. 17",
+        "destination": "Eccl.9.17"
+      },
+      {
+        "slot": 461,
+        "label": "v. 55",
+        "destination": "Gen.31.55"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 81,
+        "destination": "2Cor.3.10"
+      },
+      {
+        "slot": 120,
+        "destination": "1Tim.4.8"
+      },
+      {
+        "slot": 126,
+        "destination": "Acts.17.30"
+      },
+      {
+        "slot": 185,
+        "destination": "1Pet.3.7"
+      },
+      {
+        "slot": 268,
+        "destination": "Num.22.18"
+      },
+      {
+        "slot": 289,
+        "destination": "Job.35.10"
+      },
+      {
+        "slot": 291,
+        "destination": "Heb.11.6"
+      },
+      {
+        "slot": 322,
+        "destination": "Prov.15.1"
+      },
+      {
+        "slot": 328,
+        "destination": "Titus.2.10"
+      },
+      {
+        "slot": 330,
+        "destination": "2Tim.2.3"
+      },
+      {
+        "slot": 335,
+        "destination": "Prov.22.22"
+      },
+      {
+        "slot": 338,
+        "destination": "2Cor.4.9"
+      },
+      {
+        "slot": 338,
+        "destination": "1John.4.18"
+      },
+      {
+        "slot": 338,
+        "destination": "Isa.8.13"
+      },
+      {
+        "slot": 409,
+        "destination": "2Pet.2.18"
+      }
+    ],
+    "action": "Preserve all explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 464,
+    "whole_chapter_reference_anchors_and_destinations": 72,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 65 blocks; 25 headings retained. Rejoined displaced opening emphasis marker before Finally. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

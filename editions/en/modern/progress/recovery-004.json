@@ -123,28 +123,27 @@
   },
   "base_audit_commit": "eaa55266bee899069fdf501d9f186668406bb2e9",
   "partial_checkpoint": {
-    "chapter": "Gen.30",
-    "reviewed_scope": "Entire Genesis 30",
+    "chapter": "Gen.31",
+    "reviewed_scope": "Entire Genesis 31",
     "reviewed_slot_range": [
       1,
-      353
+      464
     ],
-    "source_words_whitespace_count": 5513,
-    "modern_corrections": 16,
-    "classic_corrections": 2,
-    "references_contextually_checked": 52,
-    "whole_chapter_slots": 353,
-    "whole_chapter_reference_occurrences": 51,
-    "removed_false_positive_references": 1,
-    "source_blob": "4c15a97d2651f400ac6841ed77ed51d074d0eb7c",
-    "target_blob": "dbc471b377d7e0f0521f8d52f56c7702b73fb368",
-    "preview_blob": "78f89b554cd9dbff6908f44d02942d5c27f0c1c2",
+    "source_words_whitespace_count": 7119,
+    "modern_corrections": 20,
+    "classic_corrections": 8,
+    "references_contextually_checked": 72,
+    "whole_chapter_slots": 464,
+    "whole_chapter_reference_occurrences": 72,
+    "source_blob": "896ee15d356bdbb540631c8ac7e3b867f20d8139",
+    "target_blob": "2d2d892f251c03b55241c4137365a67b383dd77a",
+    "preview_blob": "bf82dcdb1e7d0b6622ca24536ac0af306a25bc6d",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.30-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.31-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.31",
+      "chapter": "Gen.32",
       "slot": 1,
       "phase": "contextual review",
       "note": "Continue recovery cohort 004."
@@ -160,7 +159,7 @@
   ],
   "publication": false,
   "next": {
-    "chapter": "Gen.31",
+    "chapter": "Gen.32",
     "slot": 1,
     "phase": "contextual review",
     "note": "Continue recovery cohort 004."
@@ -218,14 +217,27 @@
       "modern_corrections": 16,
       "classic_corrections": 2,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Gen.31",
+      "source_words_whitespace_count": 7119,
+      "pinned_operational_words": 7033,
+      "source_blob": "896ee15d356bdbb540631c8ac7e3b867f20d8139",
+      "target_blob": "2d2d892f251c03b55241c4137365a67b383dd77a",
+      "preview_blob": "bf82dcdb1e7d0b6622ca24536ac0af306a25bc6d",
+      "slots": 464,
+      "references": 72,
+      "modern_corrections": 20,
+      "classic_corrections": 8,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 21840,
-    "modern_corrections": 71,
-    "classic_corrections": 11,
-    "references_contextually_checked": 230,
-    "contextually_reviewed_chapters": 4,
+    "source_words_whitespace_count": 28959,
+    "modern_corrections": 91,
+    "classic_corrections": 19,
+    "references_contextually_checked": 302,
+    "contextually_reviewed_chapters": 5,
     "accepted_chapters": 0,
     "removed_false_positive_references": 1
   }

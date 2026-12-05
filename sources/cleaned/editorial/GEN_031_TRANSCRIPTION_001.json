@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "chapter": "Gen.31",
+  "source_blob": "d2aca8973302ff3f9aea3ada96eb6b2e7036d4c8",
+  "repaired_blob": "896ee15d356bdbb540631c8ac7e3b867f20d8139",
+  "repairs": [
+    {
+      "slot": 111,
+      "before": "all the Laban",
+      "after": "all that Laban",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/196"
+      ],
+      "reason": "Reading corroborated by the 1828 transcription; candidate source repair."
+    },
+    {
+      "slot": 120,
+      "before": "that belonging to godliness",
+      "after": "that belong to godliness",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/196"
+      ],
+      "reason": "Reading corroborated by the 1828 transcription; candidate source repair."
+    },
+    {
+      "slot": 201,
+      "before": "drew hear",
+      "after": "drew near",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/197"
+      ],
+      "reason": "Reading corroborated by the 1828 transcription; candidate source repair."
+    },
+    {
+      "slot": 291,
+      "before": "will not only by found",
+      "after": "will not only be found",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/198"
+      ],
+      "reason": "Reading corroborated by the 1828 transcription; candidate source repair."
+    },
+    {
+      "slot": 320,
+      "before": "put him into a heat that transported him into a heat that transported him",
+      "after": "put him into a heat that transported him",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/199"
+      ],
+      "reason": "Reading corroborated by the 1828 transcription; candidate source repair."
+    },
+    {
+      "slot": 423,
+      "before": "memory or the thing",
+      "after": "memory of the thing",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_31"
+      ],
+      "reason": "Reading corroborated by the 1828 transcription; candidate source repair."
+    },
+    {
+      "slot": 441,
+      "before": "ancestor, form whom",
+      "after": "ancestor, from whom",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_31"
+      ],
+      "reason": "Reading corroborated by the 1828 transcription; candidate source repair."
+    },
+    {
+      "slot": 451,
+      "before": "witnesses to us if we be faithful, but witnesses to us if we be faithful",
+      "after": "witnesses to us if we be faithful",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_31"
+      ],
+      "reason": "Reading corroborated by the 1828 transcription; candidate source repair."
+    }
+  ],
+  "verification": "1828 historical transcription consulted; no direct visual facsimile inspection; candidate repairs pending exact-edition collation.",
+  "publication": false
+}
