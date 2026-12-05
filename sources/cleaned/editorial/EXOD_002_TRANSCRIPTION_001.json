@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "chapter": "Exod.2",
+  "source_blob": "93f34431dfbc86287c091bf22a628a43b70c60b1",
+  "repaired_blob": "283e2a5a2d27e2f43a6fade79fcd6cb090ac6e6f",
+  "repairs": [
+    {
+      "slot": 53,
+      "before": "1 Tim. iii. 15",
+      "after": "2 Tim. iii. 15",
+      "reason": "The context concerns Timothy's childhood acquaintance with Scripture, matching 2 Timothy 3:15. A historical PDF text layer reads 2 Tim. 3. 15; multiple other transcriptions retain 1 Tim. Candidate correction, exact edition and facsimile not verified.",
+      "witnesses": [
+        "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Exodus.pdf#page=5"
+      ]
+    }
+  ],
+  "reference_repairs": [
+    {
+      "slot": 53,
+      "before": "1Tim.3.15",
+      "after": "2Tim.3.15",
+      "reason": "Destination follows candidate corrected anchor."
+    }
+  ],
+  "verification": "Context and historical PDF text layer only; screenshot inaccessible. Count as one integrated reference correction. Independent acceptance pending.",
+  "publication": false
+}

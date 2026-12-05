@@ -139,30 +139,30 @@
   },
   "base_audit_commit": "ef4cdce96d722adb7955b9a580c5dea16114c29a",
   "partial_checkpoint": {
-    "chapter": "Exod.1",
-    "reviewed_scope": "Entire Exodus 1 including book introduction",
+    "chapter": "Exod.2",
+    "reviewed_scope": "Entire Exodus 2",
     "reviewed_slot_range": [
       1,
-      262
+      327
     ],
-    "source_words_whitespace_count": 3934,
-    "modern_corrections": 10,
-    "classic_corrections": 0,
-    "references_contextually_checked": 50,
-    "whole_chapter_slots": 262,
-    "whole_chapter_reference_occurrences": 50,
-    "source_blob": "5d76a0a0aee07fd45d21d3f610759c2d84f9ad46",
-    "target_blob": "f3af93e2ee87fc8e62d4e3e2e61a015949f20158",
-    "preview_blob": "62204e22bf4052f4dbccaf30a222a7f18ac5f040",
+    "source_words_whitespace_count": 6473,
+    "modern_corrections": 16,
+    "classic_corrections": 1,
+    "references_contextually_checked": 60,
+    "whole_chapter_slots": 327,
+    "whole_chapter_reference_occurrences": 60,
+    "source_blob": "283e2a5a2d27e2f43a6fade79fcd6cb090ac6e6f",
+    "target_blob": "844a74979eb7e002f7d88678d238f965bbadd447",
+    "preview_blob": "11130add4bcb4f6239cf7d620d609c2d9d209acf",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Exod.1-complete-001.json"
+      "editions/en/modern/progress/audit-Exod.2-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
       "chapter": "Exod.2",
-      "slot": 1,
-      "phase": "contextual review",
-      "note": "Last complete chapter of recovery cohort 005."
+      "slot": 327,
+      "phase": "cohort verification",
+      "note": "All 14 chapter comparisons complete; remote verification before cohort 006."
     }
   },
   "completed_chapters": [],
@@ -176,9 +176,9 @@
   "publication": false,
   "next": {
     "chapter": "Exod.2",
-    "slot": 1,
-    "phase": "contextual review",
-    "note": "Last complete chapter of recovery cohort 005."
+    "slot": 327,
+    "phase": "cohort verification",
+    "note": "All 14 chapter comparisons complete; remote verification before cohort 006."
   },
   "contextually_reviewed_chapters": [
     {
@@ -349,14 +349,27 @@
       "modern_corrections": 10,
       "classic_corrections": 0,
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.2",
+      "source_words_whitespace_count": 6473,
+      "pinned_operational_words": 6389,
+      "source_blob": "283e2a5a2d27e2f43a6fade79fcd6cb090ac6e6f",
+      "target_blob": "844a74979eb7e002f7d88678d238f965bbadd447",
+      "preview_blob": "11130add4bcb4f6239cf7d620d609c2d9d209acf",
+      "slots": 327,
+      "references": 60,
+      "modern_corrections": 16,
+      "classic_corrections": 1,
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "recovery_totals": {
-    "source_words_whitespace_count": 53554,
-    "modern_corrections": 151,
-    "classic_corrections": 11,
-    "references_contextually_checked": 538,
-    "contextually_reviewed_chapters": 13,
+    "source_words_whitespace_count": 60027,
+    "modern_corrections": 167,
+    "classic_corrections": 12,
+    "references_contextually_checked": 598,
+    "contextually_reviewed_chapters": 14,
     "accepted_chapters": 0
   }
 }

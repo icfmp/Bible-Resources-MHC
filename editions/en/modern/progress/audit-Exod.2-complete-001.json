@@ -1,0 +1,582 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Exod.2",
+  "scope": "Entire Exodus 2",
+  "reviewed_slot_range": [
+    1,
+    327
+  ],
+  "source_words_whitespace_count": 6473,
+  "source_blob": "283e2a5a2d27e2f43a6fade79fcd6cb090ac6e6f",
+  "previous_modern_blob": "e15b3f9490b4dedba2751e0084035a2d6220e5d8",
+  "modern_blob": "844a74979eb7e002f7d88678d238f965bbadd447",
+  "previous_preview_blob": "640da67e84079d7c232d1a22b29b56a99e487de4",
+  "preview_blob": "11130add4bcb4f6239cf7d620d609c2d9d209acf",
+  "method": "Same-editor contextual comparison of every paired slot, explicit anchor and corresponding reference; preserve author's claims and qualifications.",
+  "changes": [
+    {
+      "slot": 11,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Separate reference continuation."
+    },
+    {
+      "slot": 39,
+      "before": "house of slavery",
+      "after": "house of bondage",
+      "reason": "Preserve biblical echo."
+    },
+    {
+      "slot": 46,
+      "before": "early indications of his gifts",
+      "after": "early pledges of his gifts",
+      "reason": "Retain earnest/pledge nuance."
+    },
+    {
+      "slot": 53,
+      "before": "1 Tim. 3:15",
+      "after": "2 Tim. 3:15",
+      "reason": "Follow documented candidate source reference repair."
+    },
+    {
+      "slot": 111,
+      "before": "your purposes!",
+      "after": "your counsels!",
+      "reason": "Preserve counsel terminology."
+    },
+    {
+      "slot": 137,
+      "before": "a foretaste of the fulfillment",
+      "after": "a pledge of the fulfillment",
+      "reason": "Preserve earnest/pledge nuance."
+    },
+    {
+      "slot": 162,
+      "before": "holy disregard for",
+      "after": "holy contempt for",
+      "reason": "Preserve intensity of author's contrast."
+    },
+    {
+      "slot": 171,
+      "before": "and following),",
+      "after": ", and following),",
+      "reason": "Separate reference continuation."
+    },
+    {
+      "slot": 186,
+      "before": "Why are you striking your fellow Hebrew?",
+      "after": "Why are you striking your fellow?",
+      "reason": "Preserve general term used in author's application."
+    },
+    {
+      "slot": 190,
+      "before": "Why are you striking your fellow Hebrew?",
+      "after": "Why are you striking your fellow?",
+      "reason": "Preserve repeated quotation and broader application."
+    },
+    {
+      "slot": 234,
+      "before": "a prudent fear which prompted him",
+      "after": "a fear that stirred him to diligence and prompted him",
+      "reason": "Preserve distinction between fear of distrust and diligent fear."
+    },
+    {
+      "slot": 234,
+      "before": "the Midianites were descendants of Abraham",
+      "after": "the Midianites were of the seed of Abraham",
+      "reason": "Preserve covenantal vocabulary."
+    },
+    {
+      "slot": 268,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Separate reference continuation."
+    },
+    {
+      "slot": 275,
+      "before": "foreigners must be content to be the subjects of mistaken assumptions",
+      "after": "strangers must be content to be misunderstood",
+      "reason": "Natural wording closer to source."
+    },
+    {
+      "slot": 287,
+      "before": "solitude and withdrawal",
+      "after": "solitude and quiet retirement",
+      "reason": "Preserve retirement nuance."
+    },
+    {
+      "slot": 310,
+      "before": "to cry out to him for deliverance. ",
+      "after": "to cry out to him for deliverance.\n\n",
+      "reason": "Restore paragraph boundary before the second heading."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/EXOD_002_TRANSCRIPTION_001.json",
+      "slot": 53
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 114,
+      "issue": "Historical racial prejudice in the author's parenthetical remark; preserved as historical text, not editorial endorsement. Flag for independent presentation review."
+    },
+    {
+      "slot": 127,
+      "issue": "Possible grammatical transcription defect 'he find out ways'; modern reads finds; exact edition collation pending."
+    },
+    {
+      "slot": 130,
+      "issue": "Jewish tradition concerning Joachim and Egyptian etymology preserved as Henry's attributed claims."
+    },
+    {
+      "slot": 178,
+      "issue": "Author's extraordinary divine warrant claim and explicit prohibition of ordinary precedent preserved, not editorial endorsement."
+    },
+    {
+      "slot": 207,
+      "issue": "Possible transcription error 'speak a work for God'; modern reads word; classic unchanged pending collation."
+    },
+    {
+      "slot": 214,
+      "issue": "Hypothetical earlier deliverance preserved as authorial conjecture."
+    },
+    {
+      "slot": 234,
+      "issue": "Conditional interpretation of Heb.11.27 preserved."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-4",
+        "destination": "Exod.2.1-Exod.2.4"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 5-10",
+        "destination": "Exod.2.5-Exod.2.10"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 11-14",
+        "destination": "Exod.2.11-Exod.2.14"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 15-22",
+        "destination": "Exod.2.15-Exod.2.22"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 23",
+        "destination": "Exod.2.23-Exod.2.25"
+      },
+      {
+        "slot": 32,
+        "label": "Gen. xlix. 5",
+        "destination": "Gen.49.5"
+      },
+      {
+        "slot": 36,
+        "label": "Luke xxiii. 29",
+        "destination": "Luke.23.29"
+      },
+      {
+        "slot": 38,
+        "label": "Hos. ix. 13",
+        "destination": "Hos.9.13"
+      },
+      {
+        "slot": 43,
+        "label": "Acts vii. 20",
+        "destination": "Acts.7.20"
+      },
+      {
+        "slot": 45,
+        "label": "Exod. xxxiv. 29",
+        "destination": "Exod.34.29"
+      },
+      {
+        "slot": 47,
+        "label": "Judge xiii. 24, 25",
+        "destination": "Judg.13.24-Judg.13.25"
+      },
+      {
+        "slot": 49,
+        "label": "1 Sam. ii. 18",
+        "destination": "1Sam.2.18"
+      },
+      {
+        "slot": 51,
+        "label": "1 Sam. xvii. 37",
+        "destination": "1Sam.17.37"
+      },
+      {
+        "slot": 53,
+        "label": "1 Tim. iii. 15",
+        "destination": "1Tim.3.15"
+      },
+      {
+        "slot": 57,
+        "label": "Matt. ii. 13",
+        "destination": "Matt.2.13"
+      },
+      {
+        "slot": 59,
+        "label": "Heb. xi. 23",
+        "destination": "Heb.11.23"
+      },
+      {
+        "slot": 66,
+        "label": "v. 3",
+        "destination": "Exod.2.3"
+      },
+      {
+        "slot": 68,
+        "label": "v. 4",
+        "destination": "Exod.2.4"
+      },
+      {
+        "slot": 70,
+        "label": "Ps. cxlvii. 2",
+        "destination": "Ps.147.2"
+      },
+      {
+        "slot": 74,
+        "label": "Isa. xvi. 4",
+        "destination": "Isa.16.4"
+      },
+      {
+        "slot": 76,
+        "label": "Ps. xxvii. 10",
+        "destination": "Ps.27.10"
+      },
+      {
+        "slot": 105,
+        "label": "v. 5, 6",
+        "destination": "Exod.2.5-Exod.2.6"
+      },
+      {
+        "slot": 107,
+        "label": "Ezek. xvi. 5, 6",
+        "destination": "Ezek.16.5-Ezek.16.6"
+      },
+      {
+        "slot": 109,
+        "label": "Ps. xxii. 9, 10",
+        "destination": "Ps.22.9-Ps.22.10"
+      },
+      {
+        "slot": 113,
+        "label": "v. 7-9",
+        "destination": "Exod.2.7-Exod.2.9"
+      },
+      {
+        "slot": 115,
+        "label": "1 Kings iii. 27",
+        "destination": "1Kgs.3.27"
+      },
+      {
+        "slot": 118,
+        "label": "v. 10",
+        "destination": "Exod.2.10"
+      },
+      {
+        "slot": 122,
+        "label": "Acts vii. 22",
+        "destination": "Acts.7.22"
+      },
+      {
+        "slot": 124,
+        "label": "Ps. cxiii. 7, 8",
+        "destination": "Ps.113.7-Ps.113.8"
+      },
+      {
+        "slot": 136,
+        "label": "Isa. xix. 25",
+        "destination": "Isa.19.25"
+      },
+      {
+        "slot": 138,
+        "label": "Isa. xlix. 23",
+        "destination": "Isa.49.23"
+      },
+      {
+        "slot": 159,
+        "label": "v. 11",
+        "destination": "Exod.2.11"
+      },
+      {
+        "slot": 161,
+        "label": "Heb. xi. 24-26",
+        "destination": "Heb.11.24-Heb.11.26"
+      },
+      {
+        "slot": 170,
+        "label": "Acts vii. 23",
+        "destination": "Acts.7.23-Acts.7.53"
+      },
+      {
+        "slot": 174,
+        "label": "v. 51",
+        "destination": "Acts.7.51"
+      },
+      {
+        "slot": 177,
+        "label": "v. 11, 12",
+        "destination": "Exod.2.11-Exod.2.12"
+      },
+      {
+        "slot": 183,
+        "label": "v. 13",
+        "destination": "Exod.2.13"
+      },
+      {
+        "slot": 188,
+        "label": "Luke ix. 46, &amp;c.; xxii. 24, &amp;c.",
+        "destination": "Luke.9.46-Luke.9.50 Luke.22.24-Luke.22.27"
+      },
+      {
+        "slot": 195,
+        "label": "v. 14",
+        "destination": "Exod.2.14"
+      },
+      {
+        "slot": 200,
+        "label": "1 Cor. vi. 7, 8",
+        "destination": "1Cor.6.7-1Cor.6.8"
+      },
+      {
+        "slot": 202,
+        "label": "Acts ix. 5",
+        "destination": "Acts.9.5"
+      },
+      {
+        "slot": 209,
+        "label": "Acts vii. 25",
+        "destination": "Acts.7.25"
+      },
+      {
+        "slot": 211,
+        "label": "27",
+        "destination": "Acts.7.27"
+      },
+      {
+        "slot": 226,
+        "label": "v. 15",
+        "destination": "Exod.2.15"
+      },
+      {
+        "slot": 228,
+        "label": "Heb. xi. 27",
+        "destination": "Heb.11.27"
+      },
+      {
+        "slot": 233,
+        "label": "v. 14",
+        "destination": "Exod.2.14"
+      },
+      {
+        "slot": 267,
+        "label": "Gen. xxix. 2",
+        "destination": "Gen.29.2"
+      },
+      {
+        "slot": 271,
+        "label": "v. 16",
+        "destination": "Exod.2.16"
+      },
+      {
+        "slot": 274,
+        "label": "v. 19",
+        "destination": "Exod.2.19"
+      },
+      {
+        "slot": 280,
+        "label": "v. 20",
+        "destination": "Exod.2.20"
+      },
+      {
+        "slot": 282,
+        "label": "v. 21",
+        "destination": "Exod.2.21"
+      },
+      {
+        "slot": 286,
+        "label": "v. 22",
+        "destination": "Exod.2.22"
+      },
+      {
+        "slot": 299,
+        "label": "v. 23",
+        "destination": "Exod.2.23"
+      },
+      {
+        "slot": 302,
+        "label": "v. 23",
+        "destination": "Exod.2.23"
+      },
+      {
+        "slot": 304,
+        "label": "Ezek. xx. 8",
+        "destination": "Ezek.20.8"
+      },
+      {
+        "slot": 307,
+        "label": "Job xxxvi. 13",
+        "destination": "Job.36.13"
+      },
+      {
+        "slot": 309,
+        "label": "Num. xx. 16",
+        "destination": "Num.20.16"
+      },
+      {
+        "slot": 312,
+        "label": "v. 24, 25",
+        "destination": "Exod.2.24-Exod.2.25"
+      },
+      {
+        "slot": 318,
+        "label": "Lev. xxvi. 42",
+        "destination": "Lev.26.42"
+      },
+      {
+        "slot": 322,
+        "label": "v. 11",
+        "destination": "Exod.2.11"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 53,
+        "before": "1Tim.3.15",
+        "after": "2Tim.3.15",
+        "reason": "Destination follows candidate corrected anchor."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 33,
+        "destinations": [
+          "Rom.8.3",
+          "Gal.3.13"
+        ]
+      },
+      {
+        "slot": 78,
+        "destinations": [
+          "Esth.4.16"
+        ]
+      },
+      {
+        "slot": 128,
+        "destinations": [
+          "Deut.33.5"
+        ]
+      },
+      {
+        "slot": 162,
+        "destinations": [
+          "Heb.11.24"
+        ]
+      },
+      {
+        "slot": 167,
+        "destinations": [
+          "Heb.11.25"
+        ]
+      },
+      {
+        "slot": 178,
+        "destinations": [
+          "Acts.5.1-Acts.5.11"
+        ]
+      },
+      {
+        "slot": 189,
+        "destinations": [
+          "Deut.18.15"
+        ]
+      },
+      {
+        "slot": 215,
+        "destinations": [
+          "Matt.23.37"
+        ]
+      },
+      {
+        "slot": 219,
+        "destinations": [
+          "Heb.11.26"
+        ]
+      },
+      {
+        "slot": 224,
+        "destinations": [
+          "Ps.118.22"
+        ]
+      },
+      {
+        "slot": 234,
+        "destinations": [
+          "Ps.102.13"
+        ]
+      },
+      {
+        "slot": 272,
+        "destinations": [
+          "Eccl.9.10"
+        ]
+      },
+      {
+        "slot": 279,
+        "destinations": [
+          "Luke.16.10"
+        ]
+      },
+      {
+        "slot": 287,
+        "destinations": [
+          "Ezek.11.16",
+          "Phil.4.12"
+        ]
+      },
+      {
+        "slot": 300,
+        "destinations": [
+          "Ps.125.3"
+        ]
+      },
+      {
+        "slot": 315,
+        "destinations": [
+          "Rom.8.26"
+        ]
+      },
+      {
+        "slot": 327,
+        "destinations": [
+          "2Chr.16.9"
+        ]
+      }
+    ],
+    "action": "No speculative new links inserted; candidates recorded for independent review."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 327,
+    "whole_chapter_reference_anchors_and_destinations": 60,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Moved two headings outside damaged inline emphasis; one modern paragraph divided at existing slot boundary; exact 56 blocks and 18 headings preserved. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
