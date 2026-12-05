@@ -1,0 +1,620 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.25",
+  "scope": "Entire Genesis 25",
+  "reviewed_slot_range": [
+    1,
+    405
+  ],
+  "source_words_whitespace_count": 5743,
+  "source_blob": "6fb6258e9e82e250edcb0e0bf1b980aec477bf5c",
+  "previous_modern_blob": "23f56f8cdaadc1c2e427226e49b610a43cea4dc0",
+  "modern_blob": "ab21b1ba12ec9055a6eb667c8c5746a6b80283ae",
+  "previous_preview_blob": "7172b707c9d3cc8f9113257c68e525551a233895",
+  "preview_blob": "cb0181f9c5d34b28796af2a9700184f9c5400ff5",
+  "method": "Contiguous paired comparison; preserve election, covenant, typology, historical interpretations and distinctions between conjecture and assertion.",
+  "changes": [
+    {
+      "slot": 54,
+      "before": "the chief of his female servants",
+      "after": "the chief of his maidservants",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 54,
+      "before": "the effectiveness of the promise",
+      "after": "the power of the promise",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 71,
+      "before": "his offspring",
+      "after": "his seed",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 74,
+      "before": "a temporary resident in a foreign country",
+      "after": "a sojourner in a foreign country",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 133,
+      "before": "numerous and very considerable",
+      "after": "numerous and very influential",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 238,
+      "before": "the promised offspring",
+      "after": "the promised seed",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 251,
+      "before": "Abraham's offspring",
+      "after": "Abraham's seed",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 262,
+      "before": "such a struggling family",
+      "after": "such a struggling brood",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 266,
+      "before": "The offspring of the woman and the offspring of the serpent",
+      "after": "The seed of the woman and the seed of the serpent",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 275,
+      "before": "meekly submit to it",
+      "after": "passively submit to it",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 307,
+      "before": "referred to in",
+      "after": "referred to in ",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 308,
+      "before": "Hos. 12:8",
+      "after": "Hos. 12:3",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 314,
+      "before": "a quiet man living in tents",
+      "after": "a plain man living in tents",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 315,
+      "before": "the supposed pleasures of busy, noisy sports",
+      "after": "the pretended pleasures of busy, noisy sports",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 349,
+      "before": "his character as an honest man",
+      "after": "his character as a plain man",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 353,
+      "before": "Plain people",
+      "after": "People of plain character",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 362,
+      "before": "for one portion of food",
+      "after": "for one morsel of food",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 363,
+      "before": "as expensive a morsel",
+      "after": "as costly a morsel",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 377,
+      "before": "Gratifying sensual appetite",
+      "after": "Gratifying the sensual appetite",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    },
+    {
+      "slot": 405,
+      "before": "he formally acknowledged it, as it were",
+      "after": "he ratified the transaction, as it were",
+      "reason": "Contextual modernization preserving theology, legal sense and scriptural echoes"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_025_TRANSCRIPTION_001.json",
+      "slot": 266
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_025_TRANSCRIPTION_001.json",
+      "slot": 308
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_025_TRANSCRIPTION_001.json",
+      "slot": 154
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 135,
+      "reading": "Midian and Kedar",
+      "status": "Historical page 172 also reads Midian. Preserve authorial reading, although Midian is a son of Keturah, not Ishmael."
+    },
+    {
+      "slot": 135,
+      "reading": "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/172",
+      "status": "Historical witness for retained reading."
+    },
+    {
+      "slot": 269,
+      "reading": "and this division",
+      "status": "Historical transcription also reads this division; modern omits demonstrative. Preserve source."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-4",
+        "destination": "Gen.25.1-Gen.25.4"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 5, 6",
+        "destination": "Gen.25.5-Gen.25.6"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 7-10",
+        "destination": "Gen.25.7-Gen.25.10"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 12-16",
+        "destination": "Gen.25.12-Gen.25.16"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 17, 18",
+        "destination": "Gen.25.17-Gen.25.18"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 11",
+        "destination": "Gen.25.11"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 19-26",
+        "destination": "Gen.25.19-Gen.25.26"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 27, 28",
+        "destination": "Gen.25.27-Gen.25.28"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 29-34",
+        "destination": "Gen.25.29-Gen.25.34"
+      },
+      {
+        "slot": 56,
+        "label": "v. 5, 6",
+        "destination": "Gen.25.5-Gen.25.6"
+      },
+      {
+        "slot": 58,
+        "label": "ch. xxiv. 36",
+        "destination": "Gen.24.36"
+      },
+      {
+        "slot": 68,
+        "label": "Judg. vi. 5",
+        "destination": "Judg.6.5"
+      },
+      {
+        "slot": 70,
+        "label": "33",
+        "destination": "Judg.6.33"
+      },
+      {
+        "slot": 73,
+        "label": "v. 7, 8",
+        "destination": "Gen.25.7-Gen.25.8"
+      },
+      {
+        "slot": 90,
+        "label": "v. 9, 10",
+        "destination": "Gen.25.9-Gen.25.10"
+      },
+      {
+        "slot": 128,
+        "label": "v. 11",
+        "destination": "Gen.25.11"
+      },
+      {
+        "slot": 132,
+        "label": "v. 16",
+        "destination": "Gen.25.16"
+      },
+      {
+        "slot": 136,
+        "label": "v. 14",
+        "destination": "Gen.25.14"
+      },
+      {
+        "slot": 146,
+        "label": "Jam. i:19",
+        "destination": "Jas.1.19"
+      },
+      {
+        "slot": 150,
+        "label": "v. 16",
+        "destination": "Gen.25.16"
+      },
+      {
+        "slot": 152,
+        "label": "ch. xvi. 10",
+        "destination": "Gen.16.10"
+      },
+      {
+        "slot": 154,
+        "label": "ch. xvii. 20",
+        "destination": "Ge.17.20"
+      },
+      {
+        "slot": 156,
+        "label": "xxi. 13",
+        "destination": "Gen.21.13"
+      },
+      {
+        "slot": 164,
+        "label": "v. 17",
+        "destination": "Gen.25.17"
+      },
+      {
+        "slot": 166,
+        "label": "ch. xvii. 18",
+        "destination": "Gen.17.18"
+      },
+      {
+        "slot": 180,
+        "label": "ch. xvi. 12",
+        "destination": "Gen.16.12"
+      },
+      {
+        "slot": 235,
+        "label": "v. 20, 21",
+        "destination": "Gen.25.20-Gen.25.21"
+      },
+      {
+        "slot": 239,
+        "label": "v. 26",
+        "destination": "Gen.25.26"
+      },
+      {
+        "slot": 241,
+        "label": "ch. xxiv. 67",
+        "destination": "Gen.24.67"
+      },
+      {
+        "slot": 243,
+        "label": "Luke xviii. 1",
+        "destination": "Luke.18.1"
+      },
+      {
+        "slot": 250,
+        "label": "1 Pet. iii. 7",
+        "destination": "1Pet.3.7"
+      },
+      {
+        "slot": 252,
+        "label": "ch. xxii. 17",
+        "destination": "Gen.22.17"
+      },
+      {
+        "slot": 255,
+        "label": "Isa. xlv. 19",
+        "destination": "Isa.45.19"
+      },
+      {
+        "slot": 258,
+        "label": "v. 22, 23",
+        "destination": "Gen.25.22-Gen.25.23"
+      },
+      {
+        "slot": 267,
+        "label": "ch. iii. 15",
+        "destination": "Gen.3.15"
+      },
+      {
+        "slot": 270,
+        "label": "Luke xii. 49",
+        "destination": "Luke.12.49"
+      },
+      {
+        "slot": 272,
+        "label": "51",
+        "destination": "Luke.12.51"
+      },
+      {
+        "slot": 274,
+        "label": "Gal. v. 17",
+        "destination": "Gal.5.17"
+      },
+      {
+        "slot": 284,
+        "label": "Ps. lxxiii. 17",
+        "destination": "Ps.73.17"
+      },
+      {
+        "slot": 288,
+        "label": "v. 23",
+        "destination": "Gen.25.23"
+      },
+      {
+        "slot": 290,
+        "label": "2 Chron. xxi. 8",
+        "destination": "2Chr.21.8"
+      },
+      {
+        "slot": 292,
+        "label": "Rom. ix. 12",
+        "destination": "Rom.9.12"
+      },
+      {
+        "slot": 295,
+        "label": "v. 23",
+        "destination": "Gen.25.23"
+      },
+      {
+        "slot": 298,
+        "label": "v. 25",
+        "destination": "Gen.25.25"
+      },
+      {
+        "slot": 302,
+        "label": "1 Cor. i. 26, 27",
+        "destination": "1Cor.1.26-1Cor.1.27"
+      },
+      {
+        "slot": 306,
+        "label": "v. 26",
+        "destination": "Gen.25.26"
+      },
+      {
+        "slot": 308,
+        "label": "Hos. xii. 8",
+        "destination": "Hos.12.8"
+      },
+      {
+        "slot": 312,
+        "label": "v. 27",
+        "destination": "Gen.25.27"
+      },
+      {
+        "slot": 316,
+        "label": "ch. xlvi. 34",
+        "destination": "Gen.46.34"
+      },
+      {
+        "slot": 319,
+        "label": "v. 28",
+        "destination": "Gen.25.28"
+      },
+      {
+        "slot": 347,
+        "label": "ch. xlix. 3",
+        "destination": "Gen.49.3"
+      },
+      {
+        "slot": 350,
+        "label": "v. 31",
+        "destination": "Gen.25.31"
+      },
+      {
+        "slot": 355,
+        "label": "v. 33",
+        "destination": "Gen.25.33"
+      },
+      {
+        "slot": 360,
+        "label": "Heb. xii. 16",
+        "destination": "Heb.12.16"
+      },
+      {
+        "slot": 365,
+        "label": "v. 29, 30",
+        "destination": "Gen.25.29-Gen.25.30"
+      },
+      {
+        "slot": 367,
+        "label": "v. 29",
+        "destination": "Gen.25.29"
+      },
+      {
+        "slot": 371,
+        "label": "v. 25",
+        "destination": "Gen.25.25"
+      },
+      {
+        "slot": 376,
+        "label": "Hab. ii. 13",
+        "destination": "Hab.2.13"
+      },
+      {
+        "slot": 380,
+        "label": "Job xxxi. 7",
+        "destination": "Job.31.7"
+      },
+      {
+        "slot": 382,
+        "label": "Prov. xxiii. 31",
+        "destination": "Prov.23.31"
+      },
+      {
+        "slot": 385,
+        "label": "v. 32",
+        "destination": "Gen.25.32"
+      },
+      {
+        "slot": 389,
+        "label": "ch. xxvi. 1",
+        "destination": "Gen.26.1"
+      },
+      {
+        "slot": 395,
+        "label": "1 Kings xxi. 3",
+        "destination": "1Kgs.21.3"
+      },
+      {
+        "slot": 397,
+        "label": "Ps. xlix. 6-8",
+        "destination": "Ps.49.6-Ps.49.8"
+      },
+      {
+        "slot": 400,
+        "label": "v. 34",
+        "destination": "Gen.25.34"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 154,
+        "before": "Ge.17.20",
+        "after": "Gen.17.20",
+        "reason": "Normalize malformed OSIS book abbreviation to Genesis."
+      },
+      {
+        "slot": 308,
+        "before": "Hos.12.8",
+        "after": "Hos.12.3",
+        "reason": "Match historical corrected explicit verse."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repairs": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 53,
+        "destination": "Luke.17.20"
+      },
+      {
+        "slot": 54,
+        "destination": "Gen.2.18"
+      },
+      {
+        "slot": 61,
+        "destination": "1Tim.5.8"
+      },
+      {
+        "slot": 76,
+        "destination": "Heb.12.9"
+      },
+      {
+        "slot": 77,
+        "destination": "Gen.15.15"
+      },
+      {
+        "slot": 86,
+        "destination": "Phil.1.23"
+      },
+      {
+        "slot": 93,
+        "destination": "2Sam.1.23"
+      },
+      {
+        "slot": 157,
+        "destination": "Eph.2.12"
+      },
+      {
+        "slot": 158,
+        "destination": "Ps.112.3"
+      },
+      {
+        "slot": 244,
+        "destination": "1Thess.5.17"
+      },
+      {
+        "slot": 244,
+        "destination": "Matt.7.7"
+      },
+      {
+        "slot": 259,
+        "destination": "Eph.3.20"
+      },
+      {
+        "slot": 273,
+        "destination": "Gal.4.19"
+      },
+      {
+        "slot": 291,
+        "destination": "Rom.9.11"
+      },
+      {
+        "slot": 349,
+        "destination": "1Cor.12.31"
+      },
+      {
+        "slot": 353,
+        "destination": "2Cor.1.12"
+      },
+      {
+        "slot": 363,
+        "destination": "2Tim.2.26"
+      },
+      {
+        "slot": 377,
+        "destination": "2Thess.3.12"
+      },
+      {
+        "slot": 377,
+        "destination": "Eccl.9.11"
+      },
+      {
+        "slot": 377,
+        "destination": "Ps.37.3"
+      },
+      {
+        "slot": 381,
+        "destination": "Rom.16.18"
+      },
+      {
+        "slot": 394,
+        "destination": "Heb.12.23"
+      },
+      {
+        "slot": 399,
+        "destination": "Hos.13.14"
+      }
+    ],
+    "action": "Preserve all reference occurrences; document two destination repairs and one associated corrected anchor."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repairs": true,
+    "nonempty_slots": 405,
+    "whole_chapter_reference_anchors_and_destinations": 65,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 52 blocks and 20 editorial headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

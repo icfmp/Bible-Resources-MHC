@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "chapter": "Gen.25",
+  "source_blob": "2016ed9e80b0b043cc937662899a8b8dbc595b91",
+  "repaired_blob": "6fb6258e9e82e250edcb0e0bf1b980aec477bf5c",
+  "repairs": [
+    {
+      "slot": 266,
+      "before": "uneasiness that we thought of",
+      "after": "uneasiness than we thought of",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/173"
+      ],
+      "reason": "Historical transcription confirms comparative conjunction."
+    },
+    {
+      "slot": 308,
+      "before": "Hos. xii. 8",
+      "after": "Hos. xii. 3",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/173"
+      ],
+      "reason": "Historical page confirms verse 3, which mentions taking the brother by the heel."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "slot": 154,
+      "before": "Ge.17.20",
+      "after": "Gen.17.20",
+      "reason": "Normalize malformed OSIS book abbreviation to Genesis."
+    },
+    {
+      "slot": 308,
+      "before": "Hos.12.8",
+      "after": "Hos.12.3",
+      "reason": "Match historical corrected explicit verse."
+    }
+  ],
+  "verification": "Search-indexed historical page transcriptions, not directly inspected facsimile; exact-edition collation remains pending.",
+  "publication": false
+}
