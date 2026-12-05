@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "chapter": "Gen.44",
+  "source_blob": "c9b6449d22c54bc7541a27b394ee483821e0eb96",
+  "repaired_blob": "8ce64d45026c3e593cb4312528d18b2df64c2dbd",
+  "repairs": [
+    {
+      "slot": 91,
+      "before": "Shalt though",
+      "after": "Shalt thou",
+      "reason": "1828 transcription and CCEL corroborate the pronoun, consistent with Gen.37.8.",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/241",
+        "https://literature.my-french.com/an-exposition-of-the-old-and-new-testament-1828/50",
+        "https://ccel.org/h/henry/mhc2/MHC01044.HTM"
+      ]
+    },
+    {
+      "slot": 94,
+      "before": "fulfilled,;",
+      "after": "fulfilled;",
+      "reason": "1828 transcription has a single punctuation mark; remove duplicate comma, preserving semicolon as source clause boundary.",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/241",
+        "https://literature.my-french.com/an-exposition-of-the-old-and-new-testament-1828/50"
+      ]
+    }
+  ],
+  "reference_repairs": [
+    {
+      "slot": 218,
+      "label": "v. 22",
+      "before": "Gen.44.22",
+      "after": "Heb.7.22",
+      "reason": "Continuation of Heb.7.14 in the preceding sentence; Heb.7.22 concerns Jesus as surety."
+    }
+  ],
+  "verification": "Search-visible 1828-derived page transcription and CCEL corroboration; direct facsimile not inspected. Textual repairs remain candidates. Reference destination mismatch independently clear.",
+  "publication": false
+}

@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.44",
+  "scope": "Entire Genesis 44",
+  "reviewed_slot_range": [
+    1,
+    219
+  ],
+  "source_words_whitespace_count": 3140,
+  "source_blob": "8ce64d45026c3e593cb4312528d18b2df64c2dbd",
+  "previous_modern_blob": "cb7d01adc74dcec3ac1c15ac98df82a3680a2a81",
+  "modern_blob": "da64c5721e5e476dc19d82202587ceb21da9e4c7",
+  "previous_preview_blob": "81cde04b669fc1b5928ae995e2849b81df90919f",
+  "preview_blob": "67eda2a6258bf782cd9ec7ab48ed06d710649954",
+  "method": "Contiguous paired comparison of the cup, trial, Judah's appeal, substitution and Christ's mediation; preserve all alternative interpretations, conjectures and authorial theology.",
+  "changes": [
+    {
+      "slot": 5,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    },
+    {
+      "slot": 12,
+      "before": "at the opening of his sack",
+      "after": "at the mouth of his sack",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    },
+    {
+      "slot": 14,
+      "before": "at the opening of the youngest man's sack",
+      "after": "at the mouth of the youngest man's sack",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    },
+    {
+      "slot": 34,
+      "before": "at the opening of our sacks",
+      "after": "at the mouths of our sacks",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    },
+    {
+      "slot": 69,
+      "before": "at the opening of Benjamin's sack",
+      "after": "at the mouth of Benjamin's sack",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    },
+    {
+      "slot": 83,
+      "before": "put their money in their sacks",
+      "after": "put their money in the mouths of their sacks",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    },
+    {
+      "slot": 94,
+      "before": "They acknowledge themselves his subjects.",
+      "after": "They acknowledge themselves his vassals.",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    },
+    {
+      "slot": 99,
+      "before": "maintained control of his own soul",
+      "after": "kept possession of his own soul",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    },
+    {
+      "slot": 199,
+      "before": "a stronger man than Benjamin",
+      "after": "a more able-bodied man than Benjamin",
+      "reason": "Contextual modernization preserving Henry's biblical echoes and reasoning."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_044_TRANSCRIPTION_001.json",
+      "slot": 91
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_044_TRANSCRIPTION_001.json",
+      "slot": 94
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_044_TRANSCRIPTION_001.json",
+      "slot": 218
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 83,
+      "reading": "In his sack the cup was found to whom",
+      "status": "Awkward but intelligible; modern clarifies antecedent. Classic retained."
+    },
+    {
+      "slot": 211,
+      "reading": "all the other ten tribes",
+      "status": "Preserve author's historical characterization without harmonization."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-17",
+        "destination": "Gen.44.1-Gen.44.17"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 18",
+        "destination": "Gen.44.18-Gen.44.34"
+      },
+      {
+        "slot": 74,
+        "label": "v. 5",
+        "destination": "Gen.44.5"
+      },
+      {
+        "slot": 77,
+        "label": "v. 7",
+        "destination": "Gen.44.7"
+      },
+      {
+        "slot": 79,
+        "label": "v. 8",
+        "destination": "Gen.44.8"
+      },
+      {
+        "slot": 81,
+        "label": "v. 9, 10",
+        "destination": "Gen.44.9-Gen.44.10"
+      },
+      {
+        "slot": 85,
+        "label": "v. 16",
+        "destination": "Gen.44.16"
+      },
+      {
+        "slot": 93,
+        "label": "ch. xxxvii. 8",
+        "destination": "Gen.37.8"
+      },
+      {
+        "slot": 157,
+        "label": "v. 20",
+        "destination": "Gen.44.20"
+      },
+      {
+        "slot": 163,
+        "label": "v. 21",
+        "destination": "Gen.44.21"
+      },
+      {
+        "slot": 165,
+        "label": "v. 23",
+        "destination": "Gen.44.23"
+      },
+      {
+        "slot": 167,
+        "label": "26",
+        "destination": "Gen.44.26"
+      },
+      {
+        "slot": 171,
+        "label": "ch. xliii. 5",
+        "destination": "Gen.43.5"
+      },
+      {
+        "slot": 176,
+        "label": "v. 20",
+        "destination": "Gen.44.20"
+      },
+      {
+        "slot": 178,
+        "label": "v. 22",
+        "destination": "Gen.44.22"
+      },
+      {
+        "slot": 185,
+        "label": "v. 29",
+        "destination": "Gen.44.29"
+      },
+      {
+        "slot": 189,
+        "label": "v. 30",
+        "destination": "Gen.44.30"
+      },
+      {
+        "slot": 191,
+        "label": "v. 31",
+        "destination": "Gen.44.31"
+      },
+      {
+        "slot": 196,
+        "label": "v. 34",
+        "destination": "Gen.44.34"
+      },
+      {
+        "slot": 198,
+        "label": "v. 33",
+        "destination": "Gen.44.33"
+      },
+      {
+        "slot": 202,
+        "label": "Job ix. 15",
+        "destination": "Job.9.15"
+      },
+      {
+        "slot": 210,
+        "label": "ch. xlix. 8",
+        "destination": "Gen.49.8"
+      },
+      {
+        "slot": 214,
+        "label": "Heb. vii. 14",
+        "destination": "Heb.7.14"
+      },
+      {
+        "slot": 218,
+        "label": "v. 22",
+        "destination": "Gen.44.22"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 218,
+        "label": "v. 22",
+        "before": "Gen.44.22",
+        "after": "Heb.7.22",
+        "reason": "Continuation of Heb.7.14 in the preceding sentence; Heb.7.22 concerns Jesus as surety."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 69,
+        "destination": "Ps.68.19"
+      },
+      {
+        "slot": 99,
+        "destination": "Luke.21.19"
+      },
+      {
+        "slot": 149,
+        "destination": "Exod.4.11"
+      },
+      {
+        "slot": 183,
+        "destination": "Prov.16.31"
+      },
+      {
+        "slot": 211,
+        "destination": "1Kgs.12.21"
+      },
+      {
+        "slot": 216,
+        "destination": "Isa.53.12"
+      }
+    ],
+    "action": "Preserve all reference occurrences; correct contextual destination; record unlinked candidates separately."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 219,
+    "whole_chapter_reference_anchors_and_destinations": 24,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 23 blocks; 10 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
