@@ -10,9 +10,9 @@
   "source_words_whitespace_count": 7349,
   "source_blob": "821f20f985dfde8474d8d67d405544b7b3d05b12",
   "previous_modern_blob": "a92a0311d679e6606870c95dd220a50dcb607508",
-  "modern_blob": "e9148c4472d6cb37483e43e060c1ea8690217c4c",
+  "modern_blob": "61183c7421e24475f0faf3ae4f7e55728f260e3d",
   "previous_preview_blob": "5af18c63ab26ceb8c1475b45ab09948511f32c70",
-  "preview_blob": "48ca99e6a2729876b0fe7c44118d67f9f33cb62c",
+  "preview_blob": "0822841ce4e58662bd5d62837f836cbfd711c76c",
   "method": "Contiguous paired comparison of Jacob's prophecy concerning all twelve tribes, messianic interpretation, moral instruction, alternative readings, burial and death; retain Henry's historical claims and polemic as authorial content, not editorial endorsement.",
   "changes": [
     {
@@ -146,6 +146,12 @@
       "before": "He breathed his last.",
       "after": "He gave up his spirit.",
       "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical coherence and historical authorial meaning."
+    },
+    {
+      "slot": 194,
+      "before": " good and the land, that ",
+      "after": " good and that the land ",
+      "reason": "Restore grammatical parallelism after slot 195 correction; both original emphases preserved."
     }
   ],
   "source_repairs": [
@@ -697,5 +703,10 @@
     "direct_facsimile_inspection": false,
     "repository_python_suite": false
   },
-  "publication": false
+  "publication": false,
+  "followup_verification": {
+    "previous_modern_blob": "e9148c4472d6cb37483e43e060c1ea8690217c4c",
+    "previous_preview_blob": "48ca99e6a2729876b0fe7c44118d67f9f33cb62c",
+    "reason": "Cohort closure grammatical check"
+  }
 }
