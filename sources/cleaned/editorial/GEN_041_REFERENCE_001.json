@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Gen.41",
+  "source_blob": "9a1d17e4d5b42e6f5d3c9ddd60c1405794163bbb",
+  "repaired_blob": "7f73a68aec1f57383b68615bd2d6116b217fa839",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 366,
+      "label": "v. 53",
+      "before": "Gen.41.54",
+      "after": "Gen.41.53",
+      "reason": "Match source anchor and end of seven years of plenty."
+    }
+  ],
+  "verification": "Explicit source anchor and biblical context; no textual change.",
+  "publication": false
+}

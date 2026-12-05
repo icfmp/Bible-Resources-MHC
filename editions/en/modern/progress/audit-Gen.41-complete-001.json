@@ -1,0 +1,513 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.41",
+  "scope": "Entire Genesis 41",
+  "reviewed_slot_range": [
+    1,
+    403
+  ],
+  "source_words_whitespace_count": 5029,
+  "source_blob": "7f73a68aec1f57383b68615bd2d6116b217fa839",
+  "previous_modern_blob": "af86f04623e79dc48944bdfc6d95628ebeaf296f",
+  "modern_blob": "6220b62f649054de326ce1db203cf0b05cdc3b1f",
+  "previous_preview_blob": "e4b11514b5ce73e676588ccfc2e832b6496b2c00",
+  "preview_blob": "2ae18dffd55522a2a544e3110d1bd198d1f8f497",
+  "method": "Contiguous paired comparison of Pharaoh's dreams, Joseph's release and exaltation, the famine and faithful stewardship. Preserve authorial views on revelation, sacraments, providence, name interpretations and typology.",
+  "changes": [
+    {
+      "slot": 11,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 112,
+      "before": "for ugliness",
+      "after": "for wretchedness",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 177,
+      "before": "plants for human use",
+      "after": "the produce of the land for human use",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 183,
+      "before": "sets the one against the other",
+      "after": "sets the one over against the other",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 185,
+      "before": "that great manager of the household",
+      "after": "that great housekeeper",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 188,
+      "before": "worldly pleasures",
+      "after": "worldly enjoyments",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 230,
+      "before": "Only in the throne",
+      "after": "Only with respect to the throne",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 247,
+      "before": "foresees danger in order to hide himself",
+      "after": "foresees danger so that he may take shelter",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 254,
+      "before": "taught the counselors wisdom",
+      "after": "taught the senators wisdom",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 304,
+      "before": "He also married him honorably to a prince's daughter.",
+      "after": "He also arranged an honorable marriage for him to a prince's daughter.",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 341,
+      "before": "When all the land of Egypt was hungry",
+      "after": "When all the land of Egypt was starving",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 367,
+      "before": "must not feel secure in the enjoyment of our prosperity",
+      "after": "must not be complacent in the enjoyment of our prosperity",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_041_REFERENCE_001.json",
+      "slot": 366
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 274,
+      "reading": "Him commission",
+      "status": "Likely His; modern reads His; no classic textual emendation without witness."
+    },
+    {
+      "slot": 398,
+      "reading": "he that withholdest corn",
+      "status": "Possible transcription/grammar defect; modern follows sense; classic retained."
+    },
+    {
+      "slot": 169,
+      "reading": "Egypt had no rain",
+      "status": "Retain author's historical statement; no editorial scientific endorsement."
+    },
+    {
+      "slot": 303,
+      "reading": "A revealer of secrets",
+      "status": "Preserve author's interpretation and alternative at slot 309."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-8",
+        "destination": "Gen.41.1-Gen.41.8"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 9-13",
+        "destination": "Gen.41.9-Gen.41.13"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 14-36",
+        "destination": "Gen.41.14-Gen.41.36"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 37-45",
+        "destination": "Gen.41.37-Gen.41.45"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 46",
+        "destination": "Gen.41.46-Gen.41.57"
+      },
+      {
+        "slot": 38,
+        "label": "v. 1",
+        "destination": "Gen.41.1"
+      },
+      {
+        "slot": 40,
+        "label": "Ps. cv. 19",
+        "destination": "Ps.105.19"
+      },
+      {
+        "slot": 42,
+        "label": "Hab. ii. 3",
+        "destination": "Hab.2.3"
+      },
+      {
+        "slot": 44,
+        "label": "Eccl. v. 7",
+        "destination": "Eccl.5.7"
+      },
+      {
+        "slot": 46,
+        "label": "v. 8",
+        "destination": "Gen.41.8"
+      },
+      {
+        "slot": 48,
+        "label": "1 Cor. 2. 13, 14",
+        "destination": "1Cor.2.13-1Cor.2.14"
+      },
+      {
+        "slot": 50,
+        "label": "Dan. ii. 27",
+        "destination": "Dan.2.27"
+      },
+      {
+        "slot": 52,
+        "label": "iv. 7",
+        "destination": "Dan.4.7"
+      },
+      {
+        "slot": 54,
+        "label": "v. 8",
+        "destination": "Dan.5.8"
+      },
+      {
+        "slot": 84,
+        "label": "v. 9",
+        "destination": "Gen.41.9"
+      },
+      {
+        "slot": 90,
+        "label": "ch. xl. 15",
+        "destination": "Gen.40.15"
+      },
+      {
+        "slot": 92,
+        "label": "Lam. iii. 26",
+        "destination": "Lam.3.26"
+      },
+      {
+        "slot": 94,
+        "label": "v. 14",
+        "destination": "Gen.41.14"
+      },
+      {
+        "slot": 96,
+        "label": "Acts xii. 9",
+        "destination": "Acts.12.9"
+      },
+      {
+        "slot": 98,
+        "label": "Ps. cxxvi. 1",
+        "destination": "Ps.126.1"
+      },
+      {
+        "slot": 100,
+        "label": "v. 15",
+        "destination": "Gen.41.15"
+      },
+      {
+        "slot": 102,
+        "label": "v. 16",
+        "destination": "Gen.41.16"
+      },
+      {
+        "slot": 170,
+        "label": "Zech. xiv. 18",
+        "destination": "Zech.14.18"
+      },
+      {
+        "slot": 173,
+        "label": "v. 32",
+        "destination": "Gen.41.32"
+      },
+      {
+        "slot": 176,
+        "label": "Heb. vi. 17, 18",
+        "destination": "Heb.6.17-Heb.6.18"
+      },
+      {
+        "slot": 181,
+        "label": "Isa. lvi. 12",
+        "destination": "Isa.56.12"
+      },
+      {
+        "slot": 184,
+        "label": "Eccl. vii. 14",
+        "destination": "Eccl.7.14"
+      },
+      {
+        "slot": 187,
+        "label": "Exod. xvi. 18",
+        "destination": "Exod.16.18"
+      },
+      {
+        "slot": 189,
+        "label": "v. 29-31",
+        "destination": "Gen.41.29-Gen.41.31"
+      },
+      {
+        "slot": 192,
+        "label": "1 Cor. vi. 13",
+        "destination": "1Cor.6.13"
+      },
+      {
+        "slot": 196,
+        "label": "John vi. 27",
+        "destination": "John.6.27"
+      },
+      {
+        "slot": 198,
+        "label": "Luke xvi. 25",
+        "destination": "Luke.16.25"
+      },
+      {
+        "slot": 248,
+        "label": "Prov. vi. 6-8",
+        "destination": "Prov.6.6-Prov.6.8"
+      },
+      {
+        "slot": 250,
+        "label": "v. 33",
+        "destination": "Gen.41.33"
+      },
+      {
+        "slot": 252,
+        "label": "Ps. cv. 22",
+        "destination": "Ps.105.22"
+      },
+      {
+        "slot": 256,
+        "label": "Eccl. iv. 13",
+        "destination": "Eccl.4.13"
+      },
+      {
+        "slot": 262,
+        "label": "v. 38",
+        "destination": "Gen.41.38"
+      },
+      {
+        "slot": 265,
+        "label": "v. 39",
+        "destination": "Gen.41.39"
+      },
+      {
+        "slot": 267,
+        "label": "Ps. xxxvii. 6",
+        "destination": "Ps.37.6"
+      },
+      {
+        "slot": 277,
+        "label": "v. 41",
+        "destination": "Gen.41.41"
+      },
+      {
+        "slot": 281,
+        "label": "v. 44",
+        "destination": "Gen.41.44"
+      },
+      {
+        "slot": 283,
+        "label": "v. 40",
+        "destination": "Gen.41.40"
+      },
+      {
+        "slot": 287,
+        "label": "v. 44",
+        "destination": "Gen.41.44"
+      },
+      {
+        "slot": 291,
+        "label": "v. 37",
+        "destination": "Gen.41.37"
+      },
+      {
+        "slot": 295,
+        "label": "ch. xlix. 23",
+        "destination": "Gen.49.23"
+      },
+      {
+        "slot": 297,
+        "label": "ch. vi. 4",
+        "destination": "Dan.6.4"
+      },
+      {
+        "slot": 307,
+        "label": "John i. 18",
+        "destination": "John.1.18"
+      },
+      {
+        "slot": 349,
+        "label": "v. 50-52",
+        "destination": "Gen.41.50-Gen.41.52"
+      },
+      {
+        "slot": 351,
+        "label": "Job xi. 16",
+        "destination": "Job.11.16"
+      },
+      {
+        "slot": 364,
+        "label": "v. 47",
+        "destination": "Gen.41.47"
+      },
+      {
+        "slot": 366,
+        "label": "v. 53",
+        "destination": "Gen.41.54"
+      },
+      {
+        "slot": 370,
+        "label": "Isa. xxi. 12",
+        "destination": "Isa.21.12"
+      },
+      {
+        "slot": 373,
+        "label": "v. 54",
+        "destination": "Gen.41.54"
+      },
+      {
+        "slot": 375,
+        "label": "Eccl. vii. 14",
+        "destination": "Eccl.7.14"
+      },
+      {
+        "slot": 382,
+        "label": "Ps. cvii. 34",
+        "destination": "Ps.107.34"
+      },
+      {
+        "slot": 387,
+        "label": "v. 48, 49",
+        "destination": "Gen.41.48-Gen.41.49"
+      },
+      {
+        "slot": 389,
+        "label": "2 Kings vi. 26",
+        "destination": "2Kgs.6.26"
+      },
+      {
+        "slot": 402,
+        "label": "Prov. xi. 26",
+        "destination": "Prov.11.26"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 366,
+        "label": "v. 53",
+        "before": "Gen.41.54",
+        "after": "Gen.41.53",
+        "reason": "Match source anchor and end of seven years of plenty."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 1,
+        "destination": "2Chr.16.9"
+      },
+      {
+        "slot": 93,
+        "destination": "1Sam.21.8"
+      },
+      {
+        "slot": 103,
+        "destination": "Jas.4.6"
+      },
+      {
+        "slot": 177,
+        "destination": "Ps.30.7"
+      },
+      {
+        "slot": 182,
+        "destination": "Phil.4.12"
+      },
+      {
+        "slot": 247,
+        "destination": "Prov.22.3"
+      },
+      {
+        "slot": 298,
+        "destination": "Matt.11.8"
+      },
+      {
+        "slot": 309,
+        "destination": "John.4.42"
+      },
+      {
+        "slot": 310,
+        "destination": "Matt.28.18"
+      },
+      {
+        "slot": 311,
+        "destination": "Ps.2.12"
+      },
+      {
+        "slot": 311,
+        "destination": "Phil.2.10"
+      },
+      {
+        "slot": 356,
+        "destination": "Ps.97.11"
+      },
+      {
+        "slot": 362,
+        "destination": "Deut.32.15"
+      },
+      {
+        "slot": 367,
+        "destination": "Eccl.9.10"
+      },
+      {
+        "slot": 386,
+        "destination": "1Cor.4.2"
+      },
+      {
+        "slot": 388,
+        "destination": "Prov.10.5"
+      },
+      {
+        "slot": 396,
+        "destination": "Col.1.19"
+      },
+      {
+        "slot": 397,
+        "destination": "John.2.5"
+      },
+      {
+        "slot": 403,
+        "destination": "Matt.7.12"
+      }
+    ],
+    "action": "Preserve all reference occurrences; correct one destination; record unlinked candidates separately."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 403,
+    "whole_chapter_reference_anchors_and_destinations": 58,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 37 blocks; 9 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
