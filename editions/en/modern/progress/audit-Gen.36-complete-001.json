@@ -1,0 +1,315 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.36",
+  "scope": "Entire Genesis 36",
+  "reviewed_slot_range": [
+    1,
+    274
+  ],
+  "source_words_whitespace_count": 2734,
+  "source_blob": "32ac706b75777534b51b6c554a2fde1f7644e77c",
+  "previous_modern_blob": "d575ca3d1f236e9c4105a67d6f3daeec677d086d",
+  "modern_blob": "31fbf925f0ec8f4000a06ec2e6544175dfb0fa71",
+  "previous_preview_blob": "cf977d84c90ea56550cd8c3822e33d467779907c",
+  "preview_blob": "f3eb943d9afb97992953ecd94cf21f5408c8bc70",
+  "method": "Contiguous paired comparison of all genealogy names, relationships, titles, rulers and Henry's commentary on covenant and providence; preserve variant readings, including mules versus waters/hot springs, and chronology conjectures.",
+  "changes": [
+    {
+      "slot": 15,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving Henry's covenant terminology and genealogical argument"
+    },
+    {
+      "slot": 49,
+      "before": "Jacob's descendants",
+      "after": "the seed of Jacob",
+      "reason": "Contextual modernization preserving Henry's covenant terminology and genealogical argument"
+    },
+    {
+      "slot": 57,
+      "before": "eastern country ( ",
+      "after": "eastern country (",
+      "reason": "Contextual modernization preserving Henry's covenant terminology and genealogical argument"
+    },
+    {
+      "slot": 130,
+      "before": "the promised offspring and the holy offspring",
+      "after": "the promised seed and the holy seed",
+      "reason": "Contextual modernization preserving Henry's covenant terminology and genealogical argument"
+    },
+    {
+      "slot": 138,
+      "before": "who formed their respective territories",
+      "after": "who formed their respective chieftainships",
+      "reason": "Contextual modernization preserving Henry's covenant terminology and genealogical argument"
+    },
+    {
+      "slot": 259,
+      "before": "The triumph of the wicked may come quickly, but it is short",
+      "after": "The triumphing of the wicked may be quick, but it is short",
+      "reason": "Contextual modernization preserving Henry's covenant terminology and genealogical argument"
+    },
+    {
+      "slot": 272,
+      "before": "have everything they possess already in hand",
+      "after": "have their all in hand",
+      "reason": "Contextual modernization preserving Henry's covenant terminology and genealogical argument"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_036_TRANSCRIPTION_001.json",
+      "slot": 263
+    },
+    {
+      "receipt": "sources/cleaned/editorial/GEN_036_TRANSCRIPTION_001.json",
+      "slot": 58
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 159,
+      "reading": "mules",
+      "status": "Preserve KJV reading and author's alternative in slot 202."
+    },
+    {
+      "slot": 253,
+      "reading": "he was king in Jeshurun",
+      "status": "Preserve author's interpretation of Deut.33.5, not a modern exegetical correction."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Gen.36.1-Gen.36.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6-8",
+        "destination": "Gen.36.6-Gen.36.8"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 9-14",
+        "destination": "Gen.36.9-Gen.36.14"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 15-19",
+        "destination": "Gen.36.15-Gen.36.19"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 20-30",
+        "destination": "Gen.36.20-Gen.36.30"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 31-43",
+        "destination": "Gen.36.31-Gen.36.43"
+      },
+      {
+        "slot": 14,
+        "label": "1 Chron. i. 35",
+        "destination": "1Chr.1.35-1Chr.1.54"
+      },
+      {
+        "slot": 42,
+        "label": "v. 1",
+        "destination": "Gen.36.1"
+      },
+      {
+        "slot": 46,
+        "label": "v. 8",
+        "destination": "Gen.36.8"
+      },
+      {
+        "slot": 52,
+        "label": "Deut. ii. 5",
+        "destination": "Deut.2.5"
+      },
+      {
+        "slot": 54,
+        "label": "Josh. xxiv. 4",
+        "destination": "Josh.24.4"
+      },
+      {
+        "slot": 56,
+        "label": "ch. xxxii. 3",
+        "destination": "Gen.32.3"
+      },
+      {
+        "slot": 58,
+        "label": "ch. xxv. 6",
+        "destination": "Gen.26.6"
+      },
+      {
+        "slot": 61,
+        "label": "v. 8",
+        "destination": "Gen.36.8"
+      },
+      {
+        "slot": 129,
+        "label": "Ps. lxxxvii. 5",
+        "destination": "Ps.87.5"
+      },
+      {
+        "slot": 132,
+        "label": "v. 15-19",
+        "destination": "Gen.36.15-Gen.36.19"
+      },
+      {
+        "slot": 135,
+        "label": "ch. xxvii. 40",
+        "destination": "Gen.27.40"
+      },
+      {
+        "slot": 137,
+        "label": "ch. xlvii. 3",
+        "destination": "Gen.47.3"
+      },
+      {
+        "slot": 140,
+        "label": "Ps. xvii. 14",
+        "destination": "Ps.17.14"
+      },
+      {
+        "slot": 187,
+        "label": "ch. xxvi. 34",
+        "destination": "Gen.26.34"
+      },
+      {
+        "slot": 189,
+        "label": "ch. xiv. 6",
+        "destination": "Gen.14.6"
+      },
+      {
+        "slot": 191,
+        "label": "Deut. ii. 12",
+        "destination": "Deut.2.12"
+      },
+      {
+        "slot": 193,
+        "label": "22",
+        "destination": "Deut.2.22"
+      },
+      {
+        "slot": 195,
+        "label": "v. 24",
+        "destination": "Gen.36.24"
+      },
+      {
+        "slot": 198,
+        "label": "v. 29",
+        "destination": "Gen.36.29"
+      },
+      {
+        "slot": 254,
+        "label": "Deut. xxxiii. 5",
+        "destination": "Deut.33.5"
+      },
+      {
+        "slot": 258,
+        "label": "ch. xxxv. 11",
+        "destination": "Gen.35.11"
+      },
+      {
+        "slot": 262,
+        "label": "v. 29",
+        "destination": "Gen.36.29"
+      },
+      {
+        "slot": 264,
+        "label": "Num. xx. 18",
+        "destination": "Num.20.18"
+      },
+      {
+        "slot": 268,
+        "label": "Exod. xv: 15",
+        "destination": "Exod.15.15"
+      },
+      {
+        "slot": 271,
+        "label": "v. 43",
+        "destination": "Gen.36.43"
+      },
+      {
+        "slot": 273,
+        "label": "Luke xvi. 25",
+        "destination": "Luke.16.25"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 58,
+        "label": "ch. xxv. 6",
+        "before": "Gen.26.6",
+        "after": "Gen.25.6",
+        "reason": "Match source's explicit anchor and Abraham sending away the concubines' sons."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 1,
+        "destination": "Gen.17.4"
+      },
+      {
+        "slot": 1,
+        "destination": "Gen.25.23"
+      },
+      {
+        "slot": 1,
+        "destination": "Gen.27.39"
+      },
+      {
+        "slot": 48,
+        "destination": "Gen.25.30"
+      },
+      {
+        "slot": 62,
+        "destination": "Acts.17.26"
+      },
+      {
+        "slot": 128,
+        "destination": "Heb.11.2"
+      },
+      {
+        "slot": 138,
+        "destination": "John.5.44"
+      },
+      {
+        "slot": 138,
+        "destination": "Rev.1.6"
+      },
+      {
+        "slot": 259,
+        "destination": "Job.20.5"
+      },
+      {
+        "slot": 260,
+        "destination": "Hab.2.3"
+      },
+      {
+        "slot": 266,
+        "destination": "Prov.28.2"
+      }
+    ],
+    "action": "Preserve all reference occurrences; correct mismatched destination; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 274,
+    "whole_chapter_reference_anchors_and_destinations": 32,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 18 blocks; 4 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

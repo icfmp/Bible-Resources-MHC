@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "chapter": "Gen.36",
+  "source_blob": "c51660c28304a3cf3df61de03b72a8216c60cbbf",
+  "repaired_blob": "32ac706b75777534b51b6c554a2fde1f7644e77c",
+  "repairs": [
+    {
+      "slot": 263,
+      "before": "passage though their country",
+      "after": "passage through their country",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/An_Exposition_of_the_Old_and_New_Testament_(1828)/Genesis/Chapter_36"
+      ],
+      "reason": "1828 transcription corroborates through."
+    }
+  ],
+  "reference_repairs": [
+    {
+      "slot": 58,
+      "label": "ch. xxv. 6",
+      "before": "Gen.26.6",
+      "after": "Gen.25.6",
+      "reason": "Match source's explicit anchor and Abraham sending away the concubines' sons."
+    }
+  ],
+  "verification": "1828 transcription corroborates candidate textual repair; reference destination mismatch independently clear. No direct visual facsimile inspection.",
+  "publication": false
+}
