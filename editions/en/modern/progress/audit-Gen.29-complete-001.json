@@ -1,0 +1,428 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.29",
+  "scope": "Entire Genesis 29",
+  "reviewed_slot_range": [
+    1,
+    300
+  ],
+  "source_words_whitespace_count": 4077,
+  "source_blob": "71a776b5d58a56fd076539f7d7cb290566e047c7",
+  "previous_modern_blob": "d71da2357f9fa60af9079434410f573729d91ff6",
+  "modern_blob": "b33a4c935e91a1e29e8493239bf3ef2d288d5d36",
+  "previous_preview_blob": "3b83853d96fe7bc8899d8b4403747ee55af49081",
+  "preview_blob": "337daefb6d7aa3d120856de91f2e89d3a9fd874a",
+  "method": "Contiguous paired comparison; preserve providence, marriage teaching, historical conjectures, typology, and distinguish Henry's polemical language from editorial voice.",
+  "changes": [
+    {
+      "slot": 3,
+      "before": "comfortably settled in marriage",
+      "after": "settled in marriage to his comfort",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 70,
+      "before": "on his way to advancement",
+      "after": "on the way to his own advancement",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 102,
+      "before": "Already captivated by her open and lovely face",
+      "after": "Already captivated by her candid and lovely face",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 108,
+      "before": "what seemed accidental and fortuitous give Jacob prompt satisfaction",
+      "after": "what seemed accidental and fortuitous bring Jacob prompt satisfaction",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 180,
+      "before": "to provide for her",
+      "after": "to provide a marriage settlement for her",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 188,
+      "before": "godly conversation with her",
+      "after": "godly companionship with her",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 200,
+      "before": "disappointed in the person",
+      "after": "disappointed as to the identity of their spouse",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 221,
+      "before": "the Islamic imposture",
+      "after": "what Henry calls the “Mahomedan imposture”",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 221,
+      "before": "but the other, like Leah, embraced first",
+      "after": "but the other, like Leah, was embraced first",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 266,
+      "before": "not reproaching him with it as his fault and thereby making herself unpleasant to him",
+      "after": "not reproaching him for it as his fault, and thus making herself a source of discomfort to him",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 279,
+      "before": "seek to commend themselves to one another",
+      "after": "seek to endear themselves to one another",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 286,
+      "before": "taken notice,",
+      "after": "taken notice of it,",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    },
+    {
+      "slot": 290,
+      "before": "Whatever we have",
+      "after": " Whatever we have",
+      "reason": "Contextual modernization preserving historical authorial meaning"
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 47,
+      "reading": "All the stages Israel's march",
+      "status": "Likely omitted of; modern supplies it; historical collation pending."
+    },
+    {
+      "slot": 221,
+      "reading": "but he other",
+      "status": "Likely omitted t; modern reads the other; classical repair deferred pending witness."
+    },
+    {
+      "slot": 277,
+      "reading": "my husband by joined",
+      "status": "Likely be; modern reads be. Historical collation pending."
+    },
+    {
+      "slot": 180,
+      "reading": "seventy-seven years old",
+      "status": "Retain author's computed chronology."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-14",
+        "destination": "Gen.29.1-Gen.29.14"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 15-30",
+        "destination": "Gen.29.15-Gen.29.30"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 31-35",
+        "destination": "Gen.29.31-Gen.29.35"
+      },
+      {
+        "slot": 50,
+        "label": "v. 1",
+        "destination": "Gen.29.1"
+      },
+      {
+        "slot": 52,
+        "label": "Heb. xii. 1",
+        "destination": "Heb.12.1"
+      },
+      {
+        "slot": 54,
+        "label": "Prov. xxvii. 23",
+        "destination": "Prov.27.23"
+      },
+      {
+        "slot": 56,
+        "label": "v. 2, 3",
+        "destination": "Gen.29.2-Gen.29.3"
+      },
+      {
+        "slot": 58,
+        "label": "7",
+        "destination": "Gen.29.7"
+      },
+      {
+        "slot": 60,
+        "label": "8",
+        "destination": "Gen.29.8"
+      },
+      {
+        "slot": 62,
+        "label": "John x. 14",
+        "destination": "John.10.14"
+      },
+      {
+        "slot": 67,
+        "label": "v. 4",
+        "destination": "Gen.29.4"
+      },
+      {
+        "slot": 69,
+        "label": "Prov. xxxi. 26",
+        "destination": "Prov.31.26"
+      },
+      {
+        "slot": 71,
+        "label": "v. 7",
+        "destination": "Gen.29.7"
+      },
+      {
+        "slot": 73,
+        "label": "v. 8",
+        "destination": "Gen.29.8"
+      },
+      {
+        "slot": 99,
+        "label": "v. 9",
+        "destination": "Gen.29.9"
+      },
+      {
+        "slot": 103,
+        "label": "v. 10",
+        "destination": "Gen.29.10"
+      },
+      {
+        "slot": 105,
+        "label": "v. 11",
+        "destination": "Gen.29.11"
+      },
+      {
+        "slot": 107,
+        "label": "v. 12",
+        "destination": "Gen.29.12"
+      },
+      {
+        "slot": 109,
+        "label": "Ps. xxxii. 8",
+        "destination": "Ps.32.8"
+      },
+      {
+        "slot": 112,
+        "label": "v. 14",
+        "destination": "Gen.29.14"
+      },
+      {
+        "slot": 115,
+        "label": "Isa. lviii. 7",
+        "destination": "Isa.58.7"
+      },
+      {
+        "slot": 172,
+        "label": "v. 14",
+        "destination": "Gen.29.14"
+      },
+      {
+        "slot": 174,
+        "label": "v. 10",
+        "destination": "Gen.29.10"
+      },
+      {
+        "slot": 179,
+        "label": "v. 15",
+        "destination": "Gen.29.15"
+      },
+      {
+        "slot": 182,
+        "label": "Hos. xii. 12",
+        "destination": "Hos.12.12"
+      },
+      {
+        "slot": 185,
+        "label": "v. 20",
+        "destination": "Gen.29.20"
+      },
+      {
+        "slot": 187,
+        "label": "v. 9",
+        "destination": "Gen.29.9"
+      },
+      {
+        "slot": 192,
+        "label": "Heb. vi. 10",
+        "destination": "Heb.6.10"
+      },
+      {
+        "slot": 195,
+        "label": "v. 23",
+        "destination": "Gen.29.23"
+      },
+      {
+        "slot": 197,
+        "label": "v. 25",
+        "destination": "Gen.29.25"
+      },
+      {
+        "slot": 199,
+        "label": "Judges i. 7",
+        "destination": "Judg.1.7"
+      },
+      {
+        "slot": 203,
+        "label": "v. 26",
+        "destination": "Gen.29.26"
+      },
+      {
+        "slot": 206,
+        "label": "1 Sam. xxiv. 13",
+        "destination": "1Sam.24.13"
+      },
+      {
+        "slot": 209,
+        "label": "v. 27",
+        "destination": "Gen.29.27"
+      },
+      {
+        "slot": 211,
+        "label": "Lev. xviii. 18",
+        "destination": "Lev.18.18"
+      },
+      {
+        "slot": 213,
+        "label": "Matt. xix. 5",
+        "destination": "Matt.19.5"
+      },
+      {
+        "slot": 216,
+        "label": "2 Kings v. 23",
+        "destination": "2Kgs.5.23"
+      },
+      {
+        "slot": 218,
+        "label": "Mal. ii. 15",
+        "destination": "Mal.2.15"
+      },
+      {
+        "slot": 220,
+        "label": "1 Cor. vii. 2",
+        "destination": "1Cor.7.2"
+      },
+      {
+        "slot": 222,
+        "label": "Gal. iv. 27",
+        "destination": "Gal.4.27"
+      },
+      {
+        "slot": 254,
+        "label": "v. 31",
+        "destination": "Gen.29.31"
+      },
+      {
+        "slot": 256,
+        "label": "1 Sam. i. 5",
+        "destination": "1Sam.1.5"
+      },
+      {
+        "slot": 260,
+        "label": "Luke xiv. 26",
+        "destination": "Luke.14.26"
+      },
+      {
+        "slot": 263,
+        "label": "1 Cor. xii. 24",
+        "destination": "1Cor.12.24"
+      },
+      {
+        "slot": 265,
+        "label": "v. 32",
+        "destination": "Gen.29.32"
+      },
+      {
+        "slot": 278,
+        "label": "v. 34",
+        "destination": "Gen.29.34"
+      },
+      {
+        "slot": 280,
+        "label": "1 Cor. vii. 33, 34",
+        "destination": "1Cor.7.33-1Cor.7.34"
+      },
+      {
+        "slot": 283,
+        "label": "v. 32",
+        "destination": "Gen.29.32"
+      },
+      {
+        "slot": 296,
+        "label": "v. 35",
+        "destination": "Gen.29.35"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 7,
+        "destination": "Prov.10.7"
+      },
+      {
+        "slot": 51,
+        "destination": "Ps.119.32"
+      },
+      {
+        "slot": 53,
+        "destination": "Prov.3.6"
+      },
+      {
+        "slot": 61,
+        "destination": "Heb.13.20"
+      },
+      {
+        "slot": 193,
+        "destination": "Rom.8.18"
+      },
+      {
+        "slot": 193,
+        "destination": "2Tim.4.8"
+      },
+      {
+        "slot": 204,
+        "destination": "Gal.6.7"
+      },
+      {
+        "slot": 221,
+        "destination": "Eph.4.20"
+      },
+      {
+        "slot": 297,
+        "destination": "Rom.9.5"
+      },
+      {
+        "slot": 299,
+        "destination": "Gal.4.19"
+      },
+      {
+        "slot": 299,
+        "destination": "Deut.10.21"
+      }
+    ],
+    "action": "Preserve all explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 300,
+    "whole_chapter_reference_anchors_and_destinations": 49,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 31 blocks; 7 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
