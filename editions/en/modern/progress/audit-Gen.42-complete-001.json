@@ -1,0 +1,408 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.42",
+  "scope": "Entire Genesis 42",
+  "reviewed_slot_range": [
+    1,
+    323
+  ],
+  "source_words_whitespace_count": 4221,
+  "source_blob": "0d5d14ec953b9de4afedb12155cdef762bb7216c",
+  "previous_modern_blob": "df775d4019071dc1449a584f2296a898258c7c74",
+  "modern_blob": "9272c4fc25bfa332491fb1f773f6e0c131094950",
+  "previous_preview_blob": "45fe643180e879cea0516ed3755ff968265b266b",
+  "preview_blob": "a938b5badced7594970b1a91e3e4ff8e062bab0e",
+  "method": "Contiguous paired comparison of Jacob's orders, Joseph's testing of his brothers, their conscience and repentance, Simeon's detention and Jacob's grief. Preserve source distinctions and historical authorial views without endorsement.",
+  "changes": [
+    {
+      "slot": 9,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 18,
+      "before": "Something harmful might happen to him.",
+      "after": "Harm might come to him.",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 36,
+      "before": "even if he should kill them or let them starve",
+      "after": "even if he should slay them or let them starve",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 38,
+      "before": "the descendants of accursed Ham",
+      "after": "the seed of accursed Ham",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 44,
+      "before": "suitable food",
+      "after": "food sufficient for their needs",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 140,
+      "before": "He intended to bring his own dreams to fuller and complete fulfillment",
+      "after": "He intended to enrich his own dreams and bring them to complete fulfillment",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 228,
+      "before": "to affect them all",
+      "after": "to make a deep impression on them all",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 229,
+      "before": "at the opening of his sack",
+      "after": "at the mouth of his sack",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 290,
+      "before": " no more, and Simeon",
+      "after": " gone, and Simeon",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 292,
+      "before": " no more, and you will take Benjamin",
+      "after": " gone, and you will take Benjamin",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 299,
+      "before": "When we travel abroad",
+      "after": "When we travel away from home",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    },
+    {
+      "slot": 310,
+      "before": "Joseph is no more, and Simeon is no more",
+      "after": "Joseph is gone, and Simeon is gone",
+      "reason": "Contextual modernization preserving Henry's argument and biblical echoes."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 38,
+      "reading": "seed of accursed Ham",
+      "status": "Historical authorial interpretation; retain in the historical commentary, not an editorial assertion. No support for racial application inferred."
+    },
+    {
+      "slot": 140,
+      "reading": "enrich his own dreams",
+      "status": "1828-derived transcription and CCEL agree; alternative historical printed witness omits the point. Keep source argument.",
+      "witnesses": [
+        "https://literature.my-french.com/an-exposition-of-the-old-and-new-testament-1828/48",
+        "https://ccel.org/h/henry/mhc2/MHC01042.HTM"
+      ]
+    },
+    {
+      "slot": 151,
+      "reading": "this was what they wanted",
+      "status": "Several online transcriptions agree; historical PDF text layer on printed page 203 reads 'that was what he wanted'. Direct screenshot failed; exact edition uncertain. Retain source reading pending collation.",
+      "witnesses": [
+        "https://www.netministries.org/resources/resource-ot-genesis/42/mhc",
+        "https://biblehub.com/commentaries/mhcw/genesis/42.htm",
+        "https://www.digitalpuritan.net/Digital%20Puritan%20Resources/Henry%2C%20Matthew/An%20Exposition%20of%20the%20Old%20%26%20New%20Testament%20%28Ind%20Files%29/%5BMH%5D%20Exposition%20on%20Genesis.pdf#page=183"
+      ]
+    },
+    {
+      "slot": 114,
+      "reading": "twenty years",
+      "status": "Preserve author's chronology estimate."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-6",
+        "destination": "Gen.42.1-Gen.42.6"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 7-20",
+        "destination": "Gen.42.7-Gen.42.20"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 21-24",
+        "destination": "Gen.42.21-Gen.42.24"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 25",
+        "destination": "Gen.42.25-Gen.42.38"
+      },
+      {
+        "slot": 35,
+        "label": "v. 1, 2",
+        "destination": "Gen.42.1-Gen.42.2"
+      },
+      {
+        "slot": 37,
+        "label": "Heb. xi. 14-16",
+        "destination": "Heb.11.14-Heb.11.16"
+      },
+      {
+        "slot": 46,
+        "label": "v. 3",
+        "destination": "Gen.42.3"
+      },
+      {
+        "slot": 51,
+        "label": "v. 6",
+        "destination": "Gen.42.6"
+      },
+      {
+        "slot": 53,
+        "label": "Isa. lx. 14",
+        "destination": "Isa.60.14"
+      },
+      {
+        "slot": 55,
+        "label": "Rev. iii. 9",
+        "destination": "Rev.3.9"
+      },
+      {
+        "slot": 117,
+        "label": "ch. xli. 45, 46",
+        "destination": "Gen.41.45-Gen.41.46"
+      },
+      {
+        "slot": 119,
+        "label": "v. 8",
+        "destination": "Gen.42.8"
+      },
+      {
+        "slot": 123,
+        "label": "v. 9",
+        "destination": "Gen.42.9"
+      },
+      {
+        "slot": 127,
+        "label": "v. 7",
+        "destination": "Gen.42.7"
+      },
+      {
+        "slot": 129,
+        "label": "v. 9",
+        "destination": "Gen.42.9"
+      },
+      {
+        "slot": 135,
+        "label": "v. 16",
+        "destination": "Gen.42.16"
+      },
+      {
+        "slot": 144,
+        "label": "v. 10",
+        "destination": "Gen.42.10"
+      },
+      {
+        "slot": 150,
+        "label": "v. 13",
+        "destination": "Gen.42.13"
+      },
+      {
+        "slot": 153,
+        "label": "v. 17",
+        "destination": "Gen.42.17"
+      },
+      {
+        "slot": 156,
+        "label": "v. 18",
+        "destination": "Gen.42.18"
+      },
+      {
+        "slot": 160,
+        "label": "Neh. v. 15",
+        "destination": "Neh.5.15"
+      },
+      {
+        "slot": 197,
+        "label": "v. 21",
+        "destination": "Gen.42.21"
+      },
+      {
+        "slot": 204,
+        "label": "v. 18",
+        "destination": "Gen.42.18"
+      },
+      {
+        "slot": 206,
+        "label": "Job xiii. 26",
+        "destination": "Job.13.26"
+      },
+      {
+        "slot": 208,
+        "label": "Eccl. vii. 21, 22",
+        "destination": "Eccl.7.21-Eccl.7.22"
+      },
+      {
+        "slot": 211,
+        "label": "v. 22",
+        "destination": "Gen.42.22"
+      },
+      {
+        "slot": 216,
+        "label": "v. 24",
+        "destination": "Gen.42.24"
+      },
+      {
+        "slot": 218,
+        "label": "Jer. xxxi. 20",
+        "destination": "Jer.31.20"
+      },
+      {
+        "slot": 222,
+        "label": "Judg. x. 16",
+        "destination": "Judg.10.16"
+      },
+      {
+        "slot": 225,
+        "label": "v. 24",
+        "destination": "Gen.42.24"
+      },
+      {
+        "slot": 230,
+        "label": "Rev. iii. 17, 18",
+        "destination": "Rev.3.17-Rev.3.18"
+      },
+      {
+        "slot": 232,
+        "label": "v. 28",
+        "destination": "Gen.42.28"
+      },
+      {
+        "slot": 237,
+        "label": "Luke xii. 17",
+        "destination": "Luke.12.17"
+      },
+      {
+        "slot": 240,
+        "label": "ch. xliii. 32",
+        "destination": "Gen.43.32"
+      },
+      {
+        "slot": 302,
+        "label": "v. 35",
+        "destination": "Gen.42.35"
+      },
+      {
+        "slot": 306,
+        "label": "v. 36",
+        "destination": "Gen.42.36"
+      },
+      {
+        "slot": 312,
+        "label": "2 Sam. xiii. 31",
+        "destination": "2Sam.13.31"
+      },
+      {
+        "slot": 316,
+        "label": "v. 37",
+        "destination": "Gen.42.37"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 36,
+        "destination": "Job.13.15"
+      },
+      {
+        "slot": 38,
+        "destination": "Gen.48.14"
+      },
+      {
+        "slot": 42,
+        "destination": "Rom.11.8"
+      },
+      {
+        "slot": 44,
+        "destination": "Matt.6.11"
+      },
+      {
+        "slot": 52,
+        "destination": "Gen.37.7"
+      },
+      {
+        "slot": 138,
+        "destination": "Matt.5.37"
+      },
+      {
+        "slot": 140,
+        "destination": "Matt.26.74"
+      },
+      {
+        "slot": 154,
+        "destination": "Rom.8.15"
+      },
+      {
+        "slot": 159,
+        "destination": "Eccl.5.8"
+      },
+      {
+        "slot": 205,
+        "destination": "Gen.37.25"
+      },
+      {
+        "slot": 214,
+        "destination": "2Cor.1.12"
+      },
+      {
+        "slot": 229,
+        "destination": "Isa.55.1"
+      },
+      {
+        "slot": 235,
+        "destination": "Prov.28.1"
+      },
+      {
+        "slot": 241,
+        "destination": "Ps.50.21"
+      },
+      {
+        "slot": 241,
+        "destination": "Isa.5.12"
+      },
+      {
+        "slot": 300,
+        "destination": "Prov.27.1"
+      },
+      {
+        "slot": 315,
+        "destination": "Rom.8.28"
+      },
+      {
+        "slot": 315,
+        "destination": "2Cor.4.17"
+      },
+      {
+        "slot": 318,
+        "destination": "Jas.4.15"
+      }
+    ],
+    "action": "Preserve explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 323,
+    "whole_chapter_reference_anchors_and_destinations": 38,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 38 blocks; 14 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
