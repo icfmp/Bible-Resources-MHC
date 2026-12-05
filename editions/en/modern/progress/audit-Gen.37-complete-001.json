@@ -1,0 +1,476 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.37",
+  "scope": "Entire Genesis 37",
+  "reviewed_slot_range": [
+    1,
+    299
+  ],
+  "source_words_whitespace_count": 5213,
+  "source_blob": "6d8948e73ea84b13294edc6c4f7b7b1e0bdf4e25",
+  "previous_modern_blob": "95100167dce3864452ef52cc783439ef206d44ea",
+  "modern_blob": "71b76b269199d3d02cab4f10114849a495121173",
+  "previous_preview_blob": "d5c47cfcccf0386ad9221d0fbacc3ce842dad80a",
+  "preview_blob": "81558b1573d0442e2e45a403857fd2e2121cedf3",
+  "method": "Contiguous paired comparison of Joseph's dreams, paternal favor, brothers' plot, sale and Jacob's mourning. Preserve typology and providential argument; retain author's historical judgments.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "in many respects fulfilled what Joseph foreshadowed",
+      "after": "in many instances fulfilled what Joseph foreshadowed",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 17,
+      "before": "Yet all this",
+      "after": "And all this",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 48,
+      "before": "useful work, effort, and self-denial",
+      "after": "useful work, labor, and self-denial",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 51,
+      "before": "son of the old man,",
+      "after": "son of the ancient,",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 106,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 110,
+      "before": "a worldly and unbelieving people",
+      "after": "a carnal and unbelieving world",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 150,
+      "before": "How readily he awaits his father's orders!",
+      "after": "How readily he is at his father's command!",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 185,
+      "before": "soft and lacking firmness",
+      "after": "soft and effeminate",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 249,
+      "before": " “There will be",
+      "after": " There will be",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 299,
+      "before": "Jacob's offspring",
+      "after": "Jacob's seed",
+      "reason": "Contextual modernization preserving Henry's wording, allusions and argument"
+    },
+    {
+      "slot": 247,
+      "before": "):",
+      "after": "): “",
+      "reason": "Restore opening quotation enclosing Judah's words and Henry's paraphrase"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_037_TRANSCRIPTION_001.json",
+      "slot": 229
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 43,
+      "reading": "who has yet living",
+      "status": "Probable corruption; historical witness inaccessible; modern follows contextual sense."
+    },
+    {
+      "slot": 156,
+      "reading": "rendered good for evil",
+      "status": "Likely reversal of Ps.109.5; modern follows context, but no classic repair without historical corroboration."
+    },
+    {
+      "slot": 296,
+      "reading": "does not prepare for so much the greater affliction",
+      "status": "Context suggests 'does but prepare'; modern follows context, historical collation pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Gen.37.1-Gen.37.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3, 4",
+        "destination": "Gen.37.3-Gen.37.4"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 5-11",
+        "destination": "Gen.37.5-Gen.37.11"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 12-17",
+        "destination": "Gen.37.12-Gen.37.17"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 18-24",
+        "destination": "Gen.37.18-Gen.37.24"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 25-28",
+        "destination": "Gen.37.25-Gen.37.28"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 29-35",
+        "destination": "Gen.37.29-Gen.37.35"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 36",
+        "destination": "Gen.37.36"
+      },
+      {
+        "slot": 42,
+        "label": "ch. xxxvi. 1",
+        "destination": "Gen.36.1"
+      },
+      {
+        "slot": 44,
+        "label": "v. 1",
+        "destination": "Gen.37.1"
+      },
+      {
+        "slot": 47,
+        "label": "v. 2",
+        "destination": "Gen.37.2"
+      },
+      {
+        "slot": 49,
+        "label": "v. 3",
+        "destination": "Gen.37.3"
+      },
+      {
+        "slot": 57,
+        "label": "Prov. ix. 8",
+        "destination": "Prov.9.8"
+      },
+      {
+        "slot": 86,
+        "label": "v. 6, 7",
+        "destination": "Gen.37.6-Gen.37.7"
+      },
+      {
+        "slot": 88,
+        "label": "9",
+        "destination": "Gen.37.9"
+      },
+      {
+        "slot": 90,
+        "label": "10",
+        "destination": "Gen.37.10"
+      },
+      {
+        "slot": 94,
+        "label": "v. 9",
+        "destination": "Gen.37.9"
+      },
+      {
+        "slot": 97,
+        "label": "v. 8",
+        "destination": "Gen.37.8"
+      },
+      {
+        "slot": 101,
+        "label": "Judg. vii. 13, 14",
+        "destination": "Judg.7.13-Judg.7.14"
+      },
+      {
+        "slot": 103,
+        "label": "Matt. xxi. 45",
+        "destination": "Matt.21.45"
+      },
+      {
+        "slot": 105,
+        "label": "ch. xlii. 6",
+        "destination": "Gen.42.6"
+      },
+      {
+        "slot": 112,
+        "label": "v. 10, 11",
+        "destination": "Gen.37.10-Gen.37.11"
+      },
+      {
+        "slot": 116,
+        "label": "Luke ii. 51",
+        "destination": "Luke.2.51"
+      },
+      {
+        "slot": 152,
+        "label": "v. 13",
+        "destination": "Gen.37.13"
+      },
+      {
+        "slot": 158,
+        "label": "v. 18",
+        "destination": "Gen.37.18"
+      },
+      {
+        "slot": 160,
+        "label": "1 John iii. 15",
+        "destination": "1John.3.15"
+      },
+      {
+        "slot": 163,
+        "label": "v. 20",
+        "destination": "Gen.37.20"
+      },
+      {
+        "slot": 169,
+        "label": "Prov. xxix. 10",
+        "destination": "Prov.29.10"
+      },
+      {
+        "slot": 171,
+        "label": "v. 19",
+        "destination": "Gen.37.19"
+      },
+      {
+        "slot": 175,
+        "label": "v. 20",
+        "destination": "Gen.37.20"
+      },
+      {
+        "slot": 179,
+        "label": "Ps. ii. 1-3",
+        "destination": "Ps.2.1-Ps.2.3"
+      },
+      {
+        "slot": 184,
+        "label": "v. 21, 22",
+        "destination": "Gen.37.21-Gen.37.22"
+      },
+      {
+        "slot": 227,
+        "label": "v. 23",
+        "destination": "Gen.37.23"
+      },
+      {
+        "slot": 229,
+        "label": "v. 24",
+        "destination": "Gen.37.25"
+      },
+      {
+        "slot": 231,
+        "label": "Prov. xxvii. 4",
+        "destination": "Prov.27.4"
+      },
+      {
+        "slot": 235,
+        "label": "ch. xlii. 21",
+        "destination": "Gen.42.21"
+      },
+      {
+        "slot": 237,
+        "label": "ch. xlii. 22",
+        "destination": "Gen.42.22"
+      },
+      {
+        "slot": 240,
+        "label": "v. 25",
+        "destination": "Gen.37.25"
+      },
+      {
+        "slot": 242,
+        "label": "ch. xlii. 21",
+        "destination": "Gen.42.21"
+      },
+      {
+        "slot": 244,
+        "label": "Rev. xi. 10",
+        "destination": "Rev.11.10"
+      },
+      {
+        "slot": 246,
+        "label": "v. 26",
+        "destination": "Gen.37.26"
+      },
+      {
+        "slot": 250,
+        "label": "Ps. lxxvi. 10",
+        "destination": "Ps.76.10"
+      },
+      {
+        "slot": 255,
+        "label": "v. 30",
+        "destination": "Gen.37.30"
+      },
+      {
+        "slot": 280,
+        "label": "Job xxxi. 33",
+        "destination": "Job.31.33"
+      },
+      {
+        "slot": 282,
+        "label": "v. 32",
+        "destination": "Gen.37.32"
+      },
+      {
+        "slot": 288,
+        "label": "v. 35",
+        "destination": "Gen.37.35"
+      },
+      {
+        "slot": 293,
+        "label": "v. 35",
+        "destination": "Gen.37.35"
+      },
+      {
+        "slot": 298,
+        "label": "v. 36",
+        "destination": "Gen.37.36"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 229,
+        "label": "v. 24",
+        "before": "Gen.37.25",
+        "after": "Gen.37.24",
+        "reason": "Match source's explicit anchor and Joseph's dry pit."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 1,
+        "destination": "Acts.14.22"
+      },
+      {
+        "slot": 92,
+        "destination": "Heb.12.2"
+      },
+      {
+        "slot": 110,
+        "destination": "Luke.19.14"
+      },
+      {
+        "slot": 110,
+        "destination": "Ps.49.14"
+      },
+      {
+        "slot": 150,
+        "destination": "Matt.10.16"
+      },
+      {
+        "slot": 154,
+        "destination": "Matt.5.44"
+      },
+      {
+        "slot": 155,
+        "destination": "Heb.13.1"
+      },
+      {
+        "slot": 156,
+        "destination": "Ps.109.5"
+      },
+      {
+        "slot": 164,
+        "destination": "Prov.6.26"
+      },
+      {
+        "slot": 170,
+        "destination": "Rev.17.6"
+      },
+      {
+        "slot": 180,
+        "destination": "Prov.19.21"
+      },
+      {
+        "slot": 185,
+        "destination": "Gen.50.20"
+      },
+      {
+        "slot": 185,
+        "destination": "John.1.11"
+      },
+      {
+        "slot": 186,
+        "destination": "Matt.21.38"
+      },
+      {
+        "slot": 186,
+        "destination": "Luke.23.21"
+      },
+      {
+        "slot": 228,
+        "destination": "John.19.23"
+      },
+      {
+        "slot": 228,
+        "destination": "1Cor.4.13"
+      },
+      {
+        "slot": 229,
+        "destination": "Prov.12.10"
+      },
+      {
+        "slot": 238,
+        "destination": "Amos.6.6"
+      },
+      {
+        "slot": 253,
+        "destination": "Prov.19.21"
+      },
+      {
+        "slot": 281,
+        "destination": "Prov.28.13"
+      },
+      {
+        "slot": 287,
+        "destination": "1John.4.18"
+      },
+      {
+        "slot": 290,
+        "destination": "Ps.30.11"
+      },
+      {
+        "slot": 291,
+        "destination": "Heb.3.13"
+      },
+      {
+        "slot": 295,
+        "destination": "2Sam.18.33"
+      }
+    ],
+    "action": "Preserve all reference occurrences; correct mismatched destination; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 299,
+    "whole_chapter_reference_anchors_and_destinations": 48,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 41 blocks; 10 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

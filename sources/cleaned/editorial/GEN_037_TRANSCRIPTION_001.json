@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Gen.37",
+  "source_blob": "ba262e974999473bbec7a23d693160ba6c34477e",
+  "repaired_blob": "6d8948e73ea84b13294edc6c4f7b7b1e0bdf4e25",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 229,
+      "label": "v. 24",
+      "before": "Gen.37.25",
+      "after": "Gen.37.24",
+      "reason": "Match source's explicit anchor and Joseph's dry pit."
+    }
+  ],
+  "verification": "Anchor/destination inconsistency; no textual change.",
+  "publication": false
+}
