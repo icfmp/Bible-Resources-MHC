@@ -1,0 +1,353 @@
+{
+  "schema": 1,
+  "cohort": "recovery-003",
+  "chapter": "Gen.23",
+  "scope": "Entire Genesis 23",
+  "reviewed_slot_range": [
+    1,
+    184
+  ],
+  "source_words_whitespace_count": 2902,
+  "source_blob": "4a0b136c19ceb64e15ca2ab313e1d09b69b17fc6",
+  "previous_modern_blob": "c236e5ccda35a02e8c4dea62f278e06e4e657977",
+  "modern_blob": "7f8b9f2178d28859f1d4d4b87c2561f194e30066",
+  "previous_preview_blob": "5b969e57ff27006d1c47ce36bb07958ee61173ae",
+  "preview_blob": "c0b791f78635f57e0d657823360f71f62945606f",
+  "method": "Contiguous paired comparison; preserve mourning, property law, historical currency and eschatological teaching.",
+  "changes": [
+    {
+      "slot": 46,
+      "before": "a burial property",
+      "after": "a burial plot",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 58,
+      "before": "a burial property",
+      "after": "a burial plot",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 61,
+      "before": "of",
+      "after": "namely,",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 84,
+      "before": "Acts 6:5",
+      "after": "Acts 7:5",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 87,
+      "before": "timely diversion this business gave Abraham",
+      "after": "timely distraction this matter offered Abraham",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 98,
+      "before": "They honored him with a title of respect",
+      "after": "They paid him a compliment with a title of respect",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 107,
+      "before": "to obtain the purchase of",
+      "after": "to help him purchase",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 111,
+      "before": "to oblige his neighbors",
+      "after": "to do his neighbors a kindness",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 129,
+      "before": "without payment",
+      "after": "without any consideration",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 134,
+      "before": "about fifty pounds in our money",
+      "after": "about fifty pounds in our money at that time",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 139,
+      "before": "than most people today",
+      "after": "than most people in Henry's day",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 141,
+      "before": "cause hesitation and differences",
+      "after": "cause disputes and differences",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 168,
+      "before": "a burial property",
+      "after": "a burial plot",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 172,
+      "before": "Our law recognizes sales made in open markets and by recorded deeds.",
+      "after": "The law of Henry's country recognizes sales made in public markets and by recorded deeds.",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    },
+    {
+      "slot": 180,
+      "before": "by future inheritance",
+      "after": "by right of future possession",
+      "reason": "Contextual modernization preserving legal, historical and biblical sense"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_023_TRANSCRIPTION_001.json",
+      "slot": 84
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 33,
+      "reading": "custom of those time",
+      "status": "Probable plural typo; modern reads times. Exact witness collation pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Gen.23.1-Gen.23.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3, 4",
+        "destination": "Gen.23.3-Gen.23.4"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 5-16",
+        "destination": "Gen.23.5-Gen.23.16"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 16",
+        "destination": "Gen.23.16"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 17, 18",
+        "destination": "Gen.23.17-Gen.23.18"
+      },
+      {
+        "slot": 12,
+        "label": "20",
+        "destination": "Gen.23.20"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 19",
+        "destination": "Gen.23.19"
+      },
+      {
+        "slot": 28,
+        "label": "v. 1",
+        "destination": "Gen.23.1"
+      },
+      {
+        "slot": 30,
+        "label": "ch. xviii. 12",
+        "destination": "Gen.18.12"
+      },
+      {
+        "slot": 32,
+        "label": "v. 2",
+        "destination": "Gen.23.2"
+      },
+      {
+        "slot": 82,
+        "label": "v. 3, 4",
+        "destination": "Gen.23.3-Gen.23.4"
+      },
+      {
+        "slot": 84,
+        "label": "Acts vi. 5",
+        "destination": "Acts.7.5"
+      },
+      {
+        "slot": 92,
+        "label": "Heb. xi. 13",
+        "destination": "Heb.11.13"
+      },
+      {
+        "slot": 97,
+        "label": "v. 5, 6",
+        "destination": "Gen.23.5-Gen.23.6"
+      },
+      {
+        "slot": 102,
+        "label": "v. 7-9",
+        "destination": "Gen.23.7-Gen.23.9"
+      },
+      {
+        "slot": 104,
+        "label": "v. 7",
+        "destination": "Gen.23.7"
+      },
+      {
+        "slot": 110,
+        "label": "v. 10, 11",
+        "destination": "Gen.23.10-Gen.23.11"
+      },
+      {
+        "slot": 115,
+        "label": "v. 12, 13",
+        "destination": "Gen.23.12-Gen.23.13"
+      },
+      {
+        "slot": 117,
+        "label": "v. 12",
+        "destination": "Gen.23.12"
+      },
+      {
+        "slot": 119,
+        "label": "1 Sam. xv. 30",
+        "destination": "1Sam.15.30"
+      },
+      {
+        "slot": 121,
+        "label": "ch. xiii. 2",
+        "destination": "Gen.13.2"
+      },
+      {
+        "slot": 124,
+        "label": "Job xxxi. 39",
+        "destination": "Job.31.39"
+      },
+      {
+        "slot": 128,
+        "label": "ch. xiv. 23",
+        "destination": "Gen.14.23"
+      },
+      {
+        "slot": 130,
+        "label": "2 Sam. xxiv. 24",
+        "destination": "2Sam.24.24"
+      },
+      {
+        "slot": 136,
+        "label": "v. 14, 15",
+        "destination": "Gen.23.14-Gen.23.15"
+      },
+      {
+        "slot": 138,
+        "label": "Luke xii. 15",
+        "destination": "Luke.12.15"
+      },
+      {
+        "slot": 171,
+        "label": "v. 16, 17",
+        "destination": "Gen.23.16-Gen.23.17"
+      },
+      {
+        "slot": 173,
+        "label": "v. 16",
+        "destination": "Gen.23.16"
+      },
+      {
+        "slot": 175,
+        "label": "v. 17, 18",
+        "destination": "Gen.23.17-Gen.23.18"
+      },
+      {
+        "slot": 177,
+        "label": "20",
+        "destination": "Gen.23.20"
+      },
+      {
+        "slot": 179,
+        "label": "2 Kings xxiii. 6",
+        "destination": "2Kgs.23.6"
+      },
+      {
+        "slot": 183,
+        "label": "v. 9",
+        "destination": "Gen.23.9"
+      }
+    ],
+    "existing_destinations_preserved": true,
+    "anchor_repairs": [
+      {
+        "slot": 84,
+        "before": "Acts vi. 5",
+        "after": "Acts vii. 5",
+        "destination": "Acts.7.5"
+      }
+    ],
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 33,
+        "destination": "Eccl.12.5"
+      },
+      {
+        "slot": 37,
+        "destination": "1Thess.4.13"
+      },
+      {
+        "slot": 37,
+        "destination": "2Thess.2.16"
+      },
+      {
+        "slot": 95,
+        "destination": "Ezek.24.16"
+      },
+      {
+        "slot": 100,
+        "destination": "Luke.14.11"
+      },
+      {
+        "slot": 100,
+        "destination": "Num.23.10"
+      },
+      {
+        "slot": 112,
+        "destination": "Prov.11.25"
+      },
+      {
+        "slot": 137,
+        "destination": "Prov.23.5"
+      },
+      {
+        "slot": 180,
+        "destination": "1Cor.15.31"
+      },
+      {
+        "slot": 184,
+        "destination": "Heb.11.16"
+      },
+      {
+        "slot": 184,
+        "destination": "Ps.16.9"
+      }
+    ],
+    "action": "Preserve all destinations; document one historical anchor correction."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 184,
+    "whole_chapter_reference_anchors_and_destinations": 32,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 27 blocks and 8 editorial headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

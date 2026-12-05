@@ -235,34 +235,34 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Gen.23",
+    "chapter": "Gen.24",
     "slot": 1,
     "phase": "contextual review",
     "note": "Continue recovery cohort 003."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.22",
-    "reviewed_scope": "Entire Genesis 22",
+    "chapter": "Gen.23",
+    "reviewed_scope": "Entire Genesis 23",
     "reviewed_slot_range": [
       1,
-      324
+      184
     ],
-    "source_words_whitespace_count": 5307,
-    "modern_corrections": 28,
-    "classic_corrections": 2,
-    "references_contextually_checked": 53,
-    "whole_chapter_slots": 324,
-    "whole_chapter_reference_occurrences": 53,
-    "source_blob": "1808f986bea8b70a0b9c069b0c23f914d75ad74a",
-    "target_blob": "3bb48ba4b23a9dab93e645a0d8e5373467a6308e",
-    "preview_blob": "895ddec6b995d221a48a78a8ad3d7e81adf8b9c3",
+    "source_words_whitespace_count": 2902,
+    "modern_corrections": 15,
+    "classic_corrections": 1,
+    "references_contextually_checked": 32,
+    "whole_chapter_slots": 184,
+    "whole_chapter_reference_occurrences": 32,
+    "source_blob": "4a0b136c19ceb64e15ca2ab313e1d09b69b17fc6",
+    "target_blob": "7f8b9f2178d28859f1d4d4b87c2561f194e30066",
+    "preview_blob": "c0b791f78635f57e0d657823360f71f62945606f",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.22-complete-001.json"
+      "editions/en/modern/progress/audit-Gen.23-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Gen.23",
+      "chapter": "Gen.24",
       "slot": 1,
       "phase": "contextual review",
       "note": "Continue recovery cohort 003."

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "chapter": "Gen.23",
+  "source_blob": "f4dee2c5075b77c4308024f508403faa61d8d89f",
+  "repaired_blob": "4a0b136c19ceb64e15ca2ab313e1d09b69b17fc6",
+  "repairs": [
+    {
+      "slot": 84,
+      "before": "Acts vi. 5",
+      "after": "Acts vii. 5",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/162"
+      ],
+      "reason": "Historical page reads Acts 7.5, agreeing with quoted text and existing destination."
+    }
+  ],
+  "verification": "Search-indexed historical page transcription, not directly inspected facsimile; exact-edition collation remains pending.",
+  "publication": false
+}
