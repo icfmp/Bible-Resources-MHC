@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "chapter": "Gen.21",
+  "source_blob": "aad311f89a520c3c21e85fe442a10bf3d22cf81e",
+  "repaired_blob": "0c8edd5c73fff68729cb1e7c3b0fbfcba33186a0",
+  "repairs": [
+    {
+      "slot": 318,
+      "before": "in perptuam rei memoriam",
+      "after": "in perpetuam rei memoriam",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/157"
+      ],
+      "reason": "Attested spelling in historical witness"
+    }
+  ],
+  "reference_repairs": [
+    {
+      "slot": 6,
+      "before": "Gen.21.23-Gen.21.32",
+      "after": "Gen.21.22-Gen.21.32",
+      "reason": "Printed range explicitly begins at verse 22; preserve anchor text."
+    }
+  ],
+  "verification": "Text transcription witness; direct raster/exact-edition collation remains pending.",
+  "publication": false
+}
