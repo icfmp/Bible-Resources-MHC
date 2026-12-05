@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Gen.40",
+  "scope": "Entire Genesis 40",
+  "reviewed_slot_range": [
+    1,
+    186
+  ],
+  "source_words_whitespace_count": 2735,
+  "source_blob": "663f26154e75d2690ddf4b79fe825dff5c204ed9",
+  "previous_modern_blob": "61fa8856af88b573e65703ec5e0dc0d86d00bc1b",
+  "modern_blob": "783d0bcbafcb1cff4dff175f93b197b9734a06a1",
+  "previous_preview_blob": "95c4543dd74bdb6861640797035c967da6deb4c2",
+  "preview_blob": "f0a688ae499ec16d2e5e3119e251ca94a2f816a4",
+  "method": "Contiguous paired comparison of the prisoners' dreams, Joseph's compassion and interpretation, his request and Christological application.",
+  "changes": [
+    {
+      "slot": 7,
+      "before": "his extraordinary ability. Joseph commends his case to",
+      "after": "his extraordinary skill. Joseph entrusts his case to",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 35,
+      "before": "he was beginning to be reconciled to him and perhaps convinced of his innocence",
+      "after": "Potiphar was beginning to be reconciled to Joseph and perhaps convinced of his innocence",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 99,
+      "before": "the birds will eat your flesh from you",
+      "after": "the birds will eat your flesh",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 107,
+      "before": "Sinners who are hardened enough",
+      "after": "Sinners who are tough enough",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 133,
+      "before": "they have no part in the matter",
+      "after": "they have no part or lot in the matter",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 142,
+      "before": "his mistress, who accused him",
+      "after": "his master's wife, who accused him",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 142,
+      "before": "He merely affirms his own innocence",
+      "after": "He gently affirms his own innocence",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 159,
+      "before": "the turns of life's wheel",
+      "after": "the turns of the wheel of nature",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 181,
+      "before": "his influence with the chief cupbearer",
+      "after": "his standing with the chief cupbearer",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    },
+    {
+      "slot": 186,
+      "before": "we behave much more insincerely",
+      "after": "we act much less honorably",
+      "reason": "Contextual modernization preserving Henry's argument and resolving ambiguities."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 184,
+      "reading": "forget him",
+      "status": "Probable tense error; modern follows context. Classic remains unchanged pending historical corroboration."
+    },
+    {
+      "slot": 31,
+      "reading": "fly and sand",
+      "status": "Retain author's conjectures as conjectures."
+    },
+    {
+      "slot": 131,
+      "reading": "modern arts of making the wine fine",
+      "status": "Preserve historical authorial perspective; not a current historical assertion."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-4",
+        "destination": "Gen.40.1-Gen.40.4"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 5-19",
+        "destination": "Gen.40.5-Gen.40.19"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 20-22",
+        "destination": "Gen.40.20-Gen.40.22"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 14, 15",
+        "destination": "Gen.40.14-Gen.40.15"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 23",
+        "destination": "Gen.40.23"
+      },
+      {
+        "slot": 34,
+        "label": "v. 4",
+        "destination": "Gen.40.4"
+      },
+      {
+        "slot": 101,
+        "label": "Job xxxiii. 15",
+        "destination": "Job.33.15"
+      },
+      {
+        "slot": 104,
+        "label": "v. 6",
+        "destination": "Gen.40.6"
+      },
+      {
+        "slot": 110,
+        "label": "v. 7",
+        "destination": "Gen.40.7"
+      },
+      {
+        "slot": 112,
+        "label": "Eccl. iv. 1",
+        "destination": "Eccl.4.1"
+      },
+      {
+        "slot": 119,
+        "label": "v. 8",
+        "destination": "Gen.40.8"
+      },
+      {
+        "slot": 122,
+        "label": "Job xxxiii. 23, 24",
+        "destination": "Job.33.23-Job.33.24"
+      },
+      {
+        "slot": 126,
+        "label": "Isa. xlvi. 10",
+        "destination": "Isa.46.10"
+      },
+      {
+        "slot": 128,
+        "label": "ch. ii. 30",
+        "destination": "Dan.2.30"
+      },
+      {
+        "slot": 130,
+        "label": "v. 12, 13",
+        "destination": "Gen.40.12-Gen.40.13"
+      },
+      {
+        "slot": 132,
+        "label": "v. 18, 19",
+        "destination": "Gen.40.18-Gen.40.19"
+      },
+      {
+        "slot": 135,
+        "label": "v. 14, 15",
+        "destination": "Gen.40.14-Gen.40.15"
+      },
+      {
+        "slot": 139,
+        "label": "v. 15",
+        "destination": "Gen.40.15"
+      },
+      {
+        "slot": 160,
+        "label": "Hos. vii. 5",
+        "destination": "Hos.7.5"
+      },
+      {
+        "slot": 162,
+        "label": "Mark vi. 21",
+        "destination": "Mark.6.21"
+      },
+      {
+        "slot": 166,
+        "label": "1 Kings xxi. 9",
+        "destination": "1Kgs.21.9"
+      },
+      {
+        "slot": 172,
+        "label": "Dan. v. 19",
+        "destination": "Dan.5.19"
+      },
+      {
+        "slot": 177,
+        "label": "v. 23",
+        "destination": "Gen.40.23"
+      },
+      {
+        "slot": 180,
+        "label": "Amos vi. 6",
+        "destination": "Amos.6.6"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 31,
+        "destination": "Ps.130.3"
+      },
+      {
+        "slot": 35,
+        "destination": "Mark.6.17-29"
+      },
+      {
+        "slot": 107,
+        "destination": "Exod.14.25"
+      },
+      {
+        "slot": 114,
+        "destination": "Ps.42.5"
+      },
+      {
+        "slot": 133,
+        "destination": "Acts.8.21"
+      },
+      {
+        "slot": 163,
+        "destination": "Eccl.7.1"
+      },
+      {
+        "slot": 171,
+        "destination": "Num.32.23"
+      },
+      {
+        "slot": 181,
+        "destination": "Isa.2.22"
+      },
+      {
+        "slot": 182,
+        "destination": "Luke.23.39-43"
+      },
+      {
+        "slot": 185,
+        "destination": "Luke.23.42"
+      },
+      {
+        "slot": 186,
+        "destination": "Deut.32.6"
+      }
+    ],
+    "action": "Preserve all explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 186,
+    "whole_chapter_reference_anchors_and_destinations": 24,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 25 blocks; 8 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
