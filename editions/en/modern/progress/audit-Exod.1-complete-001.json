@@ -1,0 +1,468 @@
+{
+  "schema": 1,
+  "cohort": "recovery-005",
+  "chapter": "Exod.1",
+  "scope": "Entire Exodus 1 including book introduction",
+  "reviewed_slot_range": [
+    1,
+    262
+  ],
+  "source_words_whitespace_count": 3934,
+  "source_blob": "5d76a0a0aee07fd45d21d3f610759c2d84f9ad46",
+  "previous_modern_blob": "4650dd5d77ea2187d208de41682fbac6b0eb4a79",
+  "modern_blob": "f3af93e2ee87fc8e62d4e3e2e61a015949f20158",
+  "previous_preview_blob": "7b3804c6ebe991adee4d4659ebc3228c604b255e",
+  "preview_blob": "62204e22bf4052f4dbccaf30a222a7f18ac5f040",
+  "method": "Contiguous paired comparison including Exodus book title and introduction, historical narrative, covenant promises, oppression, midwives and pious disobedience; preserve Henry's theological reasoning, chronology and expressly qualified historical conjectures.",
+  "changes": [
+    {
+      "slot": 91,
+      "before": "the deliverance of his descendants from Egypt",
+      "after": "the deliverance of his seed from Egypt",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 113,
+      "before": "a house of slavery to Israel",
+      "after": "a house of bondage to Israel",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 147,
+      "before": "God's purposes will stand",
+      "after": "God's counsels will stand",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 162,
+      "before": "to move us with the condition of God's people",
+      "after": "to move us with compassion for the condition of God's people",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 211,
+      "before": "the offspring of the serpent against the offspring of the woman",
+      "after": "the seed of the serpent against the seed of the woman",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 225,
+      "before": "that many of them did",
+      "after": " that many of them did",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 244,
+      "before": "God will be indebted to no one for any kindness shown to his people",
+      "after": "God will not fail to repay anyone for any kindness shown to his people",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 245,
+      "before": "he made households for them",
+      "after": "he established households for them",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 249,
+      "before": "God made households for them",
+      "after": "God established households for them",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    },
+    {
+      "slot": 251,
+      "before": "he made households for them",
+      "after": "he established households for them",
+      "reason": "Contextual comparison: preserve biblical allusions, covenant terminology, grammatical spacing and Henry's meaning."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 70,
+      "reading": "according to the number of the children of Israel",
+      "status": "Preserve source's biblical reading without harmonization to other textual traditions."
+    },
+    {
+      "slot": 91,
+      "reading": "430 years divided into two periods of 215 years",
+      "status": "Preserve author's chronology."
+    },
+    {
+      "slot": 227,
+      "reading": "midwives were Egyptians",
+      "status": "Retain author's conjecture and Lightfoot's separately attributed proposal in slot 252."
+    },
+    {
+      "slot": 237,
+      "reading": "God's gracious promise furnished them with",
+      "status": "Possibly a transcription issue (providence would fit the argument); no classic textual emendation without corroborating witness."
+    },
+    {
+      "slot": 239,
+      "reading": "quick and easy labour",
+      "status": "Retain explicit authorial conjecture; no editorial medical or historical endorsement."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 6,
+        "label": "Isa. xliii. 21",
+        "destination": "Isa.43.21"
+      },
+      {
+        "slot": 24,
+        "label": "ch. i.-xix.",
+        "destination": "Exod.1.1-Exod.19.25"
+      },
+      {
+        "slot": 26,
+        "label": "ch. xx.-xl.",
+        "destination": "Exod.20.1-Exod.40.38"
+      },
+      {
+        "slot": 30,
+        "label": "John v. 46",
+        "destination": "John.5.46"
+      },
+      {
+        "slot": 33,
+        "label": "ver. 1-7",
+        "destination": "Exod.1.1-Exod.1.7"
+      },
+      {
+        "slot": 35,
+        "label": "ver. 8-14",
+        "destination": "Exod.1.8-Exod.1.14"
+      },
+      {
+        "slot": 37,
+        "label": "ver. 15-22",
+        "destination": "Exod.1.15-Exod.1.22"
+      },
+      {
+        "slot": 61,
+        "label": "Acts vii. 8",
+        "destination": "Acts.7.8"
+      },
+      {
+        "slot": 65,
+        "label": "v. 5",
+        "destination": "Exod.1.5"
+      },
+      {
+        "slot": 67,
+        "label": "Gen. xlvi. 27",
+        "destination": "Gen.46.27"
+      },
+      {
+        "slot": 69,
+        "label": "Gen. x.",
+        "destination": "Gen.10.1-Gen.10.32"
+      },
+      {
+        "slot": 72,
+        "label": "Deut. xxxii. 8",
+        "destination": "Deut.32.8"
+      },
+      {
+        "slot": 74,
+        "label": "Job viii. 7",
+        "destination": "Job.8.7"
+      },
+      {
+        "slot": 76,
+        "label": "v. 6",
+        "destination": "Exod.1.6"
+      },
+      {
+        "slot": 80,
+        "label": "v. 7",
+        "destination": "Exod.1.7"
+      },
+      {
+        "slot": 90,
+        "label": "John xii. 24",
+        "destination": "John.12.24"
+      },
+      {
+        "slot": 93,
+        "label": "Hab. ii. 3",
+        "destination": "Hab.2.3"
+      },
+      {
+        "slot": 122,
+        "label": "v. 8",
+        "destination": "Exod.1.8"
+      },
+      {
+        "slot": 124,
+        "label": "Eccl. ix. 5",
+        "destination": "Eccl.9.5"
+      },
+      {
+        "slot": 126,
+        "label": "15",
+        "destination": "Eccl.9.15"
+      },
+      {
+        "slot": 128,
+        "label": "Heb. vi. 10",
+        "destination": "Heb.6.10"
+      },
+      {
+        "slot": 130,
+        "label": "Rev. xiv. 13",
+        "destination": "Rev.14.13"
+      },
+      {
+        "slot": 133,
+        "label": "ch. v. 2",
+        "destination": "Exod.5.2"
+      },
+      {
+        "slot": 135,
+        "label": "1 John iv. 20",
+        "destination": "1John.4.20"
+      },
+      {
+        "slot": 138,
+        "label": "v. 9, 10",
+        "destination": "Exod.1.9-Exod.1.10"
+      },
+      {
+        "slot": 142,
+        "label": "Ezra iv. 12,",
+        "destination": "Ezra.4.12"
+      },
+      {
+        "slot": 144,
+        "label": "Esth. iii. 8",
+        "destination": "Esth.3.8"
+      },
+      {
+        "slot": 151,
+        "label": "v. 11",
+        "destination": "Exod.1.11"
+      },
+      {
+        "slot": 153,
+        "label": "13",
+        "destination": "Exod.1.13"
+      },
+      {
+        "slot": 155,
+        "label": "14",
+        "destination": "Exod.1.14"
+      },
+      {
+        "slot": 169,
+        "label": "Josh. xxiv. 14",
+        "destination": "Josh.24.14"
+      },
+      {
+        "slot": 171,
+        "label": "Ezek. xx. 8",
+        "destination": "Ezek.20.8"
+      },
+      {
+        "slot": 175,
+        "label": "v. 12",
+        "destination": "Exod.1.12"
+      },
+      {
+        "slot": 181,
+        "label": "Ps. ii. 1",
+        "destination": "Ps.2.1"
+      },
+      {
+        "slot": 210,
+        "label": "Rom. iii. 15, 16",
+        "destination": "Rom.3.15-Rom.3.16"
+      },
+      {
+        "slot": 212,
+        "label": "Rev. xvii. 6",
+        "destination": "Rev.17.6"
+      },
+      {
+        "slot": 215,
+        "label": "Rev. xii. 3, 4",
+        "destination": "Rev.12.3-Rev.12.4"
+      },
+      {
+        "slot": 218,
+        "label": "v. 15, 16",
+        "destination": "Exod.1.15-Exod.1.16"
+      },
+      {
+        "slot": 222,
+        "label": "Job iii. 11",
+        "destination": "Job.3.11"
+      },
+      {
+        "slot": 224,
+        "label": "ch. ii. 5, 6",
+        "destination": "Exod.2.5-Exod.2.6"
+      },
+      {
+        "slot": 228,
+        "label": "v. 17",
+        "destination": "Exod.1.17"
+      },
+      {
+        "slot": 232,
+        "label": "Acts iv. 19",
+        "destination": "Acts.4.19"
+      },
+      {
+        "slot": 234,
+        "label": "v. 29",
+        "destination": "Acts.5.29"
+      },
+      {
+        "slot": 236,
+        "label": "v. 18",
+        "destination": "Exod.1.18"
+      },
+      {
+        "slot": 238,
+        "label": "v. 19",
+        "destination": "Exod.1.19"
+      },
+      {
+        "slot": 243,
+        "label": "v. 20",
+        "destination": "Exod.1.20"
+      },
+      {
+        "slot": 247,
+        "label": "v. 21",
+        "destination": "Exod.1.21"
+      },
+      {
+        "slot": 254,
+        "label": "v. 22",
+        "destination": "Exod.1.22"
+      },
+      {
+        "slot": 257,
+        "label": "Dan. vii. 25",
+        "destination": "Dan.7.25"
+      },
+      {
+        "slot": 261,
+        "label": "Ps. ii. 4",
+        "destination": "Ps.2.4"
+      }
+    ],
+    "existing_destinations_and_anchors_preserved": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 5,
+        "destination": "Josh.1.1"
+      },
+      {
+        "slot": 23,
+        "destination": "Eccl.3.2"
+      },
+      {
+        "slot": 27,
+        "destination": "Matt.12.42"
+      },
+      {
+        "slot": 79,
+        "destination": "Eccl.1.4"
+      },
+      {
+        "slot": 91,
+        "destination": "Gen.12.2"
+      },
+      {
+        "slot": 91,
+        "destination": "Exod.12.40"
+      },
+      {
+        "slot": 114,
+        "destination": "Gen.5.29"
+      },
+      {
+        "slot": 115,
+        "destination": "Isa.2.22"
+      },
+      {
+        "slot": 116,
+        "destination": "Ps.132.14"
+      },
+      {
+        "slot": 140,
+        "destination": "Ezra.4.15"
+      },
+      {
+        "slot": 147,
+        "destination": "Prov.19.21"
+      },
+      {
+        "slot": 149,
+        "destination": "2Tim.3.9"
+      },
+      {
+        "slot": 168,
+        "destination": "Ps.83.4"
+      },
+      {
+        "slot": 173,
+        "destination": "Ps.118.23"
+      },
+      {
+        "slot": 211,
+        "destination": "Gen.3.15"
+      },
+      {
+        "slot": 213,
+        "destination": "Matt.2.16"
+      },
+      {
+        "slot": 216,
+        "destination": "John.19.4"
+      },
+      {
+        "slot": 216,
+        "destination": "Luke.12.4"
+      },
+      {
+        "slot": 235,
+        "destination": "Prov.29.25"
+      },
+      {
+        "slot": 239,
+        "destination": "Exod.8.19"
+      },
+      {
+        "slot": 241,
+        "destination": "Ps.46.1"
+      },
+      {
+        "slot": 241,
+        "destination": "Ps.21.3"
+      },
+      {
+        "slot": 244,
+        "destination": "Matt.25.40"
+      }
+    ],
+    "action": "Preserve explicit anchors; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton": true,
+    "nonempty_slots": 262,
+    "whole_chapter_reference_anchors_and_destinations": 50,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 36 blocks; 9 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}

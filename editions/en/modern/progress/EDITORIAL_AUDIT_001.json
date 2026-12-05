@@ -235,37 +235,37 @@
     "Re-run repository validation and restore contextual review and reference audit evidence. Independent review remains outstanding."
   ],
   "next": {
-    "chapter": "Exod.1",
+    "chapter": "Exod.2",
     "slot": 1,
     "phase": "contextual review",
-    "note": "Continue recovery cohort 005; Genesis contextual comparison through chapter 50 is complete except cohort 001's outstanding recovery."
+    "note": "Last complete chapter of recovery cohort 005."
   },
   "publication": false,
   "recovery_checkpoint": {
-    "chapter": "Gen.50",
-    "reviewed_scope": "Entire Genesis 50",
+    "chapter": "Exod.1",
+    "reviewed_scope": "Entire Exodus 1 including book introduction",
     "reviewed_slot_range": [
       1,
-      212
+      262
     ],
-    "source_words_whitespace_count": 3858,
+    "source_words_whitespace_count": 3934,
     "modern_corrections": 10,
     "classic_corrections": 0,
-    "references_contextually_checked": 38,
-    "whole_chapter_slots": 212,
-    "whole_chapter_reference_occurrences": 38,
-    "source_blob": "8f80112a2451c66ecf171fdf5cf1019e2c95858e",
-    "target_blob": "eab6a7e1be3257c25a5f4520a07fa983cf8e82b4",
-    "preview_blob": "2f298aca4746a013535c1f0cca286531edfc1d01",
+    "references_contextually_checked": 50,
+    "whole_chapter_slots": 262,
+    "whole_chapter_reference_occurrences": 50,
+    "source_blob": "5d76a0a0aee07fd45d21d3f610759c2d84f9ad46",
+    "target_blob": "f3af93e2ee87fc8e62d4e3e2e61a015949f20158",
+    "preview_blob": "62204e22bf4052f4dbccaf30a222a7f18ac5f040",
     "audit_receipts": [
-      "editions/en/modern/progress/audit-Gen.50-complete-001.json"
+      "editions/en/modern/progress/audit-Exod.1-complete-001.json"
     ],
     "status": "contextual comparison complete; independent acceptance pending",
     "next": {
-      "chapter": "Exod.1",
+      "chapter": "Exod.2",
       "slot": 1,
       "phase": "contextual review",
-      "note": "Continue recovery cohort 005; Genesis contextual comparison through chapter 50 is complete except cohort 001's outstanding recovery."
+      "note": "Last complete chapter of recovery cohort 005."
     }
   },
   "active_recovery_cohort": "recovery-005"
