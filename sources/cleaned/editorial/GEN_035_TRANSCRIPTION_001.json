@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Gen.35",
+  "source_blob": "108e478c63ef9d54d0af82598b52d54fe4cd1fd1",
+  "repaired_blob": "4118522535d77637a0319e83a7b0243926daac8e",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 312,
+      "label": "ch. xxvii. 2",
+      "before": "Gen.27.22",
+      "after": "Gen.27.2",
+      "reason": "Match source's explicit anchor and Isaac's reference to his age."
+    }
+  ],
+  "verification": "Anchor/destination inconsistency; no textual change.",
+  "publication": false
+}

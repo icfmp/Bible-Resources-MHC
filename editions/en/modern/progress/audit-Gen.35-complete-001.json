@@ -1,0 +1,494 @@
+{
+  "schema": 1,
+  "cohort": "recovery-004",
+  "chapter": "Gen.35",
+  "scope": "Entire Genesis 35",
+  "reviewed_slot_range": [
+    1,
+    317
+  ],
+  "source_words_whitespace_count": 4543,
+  "source_blob": "4118522535d77637a0319e83a7b0243926daac8e",
+  "previous_modern_blob": "6585c322923dd558ca0dd3532611d205363db3a1",
+  "modern_blob": "d6cddaf684df428447bb8fe03d6d884e07a51d7a",
+  "previous_preview_blob": "13be39b78fc1eb1e6e0d7501e9fd9ed8536c6b66",
+  "preview_blob": "cd21d543f9e52a16ceae1d4860831433afde1509",
+  "method": "Contiguous paired comparison of vows, purification, communion at Bethel, covenant, funerals and Reuben's sin. Preserve historical interpretations as such, including Lightfoot's baptism hypothesis and cited Jewish explanations.",
+  "changes": [
+    {
+      "slot": 143,
+      "before": "your descendants after you",
+      "after": "your seed after you",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 176,
+      "before": "Long-serving members of a household",
+      "after": "Long-serving servants in a household",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 179,
+      "before": "acknowledging his altar, answering to the name",
+      "after": "to acknowledge his altar, to answer to the name",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 183,
+      "before": "and comforting him in his sorrow",
+      "after": "and to comfort him in his sorrow",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 201,
+      "before": "Jacob and his descendants as their inheritance",
+      "after": "Jacob and his seed as their inheritance",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 201,
+      "before": "Christ is the promised offspring",
+      "after": "Christ is the promised seed",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 201,
+      "before": "the crowning stone",
+      "after": "the capstone",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 248,
+      "before": "in being conceived, born, and nursed",
+      "after": "during pregnancy, birth, and nursing",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 278,
+      "before": "had lived as strangers",
+      "after": "had sojourned",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    },
+    {
+      "slot": 287,
+      "before": "he lived in the promised land as in a foreign country",
+      "after": "he sojourned in the promised land as in a foreign country",
+      "reason": "Contextual modernization preserving covenant vocabulary, historical authorial meaning and syntactic coherence"
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/GEN_035_TRANSCRIPTION_001.json",
+      "slot": 312
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 92,
+      "reading": "Lightfoot's baptism hypothesis",
+      "status": "Preserve explicit attribution and conjectural character."
+    },
+    {
+      "slot": 250,
+      "reading": "Jewish writers' explanation of deaths",
+      "status": "Preserve explicit attribution, not an editorial assertion."
+    },
+    {
+      "slot": 299,
+      "reading": "perhaps Bilhah was the greater criminal",
+      "status": "Retain author's qualified conjecture; no editorial endorsement."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Gen.35.1-Gen.35.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6, 7",
+        "destination": "Gen.35.6-Gen.35.7"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 9-13",
+        "destination": "Gen.35.9-Gen.35.13"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 14, 15",
+        "destination": "Gen.35.14-Gen.35.15"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 8",
+        "destination": "Gen.35.8"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 16-20",
+        "destination": "Gen.35.16-Gen.35.20"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 27-29",
+        "destination": "Gen.35.27-Gen.35.29"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 22",
+        "destination": "Gen.35.22"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 23-26",
+        "destination": "Gen.35.23-Gen.35.26"
+      },
+      {
+        "slot": 48,
+        "label": "v. 1",
+        "destination": "Gen.35.1"
+      },
+      {
+        "slot": 51,
+        "label": "ch. xxviii. 22",
+        "destination": "Gen.28.22"
+      },
+      {
+        "slot": 55,
+        "label": "ch. xxxiii. 19, 20",
+        "destination": "Gen.33.19-Gen.33.20"
+      },
+      {
+        "slot": 57,
+        "label": "ch. xxxiv.",
+        "destination": "Gen.34.1-Gen.34.31"
+      },
+      {
+        "slot": 61,
+        "label": "Eccles. v. 4",
+        "destination": "Eccl.5.4"
+      },
+      {
+        "slot": 63,
+        "label": "Ps. xxvii. 4",
+        "destination": "Ps.27.4"
+      },
+      {
+        "slot": 67,
+        "label": "Ps. lxvi. 13, 14",
+        "destination": "Ps.66.13-Ps.66.14"
+      },
+      {
+        "slot": 70,
+        "label": "v. 2, 3",
+        "destination": "Gen.35.2-Gen.35.3"
+      },
+      {
+        "slot": 75,
+        "label": "Isa. i. 16-18",
+        "destination": "Isa.1.16-Isa.1.18"
+      },
+      {
+        "slot": 77,
+        "label": "Josh. xxiv. 15",
+        "destination": "Josh.24.15"
+      },
+      {
+        "slot": 79,
+        "label": "ch. xviii. 19",
+        "destination": "Gen.18.19"
+      },
+      {
+        "slot": 93,
+        "label": "v. 3",
+        "destination": "Gen.35.3"
+      },
+      {
+        "slot": 96,
+        "label": "v. 4",
+        "destination": "Gen.35.4"
+      },
+      {
+        "slot": 100,
+        "label": "Hos. xiv. 8",
+        "destination": "Hos.14.8"
+      },
+      {
+        "slot": 103,
+        "label": "Isa. xxx. 22",
+        "destination": "Isa.30.22"
+      },
+      {
+        "slot": 106,
+        "label": "Isa. ii. 20",
+        "destination": "Isa.2.20"
+      },
+      {
+        "slot": 109,
+        "label": "v. 5",
+        "destination": "Gen.35.5"
+      },
+      {
+        "slot": 113,
+        "label": "Exod. xxxiv. 24",
+        "destination": "Exod.34.24"
+      },
+      {
+        "slot": 152,
+        "label": "v. 7",
+        "destination": "Gen.35.7"
+      },
+      {
+        "slot": 171,
+        "label": "v. 8",
+        "destination": "Gen.35.8"
+      },
+      {
+        "slot": 173,
+        "label": "ch. xxiv. 59",
+        "destination": "Gen.24.59"
+      },
+      {
+        "slot": 178,
+        "label": "v. 9",
+        "destination": "Gen.35.9"
+      },
+      {
+        "slot": 182,
+        "label": "v. 7",
+        "destination": "Gen.35.7"
+      },
+      {
+        "slot": 184,
+        "label": "v. 8",
+        "destination": "Gen.35.8"
+      },
+      {
+        "slot": 186,
+        "label": "v. 10",
+        "destination": "Gen.35.10"
+      },
+      {
+        "slot": 188,
+        "label": "ch. xxxii. 28",
+        "destination": "Gen.32.28"
+      },
+      {
+        "slot": 194,
+        "label": "v. 11",
+        "destination": "Gen.35.11"
+      },
+      {
+        "slot": 200,
+        "label": "v. 12",
+        "destination": "Gen.35.12"
+      },
+      {
+        "slot": 204,
+        "label": "v. 13",
+        "destination": "Gen.35.13"
+      },
+      {
+        "slot": 207,
+        "label": "v. 14",
+        "destination": "Gen.35.14"
+      },
+      {
+        "slot": 211,
+        "label": "v. 15",
+        "destination": "Gen.35.15"
+      },
+      {
+        "slot": 235,
+        "label": "ch. iii. 16",
+        "destination": "Gen.3.16"
+      },
+      {
+        "slot": 237,
+        "label": "v. 17",
+        "destination": "Gen.35.17"
+      },
+      {
+        "slot": 251,
+        "label": "1 Sam. x. 2",
+        "destination": "1Sam.10.2"
+      },
+      {
+        "slot": 253,
+        "label": "v. 14",
+        "destination": "Gen.35.14"
+      },
+      {
+        "slot": 255,
+        "label": "Hos. xii. 4",
+        "destination": "Hos.12.4"
+      },
+      {
+        "slot": 286,
+        "label": "v. 21",
+        "destination": "Gen.35.21"
+      },
+      {
+        "slot": 290,
+        "label": "v. 21, 22",
+        "destination": "Gen.35.21-Gen.35.22"
+      },
+      {
+        "slot": 292,
+        "label": "v. 22",
+        "destination": "Gen.35.22"
+      },
+      {
+        "slot": 294,
+        "label": "1 Cor v. 1",
+        "destination": "1Cor.5.1"
+      },
+      {
+        "slot": 300,
+        "label": "ch. xlix. 4",
+        "destination": "Gen.49.4"
+      },
+      {
+        "slot": 304,
+        "label": "Rev. vii. 4",
+        "destination": "Rev.7.4"
+      },
+      {
+        "slot": 306,
+        "label": "xxi. 12",
+        "destination": "Rev.21.12"
+      },
+      {
+        "slot": 310,
+        "label": "v. 27",
+        "destination": "Gen.35.27"
+      },
+      {
+        "slot": 312,
+        "label": "ch. xxvii. 2",
+        "destination": "Gen.27.22"
+      },
+      {
+        "slot": 314,
+        "label": "v. 29",
+        "destination": "Gen.35.29"
+      },
+      {
+        "slot": 316,
+        "label": "ch. xxvii. 41",
+        "destination": "Gen.27.41"
+      }
+    ],
+    "reference_repairs": [
+      {
+        "slot": 312,
+        "label": "ch. xxvii. 2",
+        "before": "Gen.27.22",
+        "after": "Gen.27.2",
+        "reason": "Match source's explicit anchor and Isaac's reference to his age."
+      }
+    ],
+    "existing_destinations_and_anchors_preserved_except_documented_repair": true,
+    "unlinked_quotation_candidates": [
+      {
+        "slot": 50,
+        "destination": "Gen.28.21-22"
+      },
+      {
+        "slot": 52,
+        "destination": "Gen.28.20"
+      },
+      {
+        "slot": 54,
+        "destination": "Gen.32.28"
+      },
+      {
+        "slot": 112,
+        "destination": "2Chr.15.2"
+      },
+      {
+        "slot": 112,
+        "destination": "Rom.8.31"
+      },
+      {
+        "slot": 154,
+        "destination": "Gen.28.22"
+      },
+      {
+        "slot": 176,
+        "destination": "Ps.2.11"
+      },
+      {
+        "slot": 205,
+        "destination": "1Thess.4.17"
+      },
+      {
+        "slot": 209,
+        "destination": "Gen.28.22"
+      },
+      {
+        "slot": 216,
+        "destination": "1Kgs.12.29"
+      },
+      {
+        "slot": 239,
+        "destination": "Gen.30.24"
+      },
+      {
+        "slot": 242,
+        "destination": "1Tim.2.15"
+      },
+      {
+        "slot": 243,
+        "destination": "Gen.30.1"
+      },
+      {
+        "slot": 250,
+        "destination": "Eccl.11.3"
+      },
+      {
+        "slot": 250,
+        "destination": "2Cor.12.7"
+      },
+      {
+        "slot": 250,
+        "destination": "Job.33.14"
+      },
+      {
+        "slot": 287,
+        "destination": "Heb.11.9"
+      },
+      {
+        "slot": 291,
+        "destination": "Prov.16.32"
+      },
+      {
+        "slot": 303,
+        "destination": "Eccl.10.20"
+      },
+      {
+        "slot": 308,
+        "destination": "Gen.31.30"
+      },
+      {
+        "slot": 313,
+        "destination": "2Kgs.20.1"
+      }
+    ],
+    "action": "Preserve all reference occurrences; correct mismatched destination; candidate allusions separately recorded."
+  },
+  "checks": {
+    "whole_chapter_exact_skeleton_after_documented_reference_repair": true,
+    "nonempty_slots": 317,
+    "whole_chapter_reference_anchors_and_destinations": 56,
+    "preview_reference_destinations_match": true,
+    "preview_update": "Exact 40 blocks; 10 headings retained. Renderer not executed.",
+    "independent_review": false,
+    "direct_facsimile_inspection": false,
+    "repository_python_suite": false
+  },
+  "publication": false
+}
