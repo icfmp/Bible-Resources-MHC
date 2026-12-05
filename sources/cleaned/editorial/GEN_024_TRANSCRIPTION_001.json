@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "chapter": "Gen.24",
+  "source_blob": "7b9ad50337d40b27c1f35109c205488769cadd10",
+  "repaired_blob": "d3132b1050678e11d6edb858dbf2be7524d76855",
+  "repairs": [
+    {
+      "slot": 216,
+      "before": "what his mind it",
+      "after": "what his mind is",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/166"
+      ],
+      "reason": "Historical transcription confirms verb."
+    },
+    {
+      "slot": 427,
+      "before": "general promises of particular cases",
+      "after": "general promises to particular cases",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/168"
+      ],
+      "reason": "Historical transcription confirms preposition."
+    },
+    {
+      "slot": 438,
+      "before": "to whom thought are word",
+      "after": "to whom thoughts are words",
+      "witnesses": [
+        "https://en.wikisource.org/wiki/Page:An_Exposition_of_the_Old_and_New_Testament_(1828)_vol_1.djvu/168"
+      ],
+      "reason": "Historical transcription confirms plural forms."
+    }
+  ],
+  "verification": "Search-indexed historical page transcriptions, not directly inspected facsimile; exact-edition collation remains pending.",
+  "publication": false
+}
