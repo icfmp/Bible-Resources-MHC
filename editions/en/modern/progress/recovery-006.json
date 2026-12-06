@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "edition": "en/modern",
+  "status": "partial contextual comparison; independent acceptance pending",
+  "base_audit_commit": "260d8aef39b7fd18e8c8853c772d7fb063e5b57f",
+  "planned_scope": {
+    "start": "Exod.3",
+    "end": "Exod.15",
+    "chapters": 13,
+    "source_words": 59576,
+    "word_count_basis": "Pinned operational source words; scope carried forward from recovery-005 closure; full cache inventory not yet re-fetched."
+  },
+  "contextually_reviewed_chapters": [
+    {
+      "chapter": "Exod.3",
+      "pinned_operational_words": 5408,
+      "slots": 308,
+      "references": 62,
+      "modern_corrections": 9,
+      "classic_corrections": 0,
+      "source_blob": "48e9f9aac19a03ef490f18f02915fca307fde581",
+      "target_blob": "9a19873ffaee8419ca11459e3ce2d7354bdbfeed",
+      "preview_blob": "0ed6f13fa304508bb83c0941422e4a2e6ed6388b",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.3-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    }
+  ],
+  "completed_chapters": [],
+  "next": {
+    "chapter": "Exod.4",
+    "slot": 1
+  },
+  "publication": false
+}
