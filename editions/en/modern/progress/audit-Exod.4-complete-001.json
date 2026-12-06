@@ -1,0 +1,546 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "chapter": "Exod.4",
+  "scope": "Entire Exodus 4",
+  "reviewed_slot_range": [
+    1,
+    380
+  ],
+  "pinned_operational_words": 5378,
+  "source_words_whitespace_count": 5476,
+  "source_blob": "a00a5af53e724f52b1bde1d27fe05d6d5339c8a5",
+  "previous_modern_blob": "8e5b51fcfa956b5eb887f4dde7cbec96de937a68",
+  "modern_blob": "ae08d7fac820176aa44e7d3a34deef16e77cff5d",
+  "previous_preview_blob": "0426446fb206f5b8b025a274731ffbf6385bc890",
+  "preview_blob": "a1cc261035f8c341ee4ce572071d022555e3a165",
+  "method": "Same-editor comparison of all paired slots in context and existing explicit links; local in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 34,
+      "before": "Moses' objections answered",
+      "after": "Moses' objections overruled",
+      "reason": "Preserve the force of overruled."
+    },
+    {
+      "slot": 56,
+      "before": "He did so, and when he pulled it out, look,",
+      "after": "He put his hand inside his garment again, and when he pulled it out of his garment, look,",
+      "reason": "Restore repeated action and location in the biblical quotation."
+    },
+    {
+      "slot": 68,
+      "before": "humble distrust of himself",
+      "after": "humble lack of confidence in himself",
+      "reason": "Distinguish humility from unbelieving distrust in the contrast."
+    },
+    {
+      "slot": 101,
+      "before": "The miracle was directly intended to convince",
+      "after": "The miracle was directly suited to convince",
+      "reason": "Preserve tendency rather than asserting an additional intention."
+    },
+    {
+      "slot": 165,
+      "before": "When this plea had been answered",
+      "after": "When this plea had been overruled",
+      "reason": "Preserve the rejection of the plea."
+    },
+    {
+      "slot": 168,
+      "before": "Consider how God graciously answers all his excuses.",
+      "after": "Consider how God graciously condescends to answer all his excuses.",
+      "reason": "Retain the author's emphasis on divine condescension."
+    },
+    {
+      "slot": 204,
+      "before": "Is there any affliction of this kind that the Lord has not brought about?",
+      "after": "Is there any calamity of this kind that the Lord has not brought about?",
+      "reason": "Retain the biblical echo of evil as calamity without moral reinterpretation."
+    },
+    {
+      "slot": 208,
+      "before": "gain honor for himself through them",
+      "after": "gain honor for himself over them",
+      "reason": "Preserve judgment and triumph over the Egyptians, not mere instrumentality."
+    },
+    {
+      "slot": 227,
+      "before": "every word may be established by their testimony",
+      "after": "every word may be established out of their mouths",
+      "reason": "Preserve the biblical quotation echo."
+    },
+    {
+      "slot": 236,
+      "before": "his symbol of authority",
+      "after": "his staff of authority",
+      "reason": "Preserve the staff metaphor, not only its symbolic significance."
+    },
+    {
+      "slot": 229,
+      "before": "completely suited to this mission",
+      "after": "completely suited to this embassy",
+      "reason": "Preserve the diplomatic metaphor."
+    },
+    {
+      "slot": 301,
+      "before": "With the stubborn he will contend.",
+      "after": "With the perverse he will wrestle.",
+      "reason": "Retain the author's stronger biblical echo."
+    },
+    {
+      "slot": 356,
+      "before": "solemnly expressing the child's dedication to God",
+      "after": "solemnly expressing the child's betrothal to God",
+      "reason": "Retain the author's covenantal espousal metaphor."
+    },
+    {
+      "slot": 380,
+      "before": "their willing readiness to obey",
+      "after": "their cheerful readiness to obey",
+      "reason": "Preserve the joyful disposition of cheerful."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 198,
+      "issue": "Classic reads 'he make the'; modern reads 'He makes the'. Exact edition collation pending; classic unchanged."
+    },
+    {
+      "slot": 237,
+      "issue": "Classic heading 'Moses Returns in Egypt'; modern 'Moses returns to Egypt'. Possible transcription or historical usage; no classic change without witness."
+    },
+    {
+      "slots": [
+        68,
+        81,
+        97,
+        99,
+        101,
+        108,
+        111,
+        164,
+        204,
+        206,
+        227,
+        269,
+        272,
+        278,
+        288,
+        348,
+        355,
+        356,
+        359,
+        361
+      ],
+      "issue": "Retain authorial conjectures and historical/theological judgments including disability, circumcision and family relations, as attributed historical interpretation; separate presentation review pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1",
+        "destination": "Exod.4.1"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 2-5",
+        "destination": "Exod.4.2-Exod.4.5"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 6-8",
+        "destination": "Exod.4.6-Exod.4.8"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 9",
+        "destination": "Exod.4.9"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 10",
+        "destination": "Exod.4.10"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 13",
+        "destination": "Exod.4.13"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 11, 12",
+        "destination": "Exod.4.11-Exod.4.12"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 14-16",
+        "destination": "Exod.4.14-Exod.4.16"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 17",
+        "destination": "Exod.4.17"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 18",
+        "destination": "Exod.4.18"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 19",
+        "destination": "Exod.4.19"
+      },
+      {
+        "slot": 24,
+        "label": "21-23",
+        "destination": "Exod.4.21-Exod.4.23"
+      },
+      {
+        "slot": 26,
+        "label": "ver. 20",
+        "destination": "Exod.4.20"
+      },
+      {
+        "slot": 28,
+        "label": "ver. 24-26",
+        "destination": "Exod.4.24-Exod.4.26"
+      },
+      {
+        "slot": 30,
+        "label": "ver. 27, 28",
+        "destination": "Exod.4.27-Exod.4.28"
+      },
+      {
+        "slot": 32,
+        "label": "ver. 29-31",
+        "destination": "Exod.4.29-Exod.4.31"
+      },
+      {
+        "slot": 72,
+        "label": "v. 1",
+        "destination": "Exod.4.1"
+      },
+      {
+        "slot": 74,
+        "label": "ch. iii. 18",
+        "destination": "Exod.3.18"
+      },
+      {
+        "slot": 82,
+        "label": "v. 1",
+        "destination": "Exod.4.1"
+      },
+      {
+        "slot": 86,
+        "label": "v. 31",
+        "destination": "Exod.4.31"
+      },
+      {
+        "slot": 91,
+        "label": "John v. 36",
+        "destination": "John.5.36"
+      },
+      {
+        "slot": 93,
+        "label": "John iii. 2",
+        "destination": "John.3.2"
+      },
+      {
+        "slot": 96,
+        "label": "v. 2-4",
+        "destination": "Exod.4.2-Exod.4.4"
+      },
+      {
+        "slot": 100,
+        "label": "ch. i. 10",
+        "destination": "Exod.1.10"
+      },
+      {
+        "slot": 102,
+        "label": "v. 5",
+        "destination": "Exod.4.5"
+      },
+      {
+        "slot": 104,
+        "label": "1 Cor. xiv. 22",
+        "destination": "1Cor.14.22"
+      },
+      {
+        "slot": 107,
+        "label": "v. 6, 7",
+        "destination": "Exod.4.6-Exod.4.7"
+      },
+      {
+        "slot": 110,
+        "label": "Num. xii. 12",
+        "destination": "Num.12.12"
+      },
+      {
+        "slot": 113,
+        "label": "v. 9",
+        "destination": "Exod.4.9"
+      },
+      {
+        "slot": 115,
+        "label": "ch. iii. 18",
+        "destination": "Exod.3.18"
+      },
+      {
+        "slot": 155,
+        "label": "v. 10",
+        "destination": "Exod.4.10"
+      },
+      {
+        "slot": 159,
+        "label": "Acts vii. 22",
+        "destination": "Acts.7.22"
+      },
+      {
+        "slot": 161,
+        "label": "Deut. xxxii. 2",
+        "destination": "Deut.32.2"
+      },
+      {
+        "slot": 163,
+        "label": "2 Cor. x. 10",
+        "destination": "2Cor.10.10"
+      },
+      {
+        "slot": 166,
+        "label": "v. 13",
+        "destination": "Exod.4.13"
+      },
+      {
+        "slot": 171,
+        "label": "v. 14",
+        "destination": "Exod.4.14"
+      },
+      {
+        "slot": 174,
+        "label": "v. 11",
+        "destination": "Exod.4.11"
+      },
+      {
+        "slot": 178,
+        "label": "Ps. cxxiv. 8",
+        "destination": "Ps.124.8"
+      },
+      {
+        "slot": 182,
+        "label": "Luke xxi. 15",
+        "destination": "Luke.21.15"
+      },
+      {
+        "slot": 186,
+        "label": "Isa. l. 4",
+        "destination": "Isa.50.4"
+      },
+      {
+        "slot": 189,
+        "label": "Ps. xlv. 2",
+        "destination": "Ps.45.2"
+      },
+      {
+        "slot": 195,
+        "label": "Ps. xciv. 9",
+        "destination": "Ps.94.9"
+      },
+      {
+        "slot": 197,
+        "label": "Luke xxiv. 45",
+        "destination": "Luke.24.45"
+      },
+      {
+        "slot": 205,
+        "label": "John ix. 3",
+        "destination": "John.9.3"
+      },
+      {
+        "slot": 207,
+        "label": "Isa. vi. 9, 10",
+        "destination": "Isa.6.9-Isa.6.10"
+      },
+      {
+        "slot": 212,
+        "label": "ch. iii. 12",
+        "destination": "Exod.3.12"
+      },
+      {
+        "slot": 217,
+        "label": "Matt. x. 19",
+        "destination": "Matt.10.19"
+      },
+      {
+        "slot": 220,
+        "label": "v. 14",
+        "destination": "Exod.4.14"
+      },
+      {
+        "slot": 222,
+        "label": "v. 16",
+        "destination": "Exod.4.16"
+      },
+      {
+        "slot": 224,
+        "label": "Eccl. iv. 9",
+        "destination": "Eccl.4.9"
+      },
+      {
+        "slot": 226,
+        "label": "Rev. xi. 3",
+        "destination": "Rev.11.3"
+      },
+      {
+        "slot": 228,
+        "label": "1 Cor. xii. 21",
+        "destination": "1Cor.12.21"
+      },
+      {
+        "slot": 233,
+        "label": "v. 17",
+        "destination": "Exod.4.17"
+      },
+      {
+        "slot": 267,
+        "label": "v. 18",
+        "destination": "Exod.4.18"
+      },
+      {
+        "slot": 271,
+        "label": "v. 19",
+        "destination": "Exod.4.19"
+      },
+      {
+        "slot": 273,
+        "label": "Ps. cxlii. 3",
+        "destination": "Ps.142.3"
+      },
+      {
+        "slot": 275,
+        "label": "v. 21",
+        "destination": "Exod.4.21"
+      },
+      {
+        "slot": 279,
+        "label": "v. 22, 23",
+        "destination": "Exod.4.22-Exod.4.23"
+      },
+      {
+        "slot": 281,
+        "label": "v. 12",
+        "destination": "Exod.4.12"
+      },
+      {
+        "slot": 292,
+        "label": "Jer. ii. 14",
+        "destination": "Jer.2.14"
+      },
+      {
+        "slot": 298,
+        "label": "Mal. iii. 17",
+        "destination": "Mal.3.17"
+      },
+      {
+        "slot": 303,
+        "label": "v. 19",
+        "destination": "Exod.4.19"
+      },
+      {
+        "slot": 305,
+        "label": "v. 20",
+        "destination": "Exod.4.20"
+      },
+      {
+        "slot": 346,
+        "label": "v. 24-26",
+        "destination": "Exod.4.24-Exod.4.26"
+      },
+      {
+        "slot": 351,
+        "label": "1 Sam. ii. 29",
+        "destination": "1Sam.2.29"
+      },
+      {
+        "slot": 353,
+        "label": "Matt. x. 37",
+        "destination": "Matt.10.37"
+      },
+      {
+        "slot": 364,
+        "label": "v. 27, 28",
+        "destination": "Exod.4.27-Exod.4.28"
+      },
+      {
+        "slot": 370,
+        "label": "v. 28",
+        "destination": "Exod.4.28"
+      },
+      {
+        "slot": 373,
+        "label": "v. 29-31",
+        "destination": "Exod.4.29-Exod.4.31"
+      },
+      {
+        "slot": 377,
+        "label": "ch. iii. 18",
+        "destination": "Exod.3.18"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 227,
+        "reference": "Deut.19.15; Matt.18.16; Mark.6.7"
+      },
+      {
+        "slot": 278,
+        "reference": "Isa.49.4"
+      },
+      {
+        "slot": 288,
+        "reference": "Ezek.2.5"
+      },
+      {
+        "slot": 301,
+        "reference": "Ps.18.26; 2Sam.22.27"
+      },
+      {
+        "slot": 308,
+        "reference": "Acts.26.19"
+      },
+      {
+        "slot": 348,
+        "reference": "2Cor.6.14"
+      },
+      {
+        "slot": 355,
+        "reference": "1Cor.11.30"
+      },
+      {
+        "slot": 361,
+        "reference": "2Sam.6.20-2Sam.6.22"
+      },
+      {
+        "slot": 362,
+        "reference": "Matt.8.22"
+      },
+      {
+        "slot": 378,
+        "reference": "John.3.2"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
