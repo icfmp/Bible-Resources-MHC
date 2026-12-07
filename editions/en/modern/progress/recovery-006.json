@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "recovery-006",
   "edition": "en/modern",
-  "status": "partial contextual comparison; independent acceptance pending",
+  "status": "contextual comparison complete for all 13 chapters; independent acceptance pending",
   "base_audit_commit": "260d8aef39b7fd18e8c8853c772d7fb063e5b57f",
   "planned_scope": {
     "start": "Exod.3",
@@ -282,12 +282,34 @@
       "preview_blob": "810be5b8f489bfcd32adfb99b9f81b130879b7a9",
       "audit_receipt": "editions/en/modern/progress/audit-Exod.14-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.15",
+      "pinned_operational_words": 4644,
+      "slots": 399,
+      "references": 64,
+      "modern_corrections": 7,
+      "classic_corrections": 0,
+      "source_blob": "11324496bf761e20ae39dff2fb63aa53a7028f61",
+      "target_blob": "c6e9ca9d86852ae684e67d96545eed8eb34fb536",
+      "preview_blob": "f06960f97773c88eafb73840ad0908439dc18377",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.15-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "completed_chapters": [],
   "next": {
-    "chapter": "Exod.15",
-    "slot": 1
+    "chapter": "Exod.16",
+    "slot": 1,
+    "cohort": "recovery-007",
+    "condition": "Next contextual review cohort; recovery-006 independent acceptance and integration remain pending."
   },
-  "publication": false
+  "publication": false,
+  "totals": {
+    "words": 59576,
+    "slots": 4479,
+    "references": 771,
+    "modern": 115,
+    "classic": 6
+  }
 }
