@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "chapter": "Exod.6",
+  "scope": "Entire Exodus 6",
+  "reviewed_slot_range": [
+    1,
+    299
+  ],
+  "pinned_operational_words": 3190,
+  "source_words_whitespace_count": 3263,
+  "previous_source_blob": "7bb0627f0d60a89a39aa54b26db7353d1c21d2b9",
+  "source_blob": "16b56b2a10b45fdf236824756c331284b7276343",
+  "previous_modern_blob": "e4f2f18182939491c98bbf70b3305fb0b1b130b2",
+  "modern_blob": "4a1d7d2f38f690ecc9b62bcc945860c783fcda82",
+  "previous_preview_blob": "3b73ef8cbffa929c6c9330243ebde0c74cddf44a",
+  "preview_blob": "533349239d4a44030f31d4de0726445173272c70",
+  "method": "Same-editor contextual comparison of all paired slots and existing explicit links; local in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 11,
+      "before": "a very solemn charge",
+      "after": "a very strict charge",
+      "reason": "Retain the strictness of the commission rather than only its solemnity."
+    },
+    {
+      "slot": 69,
+      "before": "When human resources are exhausted, God has his opportunity to help and save.",
+      "after": "When people are in dire straits, it is God's opportunity to help and save.",
+      "reason": "Preserve human extremity without limiting it to exhaustion of resources."
+    },
+    {
+      "slot": 109,
+      "before": "Here is assurance upon assurance",
+      "after": "Here is line upon line of assurance",
+      "reason": "Preserve the biblical phrase line upon line."
+    },
+    {
+      "slot": 126,
+      "before": "our chief purpose too",
+      "after": "our chief end too",
+      "reason": "Retain the theological expression chief end."
+    },
+    {
+      "slot": 167,
+      "before": "The stubbornness and unwillingness to be led",
+      "after": "The stubbornness and resistance to guidance",
+      "reason": "More idiomatic rendering of frowardness and untractableness."
+    },
+    {
+      "slot": 172,
+      "before": "his already answered arguments",
+      "after": "his already refuted arguments",
+      "reason": "Preserve the force of baffled arguments."
+    },
+    {
+      "slot": 262,
+      "before": "bone of the bone and flesh of the flesh of those whom they were sent to deliver",
+      "after": "bone of their bone and flesh of their flesh, the very people whom they were sent to deliver",
+      "reason": "Restore the possessive biblical idiom."
+    },
+    {
+      "slot": 266,
+      "before": "The ages of Levi, Kohath, and Amram, the great-grandfather, grandfather, and father of Moses, are recorded here.",
+      "after": "The ages of Levi, Kohath, and Amram, spanning the generations of Moses' father, grandfather, and great-grandfather, are recorded here.",
+      "reason": "Retain both original list orders without implying a false one-to-one pairing or silently reordering the classic text."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/EXOD_006_REFERENCE_001.json",
+      "slot": 156
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 106,
+      "issue": "Classic reads 'God take notice'; modern has takes. Possible grammatical transmission defect; classic unchanged pending collation."
+    },
+    {
+      "slot": 266,
+      "issue": "Classic lists Levi, Kohath, Amram and father, grandfather, great grandfather in opposite order. Modern now retains both orders without false pairing; historical collation pending."
+    },
+    {
+      "slots": [
+        87,
+        89,
+        126,
+        130,
+        136,
+        264,
+        266,
+        268,
+        274
+      ],
+      "issue": "Preserve authorial exegesis and historical and theological claims; no harmonization of Exodus 6:3."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1",
+        "destination": "Exod.6.1"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 2-8",
+        "destination": "Exod.6.2-Exod.6.8"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 9",
+        "destination": "Exod.6.9"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 10, 11",
+        "destination": "Exod.6.10-Exod.6.11"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 12",
+        "destination": "Exod.6.12"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 13",
+        "destination": "Exod.6.13"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 14-25",
+        "destination": "Exod.6.14-Exod.6.25"
+      },
+      {
+        "slot": 56,
+        "label": "ch. iii. 20",
+        "destination": "Exod.3.20"
+      },
+      {
+        "slot": 64,
+        "label": "v. 1",
+        "destination": "Exod.6.1"
+      },
+      {
+        "slot": 66,
+        "label": "Ps. xii. 5",
+        "destination": "Ps.12.5"
+      },
+      {
+        "slot": 70,
+        "label": "Job xxiv. 1",
+        "destination": "Job.24.1"
+      },
+      {
+        "slot": 74,
+        "label": "Job xl. 12, 13",
+        "destination": "Job.40.12-Job.40.13"
+      },
+      {
+        "slot": 82,
+        "label": "v. 2, 3",
+        "destination": "Exod.6.2-Exod.6.3"
+      },
+      {
+        "slot": 90,
+        "label": "Gen. ii. 4",
+        "destination": "Gen.2.4"
+      },
+      {
+        "slot": 92,
+        "label": "Rev. xxii. 13",
+        "destination": "Rev.22.13"
+      },
+      {
+        "slot": 96,
+        "label": "Mic. vii. 20",
+        "destination": "Mic.7.20"
+      },
+      {
+        "slot": 100,
+        "label": "v. 4",
+        "destination": "Exod.6.4"
+      },
+      {
+        "slot": 103,
+        "label": "v. 5",
+        "destination": "Exod.6.5"
+      },
+      {
+        "slot": 108,
+        "label": "v. 6-8",
+        "destination": "Exod.6.6-Exod.6.8"
+      },
+      {
+        "slot": 110,
+        "label": "v. 6",
+        "destination": "Exod.6.6"
+      },
+      {
+        "slot": 112,
+        "label": "v. 8",
+        "destination": "Exod.6.8"
+      },
+      {
+        "slot": 119,
+        "label": "v. 7",
+        "destination": "Exod.6.7"
+      },
+      {
+        "slot": 127,
+        "label": "v. 9",
+        "destination": "Exod.6.9"
+      },
+      {
+        "slot": 133,
+        "label": "Isa. xxviii. 12",
+        "destination": "Isa.28.12"
+      },
+      {
+        "slot": 152,
+        "label": "v. 11",
+        "destination": "Exod.6.11"
+      },
+      {
+        "slot": 156,
+        "label": "Ezek. iii. 11",
+        "destination": "Ezek.3.11"
+      },
+      {
+        "slot": 160,
+        "label": "Hos. vi. 5",
+        "destination": "Hos.6.5"
+      },
+      {
+        "slot": 164,
+        "label": "v. 12",
+        "destination": "Exod.6.12"
+      },
+      {
+        "slot": 170,
+        "label": "v. 30",
+        "destination": "Exod.6.30"
+      },
+      {
+        "slot": 173,
+        "label": "v. 13",
+        "destination": "Exod.6.13"
+      },
+      {
+        "slot": 175,
+        "label": "Phil. ii. 14",
+        "destination": "Phil.2.14"
+      },
+      {
+        "slot": 177,
+        "label": "1 Tim. vi. 13",
+        "destination": "1Tim.6.13"
+      },
+      {
+        "slot": 179,
+        "label": "2 Tim. iv. 1",
+        "destination": "2Tim.4.1"
+      },
+      {
+        "slot": 261,
+        "label": "1 Tim. i. 4",
+        "destination": "1Tim.1.4"
+      },
+      {
+        "slot": 263,
+        "label": "Gen. 46",
+        "destination": "Gen.46.1-Gen.46.34"
+      },
+      {
+        "slot": 265,
+        "label": "v. 16",
+        "destination": "Exod.6.16"
+      },
+      {
+        "slot": 267,
+        "label": "Ps. xc. 10",
+        "destination": "Ps.90.10"
+      },
+      {
+        "slot": 269,
+        "label": "v. 23",
+        "destination": "Exod.6.23"
+      },
+      {
+        "slot": 271,
+        "label": "v. 20",
+        "destination": "Exod.6.20"
+      },
+      {
+        "slot": 273,
+        "label": "Num. xxvi. 59",
+        "destination": "Num.26.59"
+      },
+      {
+        "slot": 275,
+        "label": "Lev. xviii. 12",
+        "destination": "Lev.18.12"
+      },
+      {
+        "slot": 277,
+        "label": "v. 26, 27",
+        "destination": "Exod.6.26-Exod.6.27"
+      },
+      {
+        "slot": 283,
+        "label": "v. 26",
+        "destination": "Exod.6.26"
+      },
+      {
+        "slot": 287,
+        "label": "v. 27",
+        "destination": "Exod.6.27"
+      },
+      {
+        "slot": 290,
+        "label": "v. 13",
+        "destination": "Exod.6.13"
+      },
+      {
+        "slot": 292,
+        "label": "v. 29",
+        "destination": "Exod.6.29"
+      },
+      {
+        "slot": 298,
+        "label": "v. 30",
+        "destination": "Exod.6.30"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 79,
+        "reference": "Ps.110.3"
+      },
+      {
+        "slot": 109,
+        "reference": "Isa.28.10"
+      },
+      {
+        "slot": 162,
+        "reference": "Matt.23.37"
+      },
+      {
+        "slot": 167,
+        "reference": "Matt.19.26"
+      },
+      {
+        "slot": 171,
+        "reference": "2Cor.12.9"
+      },
+      {
+        "slot": 262,
+        "reference": "Gen.2.23; Deut.18.15"
+      },
+      {
+        "slot": 266,
+        "reference": "Gen.48.14"
+      },
+      {
+        "slot": 288,
+        "reference": "Rev.5.10"
+      },
+      {
+        "slot": 296,
+        "reference": "Acts.20.27"
+      },
+      {
+        "slot": 299,
+        "reference": "Ps.106.33"
+      }
+    ],
+    "note": "Candidate allusions only; no new links added."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destination_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
