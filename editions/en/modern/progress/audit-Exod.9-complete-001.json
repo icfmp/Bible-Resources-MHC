@@ -1,0 +1,490 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "chapter": "Exod.9",
+  "scope": "Entire Exodus 9",
+  "reviewed_slot_range": [
+    1,
+    379
+  ],
+  "pinned_operational_words": 4374,
+  "source_words_whitespace_count": 4459,
+  "source_blob": "f52802c0389fc747547e365c28b4f6759f236bda",
+  "previous_modern_blob": "9919b122b464373fd9b5d62b3bf580ad9f824c19",
+  "modern_blob": "ad9deb42e5790f2b616979c2fadf25b84738f416",
+  "previous_preview_blob": "ab7d2ca3190612f49c0549fae8f56811b81b923c",
+  "preview_blob": "f26cd531f987f351e8bcc25ca5f9ac4450e99c65",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 11,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Restore separator after reference."
+    },
+    {
+      "slot": 58,
+      "before": "how zealously God cares for his people",
+      "after": "how jealous God is for his people",
+      "reason": "Retain covenantal jealousy."
+    },
+    {
+      "slot": 107,
+      "before": "a fragrance of death leading to death",
+      "after": "an odor of death leading to death",
+      "reason": "Preserve negative half of biblical contrast."
+    },
+    {
+      "slot": 154,
+      "before": "a depraved mind",
+      "after": "a reprobate mind",
+      "reason": "Retain theological expression."
+    },
+    {
+      "slot": 191,
+      "before": "God withholds his grace",
+      "after": "God suspends his grace",
+      "reason": "Preserve author's distinction."
+    },
+    {
+      "slot": 224,
+      "before": "the overwhelming scourge",
+      "after": "the overflowing scourge",
+      "reason": "Restore biblical metaphor."
+    },
+    {
+      "slot": 362,
+      "before": "Peace with God makes people immune to the terror of thunder",
+      "after": "Peace with God makes people thunderproof",
+      "reason": "Restore Henry's figurative expression, not a literal safety claim."
+    },
+    {
+      "slot": 379,
+      "before": "his fine promises",
+      "after": "his fair promises",
+      "reason": "Retain outwardly favorable promises."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 204,
+      "note": "The classic repeats the phrase 'God can send plagues upon thy soul. Note,' apparently by transcription duplication. The modern text keeps the complete sentence once; verify against printed witness."
+    },
+    {
+      "slot": 333,
+      "note": "The classic reads 'a plan reference'; modern rendering 'a clear reference' follows the evident sense, pending collation."
+    },
+    {
+      "slot": 370,
+      "note": "The classic reads 'he Lord reigns'; modern rendering 'the Lord reigns' treats this as an evident typographical error."
+    },
+    {
+      "slots": [
+        51,
+        70,
+        72,
+        96,
+        107,
+        132,
+        137,
+        154,
+        189,
+        200,
+        210,
+        233,
+        337,
+        362
+      ],
+      "note": "Henry's conjectures, providential interpretations, historical and theological judgments are retained as authorial content, not independent factual or medical conclusions."
+    },
+    {
+      "slot": 204,
+      "note": "Classic duplicates the words 'Note, God can send plagues upon thy soul.' Modern version removes the duplicated phrase, retaining its sense once. Slot 333 'plan reference' rendered 'clear reference' (apparent typo for 'plain')."
+    },
+    {
+      "slot": 38,
+      "issue": "Classic awkward possessive; modern interpretation documented, classic unchanged."
+    },
+    {
+      "slot": 230,
+      "issue": "Closing parenthesis inside reference anchor retained for rendering audit."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-7",
+        "destination": "Exod.9.1-Exod.9.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 8-12",
+        "destination": "Exod.9.8-Exod.9.12"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 13-21",
+        "destination": "Exod.9.13-Exod.9.21"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 22-26",
+        "destination": "Exod.9.22-Exod.9.26"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 27",
+        "destination": "Exod.9.27-Exod.9.35"
+      },
+      {
+        "slot": 55,
+        "label": "v. 1",
+        "destination": "Exod.9.1"
+      },
+      {
+        "slot": 65,
+        "label": "v. 2, 3",
+        "destination": "Exod.9.2-Exod.9.3"
+      },
+      {
+        "slot": 74,
+        "label": "v. 4",
+        "destination": "Exod.9.4"
+      },
+      {
+        "slot": 76,
+        "label": "Isa. xxvii. 7",
+        "destination": "Isa.27.7"
+      },
+      {
+        "slot": 78,
+        "label": "Ps. xxxvi. 6",
+        "destination": "Ps.36.6"
+      },
+      {
+        "slot": 80,
+        "label": "v. 5",
+        "destination": "Exod.9.5"
+      },
+      {
+        "slot": 85,
+        "label": "v. 6",
+        "destination": "Exod.9.6"
+      },
+      {
+        "slot": 87,
+        "label": "Rom. viii. 20",
+        "destination": "Rom.8.20"
+      },
+      {
+        "slot": 89,
+        "label": "22",
+        "destination": "Rom.8.22"
+      },
+      {
+        "slot": 93,
+        "label": "Jer. xii. 4",
+        "destination": "Jer.12.4"
+      },
+      {
+        "slot": 97,
+        "label": "Isa. xix. 1",
+        "destination": "Isa.19.1"
+      },
+      {
+        "slot": 101,
+        "label": "v. 6, 7",
+        "destination": "Exod.9.6-Exod.9.7"
+      },
+      {
+        "slot": 106,
+        "label": "Ps. xci. 6, 7",
+        "destination": "Ps.91.6-Ps.91.7"
+      },
+      {
+        "slot": 129,
+        "label": "v. 8",
+        "destination": "Exod.9.8"
+      },
+      {
+        "slot": 131,
+        "label": "10",
+        "destination": "Exod.9.10"
+      },
+      {
+        "slot": 136,
+        "label": "Deut. xxviii. 27",
+        "destination": "Deut.28.27"
+      },
+      {
+        "slot": 139,
+        "label": "v. 11",
+        "destination": "Exod.9.11"
+      },
+      {
+        "slot": 145,
+        "label": "ch. viii. 18",
+        "destination": "Exod.8.18"
+      },
+      {
+        "slot": 147,
+        "label": "2 Tim. iii. 9",
+        "destination": "2Tim.3.9"
+      },
+      {
+        "slot": 153,
+        "label": "v. 12",
+        "destination": "Exod.9.12"
+      },
+      {
+        "slot": 190,
+        "label": "v. 12",
+        "destination": "Exod.9.12"
+      },
+      {
+        "slot": 195,
+        "label": "v. 13",
+        "destination": "Exod.9.13"
+      },
+      {
+        "slot": 197,
+        "label": "v. 14, 15",
+        "destination": "Exod.9.14-Exod.9.15"
+      },
+      {
+        "slot": 205,
+        "label": "v. 16",
+        "destination": "Exod.9.16"
+      },
+      {
+        "slot": 212,
+        "label": "ch. xviii. 11",
+        "destination": "Exod.18.11"
+      },
+      {
+        "slot": 214,
+        "label": "Rom. ix. 17",
+        "destination": "Rom.9.17"
+      },
+      {
+        "slot": 216,
+        "label": "v. 17",
+        "destination": "Exod.9.17"
+      },
+      {
+        "slot": 221,
+        "label": "v. 18",
+        "destination": "Exod.9.18"
+      },
+      {
+        "slot": 223,
+        "label": "v. 19",
+        "destination": "Exod.9.19"
+      },
+      {
+        "slot": 226,
+        "label": "Isa. xxviii. 17",
+        "destination": "Isa.28.17"
+      },
+      {
+        "slot": 230,
+        "label": "v. 20)",
+        "destination": "Exod.9.20"
+      },
+      {
+        "slot": 232,
+        "label": "Heb. xi. 7",
+        "destination": "Heb.11.7"
+      },
+      {
+        "slot": 234,
+        "label": "v. 21",
+        "destination": "Exod.9.21"
+      },
+      {
+        "slot": 306,
+        "label": "v. 22, 23",
+        "destination": "Exod.9.22-Exod.9.23"
+      },
+      {
+        "slot": 309,
+        "label": "Ps. cxlviii. 8",
+        "destination": "Ps.148.8"
+      },
+      {
+        "slot": 312,
+        "label": "v. 23, 24",
+        "destination": "Exod.9.23-Exod.9.24"
+      },
+      {
+        "slot": 315,
+        "label": "Job xxxviii. 22, 23",
+        "destination": "Job.38.22-Job.38.23"
+      },
+      {
+        "slot": 317,
+        "label": "v. 25",
+        "destination": "Exod.9.25"
+      },
+      {
+        "slot": 319,
+        "label": "v. 31, 32",
+        "destination": "Exod.9.31-Exod.9.32"
+      },
+      {
+        "slot": 323,
+        "label": "Hos. ii. 9",
+        "destination": "Hos.2.9"
+      },
+      {
+        "slot": 328,
+        "label": "Ps. lxxviii. 47, 48",
+        "destination": "Ps.78.47-Ps.78.48"
+      },
+      {
+        "slot": 330,
+        "label": "Ps. cv. 32, 33",
+        "destination": "Ps.105.32-Ps.105.33"
+      },
+      {
+        "slot": 332,
+        "label": "Ps. xviii. 12, 13",
+        "destination": "Ps.18.12-Ps.18.13"
+      },
+      {
+        "slot": 334,
+        "label": "Rev. xvi. 21",
+        "destination": "Rev.16.21"
+      },
+      {
+        "slot": 336,
+        "label": "v. 26",
+        "destination": "Exod.9.26"
+      },
+      {
+        "slot": 339,
+        "label": "v. 27, 28",
+        "destination": "Exod.9.27-Exod.9.28"
+      },
+      {
+        "slot": 355,
+        "label": "v. 30",
+        "destination": "Exod.9.30"
+      },
+      {
+        "slot": 357,
+        "label": "1 Sam. xii. 23",
+        "destination": "1Sam.12.23"
+      },
+      {
+        "slot": 361,
+        "label": "v. 33",
+        "destination": "Exod.9.33"
+      },
+      {
+        "slot": 369,
+        "label": "v. 29",
+        "destination": "Exod.9.29"
+      },
+      {
+        "slot": 371,
+        "label": "v. 33",
+        "destination": "Exod.9.33"
+      },
+      {
+        "slot": 374,
+        "label": "v. 34, 35",
+        "destination": "Exod.9.34-Exod.9.35"
+      },
+      {
+        "slot": 376,
+        "label": "Jam. v. 17, 18",
+        "destination": "Jas.5.17-Jas.5.18"
+      },
+      {
+        "slot": 378,
+        "label": "Rev. xi. 6",
+        "destination": "Rev.11.6"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 52,
+        "reference": "Rom.1.18"
+      },
+      {
+        "slot": 59,
+        "reference": "Isa.63.4"
+      },
+      {
+        "slot": 61,
+        "reference": "Isa.43.3"
+      },
+      {
+        "slot": 71,
+        "reference": "Matt.10.29"
+      },
+      {
+        "slot": 83,
+        "reference": "Prov.27.1; Jas.4.13-Jas.4.15"
+      },
+      {
+        "slot": 91,
+        "reference": "2Sam.24.17"
+      },
+      {
+        "slot": 125,
+        "reference": "1Pet.5.6; Isa.26.8"
+      },
+      {
+        "slot": 141,
+        "reference": "Acts.13.10"
+      },
+      {
+        "slot": 143,
+        "reference": "Isa.28.22"
+      },
+      {
+        "slot": 154,
+        "reference": "Rom.1.28; Ps.81.12; 2Thess.2.11"
+      },
+      {
+        "slot": 191,
+        "reference": "Isa.30.18; Rom.10.21"
+      },
+      {
+        "slot": 204,
+        "reference": "Rom.3.4; Job.9.4"
+      },
+      {
+        "slot": 219,
+        "reference": "Ps.105.14"
+      },
+      {
+        "slot": 224,
+        "reference": "2Pet.3.9"
+      },
+      {
+        "slot": 228,
+        "reference": "Acts.28.24"
+      },
+      {
+        "slot": 344,
+        "reference": "Rom.3.4"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

@@ -1,0 +1,522 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "chapter": "Exod.10",
+  "scope": "Entire Exodus 10",
+  "reviewed_slot_range": [
+    1,
+    391
+  ],
+  "pinned_operational_words": 4739,
+  "source_words_whitespace_count": 4824,
+  "source_blob": "3bb25acd463ef8fc58e2bb90600ad7d6e77ad3dc",
+  "previous_modern_blob": "042fa69f94beb6bc240b25c4ad5933cd3a1c1cf0",
+  "modern_blob": "4bede13e0e96d4340b1e0be83232f0c08ee8c147",
+  "previous_preview_blob": "c4dfedc7d10e343e84736ead32ac61eea29d788a",
+  "preview_blob": "d18e08285bfc3f37bae48d29c8eae6359b0f1cd8",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 19,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Restore separator."
+    },
+    {
+      "slot": 26,
+      "before": "before him.",
+      "after": "before him;",
+      "reason": "Preserve continuation of purpose clause."
+    },
+    {
+      "slot": 28,
+      "before": "You shall tell your son and your grandson",
+      "after": "and so that you may tell in the hearing of your son and your grandson",
+      "reason": "Restore purpose clause and hearing idiom."
+    },
+    {
+      "slot": 78,
+      "before": "according to his own will",
+      "after": "according to the counsel of his will",
+      "reason": "Restore biblical allusion."
+    },
+    {
+      "slot": 94,
+      "before": "The plague of locusts is announced",
+      "after": "The plague of locusts is threatened",
+      "reason": "Retain warning of judgment."
+    },
+    {
+      "slot": 104,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Restore separator."
+    },
+    {
+      "slot": 105,
+      "before": "private counselors",
+      "after": "privy counselors",
+      "reason": "Preserve governmental office."
+    },
+    {
+      "slot": 114,
+      "before": "The welfare of the people is the highest law.",
+      "after": "To consult the welfare of the people is the first of laws.",
+      "reason": "Preserve Henry's gloss."
+    },
+    {
+      "slot": 222,
+      "before": "whomever he forgave,",
+      "after": "whosever sins he forgave,",
+      "reason": "Retain sins as object."
+    },
+    {
+      "slot": 301,
+      "before": "outer darkness.",
+      "after": "utter darkness.",
+      "reason": "Retain source wording."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 96,
+      "note": "The classic reads 'calamities of that king'; the modern text reads 'of that kind' as an apparent typographical correction, pending collation."
+    },
+    {
+      "slot": 128,
+      "note": "The source's Latin wording is retained exactly; the conventional form of this maxim differs in spelling."
+    },
+    {
+      "slots": [
+        73,
+        78,
+        93,
+        105,
+        121,
+        123,
+        219,
+        223,
+        241,
+        286,
+        313,
+        323,
+        327,
+        330,
+        335,
+        343,
+        361,
+        363,
+        385,
+        391
+      ],
+      "note": "Henry's conjectures, traditional reports, historical and theological claims and typological readings retained as authorial content."
+    },
+    {
+      "slot": 96,
+      "note": "Classic reads 'calamities of that king'; modern reads 'kind' as apparent typographical correction. Collation pending."
+    },
+    {
+      "slot": 18,
+      "issue": "Outline starts negotiations at v.26 although they begin in v.24; printed reference retained."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Exod.10.1-Exod.10.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3-6",
+        "destination": "Exod.10.3-Exod.10.6"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 7-9",
+        "destination": "Exod.10.7-Exod.10.9"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 10, 11",
+        "destination": "Exod.10.10-Exod.10.11"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 12-15",
+        "destination": "Exod.10.12-Exod.10.15"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 16, 17",
+        "destination": "Exod.10.16-Exod.10.17"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 18-20",
+        "destination": "Exod.10.18-Exod.10.20"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 21-23",
+        "destination": "Exod.10.21-Exod.10.23"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 26",
+        "destination": "Exod.10.26-Exod.10.29"
+      },
+      {
+        "slot": 77,
+        "label": "v. 1, 2",
+        "destination": "Exod.10.1-Exod.10.2"
+      },
+      {
+        "slot": 84,
+        "label": "v. 3",
+        "destination": "Exod.10.3"
+      },
+      {
+        "slot": 90,
+        "label": "Dan. v. 22",
+        "destination": "Dan.5.22"
+      },
+      {
+        "slot": 92,
+        "label": "2 Chron. xxxvi. 12",
+        "destination": "2Chr.36.12"
+      },
+      {
+        "slot": 95,
+        "label": "v. 4-6",
+        "destination": "Exod.10.4-Exod.10.6"
+      },
+      {
+        "slot": 99,
+        "label": "v. 6",
+        "destination": "Exod.10.6"
+      },
+      {
+        "slot": 103,
+        "label": "1 Sam. xv. 27",
+        "destination": "1Sam.15.27"
+      },
+      {
+        "slot": 106,
+        "label": "v. 7",
+        "destination": "Exod.10.7"
+      },
+      {
+        "slot": 112,
+        "label": "Zech. xii. 3",
+        "destination": "Zech.12.3"
+      },
+      {
+        "slot": 116,
+        "label": "v. 8",
+        "destination": "Exod.10.8"
+      },
+      {
+        "slot": 118,
+        "label": "v. 9",
+        "destination": "Exod.10.9"
+      },
+      {
+        "slot": 122,
+        "label": "v. 10, 11",
+        "destination": "Exod.10.10-Exod.10.11"
+      },
+      {
+        "slot": 124,
+        "label": "v. 6",
+        "destination": "Exod.10.6"
+      },
+      {
+        "slot": 126,
+        "label": "2 Chron. xxv. 16",
+        "destination": "2Chr.25.16"
+      },
+      {
+        "slot": 170,
+        "label": "Joel ii. 11",
+        "destination": "Joel.2.11"
+      },
+      {
+        "slot": 174,
+        "label": "v. 12",
+        "destination": "Exod.10.12"
+      },
+      {
+        "slot": 177,
+        "label": "v. 13",
+        "destination": "Exod.10.13"
+      },
+      {
+        "slot": 179,
+        "label": "ch. ix. 22, 23",
+        "destination": "Exod.9.22-Exod.9.23"
+      },
+      {
+        "slot": 185,
+        "label": "Ps. cv. 34, 35",
+        "destination": "Ps.105.34-Ps.105.35"
+      },
+      {
+        "slot": 188,
+        "label": "v. 15",
+        "destination": "Exod.10.15"
+      },
+      {
+        "slot": 201,
+        "label": "v. 16, 17",
+        "destination": "Exod.10.16-Exod.10.17"
+      },
+      {
+        "slot": 203,
+        "label": "v. 11",
+        "destination": "Exod.10.11"
+      },
+      {
+        "slot": 207,
+        "label": "Ps. cxli. 6",
+        "destination": "Ps.141.6"
+      },
+      {
+        "slot": 231,
+        "label": "v. 18, 19",
+        "destination": "Exod.10.18-Exod.10.19"
+      },
+      {
+        "slot": 240,
+        "label": "Isa. xlv. 7",
+        "destination": "Isa.45.7"
+      },
+      {
+        "slot": 243,
+        "label": "v. 20",
+        "destination": "Exod.10.20"
+      },
+      {
+        "slot": 280,
+        "label": "Ps. cv. 28",
+        "destination": "Ps.105.28"
+      },
+      {
+        "slot": 283,
+        "label": "Rev. xvi. 10",
+        "destination": "Rev.16.10"
+      },
+      {
+        "slot": 287,
+        "label": "v. 23",
+        "destination": "Exod.10.23"
+      },
+      {
+        "slot": 291,
+        "label": "Job xviii. 5, 6",
+        "destination": "Job.18.5-Job.18.6"
+      },
+      {
+        "slot": 297,
+        "label": "Isa. l. 11",
+        "destination": "Isa.50.11"
+      },
+      {
+        "slot": 304,
+        "label": "Rev. xviii. 23",
+        "destination": "Rev.18.23"
+      },
+      {
+        "slot": 308,
+        "label": "v. 21",
+        "destination": "Exod.10.21"
+      },
+      {
+        "slot": 314,
+        "label": "Rev. xvi. 10",
+        "destination": "Rev.16.10"
+      },
+      {
+        "slot": 318,
+        "label": "v. 15",
+        "destination": "Exod.10.15"
+      },
+      {
+        "slot": 320,
+        "label": "Ps. lxxviii. 49",
+        "destination": "Ps.78.49"
+      },
+      {
+        "slot": 329,
+        "label": "v. 23",
+        "destination": "Exod.10.23"
+      },
+      {
+        "slot": 332,
+        "label": "1 Sam. ii. 9",
+        "destination": "1Sam.2.9"
+      },
+      {
+        "slot": 336,
+        "label": "Gen. xix. 11",
+        "destination": "Gen.19.11"
+      },
+      {
+        "slot": 340,
+        "label": "v. 23",
+        "destination": "Exod.10.23"
+      },
+      {
+        "slot": 342,
+        "label": "ch. xii. 7",
+        "destination": "Exod.12.7"
+      },
+      {
+        "slot": 356,
+        "label": "Prov. iii. 33",
+        "destination": "Prov.3.33"
+      },
+      {
+        "slot": 358,
+        "label": "Ps. cv. 28",
+        "destination": "Ps.105.28"
+      },
+      {
+        "slot": 362,
+        "label": "Josh. v. 2",
+        "destination": "Josh.5.2"
+      },
+      {
+        "slot": 366,
+        "label": "Isa. lii. 12",
+        "destination": "Isa.52.12"
+      },
+      {
+        "slot": 369,
+        "label": "v. 24",
+        "destination": "Exod.10.24"
+      },
+      {
+        "slot": 372,
+        "label": "v. 26",
+        "destination": "Exod.10.26"
+      },
+      {
+        "slot": 374,
+        "label": "Jer. xv. 19",
+        "destination": "Jer.15.19"
+      },
+      {
+        "slot": 378,
+        "label": "v. 28",
+        "destination": "Exod.10.28"
+      },
+      {
+        "slot": 382,
+        "label": "v. 29",
+        "destination": "Exod.10.29"
+      },
+      {
+        "slot": 386,
+        "label": "ch. xi. 8",
+        "destination": "Exod.11.8"
+      },
+      {
+        "slot": 390,
+        "label": "ch. xii. 31",
+        "destination": "Exod.12.31"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 78,
+        "reference": "Eph.1.11"
+      },
+      {
+        "slot": 79,
+        "reference": "1Cor.10.22"
+      },
+      {
+        "slot": 81,
+        "reference": "Isa.45.9"
+      },
+      {
+        "slot": 101,
+        "reference": "Mark.6.11; Luke.9.5"
+      },
+      {
+        "slot": 194,
+        "reference": "Ps.115.16"
+      },
+      {
+        "slot": 198,
+        "reference": "John.6.27"
+      },
+      {
+        "slot": 205,
+        "reference": "Matt.25.8"
+      },
+      {
+        "slot": 222,
+        "reference": "John.20.23"
+      },
+      {
+        "slot": 233,
+        "reference": "John.3.8"
+      },
+      {
+        "slot": 235,
+        "reference": "Job.37.3"
+      },
+      {
+        "slot": 241,
+        "reference": "Jer.17.16; Rom.2.4"
+      },
+      {
+        "slot": 301,
+        "reference": "Matt.22.13"
+      },
+      {
+        "slot": 333,
+        "reference": "Ps.107.10"
+      },
+      {
+        "slot": 343,
+        "reference": "Matt.5.45"
+      },
+      {
+        "slot": 350,
+        "reference": "Eph.5.8"
+      },
+      {
+        "slot": 352,
+        "reference": "Ps.97.11"
+      },
+      {
+        "slot": 354,
+        "reference": "Luke.1.78"
+      },
+      {
+        "slot": 377,
+        "reference": "1Thess.2.16"
+      },
+      {
+        "slot": 391,
+        "reference": "Ezek.14.4; Matt.8.34"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
