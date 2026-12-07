@@ -1,0 +1,359 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "chapter": "Exod.5",
+  "scope": "Entire Exodus 5",
+  "reviewed_slot_range": [
+    1,
+    232
+  ],
+  "pinned_operational_words": 3400,
+  "source_words_whitespace_count": 3454,
+  "source_blob": "2a2f55da97415014f104d57215b672ff256e6ac3",
+  "previous_modern_blob": "fb098e34f7a9425946c8c5fdf060f93de0d5e824",
+  "modern_blob": "bd717223256daf9510eb5dd36f757ea9ae401805",
+  "previous_preview_blob": "6725200be3385703106a131c793c13080d812845",
+  "preview_blob": "c8026bb8862fe814e74761866c1296099a334355",
+  "method": "Same-editor contextual comparison of all paired slots and existing explicit links; local in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 11,
+      "before": "The people complain to Pharaoh",
+      "after": "Complaints are made to Pharaoh",
+      "reason": "Preserve unspecified subject in outline; officers petition Pharaoh in narrative."
+    },
+    {
+      "slot": 13,
+      "before": ", then to Moses (",
+      "after": ". The people complain to Moses (",
+      "reason": "Retain the source's explicit subject and distinguish complaints."
+    },
+    {
+      "slot": 43,
+      "before": "called this in Scripture in this sense",
+      "after": "called this in Scripture",
+      "reason": "Remove explanatory addition; author immediately supplies distinction."
+    },
+    {
+      "slot": 57,
+      "before": "Pharaoh had no right to keep them in slavery",
+      "after": "Pharaoh ought not to keep them in slavery",
+      "reason": "Retain the moral obligation expressed by ought."
+    },
+    {
+      "slot": 82,
+      "before": "with disease or with the sword",
+      "after": "with pestilence or with the sword",
+      "reason": "Preserve the specific sense of pestilence in the biblical quotation."
+    },
+    {
+      "slot": 108,
+      "before": "Pharaoh will lose his subjects",
+      "after": "Pharaoh will lose his vassals",
+      "reason": "Preserve the subordinate status implied by vassals."
+    },
+    {
+      "slot": 119,
+      "before": "they would be exhausted by the labor",
+      "after": "they would be broken by the labor",
+      "reason": "Retain the severity of the oppression."
+    },
+    {
+      "slot": 136,
+      "before": "the taskmasters were ready to carry out the oppressive measures he had prescribed",
+      "after": "the taskmasters were ready to write the oppression he had prescribed",
+      "reason": "Preserve the writing/decree imagery of Isaiah 10:1."
+    },
+    {
+      "slot": 143,
+      "before": "the serpent's offspring toward the woman's offspring",
+      "after": "the serpent's seed toward the woman's seed",
+      "reason": "Preserve the covenantal biblical echo of Genesis 3:15."
+    },
+    {
+      "slot": 147,
+      "before": "The lowest tides precede the highest",
+      "after": "The lowest ebbs precede the highest tides",
+      "reason": "Preserve the exact contrast of the ebb and rising tide."
+    },
+    {
+      "slot": 211,
+      "before": "God's condemnation of the lazy servant",
+      "after": "God's condemnation of the slothful servant",
+      "reason": "Preserve the recognizable biblical expression."
+    },
+    {
+      "slot": 222,
+      "before": "Moses reasoned with God about the matter",
+      "after": "Moses remonstrated with God about the matter",
+      "reason": "Preserve the protest in expostulated, not merely reasoning."
+    },
+    {
+      "slot": 228,
+      "before": "leave them firmly shut up in unbelief",
+      "after": "seal them up in unbelief",
+      "reason": "Retain the source's sealing imagery."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 52,
+      "issue": "Classic ch. ix. 22 and link Exod.9.22 do not match the quoted Israel is my son (Exod.4.22). Candidate correction to both label and destination; retained pending historical collation."
+    },
+    {
+      "slot": 35,
+      "issue": "Classic reads 'and touch Pharaoh'; modern resolves grammar as 'touching'; possible transmission defect pending collation."
+    },
+    {
+      "slots": [
+        35,
+        51,
+        63,
+        119,
+        145,
+        147,
+        218,
+        226
+      ],
+      "issue": "Authorial conjectures and historical/theological judgments retained as such."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1",
+        "destination": "Exod.5.1"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 2",
+        "destination": "Exod.5.2"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 3",
+        "destination": "Exod.5.3"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 4-9",
+        "destination": "Exod.5.4-Exod.5.9"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 10-14",
+        "destination": "Exod.5.10-Exod.5.14"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 15-19",
+        "destination": "Exod.5.15-Exod.5.19"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 20, 21",
+        "destination": "Exod.5.20-Exod.5.21"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 22, 23",
+        "destination": "Exod.5.22-Exod.5.23"
+      },
+      {
+        "slot": 38,
+        "label": "v. 1",
+        "destination": "Exod.5.1"
+      },
+      {
+        "slot": 48,
+        "label": "Gen. xxxiii. 20",
+        "destination": "Gen.33.20"
+      },
+      {
+        "slot": 52,
+        "label": "ch. ix. 22",
+        "destination": "Exod.9.22"
+      },
+      {
+        "slot": 58,
+        "label": "Isa. lii. 4, 5",
+        "destination": "Isa.52.4-Isa.52.5"
+      },
+      {
+        "slot": 62,
+        "label": "v. 2",
+        "destination": "Exod.5.2"
+      },
+      {
+        "slot": 66,
+        "label": "Isa. xxxvii. 23",
+        "destination": "Isa.37.23"
+      },
+      {
+        "slot": 71,
+        "label": "Job xli. 34",
+        "destination": "Job.41.34"
+      },
+      {
+        "slot": 73,
+        "label": "Eph. v. 6",
+        "destination": "Eph.5.6"
+      },
+      {
+        "slot": 75,
+        "label": "Jer. xliii. 2",
+        "destination": "Jer.43.2"
+      },
+      {
+        "slot": 101,
+        "label": "v. 3",
+        "destination": "Exod.5.3"
+      },
+      {
+        "slot": 110,
+        "label": "v. 4-9",
+        "destination": "Exod.5.4-Exod.5.9"
+      },
+      {
+        "slot": 113,
+        "label": "v. 9",
+        "destination": "Exod.5.9"
+      },
+      {
+        "slot": 118,
+        "label": "v. 4",
+        "destination": "Exod.5.4"
+      },
+      {
+        "slot": 137,
+        "label": "Isa. x. 1",
+        "destination": "Isa.10.1"
+      },
+      {
+        "slot": 139,
+        "label": "v. 13",
+        "destination": "Exod.5.13"
+      },
+      {
+        "slot": 142,
+        "label": "2 Thess. iii. 2",
+        "destination": "2Thess.3.2"
+      },
+      {
+        "slot": 144,
+        "label": "v. 12",
+        "destination": "Exod.5.12"
+      },
+      {
+        "slot": 146,
+        "label": "v. 14",
+        "destination": "Exod.5.14"
+      },
+      {
+        "slot": 148,
+        "label": "Deut. xxxii. 36",
+        "destination": "Deut.32.36"
+      },
+      {
+        "slot": 196,
+        "label": "v. 19",
+        "destination": "Exod.5.19"
+      },
+      {
+        "slot": 200,
+        "label": "v. 15",
+        "destination": "Exod.5.15"
+      },
+      {
+        "slot": 202,
+        "label": "v. 16",
+        "destination": "Exod.5.16"
+      },
+      {
+        "slot": 208,
+        "label": "v. 17",
+        "destination": "Exod.5.17"
+      },
+      {
+        "slot": 213,
+        "label": "v. 18",
+        "destination": "Exod.5.18"
+      },
+      {
+        "slot": 217,
+        "label": "v. 21",
+        "destination": "Exod.5.21"
+      },
+      {
+        "slot": 219,
+        "label": "v. 22",
+        "destination": "Exod.5.22"
+      },
+      {
+        "slot": 221,
+        "label": "Jer. xx. 7-9",
+        "destination": "Jer.20.7-Jer.20.9"
+      },
+      {
+        "slot": 223,
+        "label": "v. 22, 23",
+        "destination": "Exod.5.22-Exod.5.23"
+      },
+      {
+        "slot": 229,
+        "label": "Ezek. 3. 14",
+        "destination": "Ezek.3.14"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 35,
+        "reference": "Ezek.2.5"
+      },
+      {
+        "slot": 104,
+        "reference": "Prov.18.23"
+      },
+      {
+        "slot": 143,
+        "reference": "Gen.3.15"
+      },
+      {
+        "slot": 147,
+        "reference": "Ps.2.11"
+      },
+      {
+        "slot": 211,
+        "reference": "Matt.25.26"
+      },
+      {
+        "slot": 214,
+        "reference": "1Sam.24.13"
+      },
+      {
+        "slot": 218,
+        "reference": "Jer.5.25; Ps.42.10"
+      },
+      {
+        "slot": 220,
+        "reference": "2Kgs.19.14; Isa.37.14"
+      },
+      {
+        "slot": 226,
+        "reference": "Isa.2.22; Ps.69.22"
+      }
+    ],
+    "note": "Candidate allusions only; no links added."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
