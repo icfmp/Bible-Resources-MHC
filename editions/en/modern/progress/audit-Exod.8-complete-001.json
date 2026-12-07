@@ -1,0 +1,546 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "chapter": "Exod.8",
+  "scope": "Entire Exodus 8",
+  "reviewed_slot_range": [
+    1,
+    364
+  ],
+  "pinned_operational_words": 4563,
+  "source_words_whitespace_count": 4648,
+  "previous_source_blob": "771fc1470fef49c52cb456806c596e99db7aa54a",
+  "source_blob": "713b6048e4f3ffe9eb8742da658bacdf720c2a55",
+  "previous_modern_blob": "1fbb0b5d305fe617185a12c9a52f75b159cdc1a5",
+  "modern_blob": "bbeaeee50ff4e2737683dcccb6a2fb562149e2bf",
+  "previous_preview_blob": "70aa90f3100e3c4fa928824d5c0c2a91a57ec01b",
+  "preview_blob": "60a3a4c973d67009341d608f3d2ec3524079d9c8",
+  "method": "Same-editor contextual comparison of all paired slots and existing explicit links; local in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "The plague of frogs is announced",
+      "after": "The plague of frogs is threatened",
+      "reason": "Retain the warning of judgment."
+    },
+    {
+      "slot": 94,
+      "before": "how the plague of frogs was announced",
+      "after": "how the plague of frogs was threatened",
+      "reason": "Preserve the threat/infliction distinction."
+    },
+    {
+      "slot": 110,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Restore separation after reference link."
+    },
+    {
+      "slot": 115,
+      "before": "and following; see also",
+      "after": ", and following; see also",
+      "reason": "Restore separation after reference link."
+    },
+    {
+      "slot": 129,
+      "before": "readily promises to let the people go",
+      "after": "makes fair promises to let the people go",
+      "reason": "Retain the suggestion of outwardly favorable promises without implying sincerity."
+    },
+    {
+      "slot": 155,
+      "before": "without any injustice",
+      "after": "without any detriment to his justice",
+      "reason": "Preserve the explicit reference to God's justice."
+    },
+    {
+      "slot": 164,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Restore separation after reference link."
+    },
+    {
+      "slot": 179,
+      "before": "it goes away only to return or to make room for something worse",
+      "after": "it goes away with the purpose of returning or making room for something worse",
+      "reason": "Preserve the author's purposive interpretation."
+    },
+    {
+      "slot": 201,
+      "before": "God will draw even from his enemies",
+      "after": "God will force even his enemies to make",
+      "reason": "Retain the force of extort."
+    },
+    {
+      "slot": 204,
+      "before": "Pharaoh nevertheless grew increasingly obstinate",
+      "after": "Pharaoh was nevertheless made increasingly obstinate",
+      "reason": "Preserve the passive formulation without adding an agent."
+    },
+    {
+      "slot": 206,
+      "before": "a fragrance of death leading to death",
+      "after": "an odor of death leading to death",
+      "reason": "Avoid positive connotation of fragrance in this biblical contrast."
+    },
+    {
+      "slot": 274,
+      "before": "it was announced before it was inflicted",
+      "after": "it was threatened before it was inflicted",
+      "reason": "Retain the warning of judgment."
+    },
+    {
+      "slot": 276,
+      "before": "make good use of the morning",
+      "after": "redeem time in the morning",
+      "reason": "Preserve the biblical idiom of redeeming time."
+    },
+    {
+      "slot": 310,
+      "before": "on the day after it was announced",
+      "after": "on the day after it was threatened",
+      "reason": "Retain the distinction between threat and infliction."
+    },
+    {
+      "slot": 321,
+      "before": "called for negotiations",
+      "after": "called for a parley",
+      "reason": "Preserve the military metaphor."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/EXOD_008_REFERENCE_001.json",
+      "slot": 330
+    },
+    {
+      "receipt": "sources/cleaned/editorial/EXOD_008_REFERENCE_001.json",
+      "slot": 332
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 182,
+      "note": "The classic reads 'these live out of'; the modern reading 'these lice from' follows the immediately preceding account. Apparent transcription error retained in the classic and flagged for collation."
+    },
+    {
+      "slot": 134,
+      "note": "The classic Latin 'Nellum occurrit tempus regi' is preserved rather than silently emended to the conventional maxim. Printed-witness collation needed."
+    },
+    {
+      "slot": 202,
+      "note": "Henry reports the traditional dying words attributed to Julian; not independently verified as historical fact."
+    },
+    {
+      "slots": [
+        91,
+        106,
+        133,
+        143,
+        155,
+        160,
+        193,
+        201,
+        278,
+        287,
+        289,
+        317,
+        320,
+        343
+      ],
+      "note": "Henry's conjectures, theology, typological arguments and historical judgments retained as authorial content."
+    },
+    {
+      "slot": 134,
+      "note": "Classic Latin 'Nellum occurrit tempus regi' retained (possible corruption of 'Nullum tempus occurrit regi'); Henry's explanatory gloss retained."
+    },
+    {
+      "slot": 112,
+      "issue": "Classic English gloss reads 'No sooner said then done'; modern already has than. Collation pending."
+    },
+    {
+      "slot": 278,
+      "issue": "Classic reads 'any army of flies' and 'orders of Pharaoh would not'; modern already reads an army and if Pharaoh would not. Possible transcription errors; classic retained pending collation."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-4",
+        "destination": "Exod.8.1-Exod.8.4"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 5, 6",
+        "destination": "Exod.8.5-Exod.8.6"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 7",
+        "destination": "Exod.8.7"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 8-14",
+        "destination": "Exod.8.8-Exod.8.14"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 8",
+        "destination": "Exod.8.8"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 15",
+        "destination": "Exod.8.15"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 16, 17",
+        "destination": "Exod.8.16-Exod.8.17"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 18, 19",
+        "destination": "Exod.8.18-Exod.8.19"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 19",
+        "destination": "Exod.8.19"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 20, 21",
+        "destination": "Exod.8.20-Exod.8.21"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 22, 23",
+        "destination": "Exod.8.22-Exod.8.23"
+      },
+      {
+        "slot": 24,
+        "label": "ver. 24",
+        "destination": "Exod.8.24"
+      },
+      {
+        "slot": 26,
+        "label": "ver. 25-29",
+        "destination": "Exod.8.25-Exod.8.29"
+      },
+      {
+        "slot": 28,
+        "label": "ver. 31",
+        "destination": "Exod.8.31"
+      },
+      {
+        "slot": 30,
+        "label": "ver. 32",
+        "destination": "Exod.8.32"
+      },
+      {
+        "slot": 97,
+        "label": "v. 1, 2",
+        "destination": "Exod.8.1-Exod.8.2"
+      },
+      {
+        "slot": 101,
+        "label": "Ps. vii. 12",
+        "destination": "Ps.7.12"
+      },
+      {
+        "slot": 107,
+        "label": "v. 3, 4",
+        "destination": "Exod.8.3-Exod.8.4"
+      },
+      {
+        "slot": 109,
+        "label": "Deut. xxviii. 16",
+        "destination": "Deut.28.16"
+      },
+      {
+        "slot": 114,
+        "label": "Joel ii. 2",
+        "destination": "Joel.2.2"
+      },
+      {
+        "slot": 116,
+        "label": "Isa. xxxiv. 16, 17",
+        "destination": "Isa.34.16-Isa.34.17"
+      },
+      {
+        "slot": 121,
+        "label": "v. 7",
+        "destination": "Exod.8.7"
+      },
+      {
+        "slot": 125,
+        "label": "Rev. xvi. 13",
+        "destination": "Rev.16.13"
+      },
+      {
+        "slot": 128,
+        "label": "v. 8",
+        "destination": "Exod.8.8"
+      },
+      {
+        "slot": 131,
+        "label": "Matt. vii. 22",
+        "destination": "Matt.7.22"
+      },
+      {
+        "slot": 135,
+        "label": "v. 9",
+        "destination": "Exod.8.9"
+      },
+      {
+        "slot": 142,
+        "label": "v. 10",
+        "destination": "Exod.8.10"
+      },
+      {
+        "slot": 150,
+        "label": "v. 12",
+        "destination": "Exod.8.12"
+      },
+      {
+        "slot": 152,
+        "label": "v. 13",
+        "destination": "Exod.8.13"
+      },
+      {
+        "slot": 154,
+        "label": "v. 14",
+        "destination": "Exod.8.14"
+      },
+      {
+        "slot": 157,
+        "label": "v. 15",
+        "destination": "Exod.8.15"
+      },
+      {
+        "slot": 161,
+        "label": "Eccl. viii. 11",
+        "destination": "Eccl.8.11"
+      },
+      {
+        "slot": 163,
+        "label": "Ps. lxxviii. 34",
+        "destination": "Ps.78.34"
+      },
+      {
+        "slot": 181,
+        "label": "v. 16, 17",
+        "destination": "Exod.8.16-Exod.8.17"
+      },
+      {
+        "slot": 187,
+        "label": "Isa. xli. 14, 15",
+        "destination": "Isa.41.14-Isa.41.15"
+      },
+      {
+        "slot": 189,
+        "label": "Rev. xi. 14",
+        "destination": "Rev.11.14"
+      },
+      {
+        "slot": 192,
+        "label": "v. 18",
+        "destination": "Exod.8.18"
+      },
+      {
+        "slot": 198,
+        "label": "v. 19",
+        "destination": "Exod.8.19"
+      },
+      {
+        "slot": 205,
+        "label": "v. 19",
+        "destination": "Exod.8.19"
+      },
+      {
+        "slot": 275,
+        "label": "v. 20",
+        "destination": "Exod.8.20"
+      },
+      {
+        "slot": 279,
+        "label": "Isa. vii. 18",
+        "destination": "Isa.7.18"
+      },
+      {
+        "slot": 286,
+        "label": "v. 22, 23",
+        "destination": "Exod.8.22-Exod.8.23"
+      },
+      {
+        "slot": 295,
+        "label": "2 Chron. xvi. 9",
+        "destination": "2Chr.16.9"
+      },
+      {
+        "slot": 298,
+        "label": "v. 23",
+        "destination": "Exod.8.23"
+      },
+      {
+        "slot": 302,
+        "label": "Mal. iii. 18",
+        "destination": "Mal.3.18"
+      },
+      {
+        "slot": 306,
+        "label": "Matt. xxv. 32",
+        "destination": "Matt.25.32"
+      },
+      {
+        "slot": 308,
+        "label": "Ezek. xxxiv. 17",
+        "destination": "Ezek.34.17"
+      },
+      {
+        "slot": 313,
+        "label": "v. 24",
+        "destination": "Exod.8.24"
+      },
+      {
+        "slot": 315,
+        "label": "Ps. lxxviii. 45",
+        "destination": "Ps.78.45"
+      },
+      {
+        "slot": 323,
+        "label": "v. 25",
+        "destination": "Exod.8.25"
+      },
+      {
+        "slot": 325,
+        "label": "v. 26",
+        "destination": "Exod.8.26"
+      },
+      {
+        "slot": 328,
+        "label": "v. 27",
+        "destination": "Exod.8.27"
+      },
+      {
+        "slot": 330,
+        "label": "2 Cor. vi. 14, &amp;c.",
+        "destination": "2Cor.6.14"
+      },
+      {
+        "slot": 332,
+        "label": "Ps. xxvi. 4, 6",
+        "destination": "Ps.26.4 Ps.26.6"
+      },
+      {
+        "slot": 335,
+        "label": "Hos. ii. 14",
+        "destination": "Hos.2.14"
+      },
+      {
+        "slot": 337,
+        "label": "Cant. vii. 11",
+        "destination": "Song.7.11"
+      },
+      {
+        "slot": 342,
+        "label": "v. 28",
+        "destination": "Exod.8.28"
+      },
+      {
+        "slot": 344,
+        "label": "v. 29",
+        "destination": "Exod.8.29"
+      },
+      {
+        "slot": 350,
+        "label": "1 Kings xxi. 29",
+        "destination": "1Kgs.21.29"
+      },
+      {
+        "slot": 360,
+        "label": "v. 30, 31",
+        "destination": "Exod.8.30-Exod.8.31"
+      },
+      {
+        "slot": 363,
+        "label": "v. 32",
+        "destination": "Exod.8.32"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 91,
+        "reference": "2Cor.4.7"
+      },
+      {
+        "slot": 92,
+        "reference": "Job.12.21; Ps.107.40"
+      },
+      {
+        "slot": 132,
+        "reference": "Luke.16.24"
+      },
+      {
+        "slot": 151,
+        "reference": "Matt.5.44; Luke.23.34"
+      },
+      {
+        "slot": 200,
+        "reference": "Job.38.11"
+      },
+      {
+        "slot": 201,
+        "reference": "John.19.11"
+      },
+      {
+        "slot": 206,
+        "reference": "2Cor.2.16"
+      },
+      {
+        "slot": 276,
+        "reference": "Eph.5.16; Prov.6.10"
+      },
+      {
+        "slot": 299,
+        "reference": "2Tim.2.19"
+      },
+      {
+        "slot": 316,
+        "reference": "Eph.2.2"
+      },
+      {
+        "slot": 329,
+        "reference": "Jas.1.17"
+      },
+      {
+        "slot": 355,
+        "reference": "Ps.85.8"
+      },
+      {
+        "slot": 356,
+        "reference": "Gal.6.7"
+      },
+      {
+        "slot": 364,
+        "reference": "Rom.6.12"
+      }
+    ],
+    "note": "Candidate allusions only; no new links added; composite rendering pending."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "reference_targets_preserved": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

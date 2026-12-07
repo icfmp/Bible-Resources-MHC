@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "chapter": "Exod.8",
+  "source_blob": "771fc1470fef49c52cb456806c596e99db7aa54a",
+  "repaired_blob": "713b6048e4f3ffe9eb8742da658bacdf720c2a55",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 330,
+      "label": "2 Cor. vi. 14, &amp;c.",
+      "before": "2Cor.6.14 Ps.26.4",
+      "after": "2Cor.6.14",
+      "reason": "Ps.26.4 belongs to the immediately following explicit Psalm reference, not the Corinthians anchor."
+    },
+    {
+      "slot": 332,
+      "label": "Ps. xxvi. 4, 6",
+      "before": "Ps.26.6",
+      "after": "Ps.26.4 Ps.26.6",
+      "reason": "The printed label cites two nonconsecutive verses, 4 and 6; restore verse 4 from preceding erroneous anchor without adding verse 5."
+    }
+  ],
+  "verification": "Pinned classic text unchanged; two destinations redistributed between consecutive anchors; identical multiset of atomic reference targets; clean OSIS repinning and composite rendering pending.",
+  "publication": false
+}
