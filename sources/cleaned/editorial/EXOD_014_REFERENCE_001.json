@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Exod.14",
+  "source_blob": "160cea233bf4d58fd6bb55e8064f2ec31f309afd",
+  "repaired_blob": "177d4628004e8412d6a8459a28f703b27bf7e994",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 10,
+      "label": "ver. 13, 14",
+      "before": "Exod.14.13",
+      "after": "Exod.14.13-Exod.14.14",
+      "reason": "Printed label explicitly cites verses 13 and 14; encoded range omitted verse 14."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}
