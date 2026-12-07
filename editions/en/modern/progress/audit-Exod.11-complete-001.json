@@ -1,0 +1,269 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "chapter": "Exod.11",
+  "scope": "Entire Exodus 11",
+  "reviewed_slot_range": [
+    1,
+    130
+  ],
+  "pinned_operational_words": 2015,
+  "source_words_whitespace_count": 2055,
+  "previous_source_blob": "ec6206fa99bedbc696e2c819c9da6c561de50fe4",
+  "source_blob": "e842a12f95bd84d51f7f5faf180b508e7c5161c1",
+  "previous_modern_blob": "1a69980256cbc243a5e4da7ec045d2b08fca887a",
+  "modern_blob": "a793d28fb6f15b7156343993b5e16b5431cd8296",
+  "previous_preview_blob": "1f5530b4b65b18632fca982aee9a0a396ad8a3f5",
+  "preview_blob": "474730a1d098878070842ba2c2b1e6996980b6f1",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 43,
+      "before": "as willing to let them leave on any terms",
+      "after": "as willing to part with these valuables on any terms",
+      "reason": "Preserve argument about surrendering valuables."
+    },
+    {
+      "slot": 101,
+      "before": "They shall come down and bow before me.",
+      "after": "They shall come down and bow themselves.",
+      "reason": "Do not import first-person object into shortened quotation."
+    },
+    {
+      "slot": 104,
+      "before": "their false claims will be exposed before them",
+      "after": "they will be found to have lied to them",
+      "reason": "Retain biblical echo."
+    },
+    {
+      "slot": 127,
+      "before": "before Pharaoh as they are recorded here, having himself witnessed them",
+      "after": "before Pharaoh as they are recorded here (Pharaoh himself had witnessed them)",
+      "reason": "Restore eyewitness antecedent to Pharaoh."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/EXOD_011_REFERENCE_001.json",
+      "slot": 116
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 37,
+      "note": "The classic reads 'would not have defrauded them of their wages, and have sent them away empty'. The modern text follows the apparent intended sense 'would have cheated them'; verify the printed witness. This is a documented provisional editorial reading, not a change to the classic."
+    },
+    {
+      "slots": [
+        89,
+        98,
+        108,
+        127
+      ],
+      "note": "Henry's conjectural descriptions and theological applications remain authorial interpretations."
+    },
+    {
+      "slot": 37,
+      "note": "Classic's 'would not have defrauded them' appears inconsistent with the argument; modern reads 'would have cheated them'. Collation pending."
+    },
+    {
+      "slot": 26,
+      "note": "'Borrow' rendered 'ask ... for' in light of Henry's own explanation in Exodus 12, slot 491 ('borrowed, or rather required')."
+    },
+    {
+      "slot": 55,
+      "issue": "Phil.1:13 printed reference retained; household phrase also evokes Phil.4:22."
+    },
+    {
+      "slot": 127,
+      "issue": "Historically situated theological judgment about Jews retained as authorial content, not editorial generalization."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ch. x. 28",
+        "destination": "Exod.10.28"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1, 2",
+        "destination": "Exod.11.1-Exod.11.2"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 3",
+        "destination": "Exod.11.3"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 4-8",
+        "destination": "Exod.11.4-Exod.11.8"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 9",
+        "destination": "Exod.11.9"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 10",
+        "destination": "Exod.11.10"
+      },
+      {
+        "slot": 34,
+        "label": "v. 1",
+        "destination": "Exod.11.1"
+      },
+      {
+        "slot": 40,
+        "label": "v. 2",
+        "destination": "Exod.11.2"
+      },
+      {
+        "slot": 45,
+        "label": "v. 3",
+        "destination": "Exod.11.3"
+      },
+      {
+        "slot": 49,
+        "label": "Ps. cvi. 46",
+        "destination": "Ps.106.46"
+      },
+      {
+        "slot": 53,
+        "label": "Acts v. 13",
+        "destination": "Acts.5.13"
+      },
+      {
+        "slot": 55,
+        "label": "Phil. i. 13",
+        "destination": "Phil.1.13"
+      },
+      {
+        "slot": 84,
+        "label": "ch. iv. 23",
+        "destination": "Exod.4.23"
+      },
+      {
+        "slot": 88,
+        "label": "v. 4-6",
+        "destination": "Exod.11.4-Exod.11.6"
+      },
+      {
+        "slot": 90,
+        "label": "v. 5",
+        "destination": "Exod.11.5"
+      },
+      {
+        "slot": 93,
+        "label": "v. 4",
+        "destination": "Exod.11.4"
+      },
+      {
+        "slot": 97,
+        "label": "v. 7",
+        "destination": "Exod.11.7"
+      },
+      {
+        "slot": 99,
+        "label": "v. 8",
+        "destination": "Exod.11.8"
+      },
+      {
+        "slot": 103,
+        "label": "Rev. iii. 9",
+        "destination": "Rev.3.9"
+      },
+      {
+        "slot": 105,
+        "label": "Deut. xxxiii. 29",
+        "destination": "Deut.33.29"
+      },
+      {
+        "slot": 110,
+        "label": "Mark iii. 5",
+        "destination": "Mark.3.5"
+      },
+      {
+        "slot": 114,
+        "label": "Ezek. iii. 14",
+        "destination": "Ezek.3.14"
+      },
+      {
+        "slot": 116,
+        "label": "v. 7",
+        "destination": "Ezek.3.7"
+      },
+      {
+        "slot": 118,
+        "label": "v. 9",
+        "destination": "Exod.11.9"
+      },
+      {
+        "slot": 122,
+        "label": "John xii. 37, 38",
+        "destination": "John.12.37-John.12.38"
+      },
+      {
+        "slot": 124,
+        "label": "Rom. x. 16",
+        "destination": "Rom.10.16"
+      },
+      {
+        "slot": 126,
+        "label": "v. 10",
+        "destination": "Exod.11.10"
+      },
+      {
+        "slot": 129,
+        "label": "Rom. xi. 8",
+        "destination": "Rom.11.8"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 33,
+        "reference": "Gen.18.17"
+      },
+      {
+        "slot": 35,
+        "reference": "Isa.40.2"
+      },
+      {
+        "slot": 38,
+        "reference": "Ps.103.6"
+      },
+      {
+        "slot": 54,
+        "reference": "1Sam.2.30; Phil.4.22"
+      },
+      {
+        "slot": 95,
+        "reference": "Heb.10.31"
+      },
+      {
+        "slot": 98,
+        "reference": "Mal.3.18"
+      },
+      {
+        "slot": 108,
+        "reference": "Num.12.3"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

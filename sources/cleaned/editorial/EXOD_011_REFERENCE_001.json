@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Exod.11",
+  "source_blob": "ec6206fa99bedbc696e2c819c9da6c561de50fe4",
+  "repaired_blob": "e842a12f95bd84d51f7f5faf180b508e7c5161c1",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 116,
+      "label": "v. 7",
+      "before": "Exod.11.7",
+      "after": "Ezek.3.7",
+      "reason": "Immediate antecedent is Ezekiel 3:14 and house of Israel refusing to listen is Ezekiel 3:7."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}
