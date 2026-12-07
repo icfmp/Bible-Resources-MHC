@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "cohort": "recovery-006",
+  "chapter": "Exod.7",
+  "scope": "Entire Exodus 7",
+  "reviewed_slot_range": [
+    1,
+    213
+  ],
+  "pinned_operational_words": 3567,
+  "source_words_whitespace_count": 3621,
+  "previous_source_blob": "b3ca8577c264aa3662a577de2c84e35cb71e78e6",
+  "source_blob": "a1a63ab2f1a61732f871bd5b061f10d9f43ccb8d",
+  "previous_modern_blob": "db3ce887ca4fd33b5fae06f84cac3dbca9f8db54",
+  "modern_blob": "b8ad93c0fdb853d87e8935aad6ce4dc005c96b3b",
+  "previous_preview_blob": "11c70e87bb3005820424b40d7c7e737fa2a9c883",
+  "preview_blob": "4edda29c4b852999d3536ddf9065ed3db7d53eec",
+  "method": "Same-editor contextual comparison of all paired slots and existing explicit links; local in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 7,
+      "before": "and following.",
+      "after": ", and following.",
+      "reason": "Restore separation after reference link."
+    },
+    {
+      "slot": 43,
+      "before": "not a god by nature",
+      "after": "not essentially a god by nature",
+      "reason": "Preserve the explicit distinction of essence and commission."
+    },
+    {
+      "slot": 45,
+      "before": "announce them and warn Pharaoh of them",
+      "after": "announce them and threaten Pharaoh with them",
+      "reason": "Retain the explicit threat of judgment."
+    },
+    {
+      "slot": 93,
+      "before": "during his long absence",
+      "after": "during his long retirement",
+      "reason": "Preserve the author's reference to withdrawal rather than mere absence."
+    },
+    {
+      "slot": 95,
+      "before": "the offspring of the serpent",
+      "after": "the seed of the serpent",
+      "reason": "Preserve the biblical echo."
+    },
+    {
+      "slot": 99,
+      "before": "those who are filthy may remain filthy still",
+      "after": "he who is filthy may be filthy still",
+      "reason": "Retain the singular biblical quotation echo."
+    },
+    {
+      "slot": 179,
+      "before": "for they deserved it",
+      "after": "for they were worthy",
+      "reason": "Preserve the quotation from Revelation 16:6."
+    },
+    {
+      "slot": 192,
+      "before": "Every destruction is a destruction determined",
+      "after": "Every consumption is a consumption determined",
+      "reason": "Retain the author's biblical wording and repetition."
+    },
+    {
+      "slot": 198,
+      "before": "those who whispered and muttered",
+      "after": "those who chirped and muttered",
+      "reason": "Preserve the Isa.8:19 echo of peeped and muttered."
+    },
+    {
+      "slot": 198,
+      "before": "What is always unable to satisfy us may soon become a source of distress.",
+      "after": "What is always vanity may soon become a source of distress.",
+      "reason": "Preserve the author's allusion to vanity and vexation."
+    },
+    {
+      "slot": 198,
+      "before": "our comforts become our burdens",
+      "after": "our comforts become our crosses",
+      "reason": "Preserve the Christian metaphor of crosses."
+    },
+    {
+      "slot": 209,
+      "before": "Thus hypocrites in heart store up wrath",
+      "after": "Thus the hypocrites in heart heap up wrath",
+      "reason": "Retain the recognizable wording of Job 36:13."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/EXOD_007_REFERENCE_001.json",
+      "slot": 60
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 95,
+      "issue": "Alternative explanations of the magicians' miracles retained as Henry's conjectures, not editorial historical claims."
+    },
+    {
+      "slot": 167,
+      "issue": "Author's physical description of the blood retained, including his degree of certainty."
+    },
+    {
+      "slot": 179,
+      "issue": "Historical claims concerning Egyptian worship and the Nile retained as authorial content; not independently verified."
+    },
+    {
+      "slot": 187,
+      "issue": "Author's typological comparison between Moses and Christ retained."
+    },
+    {
+      "slot": 45,
+      "issue": "Existing quote punctuation/spacing at inline boundary after 'your prophet' remains a rendering/editorial typography candidate; no source alteration."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-7",
+        "destination": "Exod.7.1-Exod.7.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 8-13",
+        "destination": "Exod.7.8-Exod.7.13"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 14",
+        "destination": "Exod.7.14-Exod.7.25"
+      },
+      {
+        "slot": 36,
+        "label": "v. 1",
+        "destination": "Exod.7.1"
+      },
+      {
+        "slot": 46,
+        "label": "v. 4, 5",
+        "destination": "Exod.7.4-Exod.7.5"
+      },
+      {
+        "slot": 48,
+        "label": "ch. vi. 3",
+        "destination": "Exod.6.3"
+      },
+      {
+        "slot": 50,
+        "label": "Luke i. 51, 52",
+        "destination": "Luke.1.51-Luke.1.52"
+      },
+      {
+        "slot": 54,
+        "label": "v. 6",
+        "destination": "Exod.7.6"
+      },
+      {
+        "slot": 56,
+        "label": "Ps. cv. 28",
+        "destination": "Ps.105.28"
+      },
+      {
+        "slot": 60,
+        "label": "v. 26",
+        "destination": "Ps.105.26"
+      },
+      {
+        "slot": 62,
+        "label": "v. 7",
+        "destination": "Exod.7.7"
+      },
+      {
+        "slot": 88,
+        "label": "ch. iv. 3",
+        "destination": "Exod.4.3"
+      },
+      {
+        "slot": 90,
+        "label": "v. 10",
+        "destination": "Exod.7.10"
+      },
+      {
+        "slot": 92,
+        "label": "v. 11, 12",
+        "destination": "Exod.7.11-Exod.7.12"
+      },
+      {
+        "slot": 94,
+        "label": "2 Tim. iii. 8",
+        "destination": "2Tim.3.8"
+      },
+      {
+        "slot": 96,
+        "label": "Deut. xiii. 3",
+        "destination": "Deut.13.3"
+      },
+      {
+        "slot": 98,
+        "label": "1 Cor. xi. 19",
+        "destination": "1Cor.11.19"
+      },
+      {
+        "slot": 100,
+        "label": "2 Cor. iv. 4",
+        "destination": "2Cor.4.4"
+      },
+      {
+        "slot": 102,
+        "label": "Dan. ii. 44",
+        "destination": "Dan.2.44"
+      },
+      {
+        "slot": 168,
+        "label": "Num. xi. 5",
+        "destination": "Num.11.5"
+      },
+      {
+        "slot": 170,
+        "label": "v. 21",
+        "destination": "Exod.7.21"
+      },
+      {
+        "slot": 174,
+        "label": "Ps. cv. 29",
+        "destination": "Ps.105.29"
+      },
+      {
+        "slot": 178,
+        "label": "Isa. xix. 10",
+        "destination": "Isa.19.10"
+      },
+      {
+        "slot": 180,
+        "label": "Rev. xvi. 6",
+        "destination": "Rev.16.6"
+      },
+      {
+        "slot": 182,
+        "label": "Zech. xiv. 18",
+        "destination": "Zech.14.18"
+      },
+      {
+        "slot": 184,
+        "label": "Rev. xvi. 3, 4",
+        "destination": "Rev.16.3-Rev.16.4"
+      },
+      {
+        "slot": 189,
+        "label": "v. 14",
+        "destination": "Exod.7.14"
+      },
+      {
+        "slot": 191,
+        "label": "v. 15",
+        "destination": "Exod.7.15"
+      },
+      {
+        "slot": 193,
+        "label": "Isa. x. 23",
+        "destination": "Isa.10.23"
+      },
+      {
+        "slot": 197,
+        "label": "v. 19, 20",
+        "destination": "Exod.7.19-Exod.7.20"
+      },
+      {
+        "slot": 200,
+        "label": "v. 22",
+        "destination": "Exod.7.22"
+      },
+      {
+        "slot": 202,
+        "label": "v. 23",
+        "destination": "Exod.7.23"
+      },
+      {
+        "slot": 205,
+        "label": "v. 24",
+        "destination": "Exod.7.24"
+      },
+      {
+        "slot": 208,
+        "label": "v. 25",
+        "destination": "Exod.7.25"
+      },
+      {
+        "slot": 212,
+        "label": "Job xxxvi. 13",
+        "destination": "Job.36.13"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 3,
+        "reference": "Rom.3.4"
+      },
+      {
+        "slot": 39,
+        "reference": "Ps.82.6"
+      },
+      {
+        "slot": 43,
+        "reference": "Jer.29.11; Job.33.7"
+      },
+      {
+        "slot": 95,
+        "reference": "2Thess.2.11-2Thess.2.12"
+      },
+      {
+        "slot": 99,
+        "reference": "Rev.22.11"
+      },
+      {
+        "slot": 179,
+        "reference": "Rom.1.25"
+      },
+      {
+        "slot": 187,
+        "reference": "John.2.1-John.2.11; John.1.17"
+      },
+      {
+        "slot": 192,
+        "reference": "Mic.4.5"
+      },
+      {
+        "slot": 195,
+        "reference": "2Pet.3.9"
+      },
+      {
+        "slot": 198,
+        "reference": "Isa.8.19; Eccl.1.14"
+      },
+      {
+        "slot": 206,
+        "reference": "Hab.3.2"
+      },
+      {
+        "slot": 213,
+        "reference": "Isa.9.12"
+      }
+    ],
+    "note": "Candidate allusions only; no new links added."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destination_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

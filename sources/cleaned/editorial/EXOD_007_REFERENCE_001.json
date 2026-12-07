@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "chapter": "Exod.7",
+  "source_blob": "b3ca8577c264aa3662a577de2c84e35cb71e78e6",
+  "repaired_blob": "a1a63ab2f1a61732f871bd5b061f10d9f43ccb8d",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 60,
+      "label": "v. 26",
+      "before": "Exod.7.26",
+      "after": "Ps.105.26",
+      "reason": "Immediate antecedent is Ps.105:28, and Henry explicitly identifies verse 26 as the verse naming Moses and Aaron. Exod.7.26 is outside the source chapter's 25 verses. Psalm 105:26 names both men. Only encoded destination changed."
+    }
+  ],
+  "verification": "Pinned classic text unchanged; one destination corrected in classic, modern and preview; final clean OSIS repinning pending.",
+  "publication": false
+}
