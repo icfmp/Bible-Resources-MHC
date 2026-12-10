@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "cohort": "recovery-008",
+  "chapter": "Exod.35",
+  "scope": "Entire Exodus 35",
+  "reviewed_slot_range": [
+    1,
+    284
+  ],
+  "pinned_operational_words": 3630,
+  "source_words_whitespace_count": 3699,
+  "source_blob": "d94950b2b867984f066af239fde85a0c7ad3dea6",
+  "previous_modern_blob": "5ec34619ce323a5546334290c0a88cc95b1370d8",
+  "modern_blob": "5ec34619ce323a5546334290c0a88cc95b1370d8",
+  "previous_preview_blob": null,
+  "preview_blob": "bce655e8c47fbe9a7bc775f6ce0d9f7dc63d5cb8",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks, no historical facsimile or independent review.",
+  "changes": [],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 228,
+      "note": "Classic 'would not testify' conflicts with immediate argument; negative retained; possible 'would now testify' requires historical collation."
+    },
+    {
+      "slot": 275,
+      "note": "Classic 'The were appointed' rendered 'They were appointed'; apparent grammatical transcription defect."
+    },
+    {
+      "slot": 263,
+      "note": "Source links 'Dan. 35' to Dan.35, although Dan is the tribe name and 35 the verse number. Spurious source link retained pending source cleanup; not a valid reference."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-3",
+        "destination": "Exod.35.1-Exod.35.3"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 4-9",
+        "destination": "Exod.35.4-Exod.35.9"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 10-19",
+        "destination": "Exod.35.10-Exod.35.19"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 20-29",
+        "destination": "Exod.35.20-Exod.35.29"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 30",
+        "destination": "Exod.35.30-Exod.35.35"
+      },
+      {
+        "slot": 79,
+        "label": "ch. xxxiv. 32",
+        "destination": "Exod.34.32"
+      },
+      {
+        "slot": 84,
+        "label": "v. 1",
+        "destination": "Exod.35.1"
+      },
+      {
+        "slot": 88,
+        "label": "Heb. iii. 5, 6",
+        "destination": "Heb.3.5-Heb.3.6"
+      },
+      {
+        "slot": 91,
+        "label": "v. 2, 3",
+        "destination": "Exod.35.2-Exod.35.3"
+      },
+      {
+        "slot": 102,
+        "label": "Heb. iv. 9",
+        "destination": "Heb.4.9"
+      },
+      {
+        "slot": 111,
+        "label": "v. 5",
+        "destination": "Exod.35.5"
+      },
+      {
+        "slot": 123,
+        "label": "Ps. cx. 3",
+        "destination": "Ps.110.3"
+      },
+      {
+        "slot": 127,
+        "label": "v. 10",
+        "destination": "Exod.35.10"
+      },
+      {
+        "slot": 130,
+        "label": "1 Pet. iv. 10",
+        "destination": "1Pet.4.10"
+      },
+      {
+        "slot": 132,
+        "label": "1 Cor. xii. 7-21",
+        "destination": "1Cor.12.7-1Cor.12.21"
+      },
+      {
+        "slot": 134,
+        "label": "v. 5-9",
+        "destination": "Exod.35.5-Exod.35.9"
+      },
+      {
+        "slot": 136,
+        "label": "v. 11-19",
+        "destination": "Exod.35.11-Exod.35.19"
+      },
+      {
+        "slot": 185,
+        "label": "v. 20",
+        "destination": "Exod.35.20"
+      },
+      {
+        "slot": 190,
+        "label": "v. 21",
+        "destination": "Exod.35.21"
+      },
+      {
+        "slot": 194,
+        "label": "v. 21",
+        "destination": "Exod.35.21"
+      },
+      {
+        "slot": 197,
+        "label": "v. 29",
+        "destination": "Exod.35.29"
+      },
+      {
+        "slot": 199,
+        "label": "v. 22",
+        "destination": "Exod.35.22"
+      },
+      {
+        "slot": 202,
+        "label": "2 Cor. viii. 12",
+        "destination": "2Cor.8.12"
+      },
+      {
+        "slot": 204,
+        "label": "2 Kings v. 23",
+        "destination": "2Kgs.5.23"
+      },
+      {
+        "slot": 206,
+        "label": "v. 22",
+        "destination": "Exod.35.22"
+      },
+      {
+        "slot": 210,
+        "label": "1 Tim. ii. 9, 10",
+        "destination": "1Tim.2.9-1Tim.2.10"
+      },
+      {
+        "slot": 212,
+        "label": "1 Pet. iii. 3, 4",
+        "destination": "1Pet.3.3-1Pet.3.4"
+      },
+      {
+        "slot": 214,
+        "label": "Prov. i. 9",
+        "destination": "Prov.1.9"
+      },
+      {
+        "slot": 216,
+        "label": "v. 27",
+        "destination": "Exod.35.27"
+      },
+      {
+        "slot": 219,
+        "label": "Rev. xii. 16",
+        "destination": "Rev.12.16"
+      },
+      {
+        "slot": 222,
+        "label": "1 Cor. xvi. 2",
+        "destination": "1Cor.16.2"
+      },
+      {
+        "slot": 224,
+        "label": "Isa. lx. 9",
+        "destination": "Isa.60.9"
+      },
+      {
+        "slot": 227,
+        "label": "Isa. xix. 25",
+        "destination": "Isa.19.25"
+      },
+      {
+        "slot": 229,
+        "label": "2 Cor. vii. 11",
+        "destination": "2Cor.7.11"
+      },
+      {
+        "slot": 232,
+        "label": "v. 25",
+        "destination": "Exod.35.25"
+      },
+      {
+        "slot": 236,
+        "label": "v. 26",
+        "destination": "Exod.35.26"
+      },
+      {
+        "slot": 238,
+        "label": "Matt. xxvi. 13",
+        "destination": "Matt.26.13"
+      },
+      {
+        "slot": 240,
+        "label": "Phil. iv. 3",
+        "destination": "Phil.4.3"
+      },
+      {
+        "slot": 242,
+        "label": "Rom. xvi. 3",
+        "destination": "Rom.16.3"
+      },
+      {
+        "slot": 245,
+        "label": "Prov. xxxi. 19",
+        "destination": "Prov.31.19"
+      },
+      {
+        "slot": 247,
+        "label": "Acts ix. 39",
+        "destination": "Acts.9.39"
+      },
+      {
+        "slot": 263,
+        "label": "Dan. 35",
+        "destination": "Dan.35"
+      },
+      {
+        "slot": 270,
+        "label": "v. 30, 31",
+        "destination": "Exod.35.30-Exod.35.31"
+      },
+      {
+        "slot": 272,
+        "label": "Jam. i. 17",
+        "destination": "Jas.1.17"
+      },
+      {
+        "slot": 276,
+        "label": "v. 32",
+        "destination": "Exod.35.32"
+      },
+      {
+        "slot": 279,
+        "label": "v. 35",
+        "destination": "Exod.35.35"
+      },
+      {
+        "slot": 283,
+        "label": "v. 34",
+        "destination": "Exod.35.34"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 85,
+        "reference": "Rev.1.11; Rev.2.1"
+      },
+      {
+        "slot": 114,
+        "reference": "Ps.16.2"
+      },
+      {
+        "slot": 117,
+        "reference": "Isa.43.23"
+      },
+      {
+        "slot": 119,
+        "reference": "Hos.11.4"
+      },
+      {
+        "slot": 121,
+        "reference": "Luke.12.57"
+      },
+      {
+        "slot": 122,
+        "reference": "2Cor.9.7"
+      },
+      {
+        "slot": 187,
+        "reference": "Jas.1.22"
+      },
+      {
+        "slot": 191,
+        "reference": "Acts.24.25"
+      },
+      {
+        "slot": 205,
+        "reference": "Mark.12.42-Luke.21.4"
+      },
+      {
+        "slot": 208,
+        "reference": "Jer.2.32"
+      },
+      {
+        "slot": 223,
+        "reference": "Acts.7.22"
+      },
+      {
+        "slot": 248,
+        "reference": "Heb.6.10"
+      },
+      {
+        "slot": 267,
+        "reference": "1Cor.14.33"
+      },
+      {
+        "slot": 280,
+        "reference": "Matt.23.4"
+      },
+      {
+        "slot": 282,
+        "reference": "Matt.25.26"
+      }
+    ],
+    "note": "Candidates only, no links added; spurious existing anchor pending."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

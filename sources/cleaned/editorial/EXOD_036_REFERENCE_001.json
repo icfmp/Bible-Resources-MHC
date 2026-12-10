@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.36",
+  "source_blob": "5d5f76b54aadf6ffa1bffd3ec5f6e1a58f6e4c5e",
+  "repaired_blob": "5f0c1b967cfd5ab71e8d8e8d5a45c1cc80739e32",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 78,
+      "before": "Exod.36.5",
+      "after": "Exod.36.6",
+      "reason": "Printed label v. 6 and the quotation about restraining the people identify Exodus 36:6."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}

@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "cohort": "recovery-008",
+  "chapter": "Exod.37",
+  "scope": "Entire Exodus 37",
+  "reviewed_slot_range": [
+    1,
+    164
+  ],
+  "pinned_operational_words": 2166,
+  "source_words_whitespace_count": 2183,
+  "source_blob": "177c2794088a6e0d2284028554932aea5af8ac7b",
+  "previous_modern_blob": "8c47ff6a74f77f8ee0aa6c74606cae283eaa0824",
+  "modern_blob": "8c47ff6a74f77f8ee0aa6c74606cae283eaa0824",
+  "previous_preview_blob": null,
+  "preview_blob": "24361d0d4b33931d5cfc03d5a56a0658f2fb2a70",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks, no historical facsimile or independent review.",
+  "changes": [],
+  "source_repairs": [],
+  "source_questions": [],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-9",
+        "destination": "Exod.37.1-Exod.37.9"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 10-16",
+        "destination": "Exod.37.10-Exod.37.16"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 17-24",
+        "destination": "Exod.37.17-Exod.37.24"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 25-28",
+        "destination": "Exod.37.25-Exod.37.28"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 29",
+        "destination": "Exod.37.29"
+      },
+      {
+        "slot": 12,
+        "label": "25th",
+        "destination": "Exod.25.1-Exod.25.40"
+      },
+      {
+        "slot": 14,
+        "label": "30th chapters",
+        "destination": "Exod.30.1-Exod.30.38"
+      },
+      {
+        "slot": 59,
+        "label": "Phil. iii. 1",
+        "destination": "Phil.3.1"
+      },
+      {
+        "slot": 61,
+        "label": "Heb. iii. 5",
+        "destination": "Heb.3.5"
+      },
+      {
+        "slot": 65,
+        "label": "Heb. vi. 10",
+        "destination": "Heb.6.10"
+      },
+      {
+        "slot": 129,
+        "label": "v. 17",
+        "destination": "Exod.37.17"
+      },
+      {
+        "slot": 131,
+        "label": "22",
+        "destination": "Exod.37.22"
+      },
+      {
+        "slot": 133,
+        "label": "Zech. iv. 2, 3",
+        "destination": "Zech.4.2-Zech.4.3"
+      },
+      {
+        "slot": 135,
+        "label": "Ps. xix. 10",
+        "destination": "Ps.19.10"
+      },
+      {
+        "slot": 160,
+        "label": "v. 29",
+        "destination": "Exod.37.29"
+      },
+      {
+        "slot": 162,
+        "label": "ch. xxx. 22",
+        "destination": "Exod.30.22-Exod.30.38"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 62,
+        "reference": "Matt.5.18; Luke.14.14"
+      },
+      {
+        "slot": 66,
+        "reference": "Ps.48.12-Ps.48.13"
+      },
+      {
+        "slot": 67,
+        "reference": "Ps.80.1; Heb.8.10; Heb.8.12; Ps.57.1"
+      },
+      {
+        "slot": 123,
+        "reference": "Ps.136.25"
+      },
+      {
+        "slot": 124,
+        "reference": "John.6.35"
+      },
+      {
+        "slot": 127,
+        "reference": "Song.5.1; Prov.9.5"
+      },
+      {
+        "slot": 136,
+        "reference": "Rev.2.5"
+      },
+      {
+        "slot": 164,
+        "reference": "2Tim.3.17"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

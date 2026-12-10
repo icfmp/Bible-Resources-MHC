@@ -1,0 +1,46 @@
+{
+  "chapter": "Exod.36",
+  "headings": [
+    {
+      "slot": 47,
+      "level": 3,
+      "title": "The craftsmen begin their work"
+    },
+    {
+      "slot": 68,
+      "level": 3,
+      "title": "The contributions restrained"
+    },
+    {
+      "slot": 116,
+      "level": 3,
+      "title": "The tabernacle and the church"
+    },
+    {
+      "slot": 192,
+      "level": 3,
+      "title": "Shelter and strength"
+    },
+    {
+      "slot": 225,
+      "level": 3,
+      "title": "The doors and veils"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 78,
+      "note": "Prior production review identified the erroneous 36:5 destination; corrected to 36:6 in this recovery pass."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained, one contextual destination correction applied; candidate allusions not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 78,
+      "before": "Exod.36.5",
+      "after": "Exod.36.6",
+      "reason": "Printed label v. 6 and the quotation about restraining the people identify Exodus 36:6."
+    }
+  ],
+  "open_source_references": []
+}

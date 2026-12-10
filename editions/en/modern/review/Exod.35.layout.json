@@ -1,0 +1,84 @@
+{
+  "chapter": "Exod.35",
+  "headings": [
+    {
+      "slot": 78,
+      "level": 3,
+      "title": "Instructions for the tabernacle"
+    },
+    {
+      "slot": 83,
+      "level": 3,
+      "title": "The congregation assembled"
+    },
+    {
+      "slot": 86,
+      "level": 3,
+      "title": "Moses' faithfulness"
+    },
+    {
+      "slot": 90,
+      "level": 3,
+      "title": "The Sabbath"
+    },
+    {
+      "slot": 108,
+      "level": 3,
+      "title": "Preparations for the tabernacle"
+    },
+    {
+      "slot": 109,
+      "level": 3,
+      "title": "Willing contributions"
+    },
+    {
+      "slot": 125,
+      "level": 3,
+      "title": "Skilled workers"
+    },
+    {
+      "slot": 184,
+      "level": 3,
+      "title": "Putting God's word into practice"
+    },
+    {
+      "slot": 189,
+      "level": 3,
+      "title": "The offerings of the people"
+    },
+    {
+      "slot": 231,
+      "level": 3,
+      "title": "The work of the women"
+    },
+    {
+      "slot": 267,
+      "level": 3,
+      "title": "The master craftsmen"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 228,
+      "note": "Classic 'would not testify' conflicts with immediate argument; negative retained; possible 'would now testify' requires historical collation."
+    },
+    {
+      "slot": 275,
+      "note": "Classic 'The were appointed' rendered 'They were appointed'; apparent grammatical transcription defect."
+    },
+    {
+      "slot": 263,
+      "note": "Source links 'Dan. 35' to Dan.35, although Dan is the tribe name and 35 the verse number. Spurious source link retained pending source cleanup; not a valid reference."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained, including recorded spurious anchor; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "slot": 263,
+      "label": "Dan. 35",
+      "source_destination": "Dan.35",
+      "status": "spurious anchor; remove only by documented structural cleanup"
+    }
+  ]
+}
