@@ -204,11 +204,50 @@
       "preview_blob": "cc05c2c1cf7397e26d00b7f0c57c8513e51ad37d",
       "audit_receipt": "editions/en/modern/progress/audit-Exod.21-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.22",
+      "pinned_operational_words": 3982,
+      "slots": 286,
+      "references": 49,
+      "modern_corrections": 1,
+      "classic_corrections": 1,
+      "source_blob": "cb88ec6128e1cf2e4f2ad9956c52d483299f6f85",
+      "target_blob": "28b1f05888b62f7320e63189457d87c0f86231dc",
+      "preview_blob": "e8ab5004fa23e0aed395beb67085c6e07ecfbb5f",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.22-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.23",
+      "pinned_operational_words": 4846,
+      "slots": 295,
+      "references": 51,
+      "modern_corrections": 0,
+      "classic_corrections": 0,
+      "source_blob": "4cdf5663a5b0d0b528c34d94b36d9c77aab6de94",
+      "target_blob": "5fdf3f1235d6c71e1fc3c85abc194638019ba471",
+      "preview_blob": "51dc7f57b401f538ae92b3539f69b9cbd4517fea",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.23-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.24",
+      "pinned_operational_words": 3671,
+      "slots": 251,
+      "references": 48,
+      "modern_corrections": 0,
+      "classic_corrections": 0,
+      "source_blob": "a88727351f4fb2471453036bee0fca26fac8226b",
+      "target_blob": "e11f06b68331a88c02a36a49a76da6fd8d1a03ac",
+      "preview_blob": "ee7833d73ba1f51ca3394eb933f465522b6e241f",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.24-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "completed_chapters": [],
   "next": {
-    "chapter": "Exod.22",
+    "chapter": "Exod.25",
     "slot": 1
   },
   "publication": false

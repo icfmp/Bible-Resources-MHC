@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.22",
+  "source_blob": "b29d4c9557f11a316f2ee7737f4ae87c05b4eb35",
+  "repaired_blob": "cb88ec6128e1cf2e4f2ad9956c52d483299f6f85",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 12,
+      "before": "Exod.22.25",
+      "after": "Exod.22.25-Exod.22.27",
+      "reason": "Printed range includes verses 25–27."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}
