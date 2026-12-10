@@ -173,11 +173,24 @@
       "preview_blob": "2f3a64edefa24c36e805ab94bb30ec8283b66a2b",
       "audit_receipt": "editions/en/modern/progress/audit-Exod.31-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.32",
+      "pinned_operational_words": 12170,
+      "slots": 741,
+      "references": 116,
+      "modern_corrections": 4,
+      "classic_corrections": 2,
+      "source_blob": "1286516800c6251ef87ca4feb808cce2c3947fd6",
+      "target_blob": "72a475d5682c15ff8a6e261f6ad34527a62f9728",
+      "preview_blob": "1c823479a2cf3c11d368323339c668919d957ab4",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.32-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "completed_chapters": [],
   "next": {
-    "chapter": "Exod.32",
+    "chapter": "Exod.33",
     "slot": 1
   },
   "publication": false

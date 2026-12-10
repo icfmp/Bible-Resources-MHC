@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "chapter": "Exod.32",
+  "source_blob": "cba8620b6b571d47a179b4e08a746a64aa5d415f",
+  "repaired_blob": "1286516800c6251ef87ca4feb808cce2c3947fd6",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 134,
+      "before": "Exod.23.8",
+      "after": "Ezek.23.8",
+      "reason": "Immediate antecedent and quotation identify Ezekiel 23:8."
+    },
+    {
+      "slot": 249,
+      "before": "Exod.7.10",
+      "after": "Josh.7.10",
+      "reason": "Joshua is explicitly named and Joshua 7:10 matches the reference."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}
