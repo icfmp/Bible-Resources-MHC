@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.30",
+  "source_blob": "ebd9afcd6df71c33a6904ed37ee7edef15015b60",
+  "repaired_blob": "146c0fbd1029038d46011c3a1b12c361915fb7f9",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 101,
+      "before": "Isa.56.3",
+      "after": "Isa.66.3",
+      "reason": "Printed label and phrase about blessing an idol match Isaiah 66:3."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}

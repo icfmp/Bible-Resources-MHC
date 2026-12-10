@@ -1,0 +1,302 @@
+{
+  "schema": 1,
+  "cohort": "recovery-008",
+  "chapter": "Exod.31",
+  "scope": "Entire Exodus 31",
+  "reviewed_slot_range": [
+    1,
+    211
+  ],
+  "pinned_operational_words": 2978,
+  "source_words_whitespace_count": 3027,
+  "previous_source_blob": "b7c2ee6c957ae18efd19c81f669696112dab44a2",
+  "source_blob": "b7c2ee6c957ae18efd19c81f669696112dab44a2",
+  "previous_modern_blob": "b996a8543107892b111e26e42a199d26ace842f7",
+  "modern_blob": "527088036f38d3edc91bed83fe4aaac5240f1f4a",
+  "previous_preview_blob": "04844bb2cb21a683637c40e7edce3ae792b1b2a7",
+  "preview_blob": "2f3a64edefa24c36e805ab94bb30ec8283b66a2b",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 38,
+      "before": "Who was equal to these things?",
+      "after": "Who was sufficient for these things?",
+      "reason": "Preserve recognizable Pauline quotation and sense of sufficiency."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 130,
+      "note": "Classic 'by was of preparation' interpreted as 'by way of preparation'; apparent transcription defect."
+    },
+    {
+      "slot": 184,
+      "note": "Classic 'cut him off the sword of justice' interpreted as 'cut him off by the sword of justice'; historical collation pending."
+    },
+    {
+      "slot": 46,
+      "note": "Clarified antecedent of 'appoint him' as Bezaleel; traditional conjecture concerning Hur and Miriam retained."
+    },
+    {
+      "slots": [
+        37,
+        46,
+        53,
+        134,
+        145,
+        150,
+        169,
+        184,
+        193
+      ],
+      "note": "Historical conjectures and Henry's moral/Sabbath teaching, including his application to magistrates, retained as authorial content."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-11",
+        "destination": "Exod.31.1-Exod.31.11"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 12-17",
+        "destination": "Exod.31.12-Exod.31.17"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 18",
+        "destination": "Exod.31.18"
+      },
+      {
+        "slot": 41,
+        "label": "v. 2",
+        "destination": "Exod.31.2"
+      },
+      {
+        "slot": 43,
+        "label": "ch. xvii.",
+        "destination": "Exod.17.1-Exod.17.16"
+      },
+      {
+        "slot": 45,
+        "label": "ch. xxiv. 14",
+        "destination": "Exod.24.14"
+      },
+      {
+        "slot": 47,
+        "label": "v. 6",
+        "destination": "Exod.31.6"
+      },
+      {
+        "slot": 50,
+        "label": "1 Cor. xii. 24",
+        "destination": "1Cor.12.24"
+      },
+      {
+        "slot": 54,
+        "label": "2 Chron. ii. 14",
+        "destination": "2Chr.2.14"
+      },
+      {
+        "slot": 56,
+        "label": "v. 6",
+        "destination": "Exod.31.6"
+      },
+      {
+        "slot": 59,
+        "label": "v. 3",
+        "destination": "Exod.31.3"
+      },
+      {
+        "slot": 63,
+        "label": "v. 6",
+        "destination": "Exod.31.6"
+      },
+      {
+        "slot": 68,
+        "label": "Job xxxviii. 36",
+        "destination": "Job.38.36"
+      },
+      {
+        "slot": 70,
+        "label": "Isa. xxviii. 26",
+        "destination": "Isa.28.26"
+      },
+      {
+        "slot": 73,
+        "label": "1 Cor. xii. 11",
+        "destination": "1Cor.12.11"
+      },
+      {
+        "slot": 75,
+        "label": "v. 7",
+        "destination": "Exod.31.7"
+      },
+      {
+        "slot": 81,
+        "label": "Heb. ix. 11",
+        "destination": "Heb.9.11"
+      },
+      {
+        "slot": 129,
+        "label": "v. 13-17",
+        "destination": "Exod.31.13-Exod.31.17"
+      },
+      {
+        "slot": 131,
+        "label": "ch. xvi. 23",
+        "destination": "Exod.16.23"
+      },
+      {
+        "slot": 133,
+        "label": "ch. xxiii. 12",
+        "destination": "Exod.23.12"
+      },
+      {
+        "slot": 142,
+        "label": "v. 13",
+        "destination": "Exod.31.13"
+      },
+      {
+        "slot": 144,
+        "label": "v. 17",
+        "destination": "Exod.31.17"
+      },
+      {
+        "slot": 149,
+        "label": "Isa. lvi. 2",
+        "destination": "Isa.56.2"
+      },
+      {
+        "slot": 153,
+        "label": "v. 14",
+        "destination": "Exod.31.14"
+      },
+      {
+        "slot": 158,
+        "label": "v. 15",
+        "destination": "Exod.31.15"
+      },
+      {
+        "slot": 163,
+        "label": "v. 16",
+        "destination": "Exod.31.16"
+      },
+      {
+        "slot": 166,
+        "label": "v. 13, 14",
+        "destination": "Exod.31.13-Exod.31.14"
+      },
+      {
+        "slot": 168,
+        "label": "16",
+        "destination": "Exod.31.16"
+      },
+      {
+        "slot": 171,
+        "label": "v. 17",
+        "destination": "Exod.31.17"
+      },
+      {
+        "slot": 180,
+        "label": "v. 14",
+        "destination": "Exod.31.14"
+      },
+      {
+        "slot": 183,
+        "label": "v. 15",
+        "destination": "Exod.31.15"
+      },
+      {
+        "slot": 186,
+        "label": "ch. xxiv. 12",
+        "destination": "Exod.24.12"
+      },
+      {
+        "slot": 188,
+        "label": "v. 18",
+        "destination": "Exod.31.18"
+      },
+      {
+        "slot": 194,
+        "label": "ch. xxiv. 12",
+        "destination": "Exod.24.12"
+      },
+      {
+        "slot": 205,
+        "label": "2 Cor. iii. 3",
+        "destination": "2Cor.3.3"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 37,
+        "reference": "Acts.7.22; Num.24.4"
+      },
+      {
+        "slot": 38,
+        "reference": "2Cor.2.16"
+      },
+      {
+        "slot": 48,
+        "reference": "Eccl.4.9; Mark.6.7; Rev.11.3"
+      },
+      {
+        "slot": 52,
+        "reference": "1Cor.12.21"
+      },
+      {
+        "slot": 78,
+        "reference": "Acts.2.11"
+      },
+      {
+        "slot": 134,
+        "reference": "Exod.20.8"
+      },
+      {
+        "slot": 145,
+        "reference": "Neh.9.14"
+      },
+      {
+        "slot": 155,
+        "reference": "Mark.2.27"
+      },
+      {
+        "slot": 172,
+        "reference": "Rev.14.13"
+      },
+      {
+        "slot": 200,
+        "reference": "Ezek.36.26"
+      },
+      {
+        "slot": 202,
+        "reference": "Luke.11.20"
+      },
+      {
+        "slot": 209,
+        "reference": "2Cor.3.2"
+      },
+      {
+        "slot": 211,
+        "reference": "John.1.17"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

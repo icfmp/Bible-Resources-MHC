@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.29",
+  "source_blob": "bc6da96ecbe214f2ecbd8db8c0378d2b554f34ca",
+  "repaired_blob": "84625ba9a7977ea2ce5d12d4278713ca621e1c7d",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 363,
+      "before": "Luke.21.20",
+      "after": "Luke.11.20",
+      "reason": "Printed label and phrase finger of God identify Luke 11:20."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}
