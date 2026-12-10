@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.34",
+  "source_blob": "a4cca427b8807cc20f0df285b16ee70e1763a267",
+  "repaired_blob": "1fbb66765480329cecf6880bcbbb5557cdb0ee25",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 44,
+      "before": "Exod.34.12",
+      "after": "Heb.8.12",
+      "reason": "Immediate antecedent is Hebrews 8:10, and the quoted mercy to unrighteousness occurs in Hebrews 8:12."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}
