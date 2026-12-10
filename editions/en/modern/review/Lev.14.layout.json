@@ -1,0 +1,75 @@
+{
+  "chapter": "Lev.14",
+  "headings": [
+    {
+      "slot": 39,
+      "level": 3,
+      "title": "Recovery from leprosy"
+    },
+    {
+      "slot": 41,
+      "level": 3,
+      "title": "The priest's examination"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "The ceremony of cleansing"
+    },
+    {
+      "slot": 168,
+      "level": 3,
+      "title": "Presentation before the Lord"
+    },
+    {
+      "slot": 182,
+      "level": 3,
+      "title": "The sacrifices and anointing"
+    },
+    {
+      "slot": 281,
+      "level": 3,
+      "title": "Provision for the poor"
+    },
+    {
+      "slot": 365,
+      "level": 3,
+      "title": "Leprosy in houses"
+    },
+    {
+      "slot": 417,
+      "level": 3,
+      "title": "The conclusion of the law"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 102,
+      "note": "Author's statement of seven days outside the camp differs from wording of Lev.14.8 (outside the tent); retained."
+    },
+    {
+      "slot": 379,
+      "note": "Classic 'taking gout' provisionally rendered as taking out/removing."
+    },
+    {
+      "note": "Author's historical approximation of the log measure retained; not independently verified."
+    },
+    {
+      "slot": 68,
+      "note": "Reference proposal: 1 Cor. 12:2 (1Cor.12.2) → 1 Cor. 12:22 (1Cor.12.22); not applied; editorial approval pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; candidates not inserted.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Lev.14",
+      "slot": 68,
+      "label": "1 Cor. 12:2",
+      "source_destination": "1Cor.12.2",
+      "proposed_label": "1 Cor. 12:22",
+      "proposed_destination": "1Cor.12.22",
+      "status": "proposed; not applied"
+    }
+  ]
+}

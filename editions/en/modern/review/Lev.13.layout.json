@@ -1,0 +1,48 @@
+{
+  "chapter": "Lev.13",
+  "headings": [
+    {
+      "slot": 121,
+      "level": 3,
+      "title": "The nature of leprosy"
+    },
+    {
+      "slot": 130,
+      "level": 3,
+      "title": "Rules for the priest's judgment"
+    },
+    {
+      "slot": 315,
+      "level": 3,
+      "title": "Signs in boils, burns and the scalp"
+    },
+    {
+      "slot": 380,
+      "level": 3,
+      "title": "Conditions that are not leprosy"
+    },
+    {
+      "slot": 391,
+      "level": 3,
+      "title": "Leprosy on the head"
+    },
+    {
+      "slot": 397,
+      "level": 3,
+      "title": "Treatment of the person declared unclean"
+    },
+    {
+      "slot": 504,
+      "level": 3,
+      "title": "Leprosy in garments"
+    }
+  ],
+  "source_notes": [
+    {
+      "note": "Historical medical explanations preserved as the author's statements. Archaic technical term 'scall' retained; 'proud raw flesh' retained to preserve the author's analogy."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; candidates not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

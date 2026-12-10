@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.13",
+  "scope": "Entire Lev.13",
+  "reviewed_slot_range": [
+    1,
+    529
+  ],
+  "pinned_operational_words": 4796,
+  "previous_source_blob": "15f5d39df55dbef607ecc5aa147df2216b807eff",
+  "source_blob": "15f5d39df55dbef607ecc5aa147df2216b807eff",
+  "previous_modern_blob": "4b88a917936280776c7ed9ee3011b0d7afc5eb3f",
+  "modern_blob": "9f85caf63271058507a2e886232a5095829d7c4d",
+  "preview_blob": "27e4dd507f650832f3785d3543e2c3e8cb489b09",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [
+    {
+      "slot": 43,
+      "before": "him that hath",
+      "after": "him who has",
+      "reason": "Modernize an unchanged archaic construction."
+    },
+    {
+      "slot": 87,
+      "before": "him that hath",
+      "after": "him who has",
+      "reason": "Modernize an unchanged archaic construction."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "note": "Historical medical explanations preserved as the author's statements. Archaic technical term 'scall' retained; 'proud raw flesh' retained to preserve the author's analogy."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-17",
+        "destination": "Lev.13.1-Lev.13.17"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 18-23",
+        "destination": "Lev.13.18-Lev.13.23"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 24-28",
+        "destination": "Lev.13.24-Lev.13.28"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 29-37",
+        "destination": "Lev.13.29-Lev.13.37"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 38, 39",
+        "destination": "Lev.13.38-Lev.13.39"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 40-44",
+        "destination": "Lev.13.40-Lev.13.44"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 45, 46",
+        "destination": "Lev.13.45-Lev.13.46"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 47",
+        "destination": "Lev.13.47-Lev.13.59"
+      },
+      {
+        "slot": 122,
+        "label": "2 Kings v. 1",
+        "destination": "2Kgs.5.1"
+      },
+      {
+        "slot": 126,
+        "label": "Matt. viii. 2",
+        "destination": "Matt.8.2"
+      },
+      {
+        "slot": 128,
+        "label": "v. 6",
+        "destination": "Lev.13.6"
+      },
+      {
+        "slot": 134,
+        "label": "v. 4",
+        "destination": "Lev.13.4"
+      },
+      {
+        "slot": 138,
+        "label": "v. 3",
+        "destination": "Lev.13.3"
+      },
+      {
+        "slot": 145,
+        "label": "Rom. vii. 22",
+        "destination": "Rom.7.22"
+      },
+      {
+        "slot": 147,
+        "label": "25",
+        "destination": "Rom.7.25"
+      },
+      {
+        "slot": 153,
+        "label": "v. 4, 5",
+        "destination": "Lev.13.4-Lev.13.5"
+      },
+      {
+        "slot": 157,
+        "label": "v. 7, 8",
+        "destination": "Lev.13.7-Lev.13.8"
+      },
+      {
+        "slot": 161,
+        "label": "v. 10, 11",
+        "destination": "Lev.13.10-Lev.13.11"
+      },
+      {
+        "slot": 165,
+        "label": "v. 12, 13",
+        "destination": "Lev.13.12-Lev.13.13"
+      },
+      {
+        "slot": 180,
+        "label": "1 Tim. v. 22",
+        "destination": "1Tim.5.22"
+      },
+      {
+        "slot": 182,
+        "label": "24",
+        "destination": "1Tim.5.24"
+      },
+      {
+        "slot": 184,
+        "label": "25",
+        "destination": "1Tim.5.25"
+      },
+      {
+        "slot": 188,
+        "label": "v. 6",
+        "destination": "Lev.13.6"
+      },
+      {
+        "slot": 316,
+        "label": "v. 18",
+        "destination": "Lev.13.18"
+      },
+      {
+        "slot": 320,
+        "label": "v. 24",
+        "destination": "Lev.13.24"
+      },
+      {
+        "slot": 322,
+        "label": "v. 30-37",
+        "destination": "Lev.13.30-Lev.13.37"
+      },
+      {
+        "slot": 385,
+        "label": "v. 38-41",
+        "destination": "Lev.13.38-Lev.13.41"
+      },
+      {
+        "slot": 389,
+        "label": "2 Kings ii. 23",
+        "destination": "2Kgs.2.23"
+      },
+      {
+        "slot": 393,
+        "label": "v. 44",
+        "destination": "Lev.13.44"
+      },
+      {
+        "slot": 399,
+        "label": "v. 45",
+        "destination": "Lev.13.45"
+      },
+      {
+        "slot": 403,
+        "label": "Ps. lxxxviii. 8",
+        "destination": "Ps.88.8-Ps.88.18"
+      },
+      {
+        "slot": 415,
+        "label": "Isa. lxiv. 6",
+        "destination": "Isa.64.6"
+      },
+      {
+        "slot": 421,
+        "label": "Luke xvii. 12, 13",
+        "destination": "Luke.17.12-Luke.17.13"
+      },
+      {
+        "slot": 428,
+        "label": "v. 46",
+        "destination": "Lev.13.46"
+      },
+      {
+        "slot": 431,
+        "label": "2 Chron. xxvi. 21",
+        "destination": "2Chr.26.21"
+      },
+      {
+        "slot": 433,
+        "label": "2 Kings vii. 3",
+        "destination": "2Kgs.7.3"
+      },
+      {
+        "slot": 436,
+        "label": "1 Cor. v. 13",
+        "destination": "1Cor.5.13"
+      },
+      {
+        "slot": 511,
+        "label": "v. 52",
+        "destination": "Lev.13.52"
+      },
+      {
+        "slot": 513,
+        "label": "57",
+        "destination": "Lev.13.57"
+      },
+      {
+        "slot": 517,
+        "label": "v. 58",
+        "destination": "Lev.13.58"
+      },
+      {
+        "slot": 520,
+        "label": "Tit. i. 15",
+        "destination": "Titus.1.15"
+      },
+      {
+        "slot": 523,
+        "label": "Jude 23",
+        "destination": "Jude.1.23"
+      },
+      {
+        "slot": 525,
+        "label": "Isa. iii. 18-24",
+        "destination": "Isa.3.18-Isa.3.24"
+      },
+      {
+        "slot": 528,
+        "label": "1 Pet. iii. 4",
+        "destination": "1Pet.3.4"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 123,
+        "reference": "Rom.3.20"
+      },
+      {
+        "slot": 127,
+        "reference": "Deut.32.5"
+      },
+      {
+        "slot": 129,
+        "reference": "Acts.8.23; Jer.15.19; Matt.16.19"
+      },
+      {
+        "slot": 166,
+        "reference": "Matt.21.31; 1Cor.11.31"
+      },
+      {
+        "slot": 173,
+        "reference": "1Cor.4.5"
+      },
+      {
+        "slot": 190,
+        "reference": "Prov.20.9"
+      },
+      {
+        "slot": 318,
+        "reference": "2Pet.2.20"
+      },
+      {
+        "slot": 418,
+        "reference": "Rom.8.3"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
