@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.3",
+  "scope": "Entire Lev.3",
+  "reviewed_slot_range": [
+    1,
+    201
+  ],
+  "pinned_operational_words": 2224,
+  "source_blob": "ccdcb0c1ed18185aea3bb3355ded383029497425",
+  "previous_modern_blob": "9c2c2cf23ae586b7702f06112c714189151135c1",
+  "modern_blob": "74bbbd48db37c57789f99f989c044fcca9c583dc",
+  "preview_blob": "d355d07f658a1bd79639b8c4b2be5a12d24004b9",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [
+    {
+      "slot": 80,
+      "before": "knowing that even their best acts of service",
+      "after": "as those who know that even their best acts of service",
+      "reason": "Restore the grammatical link to the preceding exhortation."
+    },
+    {
+      "slot": 92,
+      "before": "a feast of rich, fatty foods",
+      "after": "a feast of fat things",
+      "reason": "Preserve the biblical allusion and fat imagery."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 1,
+      "note": "Classic 'heard' is provisionally rendered 'herd', supported by the immediate contrast with flock; possible transcription error not historically collated. Classic remains unchanged; source clean correction requires documentary evidence."
+    },
+    {
+      "slot": 59,
+      "note": "Historical 'retribution' rendered 'repayment' in thanksgiving context."
+    },
+    {
+      "slots": [
+        115,
+        163,
+        164
+      ],
+      "note": "Retained 'rump' instead of more specific 'fat tail' on second pass to avoid supplying an anatomical specification absent from the source wording."
+    },
+    {
+      "slots": [
+        91,
+        176
+      ],
+      "note": "First-verse labels with 'etc.' refer to the preserved longer destinations; no destination repair proposed."
+    },
+    {
+      "slot": 92,
+      "note": "Preserved the tentative nature of the interpretation and the fat imagery; implicit scriptural allusions not exhaustively audited."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Lev.3.1-Lev.3.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6-11",
+        "destination": "Lev.3.6-Lev.3.11"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 12-17",
+        "destination": "Lev.3.12-Lev.3.17"
+      },
+      {
+        "slot": 57,
+        "label": "ch. vii. 15, 16",
+        "destination": "Lev.7.15-Lev.7.16"
+      },
+      {
+        "slot": 61,
+        "label": "Ps. cxvi. 12",
+        "destination": "Ps.116.12"
+      },
+      {
+        "slot": 66,
+        "label": "v. 1",
+        "destination": "Lev.3.1"
+      },
+      {
+        "slot": 68,
+        "label": "Gal. iii. 28",
+        "destination": "Gal.3.28"
+      },
+      {
+        "slot": 71,
+        "label": "v. 2",
+        "destination": "Lev.3.2"
+      },
+      {
+        "slot": 86,
+        "label": "Hos. xiv. 2",
+        "destination": "Hos.14.2"
+      },
+      {
+        "slot": 89,
+        "label": "v. 3-5",
+        "destination": "Lev.3.3-Lev.3.5"
+      },
+      {
+        "slot": 91,
+        "label": "ch. vii. 11",
+        "destination": "Lev.7.11-Lev.7.34"
+      },
+      {
+        "slot": 93,
+        "label": "Col. iii. 5",
+        "destination": "Col.3.5"
+      },
+      {
+        "slot": 98,
+        "label": "Isa. iv. 4",
+        "destination": "Isa.4.4"
+      },
+      {
+        "slot": 166,
+        "label": "v. 9",
+        "destination": "Lev.3.9"
+      },
+      {
+        "slot": 169,
+        "label": "1 Cor. xii. 23, 24",
+        "destination": "1Cor.12.23-1Cor.12.24"
+      },
+      {
+        "slot": 172,
+        "label": "v. 11",
+        "destination": "Lev.3.11"
+      },
+      {
+        "slot": 174,
+        "label": "16",
+        "destination": "Lev.3.16"
+      },
+      {
+        "slot": 176,
+        "label": "1 Kings iv. 22",
+        "destination": "1Kgs.4.22-1Kgs.4.28"
+      },
+      {
+        "slot": 180,
+        "label": "v. 16",
+        "destination": "Lev.3.16"
+      },
+      {
+        "slot": 184,
+        "label": "v. 17",
+        "destination": "Lev.3.17"
+      },
+      {
+        "slot": 188,
+        "label": "Neh. viii. 10",
+        "destination": "Neh.8.10"
+      },
+      {
+        "slot": 193,
+        "label": "Mal. i. 7",
+        "destination": "Mal.1.7"
+      },
+      {
+        "slot": 195,
+        "label": "12",
+        "destination": "Mal.1.12"
+      },
+      {
+        "slot": 198,
+        "label": "Ps. xvi. 4",
+        "destination": "Ps.16.4"
+      },
+      {
+        "slot": 200,
+        "label": "Heb. x. 29",
+        "destination": "Heb.10.29"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 49,
+        "reference": "Job.9.33; Heb.5.1"
+      },
+      {
+        "slot": 53,
+        "reference": "Eph.2.14"
+      },
+      {
+        "slot": 62,
+        "reference": "Heb.13.15; Ps.69.31"
+      },
+      {
+        "slot": 77,
+        "reference": "John.10.9"
+      },
+      {
+        "slot": 80,
+        "reference": "Lev.17.11"
+      },
+      {
+        "slot": 92,
+        "reference": "John.1.29; Ps.103.1; Isa.25.6"
+      },
+      {
+        "slot": 201,
+        "reference": "1Cor.1.31"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

@@ -1,0 +1,52 @@
+{
+  "chapter": "Lev.5",
+  "headings": [
+    {
+      "slot": 68,
+      "level": 3,
+      "title": "Offenses requiring a trespass offering"
+    },
+    {
+      "slot": 106,
+      "level": 3,
+      "title": "Confession and atonement"
+    },
+    {
+      "slot": 161,
+      "level": 3,
+      "title": "Provision for the poor"
+    },
+    {
+      "slot": 166,
+      "level": 3,
+      "title": "The offering of two birds"
+    },
+    {
+      "slot": 169,
+      "level": 3,
+      "title": "The offering of flour"
+    },
+    {
+      "slot": 203,
+      "level": 3,
+      "title": "Trespasses in holy things"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 94,
+      "note": "Classic 'his fully in swearing' provisionally rendered 'his folly in swearing'; likely transcription error, historical collation pending. No source modification."
+    },
+    {
+      "slot": 165,
+      "note": "Historical measure 'pottle' retained rather than converted to an unsupported contemporary volume."
+    },
+    {
+      "slot": 223,
+      "note": "Henry's distinction between the uncertain trespass without the additional fifth and his subsequent general expression 'full restitution with interest' retained; no harmonization."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; proposals affecting printed wording require historical collation; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

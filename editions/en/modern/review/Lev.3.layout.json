@@ -1,0 +1,57 @@
+{
+  "chapter": "Lev.3",
+  "headings": [
+    {
+      "slot": 47,
+      "level": 3,
+      "title": "The meaning of the peace offerings"
+    },
+    {
+      "slot": 63,
+      "level": 3,
+      "title": "The animal to be offered"
+    },
+    {
+      "slot": 70,
+      "level": 3,
+      "title": "The manner of offering"
+    },
+    {
+      "slot": 163,
+      "level": 3,
+      "title": "Offerings from the flock and the prohibition of fat and blood"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 1,
+      "note": "Classic 'heard' is provisionally rendered 'herd', supported by the immediate contrast with flock; possible transcription error not historically collated. Classic remains unchanged; source clean correction requires documentary evidence."
+    },
+    {
+      "slot": 59,
+      "note": "Historical 'retribution' rendered 'repayment' in thanksgiving context."
+    },
+    {
+      "slots": [
+        115,
+        163,
+        164
+      ],
+      "note": "Retained 'rump' instead of more specific 'fat tail' on second pass to avoid supplying an anatomical specification absent from the source wording."
+    },
+    {
+      "slots": [
+        91,
+        176
+      ],
+      "note": "First-verse labels with 'etc.' refer to the preserved longer destinations; no destination repair proposed."
+    },
+    {
+      "slot": 92,
+      "note": "Preserved the tentative nature of the interpretation and the fat imagery; implicit scriptural allusions not exhaustively audited."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

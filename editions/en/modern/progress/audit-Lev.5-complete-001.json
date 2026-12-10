@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.5",
+  "scope": "Entire Lev.5",
+  "reviewed_slot_range": [
+    1,
+    223
+  ],
+  "pinned_operational_words": 2743,
+  "source_blob": "07591e1c180bfd13b57ed5effee668dab5216898",
+  "previous_modern_blob": "b89c361d5f249383a0af611dc9415b1a4c1b75e2",
+  "modern_blob": "b5012fb42acbb625d7cf67ca26b80893eb95556d",
+  "preview_blob": "a64373951597beb964a62ac16dfe6bb06fb83048",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [
+    {
+      "slot": 94,
+      "before": "immediately respond to that conviction at once",
+      "after": "immediately respond to that conviction",
+      "reason": "Remove redundancy introduced in modernization."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 94,
+      "note": "Classic 'his fully in swearing' provisionally rendered 'his folly in swearing'; likely transcription error, historical collation pending. No source modification."
+    },
+    {
+      "slot": 165,
+      "note": "Historical measure 'pottle' retained rather than converted to an unsupported contemporary volume."
+    },
+    {
+      "slot": 223,
+      "note": "Henry's distinction between the uncertain trespass without the additional fifth and his subsequent general expression 'full restitution with interest' retained; no harmonization."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1",
+        "destination": "Lev.5.1"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 2, 3",
+        "destination": "Lev.5.2-Lev.5.3"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 4",
+        "destination": "Lev.5.4"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 14-16",
+        "destination": "Lev.5.14-Lev.5.16"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 17-19",
+        "destination": "Lev.5.17-Lev.5.19"
+      },
+      {
+        "slot": 12,
+        "label": "ch. vi. 2-4",
+        "destination": "Lev.6.2-Lev.6.4"
+      },
+      {
+        "slot": 14,
+        "label": "xiv. 12",
+        "destination": "Lev.14.12"
+      },
+      {
+        "slot": 16,
+        "label": "xix. 21",
+        "destination": "Lev.19.21"
+      },
+      {
+        "slot": 18,
+        "label": "Num. vi. 12",
+        "destination": "Num.6.12"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 5, 6",
+        "destination": "Lev.5.5-Lev.5.6"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 7-10",
+        "destination": "Lev.5.7-Lev.5.10"
+      },
+      {
+        "slot": 24,
+        "label": "ver. 11-13",
+        "destination": "Lev.5.11-Lev.5.13"
+      },
+      {
+        "slot": 26,
+        "label": "ver. 15",
+        "destination": "Lev.5.15"
+      },
+      {
+        "slot": 69,
+        "label": "Matt. xxvi. 63, 64",
+        "destination": "Matt.26.63-Matt.26.64"
+      },
+      {
+        "slot": 71,
+        "label": "v. 1",
+        "destination": "Lev.5.1"
+      },
+      {
+        "slot": 79,
+        "label": "1 Kings viii. 31",
+        "destination": "1Kgs.8.31"
+      },
+      {
+        "slot": 87,
+        "label": "Prov. xxix. 24",
+        "destination": "Prov.29.24"
+      },
+      {
+        "slot": 89,
+        "label": "v. 2, 3",
+        "destination": "Lev.5.2-Lev.5.3"
+      },
+      {
+        "slot": 98,
+        "label": "Eccl. v. 6",
+        "destination": "Eccl.5.6"
+      },
+      {
+        "slot": 102,
+        "label": "ch. v. 4",
+        "destination": "Lev.5.4"
+      },
+      {
+        "slot": 107,
+        "label": "v. 5, 6",
+        "destination": "Lev.5.5-Lev.5.6"
+      },
+      {
+        "slot": 111,
+        "label": "Ps. li. 4",
+        "destination": "Ps.51.4"
+      },
+      {
+        "slot": 115,
+        "label": "Josh. vii. 20",
+        "destination": "Josh.7.20"
+      },
+      {
+        "slot": 167,
+        "label": "v. 7",
+        "destination": "Lev.5.7"
+      },
+      {
+        "slot": 170,
+        "label": "v. 11",
+        "destination": "Lev.5.11"
+      },
+      {
+        "slot": 204,
+        "label": "v. 6",
+        "destination": "Lev.5.6"
+      },
+      {
+        "slot": 210,
+        "label": "v. 16",
+        "destination": "Lev.5.16"
+      },
+      {
+        "slot": 214,
+        "label": "ch. xxii. 14-16",
+        "destination": "Lev.22.14-Lev.22.16"
+      },
+      {
+        "slot": 216,
+        "label": "Heb. x. 28",
+        "destination": "Heb.10.28"
+      },
+      {
+        "slot": 222,
+        "label": "v. 17",
+        "destination": "Lev.5.17"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 94,
+        "reference": "1Sam.25.22"
+      },
+      {
+        "slot": 104,
+        "reference": "Prov.6.2"
+      },
+      {
+        "slot": 105,
+        "reference": "2Kgs.7.4"
+      },
+      {
+        "slot": 165,
+        "reference": "Matt.11.5"
+      },
+      {
+        "slot": 171,
+        "reference": "Ezek.33.10"
+      },
+      {
+        "slot": 223,
+        "reference": "Acts.5.1-Acts.5.11; 2Cor.11.2; 1Thess.5.22"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

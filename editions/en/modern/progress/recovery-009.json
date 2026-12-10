@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "edition": "en/modern",
+  "status": "contextual comparison in progress; not a completed cohort",
+  "base_audit_commit": "3ffb2bd8154e5c76b64f86f7928cf16d95ac45f2",
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Lev.3",
+        "words": 2224,
+        "slots": 201,
+        "paragraphs": 7,
+        "references": 25,
+        "markdown_sha256": "d477e64bdd43273b2e7c6ce921ebac11e6eefe06fb69b23deb1ccc0809dca5d8"
+      },
+      {
+        "chapter": "Lev.4",
+        "words": 4129,
+        "slots": 310,
+        "paragraphs": 12,
+        "references": 50,
+        "markdown_sha256": "13250231f1ef3bfbdff679981b9428a2c360890a445b9d85bec3ce0fe7ef3526"
+      },
+      {
+        "chapter": "Lev.5",
+        "words": 2743,
+        "slots": 223,
+        "paragraphs": 10,
+        "references": 30,
+        "markdown_sha256": "83c316dfb51b71e6290cdc2e6b2992a4a8090d1fb780ee6e6c55e9449d70a2cd"
+      },
+      {
+        "chapter": "Lev.6",
+        "words": 3960,
+        "slots": 306,
+        "paragraphs": 18,
+        "references": 40,
+        "markdown_sha256": "776f24027f2cd0c515bc5143c05fd8b9b69f3c031c5a02521f68abe3dd12e43b"
+      },
+      {
+        "chapter": "Lev.7",
+        "words": 4178,
+        "slots": 326,
+        "paragraphs": 14,
+        "references": 46,
+        "markdown_sha256": "8df0a43a5dd1f874d90f880e93900102b71994c37804e1dadd3abd107e19bc3e"
+      },
+      {
+        "chapter": "Lev.8",
+        "words": 3390,
+        "slots": 341,
+        "paragraphs": 14,
+        "references": 48,
+        "markdown_sha256": "a4f719e3b636312a13bda2328dd165f9e06e00e56bc2ac3228e94ca05ef3acec"
+      },
+      {
+        "chapter": "Lev.9",
+        "words": 3292,
+        "slots": 244,
+        "paragraphs": 13,
+        "references": 34,
+        "markdown_sha256": "e9f9597caa365288e38166ef04a4b06e0a4bb2d1462febbff6c58faf1d768eb6"
+      },
+      {
+        "chapter": "Lev.10",
+        "words": 6829,
+        "slots": 459,
+        "paragraphs": 23,
+        "references": 81,
+        "markdown_sha256": "d1ae94a48a4cdf5e8a7e956008425e3ad17530c448ec3961734ae48c766a2985"
+      },
+      {
+        "chapter": "Lev.11",
+        "words": 4696,
+        "slots": 377,
+        "paragraphs": 11,
+        "references": 53,
+        "markdown_sha256": "83d49a29b0e1dd414cd443443fd766cde978e4f8a0e6b521b36dd0d82f98c8c6"
+      },
+      {
+        "chapter": "Lev.12",
+        "words": 1171,
+        "slots": 71,
+        "paragraphs": 5,
+        "references": 11,
+        "markdown_sha256": "ad048113b40c4b11a547aece5eb5c511d420103a614fc14511a34471d326f81a"
+      },
+      {
+        "chapter": "Lev.13",
+        "words": 4796,
+        "slots": 529,
+        "paragraphs": 15,
+        "references": 44,
+        "markdown_sha256": "af75f8428a20f612b486f58ab6802d133c2ee9b21bf11baa486cf6f897542ba9"
+      },
+      {
+        "chapter": "Lev.14",
+        "words": 5618,
+        "slots": 429,
+        "paragraphs": 14,
+        "references": 52,
+        "markdown_sha256": "dedd6366e39ff9cf9666262b870f41c8a12bb8a2341c09b22bf115dad22d6d93"
+      },
+      {
+        "chapter": "Lev.15",
+        "words": 2582,
+        "slots": 203,
+        "paragraphs": 7,
+        "references": 19,
+        "markdown_sha256": "cdf213c6202667f03c35c700aaedb29b8c38f3393195d387175ccb45354a9c9d"
+      },
+      {
+        "chapter": "Lev.16",
+        "words": 6677,
+        "slots": 455,
+        "paragraphs": 23,
+        "references": 82,
+        "markdown_sha256": "11e3e22b833c6552b94bf9fcf2843128f5ff09a121e907487e01929245dab4d6"
+      },
+      {
+        "chapter": "Lev.17",
+        "words": 3292,
+        "slots": 262,
+        "paragraphs": 10,
+        "references": 48,
+        "markdown_sha256": "d9eef26c9105ceb8851184bcf92bb0c8af3e1197bcb2fc374ccf3a18597af46c"
+      }
+    ],
+    "source_words": 59577,
+    "slots": 4736,
+    "paragraphs": 196,
+    "references": 663,
+    "first_excluded_article": {
+      "chapter": "Lev.18",
+      "words": 3995,
+      "slots": 322,
+      "paragraphs": 15,
+      "references": 45,
+      "markdown_sha256": "8e0d61b32ec6dad4a3a1fa6a6e7796eeb277ab342797bb05ef2d9bead6bc4c91"
+    },
+    "next_cohort_start": "Lev.18"
+  },
+  "completed_chapters": [],
+  "contextually_reviewed_chapters": [
+    {
+      "chapter": "Lev.3",
+      "pinned_operational_words": 2224,
+      "slots": 201,
+      "references": 25,
+      "modern_corrections": 2,
+      "classic_corrections": 0,
+      "source_blob": "ccdcb0c1ed18185aea3bb3355ded383029497425",
+      "target_blob": "74bbbd48db37c57789f99f989c044fcca9c583dc",
+      "preview_blob": "d355d07f658a1bd79639b8c4b2be5a12d24004b9",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.3-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.4",
+      "pinned_operational_words": 4129,
+      "slots": 310,
+      "references": 50,
+      "modern_corrections": 2,
+      "classic_corrections": 0,
+      "source_blob": "31fea58610cbf656fb60ed92e6b5049caa343369",
+      "target_blob": "38422bf616ea1f89eb6ff6cac498aa933040e27f",
+      "preview_blob": "0e53042e4493ef2fc2d47297d2c78d1277a55312",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.4-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.5",
+      "pinned_operational_words": 2743,
+      "slots": 223,
+      "references": 30,
+      "modern_corrections": 1,
+      "classic_corrections": 0,
+      "source_blob": "07591e1c180bfd13b57ed5effee668dab5216898",
+      "target_blob": "b5012fb42acbb625d7cf67ca26b80893eb95556d",
+      "preview_blob": "a64373951597beb964a62ac16dfe6bb06fb83048",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.5-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.6",
+      "pinned_operational_words": 3960,
+      "slots": 306,
+      "references": 40,
+      "modern_corrections": 1,
+      "classic_corrections": 0,
+      "source_blob": "a777719ae35f3aeaf46b69a8da8d99b51898fae9",
+      "target_blob": "22d8fe8ccb78f5106796829b380730b36cf7045b",
+      "preview_blob": "922c52d699959be19df4ce763de7cb787c6db540",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.6-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    }
+  ],
+  "next": {
+    "chapter": "Lev.7",
+    "slot": 1
+  },
+  "publication": false,
+  "independent_acceptance": false
+}

@@ -1,0 +1,60 @@
+{
+  "chapter": "Lev.4",
+  "headings": [
+    {
+      "slot": 64,
+      "level": 3,
+      "title": "The institution of the sin offering"
+    },
+    {
+      "slot": 82,
+      "level": 3,
+      "title": "The sins for which offerings were appointed"
+    },
+    {
+      "slot": 104,
+      "level": 3,
+      "title": "The sin offering for the high priest"
+    },
+    {
+      "slot": 201,
+      "level": 3,
+      "title": "The sin offering for the congregation"
+    },
+    {
+      "slot": 246,
+      "level": 3,
+      "title": "The sin offering for a ruler"
+    },
+    {
+      "slot": 283,
+      "level": 3,
+      "title": "The sin offering for an ordinary person"
+    },
+    {
+      "slot": 303,
+      "level": 3,
+      "title": "Lessons from the sin offerings"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 18,
+      "note": "Retained 'soul' in the embedded biblical quotation to preserve the anchor of Henry's subsequent explanation in slots 89–94."
+    },
+    {
+      "slot": 257,
+      "note": "Henry's wording 'a bullock for a tribe' retained, although the surrounding passage concerns the whole congregation."
+    },
+    {
+      "slots": [
+        252,
+        310
+      ],
+      "note": "Preserved Henry's adapted biblical quotations rather than substituting a separate Bible translation."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

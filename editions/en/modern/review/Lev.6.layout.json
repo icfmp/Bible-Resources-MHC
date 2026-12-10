@@ -1,0 +1,86 @@
+{
+  "chapter": "Lev.6",
+  "headings": [
+    {
+      "slot": 37,
+      "level": 3,
+      "title": "Trespasses against a neighbor"
+    },
+    {
+      "slot": 38,
+      "level": 3,
+      "title": "The offenses specified"
+    },
+    {
+      "slot": 65,
+      "level": 3,
+      "title": "Restitution and atonement"
+    },
+    {
+      "slot": 107,
+      "level": 3,
+      "title": "Instructions for the priests"
+    },
+    {
+      "slot": 112,
+      "level": 3,
+      "title": "The ashes of the burnt offering"
+    },
+    {
+      "slot": 123,
+      "level": 3,
+      "title": "The continual fire"
+    },
+    {
+      "slot": 215,
+      "level": 3,
+      "title": "The ordinary grain offering"
+    },
+    {
+      "slot": 226,
+      "level": 3,
+      "title": "Rules for eating the offering"
+    },
+    {
+      "slot": 247,
+      "level": 3,
+      "title": "The priests' consecration offering"
+    },
+    {
+      "slot": 279,
+      "level": 3,
+      "title": "The priests' duties concerning the sin offering"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 6,
+      "note": "Introductory label and linked range Lev.6.11–18 begin before the grain offering law (Lev.6.14–18). Proposed label and destination repair only; historical collation pending."
+    },
+    {
+      "slot": 80,
+      "note": "Classic 'an offering or sin' provisionally rendered 'an offering for sin', supported by immediate context and the explicit Isa. 53:10 citation. No source modification."
+    },
+    {
+      "slot": 246,
+      "note": "Classic 'Al the furniture' rendered 'All the furnishings'; likely transcription typo, historical collation pending."
+    },
+    {
+      "slot": 250,
+      "note": "Preserved the author's qualification and Jewish writers' distinct claims about priests' initiation and high priest's daily offering."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; proposals affecting printed wording require historical collation; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Lev.6",
+      "slot": 6,
+      "label": "vv. 11–18",
+      "source_destination": "Lev.6.11-Lev.6.18",
+      "proposed_label": "vv. 14–18",
+      "proposed_destination": "Lev.6.14-Lev.6.18",
+      "status": "proposed; not applied"
+    }
+  ]
+}

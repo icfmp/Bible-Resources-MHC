@@ -1,0 +1,305 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.6",
+  "scope": "Entire Lev.6",
+  "reviewed_slot_range": [
+    1,
+    306
+  ],
+  "pinned_operational_words": 3960,
+  "source_blob": "a777719ae35f3aeaf46b69a8da8d99b51898fae9",
+  "previous_modern_blob": "7d8c3b49e021a98299430e16c09018237e3d3ee7",
+  "modern_blob": "22d8fe8ccb78f5106796829b380730b36cf7045b",
+  "preview_blob": "922c52d699959be19df4ce763de7cb787c6db540",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [
+    {
+      "slot": 275,
+      "before": "with it",
+      "after": "by it",
+      "reason": "Retain the instrumental sense of 'withal'."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 6,
+      "note": "Introductory label and linked range Lev.6.11–18 begin before the grain offering law (Lev.6.14–18). Proposed label and destination repair only; historical collation pending."
+    },
+    {
+      "slot": 80,
+      "note": "Classic 'an offering or sin' provisionally rendered 'an offering for sin', supported by immediate context and the explicit Isa. 53:10 citation. No source modification."
+    },
+    {
+      "slot": 246,
+      "note": "Classic 'Al the furniture' rendered 'All the furnishings'; likely transcription typo, historical collation pending."
+    },
+    {
+      "slot": 250,
+      "note": "Preserved the author's qualification and Jewish writers' distinct claims about priests' initiation and high priest's daily offering."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "v. 8",
+        "destination": "Lev.6.8"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 8-13",
+        "destination": "Lev.6.8-Lev.6.13"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 11-18",
+        "destination": "Lev.6.11-Lev.6.18"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 19-23",
+        "destination": "Lev.6.19-Lev.6.23"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 24",
+        "destination": "Lev.6.24-Lev.6.30"
+      },
+      {
+        "slot": 39,
+        "label": "v. 2, 3",
+        "destination": "Lev.6.2-Lev.6.3"
+      },
+      {
+        "slot": 43,
+        "label": "Jam. iv. 11",
+        "destination": "Jas.4.11"
+      },
+      {
+        "slot": 57,
+        "label": "v. 3",
+        "destination": "Lev.6.3"
+      },
+      {
+        "slot": 70,
+        "label": "v. 4, 5",
+        "destination": "Lev.6.4-Lev.6.5"
+      },
+      {
+        "slot": 72,
+        "label": "Luke xix. 8",
+        "destination": "Luke.19.8"
+      },
+      {
+        "slot": 78,
+        "label": "v. 6, 7",
+        "destination": "Lev.6.6-Lev.6.7"
+      },
+      {
+        "slot": 84,
+        "label": "Isa. liii. 10",
+        "destination": "Isa.53.10"
+      },
+      {
+        "slot": 86,
+        "label": "1 Thess. iv. 6",
+        "destination": "1Thess.4.6"
+      },
+      {
+        "slot": 109,
+        "label": "v. 9",
+        "destination": "Lev.6.9"
+      },
+      {
+        "slot": 113,
+        "label": "v. 10, 11",
+        "destination": "Lev.6.10-Lev.6.11"
+      },
+      {
+        "slot": 126,
+        "label": "v. 9",
+        "destination": "Lev.6.9"
+      },
+      {
+        "slot": 128,
+        "label": "12",
+        "destination": "Lev.6.12"
+      },
+      {
+        "slot": 131,
+        "label": "v. 13",
+        "destination": "Lev.6.13"
+      },
+      {
+        "slot": 135,
+        "label": "v. 9",
+        "destination": "Lev.6.9"
+      },
+      {
+        "slot": 139,
+        "label": "ch. ix. 24",
+        "destination": "Lev.9.24"
+      },
+      {
+        "slot": 141,
+        "label": "Isa. xxxi. 9",
+        "destination": "Isa.31.9"
+      },
+      {
+        "slot": 217,
+        "label": "v. 15",
+        "destination": "Lev.6.15"
+      },
+      {
+        "slot": 219,
+        "label": "ch. ii. 2",
+        "destination": "Lev.2.2"
+      },
+      {
+        "slot": 221,
+        "label": "9",
+        "destination": "Lev.2.9"
+      },
+      {
+        "slot": 224,
+        "label": "v. 17",
+        "destination": "Lev.6.17"
+      },
+      {
+        "slot": 228,
+        "label": "v. 16",
+        "destination": "Lev.6.16"
+      },
+      {
+        "slot": 236,
+        "label": "v. 18",
+        "destination": "Lev.6.18"
+      },
+      {
+        "slot": 243,
+        "label": "v. 18",
+        "destination": "Lev.6.18"
+      },
+      {
+        "slot": 249,
+        "label": "v. 23",
+        "destination": "Lev.6.23"
+      },
+      {
+        "slot": 252,
+        "label": "v. 20",
+        "destination": "Lev.6.20"
+      },
+      {
+        "slot": 254,
+        "label": "Hos. iv. 8",
+        "destination": "Hos.4.8"
+      },
+      {
+        "slot": 282,
+        "label": "v. 25",
+        "destination": "Lev.6.25"
+      },
+      {
+        "slot": 284,
+        "label": "ch. i. 11",
+        "destination": "Lev.1.11"
+      },
+      {
+        "slot": 286,
+        "label": "v. 29",
+        "destination": "Lev.6.29"
+      },
+      {
+        "slot": 289,
+        "label": "v. 26",
+        "destination": "Lev.6.26"
+      },
+      {
+        "slot": 293,
+        "label": "ch. x. 17",
+        "destination": "Lev.10.17"
+      },
+      {
+        "slot": 295,
+        "label": "v. 27",
+        "destination": "Lev.6.27"
+      },
+      {
+        "slot": 297,
+        "label": "v. 28",
+        "destination": "Lev.6.28"
+      },
+      {
+        "slot": 299,
+        "label": "v. 30",
+        "destination": "Lev.6.30"
+      },
+      {
+        "slot": 305,
+        "label": "Heb. xiii. 10-12",
+        "destination": "Heb.13.10-Heb.13.12"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 68,
+        "reference": "Matt.5.23"
+      },
+      {
+        "slot": 74,
+        "reference": "Matt.5.24"
+      },
+      {
+        "slot": 85,
+        "reference": "Jude.1.4; 2Pet.2.1"
+      },
+      {
+        "slot": 144,
+        "reference": "Titus.3.1; 2Tim.3.17"
+      },
+      {
+        "slot": 145,
+        "reference": "1Thess.5.19"
+      },
+      {
+        "slot": 147,
+        "reference": "2Tim.1.6"
+      },
+      {
+        "slot": 148,
+        "reference": "1Thess.5.17"
+      },
+      {
+        "slot": 230,
+        "reference": "1Cor.5.8"
+      },
+      {
+        "slot": 257,
+        "reference": "Isa.53.6"
+      },
+      {
+        "slot": 296,
+        "reference": "Heb.10.29"
+      },
+      {
+        "slot": 298,
+        "reference": "1John.1.7"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
