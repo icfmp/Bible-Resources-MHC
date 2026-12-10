@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Lev.7",
+  "source_blob": "8458a55a06e9e56d6e608d9a4df51f021e35478c",
+  "repaired_blob": "ef1fa8706ca88482be824a7693251aaf70d25c9c",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 198,
+      "before": "Lev.7.22",
+      "after": "Ps.107.22",
+      "reason": "Immediate antecedent Psalm 107 and the quotation identify verse 22. Printed label unchanged."
+    }
+  ],
+  "verification": "Contextual destination correction only; classic wording unchanged; OSIS repinning pending.",
+  "publication": false
+}

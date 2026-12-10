@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.7",
+  "scope": "Entire Lev.7",
+  "reviewed_slot_range": [
+    1,
+    326
+  ],
+  "pinned_operational_words": 4178,
+  "previous_source_blob": "8458a55a06e9e56d6e608d9a4df51f021e35478c",
+  "source_blob": "ef1fa8706ca88482be824a7693251aaf70d25c9c",
+  "previous_modern_blob": "c030aa13c3e7f76ba8bb2674ed0cf78922ebf4c3",
+  "modern_blob": "2be5e8e5ec66577ea458d7734e1ab2b619a6307d",
+  "preview_blob": "d0c396f6b280ee103b5c4e8f53a0c78da3933f2a",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [
+    {
+      "slot": 242,
+      "before": "so so that",
+      "after": "so that",
+      "reason": "Remove accidental repetition introduced in modernization."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/LEV_007_REFERENCE_001.json",
+      "slot": 198
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 242,
+      "note": "Probable transcription typo 'applicable tot' rendered 'applicable to'."
+    },
+    {
+      "slot": 326,
+      "note": "Classic 'solemn acts religious worship' provisionally rendered with 'of'."
+    },
+    {
+      "slot": 198,
+      "note": "Reference proposal: v. 22 (Lev.7.22) → Ps. 107:22 (Ps.107.22); not applied; editorial approval pending."
+    },
+    {
+      "slot": 213,
+      "note": "Reference proposal: v. 16 (Lev.7.16) → v. 15 (Lev.7.15); not applied; editorial approval pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-7",
+        "destination": "Lev.7.1-Lev.7.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 8-10",
+        "destination": "Lev.7.8-Lev.7.10"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 11-21",
+        "destination": "Lev.7.11-Lev.7.21"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 22-27",
+        "destination": "Lev.7.22-Lev.7.27"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 28-34",
+        "destination": "Lev.7.28-Lev.7.34"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 35",
+        "destination": "Lev.7.35-Lev.7.38"
+      },
+      {
+        "slot": 67,
+        "label": "v. 6",
+        "destination": "Lev.7.6"
+      },
+      {
+        "slot": 71,
+        "label": "v. 7",
+        "destination": "Lev.7.7"
+      },
+      {
+        "slot": 76,
+        "label": "v. 6",
+        "destination": "Lev.7.6"
+      },
+      {
+        "slot": 78,
+        "label": "v. 8",
+        "destination": "Lev.7.8"
+      },
+      {
+        "slot": 81,
+        "label": "Gen. iii. 21",
+        "destination": "Gen.3.21"
+      },
+      {
+        "slot": 83,
+        "label": "Gen. xxvii. 16",
+        "destination": "Gen.27.16"
+      },
+      {
+        "slot": 85,
+        "label": "v. 9",
+        "destination": "Lev.7.9"
+      },
+      {
+        "slot": 87,
+        "label": "v. 10",
+        "destination": "Lev.7.10"
+      },
+      {
+        "slot": 196,
+        "label": "Ps. cvii.",
+        "destination": "Ps.107.1-Ps.107.43"
+      },
+      {
+        "slot": 198,
+        "label": "v. 22",
+        "destination": "Ps.107.22"
+      },
+      {
+        "slot": 200,
+        "label": "v. 16",
+        "destination": "Lev.7.16"
+      },
+      {
+        "slot": 206,
+        "label": "v. 12",
+        "destination": "Lev.7.12"
+      },
+      {
+        "slot": 208,
+        "label": "ch. ii. 11",
+        "destination": "Lev.2.11"
+      },
+      {
+        "slot": 210,
+        "label": "v. 29",
+        "destination": "Lev.7.29"
+      },
+      {
+        "slot": 213,
+        "label": "v. 16",
+        "destination": "Lev.7.16"
+      },
+      {
+        "slot": 215,
+        "label": "v. 16",
+        "destination": "Lev.7.16"
+      },
+      {
+        "slot": 217,
+        "label": "v. 17",
+        "destination": "Lev.7.17"
+      },
+      {
+        "slot": 219,
+        "label": "v. 18",
+        "destination": "Lev.7.18"
+      },
+      {
+        "slot": 223,
+        "label": "Mark ix. 49",
+        "destination": "Mark.9.49"
+      },
+      {
+        "slot": 225,
+        "label": "Eccl. viii. 15",
+        "destination": "Eccl.8.15"
+      },
+      {
+        "slot": 229,
+        "label": "v. 18",
+        "destination": "Lev.7.18"
+      },
+      {
+        "slot": 235,
+        "label": "Prov. xv. 8",
+        "destination": "Prov.15.8"
+      },
+      {
+        "slot": 241,
+        "label": "ch. xix. 8",
+        "destination": "Lev.19.8"
+      },
+      {
+        "slot": 245,
+        "label": "Ps. xvi. 10",
+        "destination": "Ps.16.10"
+      },
+      {
+        "slot": 249,
+        "label": "Heb. iii. 13, 14",
+        "destination": "Heb.3.13-Heb.3.14"
+      },
+      {
+        "slot": 254,
+        "label": "v. 19",
+        "destination": "Lev.7.19"
+      },
+      {
+        "slot": 256,
+        "label": "Hag. ii. 12",
+        "destination": "Hag.2.12"
+      },
+      {
+        "slot": 258,
+        "label": "v. 20, 21",
+        "destination": "Lev.7.20-Lev.7.21"
+      },
+      {
+        "slot": 260,
+        "label": "1 Pet. ii. 1, 2",
+        "destination": "1Pet.2.1-1Pet.2.2"
+      },
+      {
+        "slot": 263,
+        "label": "Heb. ix. 14",
+        "destination": "Heb.9.14"
+      },
+      {
+        "slot": 267,
+        "label": "v. 20",
+        "destination": "Lev.7.20"
+      },
+      {
+        "slot": 269,
+        "label": "v. 21",
+        "destination": "Lev.7.21"
+      },
+      {
+        "slot": 276,
+        "label": "ch. iii. 17",
+        "destination": "Lev.3.17"
+      },
+      {
+        "slot": 278,
+        "label": "v. 23-25",
+        "destination": "Lev.7.23-Lev.7.25"
+      },
+      {
+        "slot": 280,
+        "label": "v. 24",
+        "destination": "Lev.7.24"
+      },
+      {
+        "slot": 282,
+        "label": "v. 26, 27",
+        "destination": "Lev.7.26-Lev.7.27"
+      },
+      {
+        "slot": 291,
+        "label": "v. 30-34",
+        "destination": "Lev.7.30-Lev.7.34"
+      },
+      {
+        "slot": 297,
+        "label": "1 Sam. ix. 24",
+        "destination": "1Sam.9.24"
+      },
+      {
+        "slot": 322,
+        "label": "v. 35, 36",
+        "destination": "Lev.7.35-Lev.7.36"
+      },
+      {
+        "slot": 325,
+        "label": "v. 38",
+        "destination": "Lev.7.38"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 77,
+        "reference": "Matt.10.8"
+      },
+      {
+        "slot": 226,
+        "reference": "Matt.6.34"
+      },
+      {
+        "slot": 227,
+        "reference": "1Tim.6.17"
+      },
+      {
+        "slot": 265,
+        "reference": "1Cor.11.29"
+      },
+      {
+        "slot": 274,
+        "reference": "1Pet.1.16"
+      },
+      {
+        "slot": 284,
+        "reference": "Lev.17.11"
+      },
+      {
+        "slot": 296,
+        "reference": "John.4.36; 1Cor.1.24"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

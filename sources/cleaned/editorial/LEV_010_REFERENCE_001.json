@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "chapter": "Lev.10",
+  "source_blob": "70ea2fb0ff0a077f87c0ca8188f79a8207661a23",
+  "repaired_blob": "daf07fdc89477a276b775a707fd4efd38088773c",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 40,
+      "before": "Lev.10.9",
+      "after": "Lev.9.9",
+      "reason": "Continuation of the explicit Leviticus 9 citation and the sons' attendance."
+    },
+    {
+      "slot": 42,
+      "before": "Lev.10.12",
+      "after": "Lev.9.12",
+      "reason": "Same continuation; sons present the blood in 9:12."
+    },
+    {
+      "slot": 44,
+      "before": "Lev.10.18",
+      "after": "Lev.9.18",
+      "reason": "Same continuation; sons present the blood in 9:18."
+    },
+    {
+      "slot": 47,
+      "before": "Lev.10.23",
+      "after": "Lev.9.23",
+      "reason": "Moses and Aaron enter the tabernacle in 9:23; printed v. 23 retained."
+    },
+    {
+      "slot": 240,
+      "before": "Lev.10.2-Lev.10.3",
+      "after": "Lev.21.2-Lev.21.3",
+      "reason": "Immediately follows chapter 21:11 and concerns permitted mourning for relatives."
+    }
+  ],
+  "verification": "Contextual destination correction only; classic wording unchanged; OSIS repinning pending.",
+  "publication": false
+}

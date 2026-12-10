@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.9",
+  "scope": "Entire Lev.9",
+  "reviewed_slot_range": [
+    1,
+    244
+  ],
+  "pinned_operational_words": 3292,
+  "previous_source_blob": "43d52a8451a74bbdc127619fb59d928ea1637246",
+  "source_blob": "43d52a8451a74bbdc127619fb59d928ea1637246",
+  "previous_modern_blob": "1cf3701db8d53a94ef2d73603c724c596493d15a",
+  "modern_blob": "fe890d2d8a06e04843512859dac37492ffca8940",
+  "preview_blob": "52b9e9e9a1f64df9712dc5774d86e704ad70ed8c",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [
+    {
+      "slot": 207,
+      "before": "bore witness to their gifts",
+      "after": "testified to their gifts",
+      "reason": "Preserve the source's wording rather than imply an independent witness to the gifts."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 173,
+      "note": "Preserved author's historical conjecture about the fire."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-7",
+        "destination": "Lev.9.1-Lev.9.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 8-14",
+        "destination": "Lev.9.8-Lev.9.14"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 15-22",
+        "destination": "Lev.9.15-Lev.9.22"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 23",
+        "destination": "Lev.9.23"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 24",
+        "destination": "Lev.9.24"
+      },
+      {
+        "slot": 56,
+        "label": "Ezek. xliii. 26, 27",
+        "destination": "Ezek.43.26-Ezek.43.27"
+      },
+      {
+        "slot": 58,
+        "label": "v. 4",
+        "destination": "Lev.9.4"
+      },
+      {
+        "slot": 64,
+        "label": "v. 6",
+        "destination": "Lev.9.6"
+      },
+      {
+        "slot": 74,
+        "label": "v. 1",
+        "destination": "Lev.9.1"
+      },
+      {
+        "slot": 77,
+        "label": "v. 2",
+        "destination": "Lev.9.2"
+      },
+      {
+        "slot": 82,
+        "label": "v. 3",
+        "destination": "Lev.9.3"
+      },
+      {
+        "slot": 86,
+        "label": "v. 7",
+        "destination": "Lev.9.7"
+      },
+      {
+        "slot": 94,
+        "label": "Heb. v. 2, 3",
+        "destination": "Heb.5.2-Heb.5.3"
+      },
+      {
+        "slot": 96,
+        "label": "1 Tim. iv. 16",
+        "destination": "1Tim.4.16"
+      },
+      {
+        "slot": 157,
+        "label": "v. 8",
+        "destination": "Lev.9.8"
+      },
+      {
+        "slot": 163,
+        "label": "v. 17",
+        "destination": "Lev.9.17"
+      },
+      {
+        "slot": 165,
+        "label": "v. 10-20",
+        "destination": "Lev.9.10-Lev.9.20"
+      },
+      {
+        "slot": 167,
+        "label": "v. 24",
+        "destination": "Lev.9.24"
+      },
+      {
+        "slot": 172,
+        "label": "v. 16",
+        "destination": "Lev.9.16"
+      },
+      {
+        "slot": 175,
+        "label": "v. 22",
+        "destination": "Lev.9.22"
+      },
+      {
+        "slot": 192,
+        "label": "v. 23",
+        "destination": "Lev.9.23"
+      },
+      {
+        "slot": 195,
+        "label": "Luke iii. 21",
+        "destination": "Luke.3.21"
+      },
+      {
+        "slot": 197,
+        "label": "2 Chron. v. 13",
+        "destination": "2Chr.5.13"
+      },
+      {
+        "slot": 202,
+        "label": "v. 23",
+        "destination": "Lev.9.23"
+      },
+      {
+        "slot": 206,
+        "label": "Exod. xl. 34",
+        "destination": "Exod.40.34"
+      },
+      {
+        "slot": 211,
+        "label": "v. 24",
+        "destination": "Lev.9.24"
+      },
+      {
+        "slot": 215,
+        "label": "2 Chron. vii. 1",
+        "destination": "2Chr.7.1"
+      },
+      {
+        "slot": 217,
+        "label": "1 Kings xviii. 38",
+        "destination": "1Kgs.18.38"
+      },
+      {
+        "slot": 223,
+        "label": "Rev. iii. 20",
+        "destination": "Rev.3.20"
+      },
+      {
+        "slot": 226,
+        "label": "ch. vi. 13",
+        "destination": "Lev.6.13"
+      },
+      {
+        "slot": 230,
+        "label": "Acts ii. 3",
+        "destination": "Acts.2.3"
+      },
+      {
+        "slot": 233,
+        "label": "1 John iv. 13",
+        "destination": "1John.4.13"
+      },
+      {
+        "slot": 236,
+        "label": "Heb. xii. 28",
+        "destination": "Heb.12.28"
+      },
+      {
+        "slot": 241,
+        "label": "Deut. iv. 7",
+        "destination": "Deut.4.7"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 52,
+        "reference": "1Tim.3.1"
+      },
+      {
+        "slot": 55,
+        "reference": "Heb.13.17; Eph.5.16"
+      },
+      {
+        "slot": 68,
+        "reference": "Heb.11.6"
+      },
+      {
+        "slot": 69,
+        "reference": "Jas.4.8; 2Cor.5.7"
+      },
+      {
+        "slot": 84,
+        "reference": "1Thess.5.12"
+      },
+      {
+        "slot": 97,
+        "reference": "Heb.7.26; Dan.9.26; 2Cor.5.21"
+      },
+      {
+        "slot": 159,
+        "reference": "2Tim.3.17"
+      },
+      {
+        "slot": 177,
+        "reference": "Luke.24.50"
+      },
+      {
+        "slot": 208,
+        "reference": "Ps.27.4"
+      },
+      {
+        "slot": 221,
+        "reference": "Heb.12.29"
+      },
+      {
+        "slot": 237,
+        "reference": "1Thess.5.19"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

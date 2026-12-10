@@ -1,0 +1,88 @@
+{
+  "chapter": "Lev.7",
+  "headings": [
+    {
+      "slot": 66,
+      "level": 3,
+      "title": "The portions of the priests"
+    },
+    {
+      "slot": 195,
+      "level": 3,
+      "title": "The purposes of the peace offerings"
+    },
+    {
+      "slot": 204,
+      "level": 3,
+      "title": "The rites of the peace offerings"
+    },
+    {
+      "slot": 205,
+      "level": 3,
+      "title": "Bread with the thanksgiving offering"
+    },
+    {
+      "slot": 212,
+      "level": 3,
+      "title": "The time for eating the offering"
+    },
+    {
+      "slot": 251,
+      "level": 3,
+      "title": "Ceremonial purity"
+    },
+    {
+      "slot": 275,
+      "level": 3,
+      "title": "The prohibition of fat and blood"
+    },
+    {
+      "slot": 290,
+      "level": 3,
+      "title": "The priests' share"
+    },
+    {
+      "slot": 321,
+      "level": 3,
+      "title": "The conclusion of the laws of sacrifice"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 242,
+      "note": "Probable transcription typo 'applicable tot' rendered 'applicable to'."
+    },
+    {
+      "slot": 326,
+      "note": "Classic 'solemn acts religious worship' provisionally rendered with 'of'."
+    },
+    {
+      "slot": 198,
+      "note": "Reference proposal: v. 22 (Lev.7.22) → Ps. 107:22 (Ps.107.22); not applied; editorial approval pending."
+    },
+    {
+      "slot": 213,
+      "note": "Reference proposal: v. 16 (Lev.7.16) → v. 15 (Lev.7.15); not applied; editorial approval pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 198,
+      "before": "Lev.7.22",
+      "after": "Ps.107.22",
+      "reason": "Immediate antecedent Psalm 107 and the quotation identify verse 22. Printed label unchanged."
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Lev.7",
+      "slot": 213,
+      "label": "v. 16",
+      "source_destination": "Lev.7.16",
+      "proposed_label": "v. 15",
+      "proposed_destination": "Lev.7.15",
+      "status": "proposed; not applied"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "chapter": "Lev.9",
+  "headings": [
+    {
+      "slot": 51,
+      "level": 3,
+      "title": "The priests begin their service"
+    },
+    {
+      "slot": 154,
+      "level": 3,
+      "title": "Aaron offers the sacrifices and blesses the people"
+    },
+    {
+      "slot": 191,
+      "level": 3,
+      "title": "Moses and Aaron bless the congregation"
+    },
+    {
+      "slot": 200,
+      "level": 3,
+      "title": "The glory of the Lord appears"
+    },
+    {
+      "slot": 209,
+      "level": 3,
+      "title": "Fire from the Lord"
+    },
+    {
+      "slot": 238,
+      "level": 3,
+      "title": "The people's response"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 173,
+      "note": "Preserved author's historical conjecture about the fire."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

@@ -1,0 +1,200 @@
+{
+  "chapter": "Lev.10",
+  "headings": [
+    {
+      "slot": 25,
+      "level": 3,
+      "title": "The sin of Nadab and Abihu"
+    },
+    {
+      "slot": 92,
+      "level": 3,
+      "title": "The punishment of their sin"
+    },
+    {
+      "slot": 98,
+      "level": 3,
+      "title": "The severity of the punishment"
+    },
+    {
+      "slot": 121,
+      "level": 3,
+      "title": "The reasons for the punishment"
+    },
+    {
+      "slot": 157,
+      "level": 3,
+      "title": "Moses comforts Aaron"
+    },
+    {
+      "slot": 164,
+      "level": 3,
+      "title": "God's holiness and glory"
+    },
+    {
+      "slot": 195,
+      "level": 3,
+      "title": "Aaron's submission"
+    },
+    {
+      "slot": 222,
+      "level": 3,
+      "title": "The burial of the dead"
+    },
+    {
+      "slot": 234,
+      "level": 3,
+      "title": "Directions concerning mourning"
+    },
+    {
+      "slot": 235,
+      "level": 3,
+      "title": "The priests' duties"
+    },
+    {
+      "slot": 268,
+      "level": 3,
+      "title": "The mourning of the people"
+    },
+    {
+      "slot": 286,
+      "level": 3,
+      "title": "The prohibition of wine in ministry"
+    },
+    {
+      "slot": 384,
+      "level": 3,
+      "title": "Continuing the priestly service"
+    },
+    {
+      "slot": 389,
+      "level": 3,
+      "title": "The priests' share of the sacrifices"
+    },
+    {
+      "slot": 406,
+      "level": 3,
+      "title": "The uneaten sin offering"
+    },
+    {
+      "slot": 426,
+      "level": 3,
+      "title": "Aaron's explanation"
+    },
+    {
+      "slot": 451,
+      "level": 3,
+      "title": "Moses accepts the explanation"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 31,
+      "note": "Classic 'the they' rendered 'that they'."
+    },
+    {
+      "slot": 89,
+      "note": "Classic 'cut of' rendered 'cut off'."
+    },
+    {
+      "slot": 95,
+      "note": "Apparent repetition concerning consuming fire provisionally rendered according to the immediate contrast; historical collation pending."
+    },
+    {
+      "slot": 226,
+      "note": "Classic 'to be burned' despite subsequent mention of burial; retained as unresolved textual anomaly."
+    },
+    {
+      "slot": 245,
+      "note": "Classic 'out minds' rendered 'our minds'."
+    },
+    {
+      "slot": 395,
+      "note": "Classic 'Aaron sons' rendered with possessive."
+    },
+    {
+      "slot": 407,
+      "note": "Classic 'sin-offering or the people' rendered 'sin offering for the people'."
+    },
+    {
+      "slot": 417,
+      "note": "Classic missing possessive in 'Aaron sons' supplied in modern rendering."
+    },
+    {
+      "slot": 428,
+      "note": "Classic 'Aaron direction' rendered with possessive."
+    },
+    {
+      "slot": 434,
+      "note": "Classic 'make it very happy' provisionally rendered 'make it very heavy' in context of sorrow; historical witness verification required."
+    },
+    {
+      "slot": 40,
+      "note": "Reference proposal: v. 9 (Lev.10.9) → v. 9 (Lev.9.9); not applied; editorial approval pending."
+    },
+    {
+      "slot": 42,
+      "note": "Reference proposal: 12 (Lev.10.12) → 12 (Lev.9.12); not applied; editorial approval pending."
+    },
+    {
+      "slot": 44,
+      "note": "Reference proposal: 18 (Lev.10.18) → 18 (Lev.9.18); not applied; editorial approval pending."
+    },
+    {
+      "slot": 47,
+      "note": "Reference proposal: v. 23 (Lev.10.23) → 23 (Lev.9.23); not applied; editorial approval pending."
+    },
+    {
+      "slot": 114,
+      "note": "Reference proposal: Isa. 30:23 (Isa.30.23) → Isa. 30:33 (Isa.30.33); not applied; editorial approval pending."
+    },
+    {
+      "slot": 240,
+      "note": "Reference proposal: vv. 2, 3 (Lev.10.2-Lev.10.3) → ch. 21:2, 3 (Lev.21.2-Lev.21.3); not applied; editorial approval pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 40,
+      "before": "Lev.10.9",
+      "after": "Lev.9.9",
+      "reason": "Continuation of the explicit Leviticus 9 citation and the sons' attendance."
+    },
+    {
+      "slot": 42,
+      "before": "Lev.10.12",
+      "after": "Lev.9.12",
+      "reason": "Same continuation; sons present the blood in 9:12."
+    },
+    {
+      "slot": 44,
+      "before": "Lev.10.18",
+      "after": "Lev.9.18",
+      "reason": "Same continuation; sons present the blood in 9:18."
+    },
+    {
+      "slot": 47,
+      "before": "Lev.10.23",
+      "after": "Lev.9.23",
+      "reason": "Moses and Aaron enter the tabernacle in 9:23; printed v. 23 retained."
+    },
+    {
+      "slot": 240,
+      "before": "Lev.10.2-Lev.10.3",
+      "after": "Lev.21.2-Lev.21.3",
+      "reason": "Immediately follows chapter 21:11 and concerns permitted mourning for relatives."
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Lev.10",
+      "slot": 114,
+      "label": "Isa. 30:23",
+      "source_destination": "Isa.30.23",
+      "proposed_label": "Isa. 30:33",
+      "proposed_destination": "Isa.30.33",
+      "status": "proposed; not applied"
+    }
+  ]
+}

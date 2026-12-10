@@ -196,10 +196,62 @@
       "preview_blob": "922c52d699959be19df4ce763de7cb787c6db540",
       "audit_receipt": "editions/en/modern/progress/audit-Lev.6-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.7",
+      "pinned_operational_words": 4178,
+      "slots": 326,
+      "references": 46,
+      "modern_corrections": 1,
+      "classic_corrections": 1,
+      "source_blob": "ef1fa8706ca88482be824a7693251aaf70d25c9c",
+      "target_blob": "2be5e8e5ec66577ea458d7734e1ab2b619a6307d",
+      "preview_blob": "d0c396f6b280ee103b5c4e8f53a0c78da3933f2a",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.7-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.8",
+      "pinned_operational_words": 3390,
+      "slots": 341,
+      "references": 48,
+      "modern_corrections": 0,
+      "classic_corrections": 0,
+      "source_blob": "7132f505f2fe33ea4ec11a2ce21bd837365eae4a",
+      "target_blob": "c4b66dbd102a233918068fc096ebd40b255ce323",
+      "preview_blob": "7a1ac8e5908ccb5a677ab73b1ba38e2f26b6d1df",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.8-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.9",
+      "pinned_operational_words": 3292,
+      "slots": 244,
+      "references": 34,
+      "modern_corrections": 1,
+      "classic_corrections": 0,
+      "source_blob": "43d52a8451a74bbdc127619fb59d928ea1637246",
+      "target_blob": "fe890d2d8a06e04843512859dac37492ffca8940",
+      "preview_blob": "52b9e9e9a1f64df9712dc5774d86e704ad70ed8c",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.9-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.10",
+      "pinned_operational_words": 6829,
+      "slots": 459,
+      "references": 81,
+      "modern_corrections": 2,
+      "classic_corrections": 5,
+      "source_blob": "daf07fdc89477a276b775a707fd4efd38088773c",
+      "target_blob": "97b7e8190e84a18281c0aa5380fecbcf14bac487",
+      "preview_blob": "55063fc46d7f084ef30f3f84f82d77d1bacc5b72",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.10-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "next": {
-    "chapter": "Lev.7",
+    "chapter": "Lev.11",
     "slot": 1
   },
   "publication": false,

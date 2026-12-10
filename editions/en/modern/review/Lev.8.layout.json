@@ -1,0 +1,77 @@
+{
+  "chapter": "Lev.8",
+  "headings": [
+    {
+      "slot": 64,
+      "level": 3,
+      "title": "The orders for consecration"
+    },
+    {
+      "slot": 68,
+      "level": 3,
+      "title": "The public assembly"
+    },
+    {
+      "slot": 80,
+      "level": 3,
+      "title": "The commission read"
+    },
+    {
+      "slot": 86,
+      "level": 3,
+      "title": "Washing, clothing and anointing"
+    },
+    {
+      "slot": 211,
+      "level": 3,
+      "title": "The sacrifices for consecration"
+    },
+    {
+      "slot": 274,
+      "level": 3,
+      "title": "The consecration meal"
+    },
+    {
+      "slot": 279,
+      "level": 3,
+      "title": "The seven days of consecration"
+    },
+    {
+      "slot": 325,
+      "level": 3,
+      "title": "The calling of gospel ministers"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 323,
+      "note": "Reference proposal: Hab. 7:21 (Hab.7.21) → Heb. 7:21 (Heb.7.21); not applied; editorial approval pending."
+    },
+    {
+      "slot": 330,
+      "note": "Reference proposal: Isa. 56:21 (Isa.66.21) → Isa. 66:21 (Isa.66.21); not applied; editorial approval pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Lev.8",
+      "slot": 323,
+      "label": "Hab. 7:21",
+      "source_destination": "Hab.7.21",
+      "proposed_label": "Heb. 7:21",
+      "proposed_destination": "Heb.7.21",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Lev.8",
+      "slot": 330,
+      "label": "Isa. 56:21",
+      "source_destination": "Isa.66.21",
+      "proposed_label": "Isa. 66:21",
+      "proposed_destination": "Isa.66.21",
+      "status": "proposed; not applied"
+    }
+  ]
+}
