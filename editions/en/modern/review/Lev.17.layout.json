@@ -1,0 +1,69 @@
+{
+  "chapter": "Lev.17",
+  "headings": [
+    {
+      "slot": 57,
+      "level": 3,
+      "title": "Sacrifices before the law"
+    },
+    {
+      "slot": 74,
+      "level": 3,
+      "title": "The law concerning sacrifices"
+    },
+    {
+      "slot": 110,
+      "level": 3,
+      "title": "The observance of the law"
+    },
+    {
+      "slot": 129,
+      "level": 3,
+      "title": "Application under the gospel"
+    },
+    {
+      "slot": 194,
+      "level": 3,
+      "title": "The prohibition of blood"
+    },
+    {
+      "slot": 242,
+      "level": 3,
+      "title": "Related requirements"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 254,
+      "note": "Classic 'flew upon the spoiled' provisionally rendered 'flew upon the spoil' in context of 1 Sam.14.32–33."
+    },
+    {
+      "slot": 237,
+      "note": "Historical expression 'animal spirits' retained rather than retrofitting a contemporary physiological claim."
+    },
+    {
+      "slot": 101,
+      "note": "Reference proposal: ch. 1:23 (Lev.1.23) → ch. 1:23 (Rom.1.23); not applied; editorial approval pending."
+    },
+    {
+      "slot": 103,
+      "note": "Reference proposal: 25 (Lev.1.25) → 25 (Rom.1.25); not applied; editorial approval pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 101,
+      "before": "Lev.1.23",
+      "after": "Rom.1.23",
+      "reason": "The preceding citation is Romans 8:20–21; Romans 1:23 concerns idolatry."
+    },
+    {
+      "slot": 103,
+      "before": "Lev.1.25",
+      "after": "Rom.1.25",
+      "reason": "Continuation of Romans 1:23; Romans 1:25 concerns worship of the creature."
+    }
+  ],
+  "open_source_references": []
+}

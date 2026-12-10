@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.15",
+  "scope": "Entire Lev.15",
+  "reviewed_slot_range": [
+    1,
+    203
+  ],
+  "pinned_operational_words": 2582,
+  "previous_source_blob": "0a789bdb87a425270de33f75fe7ab841e4fb9b04",
+  "source_blob": "c00ab5f9482f0fa9523fd2194782b7bd8126f48d",
+  "previous_modern_blob": "f163d6312a5e2511963c8ab78b1d261bc627ce69",
+  "modern_blob": "a7b7a58fd8c22dd253c8877383afa7b15607c213",
+  "preview_blob": "616b6c9f5c3104b1d3323cfbdc284139fe3362af",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/LEV_015_REFERENCE_001.json",
+      "slot": 179
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 82,
+      "note": "Archaic 'running of the reins' rendered 'discharge from the loins'; no modern diagnosis inferred."
+    },
+    {
+      "note": "Historical medical explanations retained as the author's statements; archaic terms for bodily processes modernized."
+    },
+    {
+      "slot": 201,
+      "note": "Reference proposal: Ps. 34:3, 4 (Ps.24.3-Ps.24.4) → Ps. 24:3, 4 (Ps.24.3-Ps.24.4); not applied; editorial approval pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-18",
+        "destination": "Lev.15.1-Lev.15.18"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 19-33",
+        "destination": "Lev.15.19-Lev.15.33"
+      },
+      {
+        "slot": 80,
+        "label": "v. 2",
+        "destination": "Lev.15.2"
+      },
+      {
+        "slot": 84,
+        "label": "Rom. vi. 21",
+        "destination": "Rom.6.21"
+      },
+      {
+        "slot": 92,
+        "label": "2 Sam. iii. 29",
+        "destination": "2Sam.3.29"
+      },
+      {
+        "slot": 96,
+        "label": "v. 2",
+        "destination": "Lev.15.2"
+      },
+      {
+        "slot": 98,
+        "label": "Prov. iv. 23",
+        "destination": "Prov.4.23"
+      },
+      {
+        "slot": 100,
+        "label": "Matt. xii. 34, 35",
+        "destination": "Matt.12.34-Matt.12.35"
+      },
+      {
+        "slot": 102,
+        "label": "v. 4-12",
+        "destination": "Lev.15.4-Lev.15.12"
+      },
+      {
+        "slot": 106,
+        "label": "v. 13-15",
+        "destination": "Lev.15.13-Lev.15.15"
+      },
+      {
+        "slot": 163,
+        "label": "v. 19-24",
+        "destination": "Lev.15.19-Lev.15.24"
+      },
+      {
+        "slot": 165,
+        "label": "v. 25",
+        "destination": "Lev.15.25"
+      },
+      {
+        "slot": 167,
+        "label": "v. 26, 27",
+        "destination": "Lev.15.26-Lev.15.27"
+      },
+      {
+        "slot": 169,
+        "label": "v. 28, 29",
+        "destination": "Lev.15.28-Lev.15.29"
+      },
+      {
+        "slot": 173,
+        "label": "Ezek. xxxvi. 17",
+        "destination": "Ezek.36.17"
+      },
+      {
+        "slot": 175,
+        "label": "Lam. i. 9",
+        "destination": "Lam.1.9"
+      },
+      {
+        "slot": 179,
+        "label": "v. 17",
+        "destination": "Lam.1.17"
+      },
+      {
+        "slot": 182,
+        "label": "v. 31",
+        "destination": "Lev.15.31"
+      },
+      {
+        "slot": 201,
+        "label": "Ps. xxxiv. 3, 4",
+        "destination": "Ps.24.3-Ps.24.4"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 86,
+        "reference": "Prov.1.9"
+      },
+      {
+        "slot": 88,
+        "reference": "Prov.3.8"
+      },
+      {
+        "slot": 90,
+        "reference": "Prov.6.33"
+      },
+      {
+        "slot": 104,
+        "reference": "Acts.2.40"
+      },
+      {
+        "slot": 108,
+        "reference": "1John.1.7"
+      },
+      {
+        "slot": 164,
+        "reference": "Mark.5.25-Mark.5.29"
+      },
+      {
+        "slot": 195,
+        "reference": "1Pet.2.11"
+      },
+      {
+        "slot": 203,
+        "reference": "Heb.12.14"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

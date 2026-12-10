@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "chapter": "Lev.17",
+  "source_blob": "579c5cbf9642f37dfab671b5e35067fa8faf51e2",
+  "repaired_blob": "877238a2d3b5b3fd4ab6d6bd49484a6a0565aea4",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 101,
+      "before": "Lev.1.23",
+      "after": "Rom.1.23",
+      "reason": "The preceding citation is Romans 8:20–21; Romans 1:23 concerns idolatry."
+    },
+    {
+      "slot": 103,
+      "before": "Lev.1.25",
+      "after": "Rom.1.25",
+      "reason": "Continuation of Romans 1:23; Romans 1:25 concerns worship of the creature."
+    }
+  ],
+  "verification": "Contextual destination correction only; classic wording unchanged; OSIS repinning pending.",
+  "publication": false
+}

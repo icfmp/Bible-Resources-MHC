@@ -1,0 +1,58 @@
+{
+  "chapter": "Lev.15",
+  "headings": [
+    {
+      "slot": 79,
+      "level": 3,
+      "title": "Discharges in men"
+    },
+    {
+      "slot": 162,
+      "level": 3,
+      "title": "Discharges in women"
+    },
+    {
+      "slot": 181,
+      "level": 3,
+      "title": "The reasons for these laws"
+    },
+    {
+      "slot": 192,
+      "level": 3,
+      "title": "Duties under the gospel"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 82,
+      "note": "Archaic 'running of the reins' rendered 'discharge from the loins'; no modern diagnosis inferred."
+    },
+    {
+      "note": "Historical medical explanations retained as the author's statements; archaic terms for bodily processes modernized."
+    },
+    {
+      "slot": 201,
+      "note": "Reference proposal: Ps. 34:3, 4 (Ps.24.3-Ps.24.4) → Ps. 24:3, 4 (Ps.24.3-Ps.24.4); not applied; editorial approval pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 179,
+      "before": "Lev.15.17",
+      "after": "Lam.1.17",
+      "reason": "The preceding citation is Lamentations 1:9 and the ensuing description is Lamentations 1:17."
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Lev.15",
+      "slot": 201,
+      "label": "Ps. 34:3, 4",
+      "source_destination": "Ps.24.3-Ps.24.4",
+      "proposed_label": "Ps. 24:3, 4",
+      "proposed_destination": "Ps.24.3-Ps.24.4",
+      "status": "proposed; not applied"
+    }
+  ]
+}

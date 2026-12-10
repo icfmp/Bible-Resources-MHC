@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "recovery-009",
   "edition": "en/modern",
-  "status": "contextual comparison in progress; not a completed cohort",
+  "status": "contextual comparison complete; independent acceptance pending",
   "base_audit_commit": "3ffb2bd8154e5c76b64f86f7928cf16d95ac45f2",
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
@@ -300,12 +300,60 @@
       "preview_blob": "be35c44c69285c193f4c1223ef459d236e545ca0",
       "audit_receipt": "editions/en/modern/progress/audit-Lev.14-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.15",
+      "pinned_operational_words": 2582,
+      "slots": 203,
+      "references": 19,
+      "modern_corrections": 0,
+      "classic_corrections": 1,
+      "source_blob": "c00ab5f9482f0fa9523fd2194782b7bd8126f48d",
+      "target_blob": "a7b7a58fd8c22dd253c8877383afa7b15607c213",
+      "preview_blob": "616b6c9f5c3104b1d3323cfbdc284139fe3362af",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.15-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.16",
+      "pinned_operational_words": 6677,
+      "slots": 455,
+      "references": 82,
+      "modern_corrections": 2,
+      "classic_corrections": 3,
+      "source_blob": "d3dd05f60d86b22bb8b09c6a77be60c70137f25b",
+      "target_blob": "f2e730ed53ef5e50cd62613b887d899eb9fd9bc4",
+      "preview_blob": "a5baaeb8879d85799b662506539909534a325e1b",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.16-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.17",
+      "pinned_operational_words": 3292,
+      "slots": 262,
+      "references": 48,
+      "modern_corrections": 2,
+      "classic_corrections": 2,
+      "source_blob": "877238a2d3b5b3fd4ab6d6bd49484a6a0565aea4",
+      "target_blob": "bf3ed6aed35c690c4042259c439b90ee4d597ba8",
+      "preview_blob": "c0f1302018066fad8d132680314da56cc9b296ab",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.17-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "next": {
-    "chapter": "Lev.15",
-    "slot": 1
+    "chapter": "Lev.18",
+    "slot": 1,
+    "cohort": "recovery-010"
   },
   "publication": false,
-  "independent_acceptance": false
+  "independent_acceptance": false,
+  "review_totals": {
+    "chapters": 15,
+    "pinned_operational_words": 59577,
+    "slots": 4736,
+    "references": 663,
+    "modern_corrections": 19,
+    "classic_corrections": 13
+  }
 }

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Lev.15",
+  "source_blob": "0a789bdb87a425270de33f75fe7ab841e4fb9b04",
+  "repaired_blob": "c00ab5f9482f0fa9523fd2194782b7bd8126f48d",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 179,
+      "before": "Lev.15.17",
+      "after": "Lam.1.17",
+      "reason": "The preceding citation is Lamentations 1:9 and the ensuing description is Lamentations 1:17."
+    }
+  ],
+  "verification": "Contextual destination correction only; classic wording unchanged; OSIS repinning pending.",
+  "publication": false
+}

@@ -1,0 +1,141 @@
+{
+  "chapter": "Lev.16",
+  "headings": [
+    {
+      "slot": 63,
+      "level": 3,
+      "title": "The occasion of the institution"
+    },
+    {
+      "slot": 70,
+      "level": 3,
+      "title": "The purpose of the law"
+    },
+    {
+      "slot": 98,
+      "level": 3,
+      "title": "The high priest"
+    },
+    {
+      "slot": 102,
+      "level": 3,
+      "title": "The high priest's garments"
+    },
+    {
+      "slot": 154,
+      "level": 3,
+      "title": "Preparations and offerings"
+    },
+    {
+      "slot": 197,
+      "level": 3,
+      "title": "Atonement for the sanctuary and the altar"
+    },
+    {
+      "slot": 249,
+      "level": 3,
+      "title": "The scapegoat and the concluding sacrifices"
+    },
+    {
+      "slot": 306,
+      "level": 3,
+      "title": "Directions for observing the day"
+    },
+    {
+      "slot": 307,
+      "level": 3,
+      "title": "The appointed day"
+    },
+    {
+      "slot": 311,
+      "level": 3,
+      "title": "The duties of the people"
+    },
+    {
+      "slot": 327,
+      "level": 3,
+      "title": "The continuance of the institution"
+    },
+    {
+      "slot": 339,
+      "level": 3,
+      "title": "The gospel significance of the day"
+    },
+    {
+      "slot": 341,
+      "level": 3,
+      "title": "Christ's atonement for sin"
+    },
+    {
+      "slot": 417,
+      "level": 3,
+      "title": "Christ's entrance into heaven"
+    },
+    {
+      "slot": 442,
+      "level": 3,
+      "title": "Faith and repentance"
+    },
+    {
+      "slot": 452,
+      "level": 3,
+      "title": "Atonement and jubilee"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 77,
+      "note": "Classic 'Kings of kings' provisionally rendered 'King of kings'."
+    },
+    {
+      "slot": 218,
+      "note": "Classic 'for too that' interpreted as 'for to that' in context."
+    },
+    {
+      "slot": 360,
+      "note": "Classic 'for it any' rendered 'for if any'."
+    },
+    {
+      "slot": 400,
+      "note": "Classic 'sin the of world' rendered 'sin of the world'."
+    },
+    {
+      "slot": 432,
+      "note": "Author's repeated comparison of incense retained."
+    },
+    {
+      "slot": 317,
+      "note": "Reference proposal: ch. 10:3 (Lev.10.3) → Dan. 10:3 (Dan.10.3); not applied; editorial approval pending."
+    },
+    {
+      "slot": 319,
+      "note": "Reference proposal: 12 (Lev.10.12) → 12 (Dan.10.12); not applied; editorial approval pending."
+    },
+    {
+      "slot": 379,
+      "note": "Reference proposal: v. 16 (Lev.16.16) → v. 16 (Matt.3.16); not applied; editorial approval pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 317,
+      "before": "Lev.10.3",
+      "after": "Dan.10.3",
+      "reason": "Daniel is named immediately before the citation, and Daniel 10:3 describes his abstinence."
+    },
+    {
+      "slot": 319,
+      "before": "Lev.10.12",
+      "after": "Dan.10.12",
+      "reason": "Continuation of the explicit reference to Daniel's humiliation."
+    },
+    {
+      "slot": 379,
+      "before": "Lev.16.16",
+      "after": "Matt.3.16",
+      "reason": "Continuation of Matthew 3:6; Matthew 3:16 describes Jesus coming up from the water."
+    }
+  ],
+  "open_source_references": []
+}

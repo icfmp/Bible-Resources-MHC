@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "chapter": "Lev.16",
+  "source_blob": "edc785d6fb85ed84385caa296de9c3f1db3582bc",
+  "repaired_blob": "d3dd05f60d86b22bb8b09c6a77be60c70137f25b",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 317,
+      "before": "Lev.10.3",
+      "after": "Dan.10.3",
+      "reason": "Daniel is named immediately before the citation, and Daniel 10:3 describes his abstinence."
+    },
+    {
+      "slot": 319,
+      "before": "Lev.10.12",
+      "after": "Dan.10.12",
+      "reason": "Continuation of the explicit reference to Daniel's humiliation."
+    },
+    {
+      "slot": 379,
+      "before": "Lev.16.16",
+      "after": "Matt.3.16",
+      "reason": "Continuation of Matthew 3:6; Matthew 3:16 describes Jesus coming up from the water."
+    }
+  ],
+  "verification": "Contextual destination correction only; classic wording unchanged; OSIS repinning pending.",
+  "publication": false
+}

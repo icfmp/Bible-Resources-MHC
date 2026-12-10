@@ -1,0 +1,343 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.17",
+  "scope": "Entire Lev.17",
+  "reviewed_slot_range": [
+    1,
+    262
+  ],
+  "pinned_operational_words": 3292,
+  "previous_source_blob": "579c5cbf9642f37dfab671b5e35067fa8faf51e2",
+  "source_blob": "877238a2d3b5b3fd4ab6d6bd49484a6a0565aea4",
+  "previous_modern_blob": "c15b96a985c9179de09d80b7b2a637e0ded8827f",
+  "modern_blob": "bf3ed6aed35c690c4042259c439b90ee4d597ba8",
+  "preview_blob": "c0f1302018066fad8d132680314da56cc9b296ab",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [
+    {
+      "slot": 2,
+      "before": "v. 1–9",
+      "after": "vv. 1–9",
+      "reason": "Use plural reference abbreviation for the verse range."
+    },
+    {
+      "slot": 262,
+      "before": "adds to that guilt the guilt of despising",
+      "after": "adds to that guilt by despising",
+      "reason": "Remove awkward repetition while preserving the original additional guilt."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/LEV_017_REFERENCE_001.json",
+      "slot": 101
+    },
+    {
+      "receipt": "sources/cleaned/editorial/LEV_017_REFERENCE_001.json",
+      "slot": 103
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 254,
+      "note": "Classic 'flew upon the spoiled' provisionally rendered 'flew upon the spoil' in context of 1 Sam.14.32–33."
+    },
+    {
+      "slot": 237,
+      "note": "Historical expression 'animal spirits' retained rather than retrofitting a contemporary physiological claim."
+    },
+    {
+      "slot": 101,
+      "note": "Reference proposal: ch. 1:23 (Lev.1.23) → ch. 1:23 (Rom.1.23); not applied; editorial approval pending."
+    },
+    {
+      "slot": 103,
+      "note": "Reference proposal: 25 (Lev.1.25) → 25 (Rom.1.25); not applied; editorial approval pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-9",
+        "destination": "Lev.17.1-Lev.17.9"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 10",
+        "destination": "Lev.17.10-Lev.17.16"
+      },
+      {
+        "slot": 58,
+        "label": "Job i. 5",
+        "destination": "Job.1.5"
+      },
+      {
+        "slot": 61,
+        "label": "v. 7",
+        "destination": "Lev.17.7"
+      },
+      {
+        "slot": 77,
+        "label": "v. 3, 4",
+        "destination": "Lev.17.3-Lev.17.4"
+      },
+      {
+        "slot": 79,
+        "label": "Deut. xii. 21",
+        "destination": "Deut.12.21"
+      },
+      {
+        "slot": 82,
+        "label": "Num. xi. 4",
+        "destination": "Num.11.4"
+      },
+      {
+        "slot": 84,
+        "label": "22",
+        "destination": "Num.11.22"
+      },
+      {
+        "slot": 88,
+        "label": "v. 7",
+        "destination": "Lev.17.7"
+      },
+      {
+        "slot": 92,
+        "label": "v. 5",
+        "destination": "Lev.17.5"
+      },
+      {
+        "slot": 95,
+        "label": "v. 4",
+        "destination": "Lev.17.4"
+      },
+      {
+        "slot": 97,
+        "label": "Gen. ix. 3, 4",
+        "destination": "Gen.9.3-Gen.9.4"
+      },
+      {
+        "slot": 99,
+        "label": "Rom. viii. 20, 21",
+        "destination": "Rom.8.20-Rom.8.21"
+      },
+      {
+        "slot": 101,
+        "label": "ch. i. 23",
+        "destination": "Rom.1.23"
+      },
+      {
+        "slot": 103,
+        "label": "25",
+        "destination": "Rom.1.25"
+      },
+      {
+        "slot": 106,
+        "label": "Isa. lxvi. 3",
+        "destination": "Isa.66.3"
+      },
+      {
+        "slot": 111,
+        "label": "Josh. xxii. 12",
+        "destination": "Josh.22.12"
+      },
+      {
+        "slot": 115,
+        "label": "Judg. vi. 26",
+        "destination": "Judg.6.26"
+      },
+      {
+        "slot": 117,
+        "label": "Judg. xiii. 19",
+        "destination": "Judg.13.19"
+      },
+      {
+        "slot": 119,
+        "label": "1 Sam. vii. 9",
+        "destination": "1Sam.7.9"
+      },
+      {
+        "slot": 121,
+        "label": "ix. 13",
+        "destination": "1Sam.9.13"
+      },
+      {
+        "slot": 123,
+        "label": "xi. 15",
+        "destination": "1Sam.11.15"
+      },
+      {
+        "slot": 125,
+        "label": "2 Sam. xxiv. 18",
+        "destination": "2Sam.24.18"
+      },
+      {
+        "slot": 127,
+        "label": "1 Kings xviii. 23",
+        "destination": "1Kgs.18.23"
+      },
+      {
+        "slot": 130,
+        "label": "John iv. 21",
+        "destination": "John.4.21"
+      },
+      {
+        "slot": 132,
+        "label": "1 Tim. ii. 8",
+        "destination": "1Tim.2.8"
+      },
+      {
+        "slot": 135,
+        "label": "Mal. i. 11",
+        "destination": "Mal.1.11"
+      },
+      {
+        "slot": 141,
+        "label": "Heb. viii. 2",
+        "destination": "Heb.8.2"
+      },
+      {
+        "slot": 143,
+        "label": "xiii. 10",
+        "destination": "Heb.13.10"
+      },
+      {
+        "slot": 145,
+        "label": "1 Pet. ii. 5",
+        "destination": "1Pet.2.5"
+      },
+      {
+        "slot": 149,
+        "label": "Heb. x. 25",
+        "destination": "Heb.10.25"
+      },
+      {
+        "slot": 153,
+        "label": "Ezek. xx. 40",
+        "destination": "Ezek.20.40"
+      },
+      {
+        "slot": 195,
+        "label": "ch. iii. 17",
+        "destination": "Lev.3.17"
+      },
+      {
+        "slot": 197,
+        "label": "vii. 26",
+        "destination": "Lev.7.26"
+      },
+      {
+        "slot": 199,
+        "label": "Gen. ix. 4",
+        "destination": "Gen.9.4"
+      },
+      {
+        "slot": 201,
+        "label": "v. 12",
+        "destination": "Lev.17.12"
+      },
+      {
+        "slot": 205,
+        "label": "v. 14",
+        "destination": "Lev.17.14"
+      },
+      {
+        "slot": 213,
+        "label": "v. 10",
+        "destination": "Lev.17.10"
+      },
+      {
+        "slot": 215,
+        "label": "Acts xv. 29",
+        "destination": "Acts.15.29"
+      },
+      {
+        "slot": 217,
+        "label": "v. 10",
+        "destination": "Lev.17.10"
+      },
+      {
+        "slot": 223,
+        "label": "v. 14",
+        "destination": "Lev.17.14"
+      },
+      {
+        "slot": 227,
+        "label": "v. 11",
+        "destination": "Lev.17.11"
+      },
+      {
+        "slot": 236,
+        "label": "Heb. ix. 22",
+        "destination": "Heb.9.22"
+      },
+      {
+        "slot": 240,
+        "label": "Heb. x. 29",
+        "destination": "Heb.10.29"
+      },
+      {
+        "slot": 244,
+        "label": "v. 13",
+        "destination": "Lev.17.13"
+      },
+      {
+        "slot": 252,
+        "label": "v. 15",
+        "destination": "Lev.17.15"
+      },
+      {
+        "slot": 256,
+        "label": "1 Sam. xiv. 32, 33",
+        "destination": "1Sam.14.32-1Sam.14.33"
+      },
+      {
+        "slot": 261,
+        "label": "v. 15, 16",
+        "destination": "Lev.17.15-Lev.17.16"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 67,
+        "reference": "Matt.4.9"
+      },
+      {
+        "slot": 71,
+        "reference": "Eph.4.19"
+      },
+      {
+        "slot": 73,
+        "reference": "Exod.20.5"
+      },
+      {
+        "slot": 137,
+        "reference": "Eph.4.3"
+      },
+      {
+        "slot": 151,
+        "reference": "Ps.87.2"
+      },
+      {
+        "slot": 235,
+        "reference": "Heb.9.22"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
