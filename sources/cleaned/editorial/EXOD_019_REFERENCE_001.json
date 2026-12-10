@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "chapter": "Exod.19",
+  "source_blob": "bf0917a7e853b96a206f8f2fd31d703a9452012e",
+  "repaired_blob": "c10c5815710cb74a9a37cd7d63ed872b8c0ccd33",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 148,
+      "before": "Titus.2.4",
+      "after": "Titus.2.14",
+      "reason": "Printed label and phrase 'peculiar people' explicitly identify Titus 2:14, not 2:4."
+    },
+    {
+      "slot": 382,
+      "before": "Ps.114.4",
+      "after": "Ps.114.4 Ps.114.7",
+      "reason": "The printed label cites two nonconsecutive verses; preserve both in the existing composite-destination syntax."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}

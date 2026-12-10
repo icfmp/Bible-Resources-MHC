@@ -4,7 +4,7 @@ This chapter concerns Moses himself and the affairs of his own family. I. His fa
 
 ### Jethro's visit to Moses. (*BC* 1491.)
 
-*1* When Jethro, the priest of Midian, Moses' father-in-law, heard of all that God had done for Moses and for Israel his people, *and* that the *Lord* had brought Israel out of Egypt; *2* Then Jethro, Moses' father-in-law, took Zipporah, Moses' wife, after he had sent her back, *3* And her two sons; the name of one of them *was* Gershom; for he said, I have been a stranger in a foreign land: *4* And the name of the other *was* Eliezer; for the God of my father, *he said, was* my help, and delivered me from the sword of Pharaoh: *5* And Jethro, Moses' father-in-law, came with his sons and his wife to Moses in the wilderness, where he was encamped at the mountain of God: 6 And he said to Moses, I, your father-in-law Jethro, have come to you, and your wife and her two sons with her.
+*1* When Jethro, the priest of Midian, Moses' father-in-law, heard of all that God had done for Moses and for Israel his people, *and* that the *Lord* had brought Israel out of Egypt; *2* Then Jethro, Moses' father-in-law, took Zipporah, Moses' wife, after he had sent her back, *3* And her two sons; the name of one of them *was* Gershom; for he said, I have been a stranger in a foreign land: *4* And the name of the other *was* Eliezer; for the God of my father, *he said, was* my help, and delivered me from the sword of Pharaoh: *5* And Jethro, Moses' father-in-law, came with Moses' sons and wife to him in the wilderness, where he was encamped at the mountain of God: 6 And he said to Moses, I, your father-in-law Jethro, have come to you, and your wife and her two sons with her.
 
 ### The timing of Jethro's visit
 

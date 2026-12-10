@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "cohort": "recovery-007",
+  "chapter": "Exod.18",
+  "scope": "Entire Exodus 18",
+  "reviewed_slot_range": [
+    1,
+    338
+  ],
+  "pinned_operational_words": 4444,
+  "source_words_whitespace_count": 4526,
+  "previous_source_blob": "3257ea9683a69dc9760ce7fda7afe34e079adeda",
+  "source_blob": "3257ea9683a69dc9760ce7fda7afe34e079adeda",
+  "previous_modern_blob": "490bcad55b140dd88f0aafa0ff9536e1e1c0e2e3",
+  "modern_blob": "c010d2161b7c7e0012d39ac9e12aeea537123ae9",
+  "previous_preview_blob": "03ccd5b61505b20594ebb15ed6d586cffa7e7731",
+  "preview_blob": "f65b653bafca811be45335f649b6365380274ff5",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; in-memory checks, no historical facsimile or independent review.",
+  "changes": [
+    {
+      "slot": 38,
+      "before": "came with his sons and his wife to Moses in the wilderness",
+      "after": "came with Moses' sons and wife to him in the wilderness",
+      "reason": "Clarify possessive antecedent according to the immediate narrative."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 174,
+      "note": "Classic 'his faith great up' interpreted as 'his faith grew'; apparent transmission defect, witness check pending."
+    },
+    {
+      "slot": 249,
+      "note": "Classic 'the sabbath, the man' retained; possible reading 'the manna' requires witness evidence."
+    },
+    {
+      "slot": 270,
+      "note": "Classic 'take his case' understood as 'take his ease'; possible transmission defect."
+    },
+    {
+      "slot": 292,
+      "note": "Classic label 1 Pet. ii. 13, 14 links only to 1Pet.2.13. Proposed range 1Pet.2.13-1Pet.2.14; destination retained pending final integration."
+    },
+    {
+      "slots": [
+        39,
+        64,
+        96,
+        132,
+        174,
+        184,
+        283,
+        323,
+        332
+      ],
+      "note": "Authorial chronology, conjectural identification, ecclesiology and political interpretation preserved."
+    },
+    {
+      "slot": 249,
+      "issue": "Classic 'the man' remains in modern. Candidate 'the manna' requires witness evidence."
+    },
+    {
+      "slot": 292,
+      "issue": "Existing destination already covers both verses despite outdated layout note; verify against pinned cache and audit before accepting."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-6",
+        "destination": "Exod.18.1-Exod.18.6"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 7",
+        "destination": "Exod.18.7"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 8-11",
+        "destination": "Exod.18.8-Exod.18.11"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 12",
+        "destination": "Exod.18.12"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 13-23",
+        "destination": "Exod.18.13-Exod.18.23"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 24-26",
+        "destination": "Exod.18.24-Exod.18.26"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 27",
+        "destination": "Exod.18.27"
+      },
+      {
+        "slot": 40,
+        "label": "Num. x. 11",
+        "destination": "Num.10.11"
+      },
+      {
+        "slot": 42,
+        "label": "29",
+        "destination": "Num.10.29"
+      },
+      {
+        "slot": 44,
+        "label": "v. 12",
+        "destination": "Exod.18.12"
+      },
+      {
+        "slot": 50,
+        "label": "v. 13",
+        "destination": "Exod.18.13"
+      },
+      {
+        "slot": 54,
+        "label": "Deut. i. 9",
+        "destination": "Deut.1.9"
+      },
+      {
+        "slot": 56,
+        "label": "v. 23",
+        "destination": "Exod.18.23"
+      },
+      {
+        "slot": 59,
+        "label": "v. 1",
+        "destination": "Exod.18.1"
+      },
+      {
+        "slot": 61,
+        "label": "Ps. cxi. 2",
+        "destination": "Ps.111.2"
+      },
+      {
+        "slot": 65,
+        "label": "ch. iv. 25",
+        "destination": "Exod.4.25"
+      },
+      {
+        "slot": 69,
+        "label": "Deut. xxxiii. 9",
+        "destination": "Deut.33.9"
+      },
+      {
+        "slot": 72,
+        "label": "Matt. xix. 29",
+        "destination": "Matt.19.29"
+      },
+      {
+        "slot": 75,
+        "label": "1 Pet. iii. 7",
+        "destination": "1Pet.3.7"
+      },
+      {
+        "slot": 77,
+        "label": "v. 5, 6",
+        "destination": "Exod.18.5-Exod.18.6"
+      },
+      {
+        "slot": 79,
+        "label": "1 Tim. iii. 5",
+        "destination": "1Tim.3.5"
+      },
+      {
+        "slot": 83,
+        "label": "v. 3",
+        "destination": "Exod.18.3"
+      },
+      {
+        "slot": 89,
+        "label": "Gen. xlvi. 11",
+        "destination": "Gen.46.11"
+      },
+      {
+        "slot": 93,
+        "label": "v. 4",
+        "destination": "Exod.18.4"
+      },
+      {
+        "slot": 133,
+        "label": "v. 7",
+        "destination": "Exod.18.7"
+      },
+      {
+        "slot": 140,
+        "label": "v. 8",
+        "destination": "Exod.18.8"
+      },
+      {
+        "slot": 145,
+        "label": "Ps. cv. 2",
+        "destination": "Ps.105.2"
+      },
+      {
+        "slot": 147,
+        "label": "Ps. cxlv. 11, 12",
+        "destination": "Ps.145.11-Ps.145.12"
+      },
+      {
+        "slot": 151,
+        "label": "v. 9",
+        "destination": "Exod.18.9"
+      },
+      {
+        "slot": 154,
+        "label": "v. 9",
+        "destination": "Exod.18.9"
+      },
+      {
+        "slot": 156,
+        "label": "Matt. viii. 10",
+        "destination": "Matt.8.10"
+      },
+      {
+        "slot": 158,
+        "label": "v. 10",
+        "destination": "Exod.18.10"
+      },
+      {
+        "slot": 169,
+        "label": "v. 11",
+        "destination": "Exod.18.11"
+      },
+      {
+        "slot": 185,
+        "label": "v. 12",
+        "destination": "Exod.18.12"
+      },
+      {
+        "slot": 250,
+        "label": "v. 15",
+        "destination": "Exod.18.15"
+      },
+      {
+        "slot": 255,
+        "label": "v. 16",
+        "destination": "Exod.18.16"
+      },
+      {
+        "slot": 257,
+        "label": "v. 16",
+        "destination": "Exod.18.16"
+      },
+      {
+        "slot": 264,
+        "label": "v. 13",
+        "destination": "Exod.18.13"
+      },
+      {
+        "slot": 267,
+        "label": "v. 14",
+        "destination": "Exod.18.14"
+      },
+      {
+        "slot": 271,
+        "label": "ch. xvii. 4",
+        "destination": "Exod.17.4"
+      },
+      {
+        "slot": 275,
+        "label": "v. 14",
+        "destination": "Exod.18.14"
+      },
+      {
+        "slot": 277,
+        "label": "17",
+        "destination": "Exod.18.17"
+      },
+      {
+        "slot": 279,
+        "label": "18",
+        "destination": "Exod.18.18"
+      },
+      {
+        "slot": 284,
+        "label": "v. 19",
+        "destination": "Exod.18.19"
+      },
+      {
+        "slot": 288,
+        "label": "Num. xii. 6-8",
+        "destination": "Num.12.6-Num.12.8"
+      },
+      {
+        "slot": 290,
+        "label": "v. 20",
+        "destination": "Exod.18.20"
+      },
+      {
+        "slot": 292,
+        "label": "1 Pet. ii. 13, 14",
+        "destination": "1Pet.2.13"
+      },
+      {
+        "slot": 295,
+        "label": "v. 22",
+        "destination": "Exod.18.22"
+      },
+      {
+        "slot": 297,
+        "label": "1 Cor. xii. 21",
+        "destination": "1Cor.12.21"
+      },
+      {
+        "slot": 300,
+        "label": "v. 21",
+        "destination": "Exod.18.21"
+      },
+      {
+        "slot": 308,
+        "label": "Neh. v. 15",
+        "destination": "Neh.5.15"
+      },
+      {
+        "slot": 310,
+        "label": "Gen. xlii. 18",
+        "destination": "Gen.42.18"
+      },
+      {
+        "slot": 317,
+        "label": "Isa. xxxiii. 15",
+        "destination": "Isa.33.15"
+      },
+      {
+        "slot": 319,
+        "label": "v. 23",
+        "destination": "Exod.18.23"
+      },
+      {
+        "slot": 325,
+        "label": "v. 24",
+        "destination": "Exod.18.24"
+      },
+      {
+        "slot": 333,
+        "label": "v. 27",
+        "destination": "Exod.18.27"
+      },
+      {
+        "slot": 335,
+        "label": "1 Sam. xv. 6",
+        "destination": "1Sam.15.6"
+      },
+      {
+        "slot": 337,
+        "label": "Judg. i. 16",
+        "destination": "Judg.1.16"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 63,
+        "reference": "Ps.35.27"
+      },
+      {
+        "slot": 86,
+        "reference": "Ps.39.12"
+      },
+      {
+        "slot": 90,
+        "reference": "Heb.11.13"
+      },
+      {
+        "slot": 98,
+        "reference": "2Cor.1.10"
+      },
+      {
+        "slot": 134,
+        "reference": "Rom.13.7"
+      },
+      {
+        "slot": 144,
+        "reference": "Eph.4.29"
+      },
+      {
+        "slot": 171,
+        "reference": "1Thess.1.9"
+      },
+      {
+        "slot": 180,
+        "reference": "Luke.14.11"
+      },
+      {
+        "slot": 194,
+        "reference": "1Cor.10.31"
+      },
+      {
+        "slot": 259,
+        "reference": "Exod.2.14"
+      },
+      {
+        "slot": 270,
+        "reference": "Matt.23.23; Rom.12.3"
+      },
+      {
+        "slot": 272,
+        "reference": "Mark.9.35; Deut.34.7; 2Cor.12.15; Isa.40.31"
+      },
+      {
+        "slot": 282,
+        "reference": "Rom.14.16; Eccl.10.10"
+      },
+      {
+        "slot": 323,
+        "reference": "Num.24.4"
+      },
+      {
+        "slot": 329,
+        "reference": "Prov.1.5"
+      },
+      {
+        "slot": 331,
+        "reference": "Hab.1.14"
+      },
+      {
+        "slot": 338,
+        "reference": "Matt.10.42; Luke.14.14"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
