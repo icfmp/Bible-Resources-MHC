@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "cohort": "recovery-008",
+  "chapter": "Exod.39",
+  "scope": "Entire Exod.39",
+  "reviewed_slot_range": [
+    1,
+    263
+  ],
+  "pinned_operational_words": 2743,
+  "source_words_whitespace_count": 2758,
+  "previous_source_blob": "9c0f1313ef1f70855b738eba9d2264e6e6be3d53",
+  "source_blob": "08bd37c4fa6f7afc0362534ad55ae899f8348eb8",
+  "previous_modern_blob": "0cda40867306c91bb30be81514c9f8d7bf57cf2c",
+  "modern_blob": "1aa5ba1bdfb7049a4bca22a853ee5df20c138d38",
+  "previous_preview_blob": null,
+  "preview_blob": "8d9ee8c021b542459adcf509339eaeba6b1aee1b",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks, no historical facsimile or independent review.",
+  "changes": [],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/EXOD_039_REFERENCE_001.json",
+      "slot": 179
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 187,
+      "note": "Repeated sash clause retained pending exact historical collation."
+    },
+    {
+      "slot": 185,
+      "note": "Author's confessional polemic retained."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Exod.39.1-Exod.39.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6, 7",
+        "destination": "Exod.39.6-Exod.39.7"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 8-21",
+        "destination": "Exod.39.8-Exod.39.21"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 22-26",
+        "destination": "Exod.39.22-Exod.39.26"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 27-29",
+        "destination": "Exod.39.27-Exod.39.29"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 30, 31",
+        "destination": "Exod.39.30-Exod.39.31"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 32",
+        "destination": "Exod.39.32-Exod.39.43"
+      },
+      {
+        "slot": 176,
+        "label": "v. 1",
+        "destination": "Exod.39.1"
+      },
+      {
+        "slot": 179,
+        "label": "Rev. vii. 13, 15",
+        "destination": "Rev.7.13 Rev.7.15"
+      },
+      {
+        "slot": 184,
+        "label": "v. 5, 7, 21, 26, 29, 31",
+        "destination": "Exod.39.5 Exod.39.7 Exod.39.21 Exod.39.26 Exod.39.29 Exod.39.31"
+      },
+      {
+        "slot": 192,
+        "label": "Rev. xix. 8",
+        "destination": "Rev.19.8"
+      },
+      {
+        "slot": 239,
+        "label": "2 Chron. xxix. 36",
+        "destination": "2Chr.29.36"
+      },
+      {
+        "slot": 243,
+        "label": "v. 32",
+        "destination": "Exod.39.32"
+      },
+      {
+        "slot": 245,
+        "label": "42",
+        "destination": "Exod.39.42"
+      },
+      {
+        "slot": 250,
+        "label": "v. 33",
+        "destination": "Exod.39.33"
+      },
+      {
+        "slot": 256,
+        "label": "v. 43",
+        "destination": "Exod.39.43"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 181,
+        "reference": "Matt.20.28"
+      },
+      {
+        "slot": 186,
+        "reference": "Gal.5.1"
+      },
+      {
+        "slot": 187,
+        "reference": "Heb.9.10; Heb.10.1; John.3.34; Isa.49.16"
+      },
+      {
+        "slot": 189,
+        "reference": "Heb.7.4"
+      },
+      {
+        "slot": 247,
+        "reference": "Prov.30.6"
+      },
+      {
+        "slot": 252,
+        "reference": "1Cor.14.32"
+      },
+      {
+        "slot": 254,
+        "reference": "2Cor.5.9"
+      },
+      {
+        "slot": 257,
+        "reference": "Eph.1.11"
+      },
+      {
+        "slot": 258,
+        "reference": "Rom.13.3; Heb.7.7; Luke.10.7"
+      },
+      {
+        "slot": 259,
+        "reference": "Prov.9.12"
+      },
+      {
+        "slot": 261,
+        "reference": "Matt.10.8"
+      },
+      {
+        "slot": 263,
+        "reference": "Ps.133.3"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

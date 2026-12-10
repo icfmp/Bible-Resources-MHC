@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "cohort": "recovery-008",
+  "chapter": "Exod.38",
+  "scope": "Entire Exod.38",
+  "reviewed_slot_range": [
+    1,
+    206
+  ],
+  "pinned_operational_words": 2251,
+  "source_words_whitespace_count": 2269,
+  "previous_source_blob": "1d8eb4878d55c5ca4e104f237ca95a7bffa69203",
+  "source_blob": "1d8eb4878d55c5ca4e104f237ca95a7bffa69203",
+  "previous_modern_blob": "cf7e719cb73754b64e0f2b8a38b649218c7b3e0e",
+  "modern_blob": "cf7e719cb73754b64e0f2b8a38b649218c7b3e0e",
+  "previous_preview_blob": null,
+  "preview_blob": "22c083cdc62d6ec872c8306bd3332c9b4ce9b30b",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks, no historical facsimile or independent review.",
+  "changes": [],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 63,
+      "note": "Repeated wording retained pending historical collation."
+    },
+    {
+      "slot": 74,
+      "note": "Henry's identification of Mary Magdalene retained as authorial interpretation."
+    },
+    {
+      "slot": 150,
+      "note": "Classic 'they well be' is rendered 'they will be'; apparent transcription issue, not corrected in classic."
+    },
+    {
+      "slots": [
+        194,
+        195,
+        200,
+        201
+      ],
+      "note": "Historical monetary figures and author's valuation retained; no conversion."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-7",
+        "destination": "Exod.38.1-Exod.38.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 8",
+        "destination": "Exod.38.8"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 9-20",
+        "destination": "Exod.38.9-Exod.38.20"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 21",
+        "destination": "Exod.38.21-Exod.38.31"
+      },
+      {
+        "slot": 53,
+        "label": "v. 1-7",
+        "destination": "Exod.38.1-Exod.38.7"
+      },
+      {
+        "slot": 56,
+        "label": "v. 8",
+        "destination": "Exod.38.8"
+      },
+      {
+        "slot": 62,
+        "label": "Luke ii. 37",
+        "destination": "Luke.2.37"
+      },
+      {
+        "slot": 64,
+        "label": "Acts xiii. 50",
+        "destination": "Acts.13.50"
+      },
+      {
+        "slot": 76,
+        "label": "Jam. i. 23",
+        "destination": "Jas.1.23"
+      },
+      {
+        "slot": 145,
+        "label": "ch. xxvii. 9",
+        "destination": "Exod.27.9-Exod.27.19"
+      },
+      {
+        "slot": 147,
+        "label": "Isa. liv. 2, 3",
+        "destination": "Isa.54.2-Isa.54.3"
+      },
+      {
+        "slot": 191,
+        "label": "v. 21",
+        "destination": "Exod.38.21"
+      },
+      {
+        "slot": 193,
+        "label": "v. 22, 23",
+        "destination": "Exod.38.22-Exod.38.23"
+      },
+      {
+        "slot": 197,
+        "label": "v. 25, 26",
+        "destination": "Exod.38.25-Exod.38.26"
+      },
+      {
+        "slot": 199,
+        "label": "v. 27",
+        "destination": "Exod.38.27"
+      },
+      {
+        "slot": 203,
+        "label": "Isa. lx. 17",
+        "destination": "Isa.60.17"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 54,
+        "reference": "Matt.23.19"
+      },
+      {
+        "slot": 66,
+        "reference": "2Tim.3.6"
+      },
+      {
+        "slot": 74,
+        "reference": "Luke.7.38"
+      },
+      {
+        "slot": 146,
+        "reference": "Song.4.12"
+      },
+      {
+        "slot": 149,
+        "reference": "Ps.84.4"
+      },
+      {
+        "slot": 152,
+        "reference": "Heb.10.22"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.40",
+  "source_blob": "77997482e7dcfb018c3b1f477b62ff2cf79e2491",
+  "repaired_blob": "f7c8bc77efc86f8c9ec605c3a2a1ead8271dee31",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 200,
+      "before": "Exod.40.17",
+      "after": "Exod.24.17",
+      "reason": "The preceding citation is Exodus 24:16; the following quotation 'devouring fire' is Exodus 24:17."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}

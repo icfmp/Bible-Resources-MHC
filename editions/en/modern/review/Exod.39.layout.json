@@ -1,0 +1,55 @@
+{
+  "chapter": "Exod.39",
+  "headings": [
+    {
+      "slot": 174,
+      "level": 3,
+      "title": "The garments of service"
+    },
+    {
+      "slot": 237,
+      "level": 3,
+      "title": "The completion of the work"
+    },
+    {
+      "slot": 241,
+      "level": 3,
+      "title": "Obedience to the instructions"
+    },
+    {
+      "slot": 249,
+      "level": 3,
+      "title": "Submission to inspection"
+    },
+    {
+      "slot": 255,
+      "level": 3,
+      "title": "Faithfulness to the pattern"
+    },
+    {
+      "slot": 258,
+      "level": 3,
+      "title": "Moses blesses the workers"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 187,
+      "note": "Repeated sash clause retained pending exact historical collation."
+    },
+    {
+      "slot": 185,
+      "note": "Author's confessional polemic retained."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained, documented repairs applied; candidate allusions not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 179,
+      "before": "Rev.7.13",
+      "after": "Rev.7.13 Rev.7.15",
+      "reason": "Printed citation explicitly names verses 13 and 15; quoted service before God's throne is verse 15. Preserve both distinct destinations."
+    }
+  ],
+  "open_source_references": []
+}

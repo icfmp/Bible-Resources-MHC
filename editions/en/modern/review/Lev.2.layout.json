@@ -1,0 +1,52 @@
+{
+  "chapter": "Lev.2",
+  "headings": [
+    {
+      "slot": 87,
+      "level": 3,
+      "title": "Grain offerings presented separately"
+    },
+    {
+      "slot": 101,
+      "level": 3,
+      "title": "The purpose of the grain offering"
+    },
+    {
+      "slot": 108,
+      "level": 3,
+      "title": "The laws of the grain offering"
+    },
+    {
+      "slot": 184,
+      "level": 3,
+      "title": "Leaven and honey forbidden"
+    },
+    {
+      "slot": 200,
+      "level": 3,
+      "title": "The salt of the covenant"
+    },
+    {
+      "slot": 221,
+      "level": 3,
+      "title": "The offerings of firstfruits"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 101,
+      "note": "Sarepta rendered Zarephath; historical food and rent analogies preserved."
+    },
+    {
+      "slot": 94,
+      "note": "Classic and modern retain the source's duplicated comma after the printed reference to Numbers 15:9; punctuation collation pending."
+    },
+    {
+      "slot": 193,
+      "note": "Henry's historical medical explanation retained as authorial content."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

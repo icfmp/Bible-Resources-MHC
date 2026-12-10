@@ -1,0 +1,38 @@
+{
+  "chapter": "Lev.1",
+  "headings": [
+    {
+      "slot": 18,
+      "level": 3,
+      "title": "The burnt offerings"
+    },
+    {
+      "slot": 38,
+      "level": 3,
+      "title": "God's instructions for sacrifices"
+    },
+    {
+      "slot": 81,
+      "level": 3,
+      "title": "The burnt offering from the herd"
+    },
+    {
+      "slot": 179,
+      "level": 3,
+      "title": "Offerings from the flock and birds"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 95,
+      "note": "Classic 'priests of Levites' retained literally; possible 'priests or Levites' requires exact historical collation."
+    },
+    {
+      "slot": 49,
+      "note": "Author's account of Hebrew scribal tradition retained."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained, documented repairs applied; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

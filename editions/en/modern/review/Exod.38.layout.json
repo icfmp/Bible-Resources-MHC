@@ -1,0 +1,71 @@
+{
+  "chapter": "Exod.38",
+  "headings": [
+    {
+      "slot": 51,
+      "level": 3,
+      "title": "Furnishing the courtyard"
+    },
+    {
+      "slot": 52,
+      "level": 3,
+      "title": "The altar of burnt offering"
+    },
+    {
+      "slot": 55,
+      "level": 3,
+      "title": "The washing basin"
+    },
+    {
+      "slot": 60,
+      "level": 3,
+      "title": "The devotion of the women"
+    },
+    {
+      "slot": 70,
+      "level": 3,
+      "title": "The offering of the mirrors"
+    },
+    {
+      "slot": 75,
+      "level": 3,
+      "title": "The mirror of self-examination"
+    },
+    {
+      "slot": 144,
+      "level": 3,
+      "title": "The courtyard and access to God"
+    },
+    {
+      "slot": 190,
+      "level": 3,
+      "title": "The account of the offerings"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 63,
+      "note": "Repeated wording retained pending historical collation."
+    },
+    {
+      "slot": 74,
+      "note": "Henry's identification of Mary Magdalene retained as authorial interpretation."
+    },
+    {
+      "slot": 150,
+      "note": "Classic 'they well be' is rendered 'they will be'; apparent transcription issue, not corrected in classic."
+    },
+    {
+      "slots": [
+        194,
+        195,
+        200,
+        201
+      ],
+      "note": "Historical monetary figures and author's valuation retained; no conversion."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained, documented repairs applied; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

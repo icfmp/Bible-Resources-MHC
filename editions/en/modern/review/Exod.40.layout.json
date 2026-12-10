@@ -1,0 +1,56 @@
+{
+  "chapter": "Exod.40",
+  "headings": [
+    {
+      "slot": 47,
+      "level": 3,
+      "title": "Instructions for erecting and consecrating the tabernacle"
+    },
+    {
+      "slot": 134,
+      "level": 3,
+      "title": "Worship in the wilderness"
+    },
+    {
+      "slot": 135,
+      "level": 3,
+      "title": "Moses carries out the instructions"
+    },
+    {
+      "slot": 176,
+      "level": 3,
+      "title": "God takes possession of the tabernacle"
+    },
+    {
+      "slot": 193,
+      "level": 3,
+      "title": "The manifestation of divine glory"
+    },
+    {
+      "slot": 211,
+      "level": 3,
+      "title": "The cloud over the tabernacle"
+    },
+    {
+      "slot": 242,
+      "level": 3,
+      "title": "The glory within the tabernacle"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 241,
+      "note": "Henry's analogy of the light at creation and the completed scriptural canon retained as authorial interpretation."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained, documented repairs applied; candidate allusions not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 200,
+      "before": "Exod.40.17",
+      "after": "Exod.24.17",
+      "reason": "The preceding citation is Exodus 24:16; the following quotation 'devouring fire' is Exodus 24:17."
+    }
+  ],
+  "open_source_references": []
+}

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.39",
+  "source_blob": "9c0f1313ef1f70855b738eba9d2264e6e6be3d53",
+  "repaired_blob": "08bd37c4fa6f7afc0362534ad55ae899f8348eb8",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 179,
+      "before": "Rev.7.13",
+      "after": "Rev.7.13 Rev.7.15",
+      "reason": "Printed citation explicitly names verses 13 and 15; quoted service before God's throne is verse 15. Preserve both distinct destinations."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}
