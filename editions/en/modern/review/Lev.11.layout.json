@@ -1,0 +1,68 @@
+{
+  "chapter": "Lev.11",
+  "headings": [
+    {
+      "slot": 53,
+      "level": 3,
+      "title": "Clean and unclean land animals"
+    },
+    {
+      "slot": 108,
+      "level": 3,
+      "title": "Fish and birds"
+    },
+    {
+      "slot": 239,
+      "level": 3,
+      "title": "Creeping things and ceremonial defilement"
+    },
+    {
+      "slot": 291,
+      "level": 3,
+      "title": "The meaning of the law"
+    },
+    {
+      "slot": 324,
+      "level": 3,
+      "title": "The grounds of the law"
+    },
+    {
+      "slot": 346,
+      "level": 3,
+      "title": "The law and Christian liberty"
+    }
+  ],
+  "source_notes": [
+    {
+      "note": "Historical animal names (e.g. coney, ossifrage, gier eagle) retained where identification is uncertain; the author's classifications and historical health explanations not updated to modern scientific claims."
+    },
+    {
+      "slot": 54,
+      "note": "Reference proposal: Gen. 9:13 (Gen.9.13) → Gen. 9:3 (Gen.9.3); not applied; editorial approval pending."
+    },
+    {
+      "slot": 341,
+      "note": "Reference proposal: v. 14 (Lev.11.14) → 1 Pet. 1:14 (1Pet.1.14); not applied; editorial approval pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 341,
+      "before": "Lev.11.14",
+      "after": "1Pet.1.14",
+      "reason": "The preceding explicit citation is 1 Peter 1:16; the quotation about former lusts is 1 Peter 1:14."
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Lev.11",
+      "slot": 54,
+      "label": "Gen. 9:13",
+      "source_destination": "Gen.9.13",
+      "proposed_label": "Gen. 9:3",
+      "proposed_destination": "Gen.9.3",
+      "status": "proposed; not applied"
+    }
+  ]
+}

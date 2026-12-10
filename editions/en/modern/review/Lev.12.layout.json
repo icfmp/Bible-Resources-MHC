@@ -1,0 +1,28 @@
+{
+  "chapter": "Lev.12",
+  "headings": [
+    {
+      "slot": 21,
+      "level": 3,
+      "title": "Ceremonial uncleanness after childbirth"
+    },
+    {
+      "slot": 54,
+      "level": 3,
+      "title": "Offerings for purification"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 21,
+      "note": "Historical 'abortion' rendered 'miscarriage' in childbirth context."
+    },
+    {
+      "slot": 43,
+      "note": "'Sinning sin' rendered 'sin-producing sin'."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repairs; candidates not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

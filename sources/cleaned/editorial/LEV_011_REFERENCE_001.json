@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Lev.11",
+  "source_blob": "bff9013f546c4c4de060bb62999a034200dfe537",
+  "repaired_blob": "53265c244f1e75f37d77c8fae41b5d890b082620",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 341,
+      "before": "Lev.11.14",
+      "after": "1Pet.1.14",
+      "reason": "The preceding explicit citation is 1 Peter 1:16; the quotation about former lusts is 1 Peter 1:14."
+    }
+  ],
+  "verification": "Contextual destination correction only; classic wording unchanged; OSIS repinning pending.",
+  "publication": false
+}

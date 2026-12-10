@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.11",
+  "scope": "Entire Lev.11",
+  "reviewed_slot_range": [
+    1,
+    377
+  ],
+  "pinned_operational_words": 4696,
+  "previous_source_blob": "bff9013f546c4c4de060bb62999a034200dfe537",
+  "source_blob": "53265c244f1e75f37d77c8fae41b5d890b082620",
+  "previous_modern_blob": "f8722cb4086df4de2229ec8a8279070c56b9e299",
+  "modern_blob": "731bd0999098cc02553d2b0db7d7082c064b3f94",
+  "preview_blob": "1953c1f1daa402a7ef5b1cff3256d67256692bb3",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [
+    {
+      "slot": 3,
+      "before": "only only one step",
+      "after": "only one step",
+      "reason": "Remove an introduced duplicate word."
+    },
+    {
+      "slot": 340,
+      "before": "former desires",
+      "after": "former lusts",
+      "reason": "Retain the moral force of the quoted biblical language."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/LEV_011_REFERENCE_001.json",
+      "slot": 341
+    }
+  ],
+  "source_questions": [
+    {
+      "note": "Historical animal names (e.g. coney, ossifrage, gier eagle) retained where identification is uncertain; the author's classifications and historical health explanations not updated to modern scientific claims."
+    },
+    {
+      "slot": 54,
+      "note": "Reference proposal: Gen. 9:13 (Gen.9.13) → Gen. 9:3 (Gen.9.3); not applied; editorial approval pending."
+    },
+    {
+      "slot": 341,
+      "note": "Reference proposal: v. 14 (Lev.11.14) → 1 Pet. 1:14 (1Pet.1.14); not applied; editorial approval pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "Heb. ix. 9, 10",
+        "destination": "Heb.9.9-Heb.9.10"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1-8",
+        "destination": "Lev.11.1-Lev.11.8"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 9-12",
+        "destination": "Lev.11.9-Lev.11.12"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 13-19",
+        "destination": "Lev.11.13-Lev.11.19"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 20-28",
+        "destination": "Lev.11.20-Lev.11.28"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 29-43",
+        "destination": "Lev.11.29-Lev.11.43"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 44",
+        "destination": "Lev.11.44-Lev.11.47"
+      },
+      {
+        "slot": 54,
+        "label": "Gen. ix. 13",
+        "destination": "Gen.9.13"
+      },
+      {
+        "slot": 56,
+        "label": "Gen. xliii. 32",
+        "destination": "Gen.43.32"
+      },
+      {
+        "slot": 58,
+        "label": "Gen. vii. 2",
+        "destination": "Gen.7.2"
+      },
+      {
+        "slot": 60,
+        "label": "Deut. xiv. 4, 5",
+        "destination": "Deut.14.4-Deut.14.5"
+      },
+      {
+        "slot": 72,
+        "label": "Isa. lxv. 4",
+        "destination": "Isa.65.4"
+      },
+      {
+        "slot": 109,
+        "label": "v. 9, 10",
+        "destination": "Lev.11.9-Lev.11.10"
+      },
+      {
+        "slot": 113,
+        "label": "v. 10-12",
+        "destination": "Lev.11.10-Lev.11.12"
+      },
+      {
+        "slot": 119,
+        "label": "Gen. ii. 20",
+        "destination": "Gen.2.20"
+      },
+      {
+        "slot": 121,
+        "label": "Ps. cii. 6",
+        "destination": "Ps.102.6"
+      },
+      {
+        "slot": 123,
+        "label": "Isa. xxxiv. 11",
+        "destination": "Isa.34.11"
+      },
+      {
+        "slot": 240,
+        "label": "v. 20",
+        "destination": "Lev.11.20"
+      },
+      {
+        "slot": 242,
+        "label": "v. 21, 22",
+        "destination": "Lev.11.21-Lev.11.22"
+      },
+      {
+        "slot": 244,
+        "label": "v. 29, 30",
+        "destination": "Lev.11.29-Lev.11.30"
+      },
+      {
+        "slot": 246,
+        "label": "v. 41, 42",
+        "destination": "Lev.11.41-Lev.11.42"
+      },
+      {
+        "slot": 250,
+        "label": "Gen. iii. 15",
+        "destination": "Gen.3.15"
+      },
+      {
+        "slot": 252,
+        "label": "v. 24-28",
+        "destination": "Lev.11.24-Lev.11.28"
+      },
+      {
+        "slot": 256,
+        "label": "Gen. iii. 3",
+        "destination": "Gen.3.3"
+      },
+      {
+        "slot": 258,
+        "label": "v. 32",
+        "destination": "Lev.11.32"
+      },
+      {
+        "slot": 260,
+        "label": "v. 33",
+        "destination": "Lev.11.33"
+      },
+      {
+        "slot": 263,
+        "label": "Zech. xiv. 20, 21",
+        "destination": "Zech.14.20-Zech.14.21"
+      },
+      {
+        "slot": 265,
+        "label": "v. 35",
+        "destination": "Lev.11.35"
+      },
+      {
+        "slot": 267,
+        "label": "v. 36",
+        "destination": "Lev.11.36"
+      },
+      {
+        "slot": 292,
+        "label": "v. 44",
+        "destination": "Lev.11.44"
+      },
+      {
+        "slot": 295,
+        "label": "3 John 6",
+        "destination": "3John.1.6"
+      },
+      {
+        "slot": 298,
+        "label": "1 Cor. x. 31",
+        "destination": "1Cor.10.31"
+      },
+      {
+        "slot": 302,
+        "label": "Gal. iv. 2, 3",
+        "destination": "Gal.4.2-Gal.4.3"
+      },
+      {
+        "slot": 308,
+        "label": "v. 43",
+        "destination": "Lev.11.43"
+      },
+      {
+        "slot": 312,
+        "label": "Deut. vii. 2, 3",
+        "destination": "Deut.7.2-Deut.7.3"
+      },
+      {
+        "slot": 320,
+        "label": "Isa. lxvi. 3",
+        "destination": "Isa.66.3"
+      },
+      {
+        "slot": 322,
+        "label": "Prov. xv. 8",
+        "destination": "Prov.15.8"
+      },
+      {
+        "slot": 326,
+        "label": "v. 44",
+        "destination": "Lev.11.44"
+      },
+      {
+        "slot": 329,
+        "label": "v. 44",
+        "destination": "Lev.11.44"
+      },
+      {
+        "slot": 331,
+        "label": "v. 45",
+        "destination": "Lev.11.45"
+      },
+      {
+        "slot": 333,
+        "label": "Exod. xv. 11",
+        "destination": "Exod.15.11"
+      },
+      {
+        "slot": 336,
+        "label": "Ps. xciii. 5",
+        "destination": "Ps.93.5"
+      },
+      {
+        "slot": 338,
+        "label": "1 Pet. i. 16",
+        "destination": "1Pet.1.16"
+      },
+      {
+        "slot": 341,
+        "label": "v. 14",
+        "destination": "1Pet.1.14"
+      },
+      {
+        "slot": 344,
+        "label": "v. 45",
+        "destination": "Lev.11.45"
+      },
+      {
+        "slot": 349,
+        "label": "v. 46, 47",
+        "destination": "Lev.11.46-Lev.11.47"
+      },
+      {
+        "slot": 351,
+        "label": "Acts x. 15",
+        "destination": "Acts.10.15"
+      },
+      {
+        "slot": 354,
+        "label": "Col. ii. 21, 22",
+        "destination": "Col.2.21-Col.2.22"
+      },
+      {
+        "slot": 358,
+        "label": "1 Cor. viii. 8",
+        "destination": "1Cor.8.8"
+      },
+      {
+        "slot": 362,
+        "label": "Rom. xiv. 14",
+        "destination": "Rom.14.14"
+      },
+      {
+        "slot": 364,
+        "label": "Matt. xv. 11",
+        "destination": "Matt.15.11"
+      },
+      {
+        "slot": 370,
+        "label": "1 Tim. iv. 3, 4",
+        "destination": "1Tim.4.3-1Tim.4.4"
+      },
+      {
+        "slot": 376,
+        "label": "Prov. xxiii. 2, 3",
+        "destination": "Prov.23.2-Prov.23.3"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 305,
+        "reference": "Heb.12.14"
+      },
+      {
+        "slot": 314,
+        "reference": "Eph.5.11"
+      },
+      {
+        "slot": 366,
+        "reference": "Gal.5.1"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

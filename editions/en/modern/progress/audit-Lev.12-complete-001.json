@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "cohort": "recovery-009",
+  "chapter": "Lev.12",
+  "scope": "Entire Lev.12",
+  "reviewed_slot_range": [
+    1,
+    71
+  ],
+  "pinned_operational_words": 1171,
+  "previous_source_blob": "7c3c6d53a3c54d71d29b2be721f15f0bf163dbb2",
+  "source_blob": "7c3c6d53a3c54d71d29b2be721f15f0bf163dbb2",
+  "previous_modern_blob": "5550b0dce175bb34426175f8bf3fc4b66d9dcff7",
+  "modern_blob": "5550b0dce175bb34426175f8bf3fc4b66d9dcff7",
+  "preview_blob": "902aa02865bd0bb5323064318cedd456737f713a",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; created missing reader preview and layout at paragraph boundaries; in-memory checks.",
+  "changes": [],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 21,
+      "note": "Historical 'abortion' rendered 'miscarriage' in childbirth context."
+    },
+    {
+      "slot": 43,
+      "note": "'Sinning sin' rendered 'sin-producing sin'."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Lev.12.1-Lev.12.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6",
+        "destination": "Lev.12.6-Lev.12.8"
+      },
+      {
+        "slot": 22,
+        "label": "v. 2",
+        "destination": "Lev.12.2"
+      },
+      {
+        "slot": 24,
+        "label": "5",
+        "destination": "Lev.12.5"
+      },
+      {
+        "slot": 26,
+        "label": "v. 4, 5",
+        "destination": "Lev.12.4-Lev.12.5"
+      },
+      {
+        "slot": 28,
+        "label": "Gal. iii. 28",
+        "destination": "Gal.3.28"
+      },
+      {
+        "slot": 30,
+        "label": "Col. iii. 11",
+        "destination": "Col.3.11"
+      },
+      {
+        "slot": 32,
+        "label": "Ps. li. 5",
+        "destination": "Ps.51.5"
+      },
+      {
+        "slot": 55,
+        "label": "v. 6",
+        "destination": "Lev.12.6"
+      },
+      {
+        "slot": 64,
+        "label": "Luke ii. 22-24",
+        "destination": "Luke.2.22-Luke.2.24"
+      },
+      {
+        "slot": 68,
+        "label": "1 Tim. ii. 15",
+        "destination": "1Tim.2.15"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 34,
+        "reference": "Job.14.4"
+      },
+      {
+        "slot": 36,
+        "reference": "Gen.1.28"
+      },
+      {
+        "slot": 42,
+        "reference": "Gen.3.16"
+      },
+      {
+        "slot": 66,
+        "reference": "Gal.4.4-Gal.4.5"
+      }
+    ],
+    "note": "Candidates only, no links added; not exhaustive."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
