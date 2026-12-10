@@ -178,11 +178,37 @@
       "preview_blob": "e27f771c8a9ff60cc6e8628b0e7104dca21907b6",
       "audit_receipt": "editions/en/modern/progress/audit-Exod.19-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.20",
+      "pinned_operational_words": 7745,
+      "slots": 450,
+      "references": 72,
+      "modern_corrections": 0,
+      "classic_corrections": 3,
+      "source_blob": "6b9f648ae236d7ee4de54e7b7a403a1fc0648240",
+      "target_blob": "e5235854a0b820f3e6b17f86a3a00dc4aec37dd8",
+      "preview_blob": "c55acc54a311f9e4dabb78efaae56642ec4d8ddd",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.20-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.21",
+      "pinned_operational_words": 3910,
+      "slots": 302,
+      "references": 61,
+      "modern_corrections": 0,
+      "classic_corrections": 1,
+      "source_blob": "ccd6753bcd4a5c443ae1d4f1a9a256ac2cb03f64",
+      "target_blob": "179d6d4e02323170da394a301da8ea3022e097a3",
+      "preview_blob": "cc05c2c1cf7397e26d00b7f0c57c8513e51ad37d",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.21-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "completed_chapters": [],
   "next": {
-    "chapter": "Exod.20",
+    "chapter": "Exod.22",
     "slot": 1
   },
   "publication": false

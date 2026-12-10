@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "chapter": "Exod.20",
+  "source_blob": "a3131c33904a7e8d75241ad06d10d531e9ff272d",
+  "repaired_blob": "6b9f648ae236d7ee4de54e7b7a403a1fc0648240",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 131,
+      "before": "Isa.40.15",
+      "after": "Isa.40.18",
+      "reason": "Printed label is Isaiah 40:18, not 40:15."
+    },
+    {
+      "slot": 133,
+      "before": "Isa.40.18",
+      "after": "Isa.40.15",
+      "reason": "Printed continuation label is verse 15, not verse 18."
+    },
+    {
+      "slot": 406,
+      "before": "Exod.23.1-Exod.23.32",
+      "after": "Exod.23.1-Exod.23.33",
+      "reason": "Explicit full chapter reference omitted final verse 33."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}

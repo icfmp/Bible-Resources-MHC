@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.21",
+  "source_blob": "74eaa848a46d766b880bbd29815e7bdeecfbb85b",
+  "repaired_blob": "ccd6753bcd4a5c443ae1d4f1a9a256ac2cb03f64",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 22,
+      "before": "Exod.21.26",
+      "after": "Exod.21.26-Exod.21.27",
+      "reason": "Printed label includes both verses; encoded range omitted verse 27."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}
