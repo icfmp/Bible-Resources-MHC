@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.25",
+  "source_blob": "95d397b3e299fe66959092fee52d81f0ad1c8371",
+  "repaired_blob": "6f3706cc940bf9ec07594fa9b75a3ef3dc9b9e1a",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 91,
+      "before": "Mic.4.3",
+      "after": "Mic.4.13",
+      "reason": "Printed label and phrase about consecrating gain to the Lord of the whole earth identify Micah 4:13."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}

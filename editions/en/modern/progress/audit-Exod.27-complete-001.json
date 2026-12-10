@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "cohort": "recovery-007",
+  "chapter": "Exod.27",
+  "scope": "Entire Exodus 27",
+  "reviewed_slot_range": [
+    1,
+    166
+  ],
+  "pinned_operational_words": 1434,
+  "source_words_whitespace_count": 1461,
+  "previous_source_blob": "c1eabaa3a0e98ff5b5bd8a0699ce0990009e32d2",
+  "source_blob": "c1eabaa3a0e98ff5b5bd8a0699ce0990009e32d2",
+  "previous_modern_blob": "8e685ad2ff82d1fdc09a2147e6028e4396d14fd6",
+  "modern_blob": "8e685ad2ff82d1fdc09a2147e6028e4396d14fd6",
+  "previous_preview_blob": "f7ecd9e2b655c1f023d181d525cb12aca37b3e81",
+  "preview_blob": "f7ecd9e2b655c1f023d181d525cb12aca37b3e81",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; in-memory checks, no historical facsimile or independent review.",
+  "changes": [],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 35,
+      "note": "Classic label v. 1 targets Exod.27.1–2. The broader target includes the dimensions and is retained; no alteration proposed."
+    },
+    {
+      "slots": [
+        53,
+        132,
+        160
+      ],
+      "note": "Authorial typology and measurements retained, without historical or doctrinal harmonization."
+    },
+    {
+      "slot": 35,
+      "issue": "Existing broader Exod.27.1–2 target includes printed verse 1 and remains unchanged."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-8",
+        "destination": "Exod.27.1-Exod.27.8"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 9-19",
+        "destination": "Exod.27.9-Exod.27.19"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 20, 21",
+        "destination": "Exod.27.20-Exod.27.21"
+      },
+      {
+        "slot": 35,
+        "label": "v. 1",
+        "destination": "Exod.27.1-Exod.27.2"
+      },
+      {
+        "slot": 37,
+        "label": "v. 2",
+        "destination": "Exod.27.2"
+      },
+      {
+        "slot": 41,
+        "label": "v. 1, 2",
+        "destination": "Exod.27.1-Exod.27.2"
+      },
+      {
+        "slot": 43,
+        "label": "v. 3",
+        "destination": "Exod.27.3"
+      },
+      {
+        "slot": 45,
+        "label": "v. 4, 5",
+        "destination": "Exod.27.4-Exod.27.5"
+      },
+      {
+        "slot": 47,
+        "label": "v. 6, 7",
+        "destination": "Exod.27.6-Exod.27.7"
+      },
+      {
+        "slot": 51,
+        "label": "v. 8",
+        "destination": "Exod.27.8"
+      },
+      {
+        "slot": 54,
+        "label": "John xvii. 19",
+        "destination": "John.17.19"
+      },
+      {
+        "slot": 58,
+        "label": "Heb. xiii. 10",
+        "destination": "Heb.13.10"
+      },
+      {
+        "slot": 133,
+        "label": "v. 16",
+        "destination": "Exod.27.16"
+      },
+      {
+        "slot": 136,
+        "label": "Rev. xix. 8",
+        "destination": "Rev.19.8"
+      },
+      {
+        "slot": 138,
+        "label": "Ps. lxxxiv. 2",
+        "destination": "Ps.84.2"
+      },
+      {
+        "slot": 140,
+        "label": "10",
+        "destination": "Ps.84.10"
+      },
+      {
+        "slot": 142,
+        "label": "Ps. c. 4",
+        "destination": "Ps.100.4"
+      },
+      {
+        "slot": 161,
+        "label": "Zech. iv. 11, 12",
+        "destination": "Zech.4.11-Zech.4.12"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 34,
+        "reference": "Matt.23.19"
+      },
+      {
+        "slot": 39,
+        "reference": "Ps.118.27"
+      },
+      {
+        "slot": 40,
+        "reference": "1Kgs.1.50; 1Kgs.2.28"
+      },
+      {
+        "slot": 59,
+        "reference": "Heb.6.18"
+      },
+      {
+        "slot": 144,
+        "reference": "1Tim.2.8"
+      },
+      {
+        "slot": 145,
+        "reference": "1Cor.1.2"
+      },
+      {
+        "slot": 156,
+        "reference": "John.5.35"
+      },
+      {
+        "slot": 157,
+        "reference": "2Pet.2.17"
+      },
+      {
+        "slot": 159,
+        "reference": "Jude.1.12"
+      },
+      {
+        "slot": 160,
+        "reference": "John.1.16"
+      },
+      {
+        "slot": 162,
+        "reference": "Matt.5.16"
+      },
+      {
+        "slot": 164,
+        "reference": "Ps.119.105"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
