@@ -1,0 +1,463 @@
+{
+  "schema": 1,
+  "cohort": "recovery-007",
+  "chapter": "Exod.17",
+  "scope": "Entire Exodus 17",
+  "reviewed_slot_range": [
+    1,
+    290
+  ],
+  "pinned_operational_words": 4144,
+  "source_words_whitespace_count": 4226,
+  "previous_source_blob": "057208465e04db3b8d504fd85d5dea811a07c75c",
+  "source_blob": "0298c6592ae51eaa86ac3b0e1875ccb65662cf34",
+  "previous_modern_blob": "1ac45358a3024d033d1ecbcd4ddab375a537e1f6",
+  "modern_blob": "affbf553a8c24a222f177922c5215b9393ce31a5",
+  "previous_preview_blob": "ec47a05eab0355bab9eca4b60a5a7e8e755bb0e1",
+  "preview_blob": "e030605b939f770964b3a2fcfbd36c98a923ab4e",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; in-memory checks, no historical facsimile or independent review.",
+  "changes": [],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/EXOD_017_REFERENCE_001.json",
+      "slot": 134
+    }
+  ],
+  "prior_source_repairs": null,
+  "source_questions": [
+    {
+      "slot": 55,
+      "note": "Classic 'once before the were' rendered as 'once before they had been'; apparent transcription defect, witness collation pending."
+    },
+    {
+      "slot": 277,
+      "note": "Classic 'This is the meantime' interpreted as 'In the meantime'; apparent corruption, collation pending."
+    },
+    {
+      "slots": [
+        289,
+        290
+      ],
+      "note": "Classic 'Whoever make war ... them' rendered 'Those who make war ... them' to preserve plural object and resolve grammatical discord."
+    },
+    {
+      "slot": 134,
+      "note": "The reference follows Isa. 43:20 and quotes the way in the wilderness from Isa. 43:19. Existing destination Exod.17.19 is invalid (chapter ends at 16). Proposed repair Isa.43.19; not applied to source or aligned manuscript."
+    },
+    {
+      "slots": [
+        115,
+        117,
+        124,
+        187,
+        196,
+        198,
+        231,
+        239,
+        259,
+        277,
+        280,
+        289
+      ],
+      "note": "Authorial historical conjectures, providential judgments, typology and alternate biblical reading retained as authorial content; not silently harmonized."
+    },
+    {
+      "slot": 196,
+      "issue": "Authorial hereditary-enmity interpretation retained without editorial endorsement."
+    },
+    {
+      "slot": 277,
+      "issue": "Historical assertion about subsequent mentions of Amalek retained as authorial content."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1",
+        "destination": "Exod.17.1"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 2, 3",
+        "destination": "Exod.17.2-Exod.17.3"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 4",
+        "destination": "Exod.17.4"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 5, 6",
+        "destination": "Exod.17.5-Exod.17.6"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 7",
+        "destination": "Exod.17.7"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 8-12",
+        "destination": "Exod.17.8-Exod.17.12"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 13",
+        "destination": "Exod.17.13"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 14",
+        "destination": "Exod.17.14"
+      },
+      {
+        "slot": 18,
+        "label": "16",
+        "destination": "Exod.17.16"
+      },
+      {
+        "slot": 56,
+        "label": "v. 1",
+        "destination": "Exod.17.1"
+      },
+      {
+        "slot": 61,
+        "label": "v. 3",
+        "destination": "Exod.17.3"
+      },
+      {
+        "slot": 65,
+        "label": "v. 2",
+        "destination": "Exod.17.2"
+      },
+      {
+        "slot": 71,
+        "label": "Jam. i. 7",
+        "destination": "Jas.1.7"
+      },
+      {
+        "slot": 73,
+        "label": "v. 3",
+        "destination": "Exod.17.3"
+      },
+      {
+        "slot": 76,
+        "label": "v. 4",
+        "destination": "Exod.17.4"
+      },
+      {
+        "slot": 80,
+        "label": "John x. 32",
+        "destination": "John.10.32"
+      },
+      {
+        "slot": 83,
+        "label": "v. 7",
+        "destination": "Exod.17.7"
+      },
+      {
+        "slot": 90,
+        "label": "v. 2",
+        "destination": "Exod.17.2"
+      },
+      {
+        "slot": 98,
+        "label": "v. 4",
+        "destination": "Exod.17.4"
+      },
+      {
+        "slot": 102,
+        "label": "Luke xiv. 21",
+        "destination": "Luke.14.21"
+      },
+      {
+        "slot": 107,
+        "label": "v. 5, 6",
+        "destination": "Exod.17.5-Exod.17.6"
+      },
+      {
+        "slot": 110,
+        "label": "Rom. xii. 20",
+        "destination": "Rom.12.20"
+      },
+      {
+        "slot": 112,
+        "label": "Matt. v. 44, 45",
+        "destination": "Matt.5.44-Matt.5.45"
+      },
+      {
+        "slot": 114,
+        "label": "Gen. xxi. 19",
+        "destination": "Gen.21.19"
+      },
+      {
+        "slot": 116,
+        "label": "Ps. lxxviii. 15, 16",
+        "destination": "Ps.78.15-Ps.78.16"
+      },
+      {
+        "slot": 119,
+        "label": "Ps. cxiv. 8",
+        "destination": "Ps.114.8"
+      },
+      {
+        "slot": 123,
+        "label": "Deut. xxxii. 13",
+        "destination": "Deut.32.13"
+      },
+      {
+        "slot": 125,
+        "label": "Ps. lxxxiv. 6",
+        "destination": "Ps.84.6"
+      },
+      {
+        "slot": 127,
+        "label": "Num. xxi. 18",
+        "destination": "Num.21.18"
+      },
+      {
+        "slot": 131,
+        "label": "Isa. xliii. 20",
+        "destination": "Isa.43.20"
+      },
+      {
+        "slot": 134,
+        "label": "v. 19",
+        "destination": "Isa.43.19"
+      },
+      {
+        "slot": 137,
+        "label": "1 Cor. x. 4",
+        "destination": "1Cor.10.4"
+      },
+      {
+        "slot": 140,
+        "label": "John vii. 38, 39",
+        "destination": "John.7.38-John.7.39"
+      },
+      {
+        "slot": 142,
+        "label": "iv. 14",
+        "destination": "John.4.14"
+      },
+      {
+        "slot": 149,
+        "label": "v. 7",
+        "destination": "Exod.17.7"
+      },
+      {
+        "slot": 189,
+        "label": "Num. xxi. 14",
+        "destination": "Num.21.14"
+      },
+      {
+        "slot": 191,
+        "label": "Num. xxiv. 20",
+        "destination": "Num.24.20"
+      },
+      {
+        "slot": 195,
+        "label": "v. 8",
+        "destination": "Exod.17.8"
+      },
+      {
+        "slot": 197,
+        "label": "v. 2",
+        "destination": "Exod.17.2"
+      },
+      {
+        "slot": 199,
+        "label": "Deut. xxv. 17, 18",
+        "destination": "Deut.25.17-Deut.25.18"
+      },
+      {
+        "slot": 205,
+        "label": "v. 9",
+        "destination": "Exod.17.9"
+      },
+      {
+        "slot": 209,
+        "label": "v. 9",
+        "destination": "Exod.17.9"
+      },
+      {
+        "slot": 213,
+        "label": "Isa. li. 9, 10",
+        "destination": "Isa.51.9-Isa.51.10"
+      },
+      {
+        "slot": 218,
+        "label": "Ps. lxxvi. 2, 3",
+        "destination": "Ps.76.2-Ps.76.3"
+      },
+      {
+        "slot": 220,
+        "label": "v. 12",
+        "destination": "Exod.17.12"
+      },
+      {
+        "slot": 228,
+        "label": "v. 11",
+        "destination": "Exod.17.11"
+      },
+      {
+        "slot": 238,
+        "label": "v. 12",
+        "destination": "Exod.17.12"
+      },
+      {
+        "slot": 243,
+        "label": "v. 13",
+        "destination": "Exod.17.13"
+      },
+      {
+        "slot": 248,
+        "label": "v. 15",
+        "destination": "Exod.17.15"
+      },
+      {
+        "slot": 252,
+        "label": "Ps. xx. 5",
+        "destination": "Ps.20.5"
+      },
+      {
+        "slot": 264,
+        "label": "v. 14",
+        "destination": "Exod.17.14"
+      },
+      {
+        "slot": 266,
+        "label": "Ps. lxxxiii. 4",
+        "destination": "Ps.83.4"
+      },
+      {
+        "slot": 268,
+        "label": "7",
+        "destination": "Ps.83.7"
+      },
+      {
+        "slot": 270,
+        "label": "1 Sam. xv",
+        "destination": "1Sam.15.1-1Sam.15.35"
+      },
+      {
+        "slot": 272,
+        "label": "ch. xxx.",
+        "destination": "1Sam.30.1-1Sam.30.31"
+      },
+      {
+        "slot": 274,
+        "label": "2 Sam. i. 1",
+        "destination": "2Sam.1.1"
+      },
+      {
+        "slot": 276,
+        "label": "viii. 12",
+        "destination": "2Sam.8.12"
+      },
+      {
+        "slot": 278,
+        "label": "v. 16",
+        "destination": "Exod.17.16"
+      },
+      {
+        "slot": 286,
+        "label": "Jer. xvii. 12",
+        "destination": "Jer.17.12"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 19,
+        "reference": "1Cor.10.11"
+      },
+      {
+        "slot": 81,
+        "reference": "Prov.26.18-Prov.26.19"
+      },
+      {
+        "slot": 94,
+        "reference": "Prov.15.1"
+      },
+      {
+        "slot": 108,
+        "reference": "Isa.43.24; Ps.41.9"
+      },
+      {
+        "slot": 117,
+        "reference": "1Cor.10.4"
+      },
+      {
+        "slot": 135,
+        "reference": "Ps.23.6"
+      },
+      {
+        "slot": 143,
+        "reference": "Gal.4.4; Zech.13.1; Ps.36.8"
+      },
+      {
+        "slot": 150,
+        "reference": "Rom.5.14"
+      },
+      {
+        "slot": 203,
+        "reference": "1Sam.17.33"
+      },
+      {
+        "slot": 212,
+        "reference": "1Sam.17.47"
+      },
+      {
+        "slot": 224,
+        "reference": "Isa.9.12"
+      },
+      {
+        "slot": 226,
+        "reference": "Matt.26.41"
+      },
+      {
+        "slot": 227,
+        "reference": "Isa.40.28"
+      },
+      {
+        "slot": 239,
+        "reference": "Rom.12.5"
+      },
+      {
+        "slot": 241,
+        "reference": "Heb.2.10; Heb.7.25; Luke.22.32"
+      },
+      {
+        "slot": 244,
+        "reference": "Isa.54.17"
+      },
+      {
+        "slot": 246,
+        "reference": "Rom.8.37; Col.2.15"
+      },
+      {
+        "slot": 262,
+        "reference": "Zech.2.8"
+      },
+      {
+        "slot": 290,
+        "reference": "Rev.17.14"
+      }
+    ],
+    "note": "Candidates only, no links added."
+  },
+  "checks": {
+    "pinned_source_or_documented_prior_repairs": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

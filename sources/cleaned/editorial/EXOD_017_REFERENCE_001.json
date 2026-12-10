@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Exod.17",
+  "source_blob": "057208465e04db3b8d504fd85d5dea811a07c75c",
+  "repaired_blob": "0298c6592ae51eaa86ac3b0e1875ccb65662cf34",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 134,
+      "before": "Exod.17.19",
+      "after": "Isa.43.19",
+      "reason": "The preceding citation is Isaiah 43:20, and the quoted way in the wilderness occurs in Isaiah 43:19; Exodus 17 ends at verse 16."
+    }
+  ],
+  "verification": "Explicit anchor/context corrected; all classic text slots unchanged; OSIS repinning pending.",
+  "publication": false
+}

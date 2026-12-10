@@ -5,10 +5,10 @@
   "status": "contextual comparison in progress; independent acceptance pending",
   "base_audit_commit": "7bf283584baa3ab6ae2f559f198e79252d8074b9",
   "planned_scope": {
-    "start": "Exod.3",
-    "end": "Exod.15",
+    "start": "Exod.16",
+    "end": "Exod.28",
     "chapters": 13,
-    "source_words": 59576,
+    "source_words": 56012,
     "word_count_basis": "Pinned cache inventory re-fetched; consecutive complete chapters below 60,000 words.",
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
     "planned_articles": [
@@ -124,16 +124,39 @@
       "paragraphs": 22,
       "references": 63,
       "markdown_sha256": "445e600e0436d408839a9c29a37aeb6b60a2380711538018e4f24d56a6f98e2d"
-    },
-    "first_article": "Exod.16",
-    "last_article": "Exod.28",
-    "planned_operational_words": 56012,
-    "planned_chapters": 13
+    }
   },
-  "contextually_reviewed_chapters": [],
+  "contextually_reviewed_chapters": [
+    {
+      "chapter": "Exod.16",
+      "pinned_operational_words": 5189,
+      "slots": 390,
+      "references": 56,
+      "modern_corrections": 0,
+      "classic_corrections": 0,
+      "source_blob": "c2ba006c39204a7e126b27982e265d04cade74f0",
+      "target_blob": "7fbc873147e0148b195d4096da12c549d11523bd",
+      "preview_blob": "e6e7eef3677ad86e6681e954a9259c720c24410e",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.16-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Exod.17",
+      "pinned_operational_words": 4144,
+      "slots": 290,
+      "references": 59,
+      "modern_corrections": 0,
+      "classic_corrections": 1,
+      "source_blob": "0298c6592ae51eaa86ac3b0e1875ccb65662cf34",
+      "target_blob": "affbf553a8c24a222f177922c5215b9393ce31a5",
+      "preview_blob": "e030605b939f770964b3a2fcfbd36c98a923ab4e",
+      "audit_receipt": "editions/en/modern/progress/audit-Exod.17-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    }
+  ],
   "completed_chapters": [],
   "next": {
-    "chapter": "Exod.16",
+    "chapter": "Exod.18",
     "slot": 1
   },
   "publication": false
