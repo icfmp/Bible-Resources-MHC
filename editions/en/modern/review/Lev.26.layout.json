@@ -1,0 +1,139 @@
+{
+  "chapter": "Lev.26",
+  "headings": [
+    {
+      "slot": 51,
+      "level": 3,
+      "title": "The two commandments emphasized"
+    },
+    {
+      "slot": 66,
+      "level": 3,
+      "title": "Promises for an obedient people"
+    },
+    {
+      "slot": 260,
+      "level": 3,
+      "title": "The consequences of disobedience"
+    },
+    {
+      "slot": 265,
+      "level": 3,
+      "title": "The sins that bring ruin"
+    },
+    {
+      "slot": 266,
+      "level": 3,
+      "title": "Contempt for God's commandments"
+    },
+    {
+      "slot": 281,
+      "level": 3,
+      "title": "Contempt for God's correction"
+    },
+    {
+      "slot": 306,
+      "level": 3,
+      "title": "The judgments that follow"
+    },
+    {
+      "slot": 307,
+      "level": 3,
+      "title": "God sets himself against them"
+    },
+    {
+      "slot": 366,
+      "level": 3,
+      "title": "Creation turns against them"
+    },
+    {
+      "slot": 371,
+      "level": 3,
+      "title": "Temporal judgments"
+    },
+    {
+      "slot": 461,
+      "level": 3,
+      "title": "Spiritual judgments"
+    },
+    {
+      "slot": 517,
+      "level": 3,
+      "title": "The promise of renewed mercy"
+    },
+    {
+      "slot": 525,
+      "level": 3,
+      "title": "The marks of true repentance"
+    },
+    {
+      "slot": 556,
+      "level": 3,
+      "title": "Mercy grounded in the covenant"
+    },
+    {
+      "slot": 590,
+      "level": 3,
+      "title": "The law and communion with God"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 51,
+      "note": "The classic repeats 'were of the greatest consequence, and by which'; the modern already omits the duplication. Documentary confirmation needed; classic wording unchanged."
+    },
+    {
+      "slot": 111,
+      "note": "Classic 'really save' appears to be a transcription error; modern already reads 'truly safe'."
+    },
+    {
+      "slot": 149,
+      "note": "Classic omits 'not' in the conditional clause about Israel's numbers; modern already supplies 'not' to preserve the apparent contextual meaning. This is a substantive unresolved classic reading; documentary verification is necessary before accepting either reading as authoritative."
+    },
+    {
+      "slot": 318,
+      "note": "Classic 'forward' is interpreted as 'perverse' in the modern draft, consistent with the older 'froward' reading; historical verification needed."
+    },
+    {
+      "slot": 406,
+      "note": "Classic 'one over' is interpreted as 'one oven' in the modern draft."
+    },
+    {
+      "slot": 10,
+      "note": "Printed reference is to Deuteronomy 28 as a chapter, but the encoded destination is only 28:1–20; coverage should be checked against the established chapter-link policy."
+    },
+    {
+      "slot": 538,
+      "note": "Potentially ambiguous 'Neh. ix. 2' may contain the next list number rather than verse 2; historical collation required. No change."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repair; printed citation corrections require documentary collation.",
+  "reference_repairs": [
+    {
+      "slot": 141,
+      "before": "Lev.26.6",
+      "after": "1Sam.14.6",
+      "reason": "The immediately preceding explicit citation is 1 Samuel 14:12 and the author refers to Jonathan's maxim, quoted in 1 Samuel 14:6. The printed label v. 6 remains intact."
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Lev.26",
+      "slot": 129,
+      "label": "Job ix. 18, 19",
+      "source_destination": "Job.9.18-Job.9.19",
+      "proposed_label": "Job 11:18, 19",
+      "proposed_destination": "Job.11.18-Job.11.19",
+      "status": "proposed; not applied; historical witness required"
+    },
+    {
+      "chapter": "Lev.26",
+      "slot": 319,
+      "label": "Ps. xxviii. 26",
+      "source_destination": "Ps.28.26",
+      "proposed_label": "Ps. 18:26",
+      "proposed_destination": "Ps.18.26",
+      "status": "proposed; not applied; historical witness required"
+    }
+  ]
+}

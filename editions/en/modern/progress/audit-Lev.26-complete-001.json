@@ -1,0 +1,758 @@
+{
+  "schema": 1,
+  "cohort": "recovery-010",
+  "chapter": "Lev.26",
+  "scope": "Entire Leviticus 26",
+  "reviewed_slot_range": [
+    1,
+    594
+  ],
+  "pinned_operational_words": 6972,
+  "previous_source_blob": "86715670607f97fff3115101a52a40f12a909af1",
+  "source_blob": "e42789e01c229f90689c5847b15162dbc7ce91dd",
+  "previous_modern_blob": "e04bb15f50efad6c17a226cb41c84b0b66a650d1",
+  "modern_blob": "2752fe8897f7f9b26b92ddd21b53c99ff1212a36",
+  "preview_blob": "9ae93b3b935e98d43eb5b74659f375b4dbb5b02a",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 132,
+      "before": "count against them: \"",
+      "after": "count against them:",
+      "reason": "Remove introduced unmatched opening quote."
+    },
+    {
+      "slot": 151,
+      "before": "fountain of all good: \"",
+      "after": "fountain of all good:",
+      "reason": "Remove introduced unmatched opening quote."
+    },
+    {
+      "slot": 154,
+      "before": "in that promise, \"",
+      "after": "in that promise,",
+      "reason": "Remove introduced unmatched opening quote."
+    },
+    {
+      "slot": 158,
+      "before": "in that threat, \"",
+      "after": "in that threat,",
+      "reason": "Remove introduced unmatched opening quote."
+    },
+    {
+      "slot": 161,
+      "before": "through his ordinances: \"",
+      "after": "through his ordinances:",
+      "reason": "Remove introduced unmatched opening quote."
+    },
+    {
+      "slot": 172,
+      "before": "of all these blessings: \"",
+      "after": "of all these blessings:",
+      "reason": "Remove introduced unmatched opening quote."
+    },
+    {
+      "slot": 262,
+      "before": "sooner and more severely.",
+      "after": "soonest and most severely.",
+      "reason": "Restore the author's superlatives rather than comparatives."
+    },
+    {
+      "slot": 529,
+      "before": "a acknowledgment",
+      "after": "an acknowledgment",
+      "reason": "Correct article agreement."
+    },
+    {
+      "slot": 534,
+      "before": "ch. ix.",
+      "after": "ch. 9",
+      "reason": "Modernize the chapter label consistently without changing its destination."
+    },
+    {
+      "slot": 536,
+      "before": "Ezra ix.",
+      "after": "Ezra 9",
+      "reason": "Modernize the chapter label consistently without changing its destination."
+    },
+    {
+      "slot": 576,
+      "before": "the terms of the covenant, which is such as leaves room",
+      "after": "the constitution of the covenant, which leaves room",
+      "reason": "Restore agreement and the original sense of the covenant's constitution."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 141,
+      "before": "Lev.26.6",
+      "after": "1Sam.14.6",
+      "reason": "The immediately preceding explicit citation is 1 Samuel 14:12 and the author refers to Jonathan's maxim, quoted in 1 Samuel 14:6. The printed label v. 6 remains intact."
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 51,
+      "note": "The classic repeats 'were of the greatest consequence, and by which'; the modern already omits the duplication. Documentary confirmation needed; classic wording unchanged."
+    },
+    {
+      "slot": 111,
+      "note": "Classic 'really save' appears to be a transcription error; modern already reads 'truly safe'."
+    },
+    {
+      "slot": 149,
+      "note": "Classic omits 'not' in the conditional clause about Israel's numbers; modern already supplies 'not' to preserve the apparent contextual meaning. This is a substantive unresolved classic reading; documentary verification is necessary before accepting either reading as authoritative."
+    },
+    {
+      "slot": 318,
+      "note": "Classic 'forward' is interpreted as 'perverse' in the modern draft, consistent with the older 'froward' reading; historical verification needed."
+    },
+    {
+      "slot": 406,
+      "note": "Classic 'one over' is interpreted as 'one oven' in the modern draft."
+    },
+    {
+      "slot": 10,
+      "note": "Printed reference is to Deuteronomy 28 as a chapter, but the encoded destination is only 28:1–20; coverage should be checked against the established chapter-link policy."
+    },
+    {
+      "slot": 538,
+      "note": "Potentially ambiguous 'Neh. ix. 2' may contain the next list number rather than verse 2; historical collation required. No change."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Lev.26.1-Lev.26.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3-13",
+        "destination": "Lev.26.3-Lev.26.13"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 14-39",
+        "destination": "Lev.26.14-Lev.26.39"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 40",
+        "destination": "Lev.26.40-Lev.26.46"
+      },
+      {
+        "slot": 10,
+        "label": "Deut. xxviii",
+        "destination": "Deut.28.1-Deut.28.20"
+      },
+      {
+        "slot": 52,
+        "label": "v. 1, 2",
+        "destination": "Lev.26.1-Lev.26.2"
+      },
+      {
+        "slot": 54,
+        "label": "v. 1",
+        "destination": "Lev.26.1"
+      },
+      {
+        "slot": 60,
+        "label": "v. 2",
+        "destination": "Lev.26.2"
+      },
+      {
+        "slot": 69,
+        "label": "Deut. xi. 10, 11",
+        "destination": "Deut.11.10-Deut.11.11"
+      },
+      {
+        "slot": 72,
+        "label": "v. 4",
+        "destination": "Lev.26.4"
+      },
+      {
+        "slot": 78,
+        "label": "v. 5",
+        "destination": "Lev.26.5"
+      },
+      {
+        "slot": 82,
+        "label": "Amos ix. 13",
+        "destination": "Amos.9.13"
+      },
+      {
+        "slot": 90,
+        "label": "Luke xii. 18",
+        "destination": "Luke.12.18"
+      },
+      {
+        "slot": 93,
+        "label": "Prov. xi. 26",
+        "destination": "Prov.11.26"
+      },
+      {
+        "slot": 95,
+        "label": "Mal. iii. 10",
+        "destination": "Mal.3.10"
+      },
+      {
+        "slot": 99,
+        "label": "v. 10",
+        "destination": "Lev.26.10"
+      },
+      {
+        "slot": 101,
+        "label": "v. 5",
+        "destination": "Lev.26.5"
+      },
+      {
+        "slot": 106,
+        "label": "Ps. xxii. 26",
+        "destination": "Ps.22.26"
+      },
+      {
+        "slot": 110,
+        "label": "v. 5",
+        "destination": "Lev.26.5"
+      },
+      {
+        "slot": 114,
+        "label": "v. 6",
+        "destination": "Lev.26.6"
+      },
+      {
+        "slot": 116,
+        "label": "Ps. iv. 8",
+        "destination": "Ps.4.8"
+      },
+      {
+        "slot": 120,
+        "label": "Job v. 23",
+        "destination": "Job.5.23"
+      },
+      {
+        "slot": 126,
+        "label": "Ps. xci. 1",
+        "destination": "Ps.91.1-Ps.91.16"
+      },
+      {
+        "slot": 129,
+        "label": "Job ix. 18, 19",
+        "destination": "Job.9.18-Job.9.19"
+      },
+      {
+        "slot": 131,
+        "label": "v. 7, 8",
+        "destination": "Lev.26.7-Lev.26.8"
+      },
+      {
+        "slot": 139,
+        "label": "1 Sam. xiv. 12",
+        "destination": "1Sam.14.12"
+      },
+      {
+        "slot": 141,
+        "label": "v. 6",
+        "destination": "1Sam.14.6"
+      },
+      {
+        "slot": 146,
+        "label": "v. 9",
+        "destination": "Lev.26.9"
+      },
+      {
+        "slot": 150,
+        "label": "John xv. 16",
+        "destination": "John.15.16"
+      },
+      {
+        "slot": 153,
+        "label": "v. 9",
+        "destination": "Lev.26.9"
+      },
+      {
+        "slot": 157,
+        "label": "v. 11",
+        "destination": "Lev.26.11"
+      },
+      {
+        "slot": 160,
+        "label": "Heb. x. 38",
+        "destination": "Heb.10.38"
+      },
+      {
+        "slot": 163,
+        "label": "v. 11",
+        "destination": "Lev.26.11"
+      },
+      {
+        "slot": 165,
+        "label": "v. 12",
+        "destination": "Lev.26.12"
+      },
+      {
+        "slot": 169,
+        "label": "Rev. ii. 1",
+        "destination": "Rev.2.1"
+      },
+      {
+        "slot": 174,
+        "label": "v. 9",
+        "destination": "Lev.26.9"
+      },
+      {
+        "slot": 176,
+        "label": "v. 12",
+        "destination": "Lev.26.12"
+      },
+      {
+        "slot": 183,
+        "label": "v. 13",
+        "destination": "Lev.26.13"
+      },
+      {
+        "slot": 195,
+        "label": "Rom. xi. 10",
+        "destination": "Rom.11.10"
+      },
+      {
+        "slot": 263,
+        "label": "Amos iii. 2",
+        "destination": "Amos.3.2"
+      },
+      {
+        "slot": 267,
+        "label": "v. 14",
+        "destination": "Lev.26.14"
+      },
+      {
+        "slot": 273,
+        "label": "v. 15",
+        "destination": "Lev.26.15"
+      },
+      {
+        "slot": 283,
+        "label": "v. 18",
+        "destination": "Lev.26.18"
+      },
+      {
+        "slot": 285,
+        "label": "21",
+        "destination": "Lev.26.21"
+      },
+      {
+        "slot": 287,
+        "label": "27",
+        "destination": "Lev.26.27"
+      },
+      {
+        "slot": 290,
+        "label": "v. 21",
+        "destination": "Lev.26.21"
+      },
+      {
+        "slot": 292,
+        "label": "23",
+        "destination": "Lev.26.23"
+      },
+      {
+        "slot": 294,
+        "label": "27",
+        "destination": "Lev.26.27"
+      },
+      {
+        "slot": 299,
+        "label": "2 Chron. xxviii. 22",
+        "destination": "2Chr.28.22"
+      },
+      {
+        "slot": 304,
+        "label": "Amos iv. 6",
+        "destination": "Amos.4.6"
+      },
+      {
+        "slot": 310,
+        "label": "v. 17",
+        "destination": "Lev.26.17"
+      },
+      {
+        "slot": 314,
+        "label": "v. 24",
+        "destination": "Lev.26.24"
+      },
+      {
+        "slot": 316,
+        "label": "28",
+        "destination": "Lev.26.28"
+      },
+      {
+        "slot": 319,
+        "label": "Ps. xxviii. 26",
+        "destination": "Ps.28.26"
+      },
+      {
+        "slot": 321,
+        "label": "v. 18",
+        "destination": "Lev.26.18"
+      },
+      {
+        "slot": 325,
+        "label": "v. 21",
+        "destination": "Lev.26.21"
+      },
+      {
+        "slot": 329,
+        "label": "v. 24",
+        "destination": "Lev.26.24"
+      },
+      {
+        "slot": 333,
+        "label": "v. 28",
+        "destination": "Lev.26.28"
+      },
+      {
+        "slot": 343,
+        "label": "Jer. vi. 29",
+        "destination": "Jer.6.29"
+      },
+      {
+        "slot": 347,
+        "label": "Dan. iii. 19",
+        "destination": "Dan.3.19"
+      },
+      {
+        "slot": 352,
+        "label": "v. 30",
+        "destination": "Lev.26.30"
+      },
+      {
+        "slot": 358,
+        "label": "Heb. x. 38",
+        "destination": "Heb.10.38"
+      },
+      {
+        "slot": 361,
+        "label": "Rev. iii. 16",
+        "destination": "Rev.3.16"
+      },
+      {
+        "slot": 364,
+        "label": "Jer. xiv. 19",
+        "destination": "Jer.14.19"
+      },
+      {
+        "slot": 367,
+        "label": "Deut. xxxi. 16",
+        "destination": "Deut.31.16"
+      },
+      {
+        "slot": 369,
+        "label": "29",
+        "destination": "Deut.31.29"
+      },
+      {
+        "slot": 375,
+        "label": "v. 16",
+        "destination": "Lev.26.16"
+      },
+      {
+        "slot": 381,
+        "label": "v. 25",
+        "destination": "Lev.26.25"
+      },
+      {
+        "slot": 385,
+        "label": "v. 16",
+        "destination": "Lev.26.16"
+      },
+      {
+        "slot": 389,
+        "label": "Judg. vi. 5, 6",
+        "destination": "Judg.6.5-Judg.6.6"
+      },
+      {
+        "slot": 393,
+        "label": "v. 19",
+        "destination": "Lev.26.19"
+      },
+      {
+        "slot": 401,
+        "label": "v. 20",
+        "destination": "Lev.26.20"
+      },
+      {
+        "slot": 405,
+        "label": "v. 26",
+        "destination": "Lev.26.26"
+      },
+      {
+        "slot": 412,
+        "label": "v. 29",
+        "destination": "Lev.26.29"
+      },
+      {
+        "slot": 415,
+        "label": "v. 17",
+        "destination": "Lev.26.17"
+      },
+      {
+        "slot": 419,
+        "label": "2 Chron. xii. 8",
+        "destination": "2Chr.12.8"
+      },
+      {
+        "slot": 422,
+        "label": "v. 19",
+        "destination": "Lev.26.19"
+      },
+      {
+        "slot": 425,
+        "label": "v. 25",
+        "destination": "Lev.26.25"
+      },
+      {
+        "slot": 427,
+        "label": "v. 22",
+        "destination": "Lev.26.22"
+      },
+      {
+        "slot": 429,
+        "label": "2 Kings ii. 24",
+        "destination": "2Kgs.2.24"
+      },
+      {
+        "slot": 431,
+        "label": "Ezek. xiv. 21",
+        "destination": "Ezek.14.21"
+      },
+      {
+        "slot": 435,
+        "label": "v. 33",
+        "destination": "Lev.26.33"
+      },
+      {
+        "slot": 438,
+        "label": "v. 34",
+        "destination": "Lev.26.34"
+      },
+      {
+        "slot": 440,
+        "label": "v. 32",
+        "destination": "Lev.26.32"
+      },
+      {
+        "slot": 448,
+        "label": "v. 34, 35",
+        "destination": "Lev.26.34-Lev.26.35"
+      },
+      {
+        "slot": 450,
+        "label": "Rom. viii. 20",
+        "destination": "Rom.8.20"
+      },
+      {
+        "slot": 454,
+        "label": "2 Chron. xxxvi. 21",
+        "destination": "2Chr.36.21"
+      },
+      {
+        "slot": 457,
+        "label": "v. 30",
+        "destination": "Lev.26.30"
+      },
+      {
+        "slot": 463,
+        "label": "v. 31",
+        "destination": "Lev.26.31"
+      },
+      {
+        "slot": 465,
+        "label": "Isa. i. 13",
+        "destination": "Isa.1.13"
+      },
+      {
+        "slot": 467,
+        "label": "v. 17",
+        "destination": "Lev.26.17"
+      },
+      {
+        "slot": 470,
+        "label": "v. 36",
+        "destination": "Lev.26.36"
+      },
+      {
+        "slot": 474,
+        "label": "Prov. xxviii. 1",
+        "destination": "Prov.28.1"
+      },
+      {
+        "slot": 477,
+        "label": "v. 37, 38",
+        "destination": "Lev.26.37-Lev.26.38"
+      },
+      {
+        "slot": 479,
+        "label": "v. 39",
+        "destination": "Lev.26.39"
+      },
+      {
+        "slot": 484,
+        "label": "Ezek. xxxiii. 10",
+        "destination": "Ezek.33.10"
+      },
+      {
+        "slot": 521,
+        "label": "Zech. ix. 12",
+        "destination": "Zech.9.12"
+      },
+      {
+        "slot": 526,
+        "label": "v. 40, 41",
+        "destination": "Lev.26.40-Lev.26.41"
+      },
+      {
+        "slot": 534,
+        "label": "ch. ix.",
+        "destination": "Dan.9.1-Dan.9.27"
+      },
+      {
+        "slot": 536,
+        "label": "Ezra ix.",
+        "destination": "Ezra.9.1-Ezra.9.15"
+      },
+      {
+        "slot": 538,
+        "label": "Neh. ix. 2",
+        "destination": "Neh.9.2"
+      },
+      {
+        "slot": 546,
+        "label": "Rom. ii. 29",
+        "destination": "Rom.2.29"
+      },
+      {
+        "slot": 548,
+        "label": "Jer. ix. 26",
+        "destination": "Jer.9.26"
+      },
+      {
+        "slot": 552,
+        "label": "v. 41",
+        "destination": "Lev.26.41"
+      },
+      {
+        "slot": 554,
+        "label": "v. 43",
+        "destination": "Lev.26.43"
+      },
+      {
+        "slot": 558,
+        "label": "v. 43, 44",
+        "destination": "Lev.26.43-Lev.26.44"
+      },
+      {
+        "slot": 561,
+        "label": "Hos. xi. 8, 9",
+        "destination": "Hos.11.8-Hos.11.9"
+      },
+      {
+        "slot": 567,
+        "label": "v. 42",
+        "destination": "Lev.26.42"
+      },
+      {
+        "slot": 569,
+        "label": "v. 45",
+        "destination": "Lev.26.45"
+      },
+      {
+        "slot": 573,
+        "label": "Ps. lxxiv. 20",
+        "destination": "Ps.74.20"
+      },
+      {
+        "slot": 579,
+        "label": "Mic. vii. 20",
+        "destination": "Mic.7.20"
+      },
+      {
+        "slot": 585,
+        "label": "v. 45",
+        "destination": "Lev.26.45"
+      },
+      {
+        "slot": 588,
+        "label": "Rom. xi. 28",
+        "destination": "Rom.11.28"
+      },
+      {
+        "slot": 593,
+        "label": "v. 46",
+        "destination": "Lev.26.46"
+      }
+    ],
+    "open_source_references": [
+      {
+        "chapter": "Lev.26",
+        "slot": 129,
+        "label": "Job ix. 18, 19",
+        "source_destination": "Job.9.18-Job.9.19",
+        "proposed_label": "Job 11:18, 19",
+        "proposed_destination": "Job.11.18-Job.11.19",
+        "status": "proposed; not applied; historical witness required"
+      },
+      {
+        "chapter": "Lev.26",
+        "slot": 319,
+        "label": "Ps. xxviii. 26",
+        "source_destination": "Ps.28.26",
+        "proposed_label": "Ps. 18:26",
+        "proposed_destination": "Ps.18.26",
+        "status": "proposed; not applied; historical witness required"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 56,
+        "reference": "Rom.1.25"
+      },
+      {
+        "slot": 74,
+        "reference": "Jas.1.17"
+      },
+      {
+        "slot": 189,
+        "reference": "Luke.1.74"
+      },
+      {
+        "slot": 282,
+        "reference": "Heb.5.8"
+      },
+      {
+        "slot": 337,
+        "reference": "Rom.3.4"
+      },
+      {
+        "slot": 350,
+        "reference": "Isa.33.14; Ezek.18.23"
+      },
+      {
+        "slot": 594,
+        "reference": "Hos.11.4"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
