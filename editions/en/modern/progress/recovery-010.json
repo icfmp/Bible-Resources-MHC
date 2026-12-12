@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "recovery-010",
   "edition": "en/modern",
-  "status": "contextual comparison in progress; not a completed cohort",
+  "status": "all planned chapters contextually reviewed; consolidated verification pending; independent acceptance pending",
   "base_audit_commit": "bb6b45dc75b00831566b05594e528d583e335b1c",
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
@@ -263,10 +263,23 @@
       "preview_blob": "d7107fa00d5faf1f7cded8c24ac555211db83d7f",
       "audit_receipt": "editions/en/modern/progress/audit-Num.1-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Num.2",
+      "pinned_operational_words": 3185,
+      "slots": 257,
+      "references": 30,
+      "modern_corrections": 6,
+      "classic_corrections": 0,
+      "source_blob": "b5121d621407de0e3790a3208550ef703cf72668",
+      "target_blob": "0347f92e4eb5f08df2e7c6ac12d59764e4bedced",
+      "preview_blob": "e2b1212b219cf571ee6f3fb36a46329e1bf60688",
+      "audit_receipt": "editions/en/modern/progress/audit-Num.2-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "next": {
-    "chapter": "Num.2",
+    "chapter": "Num.3",
     "slot": 1
   },
   "publication": false,

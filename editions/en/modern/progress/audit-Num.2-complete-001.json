@@ -1,0 +1,288 @@
+{
+  "schema": 1,
+  "cohort": "recovery-010",
+  "chapter": "Num.2",
+  "scope": "Entire Numbers 2",
+  "reviewed_slot_range": [
+    1,
+    257
+  ],
+  "pinned_operational_words": 3185,
+  "source_blob": "b5121d621407de0e3790a3208550ef703cf72668",
+  "previous_modern_blob": "ec70911a4b90dd73c1b5e22aa7aa0cb48be790e0",
+  "modern_blob": "0347f92e4eb5f08df2e7c6ac12d59764e4bedced",
+  "preview_blob": "e2b1212b219cf571ee6f3fb36a46329e1bf60688",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 25,
+      "before": "Here is the general directions given",
+      "after": "Here are the general directions given",
+      "reason": "Correct subject-verb agreement."
+    },
+    {
+      "slot": 32,
+      "before": "should, be as well acquainted",
+      "after": "should be as well acquainted",
+      "reason": "Remove stray comma."
+    },
+    {
+      "slot": 41,
+      "before": "a banner, which the Gentiles shall seek,",
+      "after": "a banner, to which the Gentiles shall seek,",
+      "reason": "Preserve directional sense of seeking toward the banner; retain the biblical allusion."
+    },
+    {
+      "slot": 223,
+      "before": "honor and respect are due",
+      "after": "honor and fear are due",
+      "reason": "Preserve the two distinct terms in the author's allusion to Romans 13:7."
+    },
+    {
+      "slot": 229,
+      "before": "Such was the unexceptionable order",
+      "after": "Such was the order, beyond objection,",
+      "reason": "Modernize unexceptionable without altering the author's judgment."
+    },
+    {
+      "slot": 249,
+      "before": "without murmuring or disputing, and, it was",
+      "after": "without murmuring or disputing, and it was",
+      "reason": "Remove introduced stray comma."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 49,
+      "note": "Classic 'tent of pavilion' is interpreted as 'tent or pavilion' by the prior modern draft; historical collation required."
+    },
+    {
+      "slot": 233,
+      "note": "Classic 'tribes of Levi' interpreted as singular in the prior modern draft; no change to the classic."
+    },
+    {
+      "slot": 126,
+      "note": "Reuel is the reading of the embedded quotation at Numbers 2:14, while Deuel occurs in Numbers 1:14; preserve the distinction."
+    },
+    {
+      "slot": 244,
+      "note": "The author reverses the order of the familiar expression in Deuteronomy 33:25 ('as the strength is so shall the day be'); retain the author's wording."
+    },
+    {
+      "slot": 221,
+      "note": "'Levelers' is retained as a historical political or social term; no modern political gloss inserted."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1, 2",
+        "destination": "Num.2.1-Num.2.2"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3-9",
+        "destination": "Num.2.3-Num.2.9"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 10-16",
+        "destination": "Num.2.10-Num.2.16"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 18-24",
+        "destination": "Num.2.18-Num.2.24"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 25-31",
+        "destination": "Num.2.25-Num.2.31"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 17",
+        "destination": "Num.2.17"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 32",
+        "destination": "Num.2.32"
+      },
+      {
+        "slot": 26,
+        "label": "Exod. xiii. 18",
+        "destination": "Exod.13.18"
+      },
+      {
+        "slot": 29,
+        "label": "Ps. cvii. 4",
+        "destination": "Ps.107.4"
+      },
+      {
+        "slot": 37,
+        "label": "Ps. xlvii. 4",
+        "destination": "Ps.47.4"
+      },
+      {
+        "slot": 43,
+        "label": "Isa. xi. 10",
+        "destination": "Isa.11.10"
+      },
+      {
+        "slot": 45,
+        "label": "12",
+        "destination": "Isa.11.12"
+      },
+      {
+        "slot": 48,
+        "label": "Cant. vi. 10",
+        "destination": "Song.6.10"
+      },
+      {
+        "slot": 50,
+        "label": "Ps. xlvi. 5",
+        "destination": "Ps.46.5"
+      },
+      {
+        "slot": 58,
+        "label": "Joshua iii. 4",
+        "destination": "Josh.3.4"
+      },
+      {
+        "slot": 62,
+        "label": "Jer. xvii. 12",
+        "destination": "Jer.17.12"
+      },
+      {
+        "slot": 66,
+        "label": "Rev. iv. 4",
+        "destination": "Rev.4.4"
+      },
+      {
+        "slot": 71,
+        "label": "Ps. lxxvi. 11",
+        "destination": "Ps.76.11"
+      },
+      {
+        "slot": 212,
+        "label": "Luke xiv. 8",
+        "destination": "Luke.14.8"
+      },
+      {
+        "slot": 216,
+        "label": "Matt. xx. 27",
+        "destination": "Matt.20.27"
+      },
+      {
+        "slot": 220,
+        "label": "ch. i. 5",
+        "destination": "Num.1.5"
+      },
+      {
+        "slot": 232,
+        "label": "Matt. i. 4",
+        "destination": "Matt.1.4"
+      },
+      {
+        "slot": 234,
+        "label": "v. 17",
+        "destination": "Num.2.17"
+      },
+      {
+        "slot": 237,
+        "label": "Rev. iv. 6",
+        "destination": "Rev.4.6"
+      },
+      {
+        "slot": 239,
+        "label": "8",
+        "destination": "Rev.4.8"
+      },
+      {
+        "slot": 241,
+        "label": "Judg. xiii. 25",
+        "destination": "Judg.13.25"
+      },
+      {
+        "slot": 243,
+        "label": "v. 31",
+        "destination": "Num.2.31"
+      },
+      {
+        "slot": 248,
+        "label": "v. 34",
+        "destination": "Num.2.34"
+      },
+      {
+        "slot": 251,
+        "label": "ch. xxiv. 5",
+        "destination": "Num.24.5"
+      },
+      {
+        "slot": 256,
+        "label": "Col. ii. 5",
+        "destination": "Col.2.5"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 30,
+        "reference": "Heb.13.14"
+      },
+      {
+        "slot": 33,
+        "reference": "Acts.17.26"
+      },
+      {
+        "slot": 39,
+        "reference": "Prov.27.8"
+      },
+      {
+        "slot": 46,
+        "reference": "1Cor.14.33"
+      },
+      {
+        "slot": 54,
+        "reference": "Exod.17.7; Deut.33.29"
+      },
+      {
+        "slot": 56,
+        "reference": "Luke.17.21"
+      },
+      {
+        "slot": 68,
+        "reference": "Song.2.4"
+      },
+      {
+        "slot": 222,
+        "reference": "Rom.13.1; Rom.13.7"
+      },
+      {
+        "slot": 228,
+        "reference": "Gen.49.16"
+      },
+      {
+        "slot": 230,
+        "reference": "Rev.5.5"
+      },
+      {
+        "slot": 253,
+        "reference": "Rev.20.9"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

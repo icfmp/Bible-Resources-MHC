@@ -1,0 +1,40 @@
+{
+  "chapter": "Num.2",
+  "headings": [
+    {
+      "slot": 25,
+      "level": 3,
+      "title": "God's order for the encampment"
+    },
+    {
+      "slot": 209,
+      "level": 3,
+      "title": "The arrangement of the twelve tribes"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 49,
+      "note": "Classic 'tent of pavilion' is interpreted as 'tent or pavilion' by the prior modern draft; historical collation required."
+    },
+    {
+      "slot": 233,
+      "note": "Classic 'tribes of Levi' interpreted as singular in the prior modern draft; no change to the classic."
+    },
+    {
+      "slot": 126,
+      "note": "Reuel is the reading of the embedded quotation at Numbers 2:14, while Deuel occurs in Numbers 1:14; preserve the distinction."
+    },
+    {
+      "slot": 244,
+      "note": "The author reverses the order of the familiar expression in Deuteronomy 33:25 ('as the strength is so shall the day be'); retain the author's wording."
+    },
+    {
+      "slot": 221,
+      "note": "'Levelers' is retained as a historical political or social term; no modern political gloss inserted."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": []
+}
