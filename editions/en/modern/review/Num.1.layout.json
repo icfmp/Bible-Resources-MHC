@@ -1,0 +1,112 @@
+{
+  "chapter": "Num.1",
+  "headings": [
+    {
+      "slot": 24,
+      "level": 3,
+      "title": "The contents of Numbers"
+    },
+    {
+      "slot": 60,
+      "level": 3,
+      "title": "The organization of Israel"
+    },
+    {
+      "slot": 122,
+      "level": 3,
+      "title": "The commission to number Israel"
+    },
+    {
+      "slot": 123,
+      "level": 3,
+      "title": "The place and time of the census"
+    },
+    {
+      "slot": 132,
+      "level": 3,
+      "title": "Instructions for the census"
+    },
+    {
+      "slot": 145,
+      "level": 3,
+      "title": "Those appointed to conduct the census"
+    },
+    {
+      "slot": 151,
+      "level": 3,
+      "title": "The purposes of the census"
+    },
+    {
+      "slot": 278,
+      "level": 3,
+      "title": "The prompt execution of God's command"
+    },
+    {
+      "slot": 289,
+      "level": 3,
+      "title": "Observations on the tribal totals"
+    },
+    {
+      "slot": 328,
+      "level": 3,
+      "title": "The total number and its significance"
+    },
+    {
+      "slot": 355,
+      "level": 3,
+      "title": "The tribe of Levi set apart"
+    },
+    {
+      "slot": 358,
+      "level": 3,
+      "title": "Guardians of the sacred things"
+    },
+    {
+      "slot": 375,
+      "level": 3,
+      "title": "The Levites exempted from military service"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 19,
+      "note": "Classic 'None at Mount Sinai' is interpreted as 'one at Mount Sinai' by the existing modern draft; historical collation required."
+    },
+    {
+      "slot": 143,
+      "note": "Classic 'passeth a way' normalized to 'passes away' in the prior modern draft."
+    },
+    {
+      "slot": 295,
+      "note": "Classic 'must numerous' interpreted as 'most numerous' in prior modern draft."
+    },
+    {
+      "slot": 301,
+      "note": "Author says the combined totals of Ephraim and Manasseh were almost as many as Judah; the stated figures total 72,700 versus Judah's 74,600. Preserve the wording."
+    },
+    {
+      "slot": 330,
+      "note": "Classic 'one way of other' interpreted as 'one way or another' in prior modern draft."
+    },
+    {
+      "slot": 157,
+      "note": "Author's 215-year chronology and seventy-five persons retained as historical interpretation, without harmonization."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [
+    {
+      "slot": 281,
+      "before": "Num.1.1",
+      "after": "Num.1.18",
+      "reason": "Printed label v. 18 is correct; destination was exchanged with the following v. 1 occurrence."
+    },
+    {
+      "slot": 283,
+      "before": "Num.1.18",
+      "after": "Num.1.1",
+      "reason": "Printed label v. 1 is correct; destination was exchanged with the preceding v. 18 occurrence."
+    }
+  ],
+  "open_source_references": []
+}
