@@ -2,7 +2,7 @@
   "schema": 1,
   "cohort": "recovery-010",
   "edition": "en/modern",
-  "status": "all planned chapters contextually reviewed; consolidated verification pending; independent acceptance pending",
+  "status": "complete contextual comparison; consolidated verification complete; independent acceptance pending",
   "base_audit_commit": "bb6b45dc75b00831566b05594e528d583e335b1c",
   "planned_scope": {
     "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
@@ -283,5 +283,6 @@
     "slot": 1
   },
   "publication": false,
-  "independent_acceptance": false
+  "independent_acceptance": false,
+  "verification_receipt": "editions/en/modern/progress/recovery-010-verification.json"
 }

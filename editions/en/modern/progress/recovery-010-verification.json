@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "cohort": "recovery-010",
+  "content_commit": "c3be3095edee261a7cac9da3a1e2bdab182f826e",
+  "scope": "Leviticus 18–27; Numbers 1–2 (including Numbers introduction)",
+  "status": "complete contextual comparison; independent acceptance pending",
+  "totals": {
+    "pinned_operational_words": 57572,
+    "slots": 4725,
+    "references": 767,
+    "modern_corrections": 108,
+    "classic_corrections": 6,
+    "chapters": 12,
+    "editorial_headings": 155,
+    "open_printed_reference_proposals": 11
+  },
+  "verification": {
+    "remote_tree_complete": true,
+    "text_blobs_matched": 36,
+    "receipts_reloaded": 12,
+    "layouts_reloaded": 12,
+    "all_recorded_structural_checks_passed": true
+  },
+  "chapters": [
+    {
+      "chapter": "Lev.18",
+      "source_blob": "8797749a4b909a7bd8052b0ae3727dfccd6ccac5",
+      "modern_blob": "3f301495eb6218b2cf34936c0fce165d4c251055",
+      "preview_blob": "98ee89a1cfaf4f646258edbfafc419d6abafd072",
+      "receipt_blob": "528622ed2313cf2f42dcc1f3dc3a7c1797fd6436",
+      "layout_blob": "6fa36ffa4b95e58193a9209f927439c26f0d829d",
+      "recorded_checks_passed": true,
+      "editorial_headings": 9,
+      "open_printed_reference_proposals": 1
+    },
+    {
+      "chapter": "Lev.19",
+      "source_blob": "5e4c0e9e761cc683061b46a4060ae78543cbca41",
+      "modern_blob": "9fe91209226d15747496db92ac2b2588e50116c6",
+      "preview_blob": "92a5c539d380bfa8cee00990de6d51eaca94eb69",
+      "receipt_blob": "e73c07c5baf61c04f5b0e73d0a90e715d94edf9c",
+      "layout_blob": "1aa908f05560f6229db01caa8e7a6cc4e3005d1b",
+      "recorded_checks_passed": true,
+      "editorial_headings": 24,
+      "open_printed_reference_proposals": 0
+    },
+    {
+      "chapter": "Lev.20",
+      "source_blob": "effc7dea8a5dc7bdc03a52bdd742171fba3ae110",
+      "modern_blob": "08c7c36b70bdca80506ae8977b0c0d0a7f14d3e4",
+      "preview_blob": "85aa5c550660eabd1149b9bf1a3a6c368fff6c1e",
+      "receipt_blob": "1354ad25aa88a53d64903f5e6ec8ab303368d494",
+      "layout_blob": "b636753906af6385135d59e0ef6b9be2f2e92d4f",
+      "recorded_checks_passed": true,
+      "editorial_headings": 16,
+      "open_printed_reference_proposals": 0
+    },
+    {
+      "chapter": "Lev.21",
+      "source_blob": "3ca92bb3acf08688c8f9f2c78f8208b11ceeaf20",
+      "modern_blob": "d71577b10cdf6ee8d22858d68f29e1c4655a0745",
+      "preview_blob": "642437e2c01e00ac2373a2ee9caab2318091eb99",
+      "receipt_blob": "2620637c6feddda4553c878af00c60799a5b8d53",
+      "layout_blob": "cbb1e4558a7fdaeba419f931d7929d7e6b6ff70d",
+      "recorded_checks_passed": true,
+      "editorial_headings": 11,
+      "open_printed_reference_proposals": 0
+    },
+    {
+      "chapter": "Lev.22",
+      "source_blob": "4ab0050074651f9cd8a39614170f07fd388238e8",
+      "modern_blob": "7ca8f9b8ca10777cf8f4c202e062e43cbeb5feaf",
+      "preview_blob": "8b8b063e344e1b12b8cbd2e2171aac79b0bad253",
+      "receipt_blob": "eb78d26aaa01c588a2c67318050caaf26db74664",
+      "layout_blob": "59c39fc7bdd761ae7ad94656d4ece74dd4bb6be5",
+      "recorded_checks_passed": true,
+      "editorial_headings": 11,
+      "open_printed_reference_proposals": 0
+    },
+    {
+      "chapter": "Lev.23",
+      "source_blob": "fffc1e0c65ce37945716ecf3a6d6faf7a051e9aa",
+      "modern_blob": "80648c2cd0bfbc1686d79553281f0e30ca7e3029",
+      "preview_blob": "76beeef87725e7ae900449d34442beba8fe74a04",
+      "receipt_blob": "323707b5b31be6d3728b44a526fad9942872ca69",
+      "layout_blob": "61b5c5d0b2e34b4758df8f4c296d3da287c3c280",
+      "recorded_checks_passed": true,
+      "editorial_headings": 13,
+      "open_printed_reference_proposals": 1
+    },
+    {
+      "chapter": "Lev.24",
+      "source_blob": "22bb7f8662f746f3028728e44b9a4af63d8daff1",
+      "modern_blob": "9c214289611c8a17ec70326a8b1958b90d88e785",
+      "preview_blob": "d10c86ea4d1796124f2b177ad0c89fcdd820333d",
+      "receipt_blob": "aff489b61327177f1d57e0eb242d6203846e5283",
+      "layout_blob": "a248ecc73071ff76256e18f02fa4e6edd85b0c31",
+      "recorded_checks_passed": true,
+      "editorial_headings": 12,
+      "open_printed_reference_proposals": 2
+    },
+    {
+      "chapter": "Lev.25",
+      "source_blob": "898893d1e3cb10be842940beae20ef009109f012",
+      "modern_blob": "bcc978e36c7321d5f4f185a94fdd22327f13cbe3",
+      "preview_blob": "571dd26aca429fc9cb22f3551a1d17a3d64101ff",
+      "receipt_blob": "c19391453ed2a5563726c988cb8e56a48f8afe51",
+      "layout_blob": "b6e0512e9523c6fdc2b05fdf3d019df0025a922d",
+      "recorded_checks_passed": true,
+      "editorial_headings": 17,
+      "open_printed_reference_proposals": 4
+    },
+    {
+      "chapter": "Lev.26",
+      "source_blob": "e42789e01c229f90689c5847b15162dbc7ce91dd",
+      "modern_blob": "2752fe8897f7f9b26b92ddd21b53c99ff1212a36",
+      "preview_blob": "9ae93b3b935e98d43eb5b74659f375b4dbb5b02a",
+      "receipt_blob": "8ebf0a2c3ff01bfbd9dea8fcd7534c71b9b39358",
+      "layout_blob": "cf2d080b10ef4f1d9da08b75ea7512d03aa3303f",
+      "recorded_checks_passed": true,
+      "editorial_headings": 15,
+      "open_printed_reference_proposals": 2
+    },
+    {
+      "chapter": "Lev.27",
+      "source_blob": "74299d2de5d22ec08754f348237e7c2cb10b5823",
+      "modern_blob": "c29ff090c397b0e3d6daf275635c6ce3b147d4dd",
+      "preview_blob": "99775350e37e2e3a7fbb1eed2a2e1d5cd56be30e",
+      "receipt_blob": "b8b1830cbef37e61fd9b4bbf0a8b140ec87a7367",
+      "layout_blob": "fa87e254006b2e1ecfd6a5213cb00075a597471a",
+      "recorded_checks_passed": true,
+      "editorial_headings": 12,
+      "open_printed_reference_proposals": 1
+    },
+    {
+      "chapter": "Num.1",
+      "source_blob": "770f97201ba30dcf0eafce30f71a3c8a8d433be8",
+      "modern_blob": "b2c767b3c17b823c45a47aaaf74fa1b1e89917c1",
+      "preview_blob": "d7107fa00d5faf1f7cded8c24ac555211db83d7f",
+      "receipt_blob": "9956f583ee77fae0fe33f22cfc7bd2f5010cb8ff",
+      "layout_blob": "eb56f5533cc08bc13db6ce601dd2ed60529d29ff",
+      "recorded_checks_passed": true,
+      "editorial_headings": 13,
+      "open_printed_reference_proposals": 0
+    },
+    {
+      "chapter": "Num.2",
+      "source_blob": "b5121d621407de0e3790a3208550ef703cf72668",
+      "modern_blob": "0347f92e4eb5f08df2e7c6ac12d59764e4bedced",
+      "preview_blob": "e2b1212b219cf571ee6f3fb36a46329e1bf60688",
+      "receipt_blob": "f20783e618294aebb1571b5026626496cea2e21c",
+      "layout_blob": "3e5de1aeb7e0afdcc5e41095c5eec56b26159f6e",
+      "recorded_checks_passed": true,
+      "editorial_headings": 2,
+      "open_printed_reference_proposals": 0
+    }
+  ],
+  "limitations": [
+    "Recorded in-memory structural checks are not a full Python test-suite run or independent editorial review.",
+    "Historical witness collation, clean OSIS repinning/assembly, actual reader rendering and publication remain pending.",
+    "Unlinked reference candidates are not exhaustive; no new links inserted.",
+    "Some existing modern interpretations of probable source transcription errors remain unresolved."
+  ],
+  "next": {
+    "chapter": "Num.3",
+    "slot": 1
+  },
+  "publication": false,
+  "independent_acceptance": false
+}
