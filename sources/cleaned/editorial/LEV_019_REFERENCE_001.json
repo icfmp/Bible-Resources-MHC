@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Lev.19",
+  "source_blob": "6bb54e13e645de10fca58322b718fede3413ba93",
+  "repaired_blob": "5e4c0e9e761cc683061b46a4060ae78543cbca41",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 267,
+      "before": "Jer.9.4",
+      "after": "Jer.9.4-Jer.9.5",
+      "reason": "Printed citation explicitly includes verses 4 and 5; both concern the subject. No label or classic wording changed."
+    }
+  ],
+  "verification": "Contextual destination correction only; classic wording unchanged; OSIS repinning pending.",
+  "publication": false
+}

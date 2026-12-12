@@ -1,0 +1,153 @@
+{
+  "chapter": "Lev.19",
+  "headings": [
+    {
+      "slot": 107,
+      "level": 3,
+      "title": "The law addressed to the whole congregation"
+    },
+    {
+      "slot": 112,
+      "level": 3,
+      "title": "Holiness"
+    },
+    {
+      "slot": 126,
+      "level": 3,
+      "title": "Honoring parents"
+    },
+    {
+      "slot": 140,
+      "level": 3,
+      "title": "Worship of God alone"
+    },
+    {
+      "slot": 151,
+      "level": 3,
+      "title": "The peace offerings"
+    },
+    {
+      "slot": 158,
+      "level": 3,
+      "title": "Provision for the poor"
+    },
+    {
+      "slot": 200,
+      "level": 3,
+      "title": "Honesty in dealings"
+    },
+    {
+      "slot": 215,
+      "level": 3,
+      "title": "Reverence for God's name"
+    },
+    {
+      "slot": 222,
+      "level": 3,
+      "title": "Respect for others' rights"
+    },
+    {
+      "slot": 231,
+      "level": 3,
+      "title": "Care for the vulnerable"
+    },
+    {
+      "slot": 246,
+      "level": 3,
+      "title": "Impartial judgment"
+    },
+    {
+      "slot": 254,
+      "level": 3,
+      "title": "Protecting a neighbor's reputation"
+    },
+    {
+      "slot": 279,
+      "level": 3,
+      "title": "Reproof in love"
+    },
+    {
+      "slot": 310,
+      "level": 3,
+      "title": "Forgiveness and brotherly love"
+    },
+    {
+      "slot": 381,
+      "level": 3,
+      "title": "The prohibition of mixtures"
+    },
+    {
+      "slot": 394,
+      "level": 3,
+      "title": "The law concerning a betrothed enslaved woman"
+    },
+    {
+      "slot": 401,
+      "level": 3,
+      "title": "Fruit trees"
+    },
+    {
+      "slot": 409,
+      "level": 3,
+      "title": "Superstitious practices"
+    },
+    {
+      "slot": 468,
+      "level": 3,
+      "title": "The Sabbath and sanctuary"
+    },
+    {
+      "slot": 475,
+      "level": 3,
+      "title": "Warnings against occult practices"
+    },
+    {
+      "slot": 480,
+      "level": 3,
+      "title": "Respect for the aged"
+    },
+    {
+      "slot": 494,
+      "level": 3,
+      "title": "Kindness to strangers"
+    },
+    {
+      "slot": 503,
+      "level": 3,
+      "title": "Justice in weights and measures"
+    },
+    {
+      "slot": 511,
+      "level": 3,
+      "title": "Obedience to all God's commandments"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 267,
+      "note": "Label includes Jeremiah 9:4, 5, but existing OSIS link targets only Jer.9.4. Range extension proposed only."
+    },
+    {
+      "slot": 319,
+      "note": "Classic reads 'word devour for ever'; possible transcription error for 'sword' (compare 2 Sam.2.26). Preserved pending historical witness collation."
+    },
+    {
+      "slot": 396,
+      "note": "Historical author's interpretation of treatment of enslaved woman preserved; not an endorsement or legal revision."
+    },
+    {
+      "slot": 319,
+      "note": "Classic reads 'word devour for ever'; possible 'sword' allusion to 2 Samuel 2:26. Retained verbatim pending historical collation."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repair; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 267,
+      "before": "Jer.9.4",
+      "after": "Jer.9.4-Jer.9.5",
+      "reason": "Printed citation explicitly includes verses 4 and 5; both concern the subject. No label or classic wording changed."
+    }
+  ],
+  "open_source_references": []
+}
