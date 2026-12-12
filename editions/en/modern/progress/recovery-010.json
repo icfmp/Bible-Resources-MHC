@@ -198,10 +198,23 @@
       "preview_blob": "76beeef87725e7ae900449d34442beba8fe74a04",
       "audit_receipt": "editions/en/modern/progress/audit-Lev.23-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.24",
+      "pinned_operational_words": 3474,
+      "slots": 285,
+      "references": 48,
+      "modern_corrections": 4,
+      "classic_corrections": 0,
+      "source_blob": "22bb7f8662f746f3028728e44b9a4af63d8daff1",
+      "target_blob": "9c214289611c8a17ec70326a8b1958b90d88e785",
+      "preview_blob": "d10c86ea4d1796124f2b177ad0c89fcdd820333d",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.24-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "next": {
-    "chapter": "Lev.24",
+    "chapter": "Lev.25",
     "slot": 1
   },
   "publication": false,

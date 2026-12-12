@@ -1,0 +1,117 @@
+{
+  "chapter": "Lev.24",
+  "headings": [
+    {
+      "slot": 57,
+      "level": 3,
+      "title": "The furnishings of God's house"
+    },
+    {
+      "slot": 58,
+      "level": 3,
+      "title": "The lamps"
+    },
+    {
+      "slot": 92,
+      "level": 3,
+      "title": "The showbread"
+    },
+    {
+      "slot": 184,
+      "level": 3,
+      "title": "The case of blasphemy"
+    },
+    {
+      "slot": 185,
+      "level": 3,
+      "title": "The offender's parentage"
+    },
+    {
+      "slot": 190,
+      "level": 3,
+      "title": "The occasion of the offense"
+    },
+    {
+      "slot": 196,
+      "level": 3,
+      "title": "The offense itself"
+    },
+    {
+      "slot": 209,
+      "level": 3,
+      "title": "Deliberation before judgment"
+    },
+    {
+      "slot": 230,
+      "level": 3,
+      "title": "The sentence"
+    },
+    {
+      "slot": 246,
+      "level": 3,
+      "title": "The standing law on blasphemy"
+    },
+    {
+      "slot": 257,
+      "level": 3,
+      "title": "Other laws of justice"
+    },
+    {
+      "slot": 278,
+      "level": 3,
+      "title": "The execution"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 184,
+      "note": "Historical derogatory term 'mongrel Israelite' modernized to 'Israelite of mixed descent'; author's subsequent historical judgments preserved; nuance requires editorial review."
+    },
+    {
+      "slot": 194,
+      "note": "Classic 'treat' interpreted as 'great' in allusion to James 3:5."
+    },
+    {
+      "slot": 278,
+      "note": "Classic 'warrant or it' interpreted as 'warrant for it'."
+    },
+    {
+      "slot": 184,
+      "note": "The classic uses a disparaging term for mixed descent; the prior modern draft renders it neutrally. The author's subsequent prejudicial judgments are retained as historical content. Independent editorial review should consider how to document this tone difference."
+    },
+    {
+      "slot": 194,
+      "note": "Classic 'how treat a matter' likely contains a transcription error; prior modern wording interprets it as 'how great a blaze'. No classic alteration."
+    },
+    {
+      "slot": 278,
+      "note": "Classic 'warrant or it' appears to be a transcription error; prior modern has 'warrant for it'. No classic alteration."
+    },
+    {
+      "slot": 248,
+      "note": "The author's historical position concerning punishment of blasphemy is retained, not an endorsement of contemporary coercion or violence."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Lev.24",
+      "slot": 120,
+      "label": "1 Tim. iv. 1",
+      "source_destination": "1Tim.4.1",
+      "proposed_label": "1 Tim. 4:15",
+      "proposed_destination": "1Tim.4.15",
+      "status": "proposed; not applied"
+    },
+    {
+      "chapter": "Lev.24",
+      "slot": 268,
+      "label": "Exod. xxii. 4, 5",
+      "source_destination": "Exod.22.4-Exod.22.5",
+      "proposed_label": "Exod. 21:23–25",
+      "proposed_destination": "Exod.21.23-Exod.21.25",
+      "status": "proposed; not applied"
+    }
+  ]
+}
