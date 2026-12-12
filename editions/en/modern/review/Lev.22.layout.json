@@ -1,0 +1,101 @@
+{
+  "chapter": "Lev.22",
+  "headings": [
+    {
+      "slot": 67,
+      "level": 3,
+      "title": "Priests and the holy things"
+    },
+    {
+      "slot": 68,
+      "level": 3,
+      "title": "Ceremonial uncleanness"
+    },
+    {
+      "slot": 92,
+      "level": 3,
+      "title": "The purpose of the law"
+    },
+    {
+      "slot": 138,
+      "level": 3,
+      "title": "Who may eat the holy things"
+    },
+    {
+      "slot": 162,
+      "level": 3,
+      "title": "Members of the priestly household"
+    },
+    {
+      "slot": 179,
+      "level": 3,
+      "title": "Necessity and mercy"
+    },
+    {
+      "slot": 187,
+      "level": 3,
+      "title": "Application to gospel ministers"
+    },
+    {
+      "slot": 286,
+      "level": 3,
+      "title": "Sacrifices without blemish"
+    },
+    {
+      "slot": 328,
+      "level": 3,
+      "title": "The minimum age of sacrificial animals"
+    },
+    {
+      "slot": 333,
+      "level": 3,
+      "title": "The mother and her young"
+    },
+    {
+      "slot": 338,
+      "level": 3,
+      "title": "Thanksgiving offerings and obedience"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 5,
+      "note": "Duplicate comma normalized."
+    },
+    {
+      "slot": 68,
+      "note": "Probable classic typo 'might no so much' interpreted as 'could not even'."
+    },
+    {
+      "slot": 176,
+      "note": "Classic 'weakness in inconsideration' interpreted as weakness or lack of consideration; witness check pending."
+    },
+    {
+      "slot": 290,
+      "note": "Classic 'weathers' interpreted as 'wethers'."
+    },
+    {
+      "slot": 332,
+      "note": "Classic 'not a God's altar' interpreted as 'not at God's altar'."
+    },
+    {
+      "slot": 5,
+      "note": "Classic has duplicate comma, already normalized in modern; retain classic pending documentary collation."
+    },
+    {
+      "slot": 68,
+      "note": "Classic reads 'might no so much'; modern already reflects the apparent sense; classic retained."
+    },
+    {
+      "slot": 176,
+      "note": "Classic 'weakness in inconsideration' versus modern 'weakness or lack of consideration'; historical collation pending."
+    },
+    {
+      "slot": 164,
+      "note": "Historical description of slavery retained, not an editorial endorsement."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}
