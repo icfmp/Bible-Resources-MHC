@@ -1,0 +1,148 @@
+{
+  "chapter": "Lev.25",
+  "headings": [
+    {
+      "slot": 43,
+      "level": 3,
+      "title": "The purpose of the sabbatical year"
+    },
+    {
+      "slot": 121,
+      "level": 3,
+      "title": "The institution of the jubilee"
+    },
+    {
+      "slot": 124,
+      "level": 3,
+      "title": "When the jubilee was observed"
+    },
+    {
+      "slot": 129,
+      "level": 3,
+      "title": "The proclamation of liberty"
+    },
+    {
+      "slot": 146,
+      "level": 3,
+      "title": "What the jubilee restored"
+    },
+    {
+      "slot": 151,
+      "level": 3,
+      "title": "The restoration of property"
+    },
+    {
+      "slot": 168,
+      "level": 3,
+      "title": "The restoration of liberty"
+    },
+    {
+      "slot": 175,
+      "level": 3,
+      "title": "Fairness in buying and selling"
+    },
+    {
+      "slot": 203,
+      "level": 3,
+      "title": "God's promise of provision"
+    },
+    {
+      "slot": 279,
+      "level": 3,
+      "title": "The redemption of land and houses"
+    },
+    {
+      "slot": 324,
+      "level": 3,
+      "title": "Care for the poor"
+    },
+    {
+      "slot": 325,
+      "level": 3,
+      "title": "The duty to relieve the poor"
+    },
+    {
+      "slot": 339,
+      "level": 3,
+      "title": "Protection of poor debtors"
+    },
+    {
+      "slot": 432,
+      "level": 3,
+      "title": "Laws concerning servitude"
+    },
+    {
+      "slot": 433,
+      "level": 3,
+      "title": "The freedom of Israelite servants"
+    },
+    {
+      "slot": 480,
+      "level": 3,
+      "title": "Servitude of foreigners"
+    },
+    {
+      "slot": 507,
+      "level": 3,
+      "title": "Redemption from a foreign master"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 155,
+      "note": "Unmatched opening quote in classic; removed from modern only as punctuation normalization, historical reading unresolved."
+    },
+    {
+      "slot": 128,
+      "note": "The author favors the forty-ninth year as the jubilee and calls the seventh the fiftieth; retain the argument, even where wording appears unusual."
+    },
+    {
+      "slot": 485,
+      "note": "Historical racial terminology is rendered as Black people in the existing modern draft; the author's remarks on slavery and Christianity are retained, not endorsed."
+    },
+    {
+      "slot": 122,
+      "note": "The visible 'v. 8' is followed by 'etc.' and the existing destination spans verses 8–22; retain."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Lev.25",
+      "slot": 130,
+      "label": "v. 5",
+      "source_destination": "Lev.25.5",
+      "proposed_label": "v. 9",
+      "proposed_destination": "Lev.25.9",
+      "status": "proposed; not applied; historical witness required"
+    },
+    {
+      "chapter": "Lev.25",
+      "slot": 139,
+      "label": "Ps. xi. 8",
+      "source_destination": "Ps.11.8",
+      "proposed_label": "Ps. 51:8",
+      "proposed_destination": "Ps.51.8",
+      "status": "proposed; not applied; historical witness required"
+    },
+    {
+      "chapter": "Lev.25",
+      "slot": 217,
+      "label": "Ps. cxxxi. 15",
+      "source_destination": "Ps.131.15",
+      "proposed_label": "Ps. 132:15",
+      "proposed_destination": "Ps.132.15",
+      "status": "proposed; not applied; historical witness required"
+    },
+    {
+      "chapter": "Lev.25",
+      "slot": 475,
+      "label": "John vii. 32",
+      "source_destination": "John.7.32",
+      "proposed_label": "John 8:32",
+      "proposed_destination": "John.8.32",
+      "status": "proposed; not applied; historical witness required"
+    }
+  ]
+}

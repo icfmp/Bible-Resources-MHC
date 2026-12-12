@@ -1,0 +1,609 @@
+{
+  "schema": 1,
+  "cohort": "recovery-010",
+  "chapter": "Lev.25",
+  "scope": "Entire Leviticus 25",
+  "reviewed_slot_range": [
+    1,
+    534
+  ],
+  "pinned_operational_words": 6917,
+  "source_blob": "898893d1e3cb10be842940beae20ef009109f012",
+  "previous_modern_blob": "dbca3ed29bc8b93eeb2f14451d11d7b9b4af19f4",
+  "modern_blob": "bcc978e36c7321d5f4f185a94fdd22327f13cbe3",
+  "preview_blob": "571dd26aca429fc9cb22f3551a1d17a3d64101ff",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 1,
+      "before": "the cultivation and transfer of which",
+      "after": "the use and transfer of which",
+      "reason": "Retain the broader scope of occupation rather than cultivation alone."
+    },
+    {
+      "slot": 1,
+      "before": "a year of rest from cultivating the land",
+      "after": "a year of rest from working the land",
+      "reason": "Preserve the general scope of the sabbatical rest."
+    },
+    {
+      "slot": 43,
+      "before": "a sabbatical year: \"",
+      "after": "a sabbatical year:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 155,
+      "before": "): \"",
+      "after": "):",
+      "reason": "Remove inherited unmatched quotation mark before an already italicized citation; classical manuscript unchanged."
+    },
+    {
+      "slot": 157,
+      "before": "inconsistent with it: \"",
+      "after": "inconsistent with it:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 168,
+      "before": "year of jubilee: \"",
+      "after": "year of jubilee:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 181,
+      "before": "value of the land be. \"",
+      "after": "value of the land be.",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 189,
+      "before": "by this rule, \"",
+      "after": "by this rule,",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 334,
+      "before": "Poverty and financial hardship are great hardships",
+      "after": "Poverty and financial decline are great burdens",
+      "reason": "Avoid introduced tautology and retain the distinction between poverty and decline."
+    },
+    {
+      "slot": 348,
+      "before": "that they may live with thee,",
+      "after": "that they may live with you,",
+      "reason": "Modernize remaining archaic pronoun consistently with the surrounding passage."
+    },
+    {
+      "slot": 515,
+      "before": "by his own voluntary act",
+      "after": "by his own act and deed",
+      "reason": "Preserve the legal wording without implying an unqualified voluntary choice under poverty."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 155,
+      "note": "Unmatched opening quote in classic; removed from modern only as punctuation normalization, historical reading unresolved."
+    },
+    {
+      "slot": 128,
+      "note": "The author favors the forty-ninth year as the jubilee and calls the seventh the fiftieth; retain the argument, even where wording appears unusual."
+    },
+    {
+      "slot": 485,
+      "note": "Historical racial terminology is rendered as Black people in the existing modern draft; the author's remarks on slavery and Christianity are retained, not endorsed."
+    },
+    {
+      "slot": 122,
+      "note": "The visible 'v. 8' is followed by 'etc.' and the existing destination spans verses 8–22; retain."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-7",
+        "destination": "Lev.25.1-Lev.25.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 18-22",
+        "destination": "Lev.25.18-Lev.25.22"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 8-17",
+        "destination": "Lev.25.8-Lev.25.17"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 23-28",
+        "destination": "Lev.25.23-Lev.25.28"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 29-34",
+        "destination": "Lev.25.29-Lev.25.34"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 35-38",
+        "destination": "Lev.25.35-Lev.25.38"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 39-46",
+        "destination": "Lev.25.39-Lev.25.46"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 47-55",
+        "destination": "Lev.25.47-Lev.25.55"
+      },
+      {
+        "slot": 45,
+        "label": "v. 4",
+        "destination": "Lev.25.4"
+      },
+      {
+        "slot": 47,
+        "label": "v. 5-7",
+        "destination": "Lev.25.5-Lev.25.7"
+      },
+      {
+        "slot": 49,
+        "label": "Deut. xv. 1, 2",
+        "destination": "Deut.15.1-Deut.15.2"
+      },
+      {
+        "slot": 51,
+        "label": "Deut. xxxi. 10, 11",
+        "destination": "Deut.31.10-Deut.31.11"
+      },
+      {
+        "slot": 55,
+        "label": "Matt. iv. 4",
+        "destination": "Matt.4.4"
+      },
+      {
+        "slot": 58,
+        "label": "Gen. v. 29",
+        "destination": "Gen.5.29"
+      },
+      {
+        "slot": 61,
+        "label": "Acts ii. 44",
+        "destination": "Acts.2.44"
+      },
+      {
+        "slot": 122,
+        "label": "v. 8",
+        "destination": "Lev.25.8-Lev.25.22"
+      },
+      {
+        "slot": 127,
+        "label": "v. 8",
+        "destination": "Lev.25.8"
+      },
+      {
+        "slot": 130,
+        "label": "v. 5",
+        "destination": "Lev.25.5"
+      },
+      {
+        "slot": 136,
+        "label": "1 Cor. xiv. 8",
+        "destination": "1Cor.14.8"
+      },
+      {
+        "slot": 139,
+        "label": "Ps. xi. 8",
+        "destination": "Ps.11.8"
+      },
+      {
+        "slot": 141,
+        "label": "Rom. v. 1, 2",
+        "destination": "Rom.5.1-Rom.5.2"
+      },
+      {
+        "slot": 144,
+        "label": "Isa. lxi. 2",
+        "destination": "Isa.61.2"
+      },
+      {
+        "slot": 147,
+        "label": "v. 11, 12",
+        "destination": "Lev.25.11-Lev.25.12"
+      },
+      {
+        "slot": 149,
+        "label": "Deut. xv. 2, 3",
+        "destination": "Deut.15.2-Deut.15.3"
+      },
+      {
+        "slot": 152,
+        "label": "v. 10",
+        "destination": "Lev.25.10"
+      },
+      {
+        "slot": 154,
+        "label": "13",
+        "destination": "Lev.25.13"
+      },
+      {
+        "slot": 164,
+        "label": "Isa. v. 8",
+        "destination": "Isa.5.8"
+      },
+      {
+        "slot": 170,
+        "label": "v. 10",
+        "destination": "Lev.25.10"
+      },
+      {
+        "slot": 176,
+        "label": "v. 14-17",
+        "destination": "Lev.25.14-Lev.25.17"
+      },
+      {
+        "slot": 180,
+        "label": "v. 15",
+        "destination": "Lev.25.15"
+      },
+      {
+        "slot": 198,
+        "label": "1 Thess. iv. 6",
+        "destination": "1Thess.4.6"
+      },
+      {
+        "slot": 200,
+        "label": "ch. v. 15",
+        "destination": "Neh.5.15"
+      },
+      {
+        "slot": 205,
+        "label": "v. 18",
+        "destination": "Lev.25.18"
+      },
+      {
+        "slot": 207,
+        "label": "v. 19",
+        "destination": "Lev.25.19"
+      },
+      {
+        "slot": 212,
+        "label": "v. 21",
+        "destination": "Lev.25.21"
+      },
+      {
+        "slot": 217,
+        "label": "Ps. cxxxi. 15",
+        "destination": "Ps.131.15"
+      },
+      {
+        "slot": 281,
+        "label": "v. 23",
+        "destination": "Lev.25.23"
+      },
+      {
+        "slot": 285,
+        "label": "1 Kings xxi. 3",
+        "destination": "1Kgs.21.3"
+      },
+      {
+        "slot": 287,
+        "label": "v. 24",
+        "destination": "Lev.25.24"
+      },
+      {
+        "slot": 289,
+        "label": "26",
+        "destination": "Lev.25.26"
+      },
+      {
+        "slot": 291,
+        "label": "27",
+        "destination": "Lev.25.27"
+      },
+      {
+        "slot": 293,
+        "label": "v. 25",
+        "destination": "Lev.25.25"
+      },
+      {
+        "slot": 299,
+        "label": "Num. v. 8",
+        "destination": "Num.5.8"
+      },
+      {
+        "slot": 301,
+        "label": "Ruth iii. 9",
+        "destination": "Ruth.3.9"
+      },
+      {
+        "slot": 305,
+        "label": "Ruth iv. 6, 7",
+        "destination": "Ruth.4.6-Ruth.4.7"
+      },
+      {
+        "slot": 308,
+        "label": "Job xix. 25",
+        "destination": "Job.19.25"
+      },
+      {
+        "slot": 311,
+        "label": "v. 28",
+        "destination": "Lev.25.28"
+      },
+      {
+        "slot": 313,
+        "label": "v. 29, 30",
+        "destination": "Lev.25.29-Lev.25.30"
+      },
+      {
+        "slot": 315,
+        "label": "v. 32, 33",
+        "destination": "Lev.25.32-Lev.25.33"
+      },
+      {
+        "slot": 317,
+        "label": "Num. xxxv. 4, 5",
+        "destination": "Num.35.4-Num.35.5"
+      },
+      {
+        "slot": 319,
+        "label": "v. 34",
+        "destination": "Lev.25.34"
+      },
+      {
+        "slot": 322,
+        "label": "Gen. xlvii. 22",
+        "destination": "Gen.47.22"
+      },
+      {
+        "slot": 326,
+        "label": "v. 35",
+        "destination": "Lev.25.35"
+      },
+      {
+        "slot": 333,
+        "label": "Mal. ii. 10",
+        "destination": "Mal.2.10"
+      },
+      {
+        "slot": 344,
+        "label": "v. 36, 37",
+        "destination": "Lev.25.36-Lev.25.37"
+      },
+      {
+        "slot": 351,
+        "label": "v. 38",
+        "destination": "Lev.25.38"
+      },
+      {
+        "slot": 434,
+        "label": "Exod. xxi. 2",
+        "destination": "Exod.21.2"
+      },
+      {
+        "slot": 438,
+        "label": "v. 39",
+        "destination": "Lev.25.39"
+      },
+      {
+        "slot": 442,
+        "label": "v. 42",
+        "destination": "Lev.25.42"
+      },
+      {
+        "slot": 447,
+        "label": "v. 42",
+        "destination": "Lev.25.42"
+      },
+      {
+        "slot": 449,
+        "label": "1 Cor. vii. 23",
+        "destination": "1Cor.7.23"
+      },
+      {
+        "slot": 456,
+        "label": "Rom. vi. 12",
+        "destination": "Rom.6.12"
+      },
+      {
+        "slot": 458,
+        "label": "22",
+        "destination": "Rom.6.22"
+      },
+      {
+        "slot": 460,
+        "label": "v. 43",
+        "destination": "Lev.25.43"
+      },
+      {
+        "slot": 463,
+        "label": "Col. iv. 1",
+        "destination": "Col.4.1"
+      },
+      {
+        "slot": 465,
+        "label": "Job xxxi. 13, 14",
+        "destination": "Job.31.13-Job.31.14"
+      },
+      {
+        "slot": 472,
+        "label": "v. 41",
+        "destination": "Lev.25.41"
+      },
+      {
+        "slot": 475,
+        "label": "John vii. 32",
+        "destination": "John.7.32"
+      },
+      {
+        "slot": 478,
+        "label": "Ps. lxxxix. 15",
+        "destination": "Ps.89.15"
+      },
+      {
+        "slot": 481,
+        "label": "v. 44",
+        "destination": "Lev.25.44"
+      },
+      {
+        "slot": 483,
+        "label": "46",
+        "destination": "Lev.25.46"
+      },
+      {
+        "slot": 487,
+        "label": "Gen. xxvii. 29",
+        "destination": "Gen.27.29"
+      },
+      {
+        "slot": 492,
+        "label": "Ps. ii. 8",
+        "destination": "Ps.2.8"
+      },
+      {
+        "slot": 494,
+        "label": "Isa. lxi. 5",
+        "destination": "Isa.61.5"
+      },
+      {
+        "slot": 498,
+        "label": "Rev. ii. 26, 27",
+        "destination": "Rev.2.26-Rev.2.27"
+      },
+      {
+        "slot": 501,
+        "label": "Ps. xlix. 14",
+        "destination": "Ps.49.14"
+      },
+      {
+        "slot": 503,
+        "label": "Gal. iv. 25",
+        "destination": "Gal.4.25"
+      },
+      {
+        "slot": 510,
+        "label": "v. 53",
+        "destination": "Lev.25.53"
+      },
+      {
+        "slot": 514,
+        "label": "v. 54",
+        "destination": "Lev.25.54"
+      },
+      {
+        "slot": 516,
+        "label": "v. 48, 49",
+        "destination": "Lev.25.48-Lev.25.49"
+      },
+      {
+        "slot": 518,
+        "label": "Neh. v. 8",
+        "destination": "Neh.5.8"
+      },
+      {
+        "slot": 520,
+        "label": "v. 50-52",
+        "destination": "Lev.25.50-Lev.25.52"
+      },
+      {
+        "slot": 522,
+        "label": "v. 15, 16",
+        "destination": "Lev.25.15-Lev.25.16"
+      },
+      {
+        "slot": 524,
+        "label": "v. 48",
+        "destination": "Lev.25.48"
+      }
+    ],
+    "open_source_references": [
+      {
+        "chapter": "Lev.25",
+        "slot": 130,
+        "label": "v. 5",
+        "source_destination": "Lev.25.5",
+        "proposed_label": "v. 9",
+        "proposed_destination": "Lev.25.9",
+        "status": "proposed; not applied; historical witness required"
+      },
+      {
+        "chapter": "Lev.25",
+        "slot": 139,
+        "label": "Ps. xi. 8",
+        "source_destination": "Ps.11.8",
+        "proposed_label": "Ps. 51:8",
+        "proposed_destination": "Ps.51.8",
+        "status": "proposed; not applied; historical witness required"
+      },
+      {
+        "chapter": "Lev.25",
+        "slot": 217,
+        "label": "Ps. cxxxi. 15",
+        "source_destination": "Ps.131.15",
+        "proposed_label": "Ps. 132:15",
+        "proposed_destination": "Ps.132.15",
+        "status": "proposed; not applied; historical witness required"
+      },
+      {
+        "chapter": "Lev.25",
+        "slot": 475,
+        "label": "John vii. 32",
+        "source_destination": "John.7.32",
+        "proposed_label": "John 8:32",
+        "proposed_destination": "John.8.32",
+        "status": "proposed; not applied; historical witness required"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 172,
+        "reference": "John.8.36"
+      },
+      {
+        "slot": 184,
+        "reference": "1Cor.7.29-1Cor.7.31"
+      },
+      {
+        "slot": 166,
+        "reference": "Luke.10.42"
+      },
+      {
+        "slot": 309,
+        "reference": "Gal.6.1"
+      },
+      {
+        "slot": 335,
+        "reference": "Matt.26.11"
+      },
+      {
+        "slot": 530,
+        "reference": "Rom.11.26"
+      },
+      {
+        "slot": 532,
+        "reference": "Matt.1.21"
+      },
+      {
+        "slot": 534,
+        "reference": "Luke.2.38"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

@@ -211,10 +211,23 @@
       "preview_blob": "d10c86ea4d1796124f2b177ad0c89fcdd820333d",
       "audit_receipt": "editions/en/modern/progress/audit-Lev.24-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Lev.25",
+      "pinned_operational_words": 6917,
+      "slots": 534,
+      "references": 84,
+      "modern_corrections": 11,
+      "classic_corrections": 0,
+      "source_blob": "898893d1e3cb10be842940beae20ef009109f012",
+      "target_blob": "bcc978e36c7321d5f4f185a94fdd22327f13cbe3",
+      "preview_blob": "571dd26aca429fc9cb22f3551a1d17a3d64101ff",
+      "audit_receipt": "editions/en/modern/progress/audit-Lev.25-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "next": {
-    "chapter": "Lev.25",
+    "chapter": "Lev.26",
     "slot": 1
   },
   "publication": false,
