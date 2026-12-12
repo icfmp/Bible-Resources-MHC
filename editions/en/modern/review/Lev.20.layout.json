@@ -1,0 +1,113 @@
+{
+  "chapter": "Lev.20",
+  "headings": [
+    {
+      "slot": 61,
+      "level": 3,
+      "title": "The repetition of the law"
+    },
+    {
+      "slot": 71,
+      "level": 3,
+      "title": "Offenses punishable by death"
+    },
+    {
+      "slot": 72,
+      "level": 3,
+      "title": "Child sacrifice to Moloch"
+    },
+    {
+      "slot": 100,
+      "level": 3,
+      "title": "Cursing parents"
+    },
+    {
+      "slot": 109,
+      "level": 3,
+      "title": "Consulting familiar spirits"
+    },
+    {
+      "slot": 117,
+      "level": 3,
+      "title": "The call to holiness"
+    },
+    {
+      "slot": 120,
+      "level": 3,
+      "title": "The duties required"
+    },
+    {
+      "slot": 131,
+      "level": 3,
+      "title": "The reasons for these duties"
+    },
+    {
+      "slot": 183,
+      "level": 3,
+      "title": "Offenses against the seventh commandment"
+    },
+    {
+      "slot": 184,
+      "level": 3,
+      "title": "Adultery"
+    },
+    {
+      "slot": 197,
+      "level": 3,
+      "title": "Incestuous relationships"
+    },
+    {
+      "slot": 223,
+      "level": 3,
+      "title": "Other prohibited sexual practices"
+    },
+    {
+      "slot": 262,
+      "level": 3,
+      "title": "The law concerning familiar spirits"
+    },
+    {
+      "slot": 266,
+      "level": 3,
+      "title": "Israel's dignity"
+    },
+    {
+      "slot": 280,
+      "level": 3,
+      "title": "Israel's duty"
+    },
+    {
+      "slot": 294,
+      "level": 3,
+      "title": "Israel's danger"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 1,
+      "note": "Repeated list numbering normalized in the derived manuscript."
+    },
+    {
+      "slot": 223,
+      "note": "Author's statement about law in his own day is historical; retained, not updated to contemporary law."
+    },
+    {
+      "slot": 223,
+      "note": "The reference to 'our law' concerns the author's historical legal context, not contemporary law; retained without endorsement."
+    },
+    {
+      "slot": 18,
+      "note": "Duplicate comma in classic reference label retained; modern display corrected."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repair; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 88,
+      "before": "Rom.2.23",
+      "after": "Rom.2.23-Rom.2.24",
+      "reason": "Printed citation explicitly includes verses 23 and 24; both concern the subject. No label or classic wording changed."
+    }
+  ],
+  "open_source_references": []
+}

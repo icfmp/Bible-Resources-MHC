@@ -1,0 +1,504 @@
+{
+  "schema": 1,
+  "cohort": "recovery-010",
+  "chapter": "Lev.20",
+  "scope": "Entire Leviticus 20",
+  "reviewed_slot_range": [
+    1,
+    307
+  ],
+  "pinned_operational_words": 3826,
+  "previous_source_blob": "23bcfc359f033c3087d3652aee9e224560b971bc",
+  "source_blob": "effc7dea8a5dc7bdc03a52bdd742171fba3ae110",
+  "previous_modern_blob": "d53830398669e229439cd0c9c74b3233a6846972",
+  "modern_blob": "08c7c36b70bdca80506ae8977b0c0d0a7f14d3e4",
+  "preview_blob": "85aa5c550660eabd1149b9bf1a3a6c368fff6c1e",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 18,
+      "before": "16,",
+      "after": "16",
+      "reason": "Remove duplicate separator in modern citation only; classic remains unchanged."
+    },
+    {
+      "slot": 44,
+      "before": "go after him in spiritual prostitution",
+      "after": "prostitute themselves after him",
+      "reason": "Preserve the biblical metaphor without the added interpretive adjective."
+    },
+    {
+      "slot": 46,
+      "before": "go after them in spiritual prostitution",
+      "after": "prostitute themselves after them",
+      "reason": "Preserve the biblical metaphor without an added interpretation."
+    },
+    {
+      "slot": 74,
+      "before": "murderer: \"",
+      "after": "murderer:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 78,
+      "before": "hands: \"",
+      "after": "hands:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 91,
+      "before": "unpunished: \"",
+      "after": "unpunished:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 98,
+      "before": "go after those in spiritual prostitution",
+      "after": "prostitute themselves after those",
+      "reason": "Preserve the author's metaphor."
+    },
+    {
+      "slot": 113,
+      "before": "turn away from him in spiritual prostitution",
+      "after": "prostitute themselves by turning away from him",
+      "reason": "Preserve the metaphor and direction."
+    },
+    {
+      "slot": 120,
+      "before": "holy: \"",
+      "after": "holy:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 124,
+      "before": "God: \"",
+      "after": "God:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 217,
+      "before": "marriage: \"",
+      "after": "marriage:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 220,
+      "before": "said, \"",
+      "after": "said,",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 280,
+      "before": "1. \"",
+      "after": "1. ",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 284,
+      "before": "2. \"",
+      "after": "2. ",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 287,
+      "before": "You shall \"",
+      "after": "You shall ",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 290,
+      "before": "4. \"",
+      "after": "4. ",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 300,
+      "before": "sins: \"",
+      "after": "sins:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 73,
+      "before": "v. 2, 3",
+      "after": "vv. 2, 3",
+      "reason": "Use plural reference abbreviation."
+    }
+  ],
+  "source_repairs": [
+    {
+      "receipt": "sources/cleaned/editorial/LEV_020_REFERENCE_001.json",
+      "slot": 88
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 1,
+      "note": "Repeated list numbering normalized in the derived manuscript."
+    },
+    {
+      "slot": 223,
+      "note": "Author's statement about law in his own day is historical; retained, not updated to contemporary law."
+    },
+    {
+      "slot": 223,
+      "note": "The reference to 'our law' concerns the author's historical legal context, not contemporary law; retained without endorsement."
+    },
+    {
+      "slot": 18,
+      "note": "Duplicate comma in classic reference label retained; modern display corrected."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Lev.20.1-Lev.20.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6",
+        "destination": "Lev.20.6"
+      },
+      {
+        "slot": 6,
+        "label": "27",
+        "destination": "Lev.20.27"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 9",
+        "destination": "Lev.20.9"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 10",
+        "destination": "Lev.20.10"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 11, 12, 14, 17, 19-21",
+        "destination": "Lev.20.11-Lev.20.12 Lev.20.14 Lev.20.17 Lev.20.19-Lev.20.21"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 13",
+        "destination": "Lev.20.13"
+      },
+      {
+        "slot": 16,
+        "label": "15",
+        "destination": "Lev.20.15"
+      },
+      {
+        "slot": 18,
+        "label": "16,",
+        "destination": "Lev.20.16"
+      },
+      {
+        "slot": 20,
+        "label": "18",
+        "destination": "Lev.20.18"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 7, 8",
+        "destination": "Lev.20.7-Lev.20.8"
+      },
+      {
+        "slot": 24,
+        "label": "22-26",
+        "destination": "Lev.20.22-Lev.20.26"
+      },
+      {
+        "slot": 62,
+        "label": "v. 2",
+        "destination": "Lev.20.2"
+      },
+      {
+        "slot": 69,
+        "label": "Phil. iii. 1",
+        "destination": "Phil.3.1"
+      },
+      {
+        "slot": 73,
+        "label": "v. 2, 3",
+        "destination": "Lev.20.2-Lev.20.3"
+      },
+      {
+        "slot": 77,
+        "label": "v. 2",
+        "destination": "Lev.20.2"
+      },
+      {
+        "slot": 80,
+        "label": "v. 3",
+        "destination": "Lev.20.3"
+      },
+      {
+        "slot": 88,
+        "label": "Rom. ii. 23, 24",
+        "destination": "Rom.2.23-Rom.2.24"
+      },
+      {
+        "slot": 90,
+        "label": "v. 4, 5",
+        "destination": "Lev.20.4-Lev.20.5"
+      },
+      {
+        "slot": 94,
+        "label": "Jer. v. 1",
+        "destination": "Jer.5.1"
+      },
+      {
+        "slot": 101,
+        "label": "v. 9",
+        "destination": "Lev.20.9"
+      },
+      {
+        "slot": 103,
+        "label": "Prov. xxx. 17",
+        "destination": "Prov.30.17"
+      },
+      {
+        "slot": 107,
+        "label": "Matt. xv. 4",
+        "destination": "Matt.15.4"
+      },
+      {
+        "slot": 111,
+        "label": "v. 6",
+        "destination": "Lev.20.6"
+      },
+      {
+        "slot": 118,
+        "label": "v. 7, 8",
+        "destination": "Lev.20.7-Lev.20.8"
+      },
+      {
+        "slot": 136,
+        "label": "2 Cor. v. 5",
+        "destination": "2Cor.5.5"
+      },
+      {
+        "slot": 186,
+        "label": "v. 10",
+        "destination": "Lev.20.10"
+      },
+      {
+        "slot": 191,
+        "label": "Job xxxi. 11",
+        "destination": "Job.31.11"
+      },
+      {
+        "slot": 193,
+        "label": "Prov. ii. 17",
+        "destination": "Prov.2.17"
+      },
+      {
+        "slot": 195,
+        "label": "John viii. 3-11",
+        "destination": "John.8.3-John.8.11"
+      },
+      {
+        "slot": 199,
+        "label": "v. 11",
+        "destination": "Lev.20.11"
+      },
+      {
+        "slot": 201,
+        "label": "Gen. xxxv. 22",
+        "destination": "Gen.35.22"
+      },
+      {
+        "slot": 204,
+        "label": "1 Cor. v. 1",
+        "destination": "1Cor.5.1"
+      },
+      {
+        "slot": 206,
+        "label": "5",
+        "destination": "1Cor.5.5"
+      },
+      {
+        "slot": 208,
+        "label": "v. 12",
+        "destination": "Lev.20.12"
+      },
+      {
+        "slot": 210,
+        "label": "14",
+        "destination": "Lev.20.14"
+      },
+      {
+        "slot": 212,
+        "label": "17",
+        "destination": "Lev.20.17"
+      },
+      {
+        "slot": 214,
+        "label": "v. 19-21",
+        "destination": "Lev.20.19-Lev.20.21"
+      },
+      {
+        "slot": 219,
+        "label": "Hos. iv. 10",
+        "destination": "Hos.4.10"
+      },
+      {
+        "slot": 224,
+        "label": "v. 13",
+        "destination": "Lev.20.13"
+      },
+      {
+        "slot": 226,
+        "label": "15",
+        "destination": "Lev.20.15"
+      },
+      {
+        "slot": 228,
+        "label": "16",
+        "destination": "Lev.20.16"
+      },
+      {
+        "slot": 231,
+        "label": "v. 18",
+        "destination": "Lev.20.18"
+      },
+      {
+        "slot": 263,
+        "label": "v. 27",
+        "destination": "Lev.20.27"
+      },
+      {
+        "slot": 268,
+        "label": "v. 24",
+        "destination": "Lev.20.24"
+      },
+      {
+        "slot": 270,
+        "label": "v. 26",
+        "destination": "Lev.20.26"
+      },
+      {
+        "slot": 274,
+        "label": "v. 26",
+        "destination": "Lev.20.26"
+      },
+      {
+        "slot": 276,
+        "label": "v. 24",
+        "destination": "Lev.20.24"
+      },
+      {
+        "slot": 278,
+        "label": "v. 26",
+        "destination": "Lev.20.26"
+      },
+      {
+        "slot": 283,
+        "label": "v. 22",
+        "destination": "Lev.20.22"
+      },
+      {
+        "slot": 286,
+        "label": "v. 23",
+        "destination": "Lev.20.23"
+      },
+      {
+        "slot": 289,
+        "label": "v. 25",
+        "destination": "Lev.20.25"
+      },
+      {
+        "slot": 292,
+        "label": "v. 25",
+        "destination": "Lev.20.25"
+      },
+      {
+        "slot": 295,
+        "label": "v. 24",
+        "destination": "Lev.20.24"
+      },
+      {
+        "slot": 302,
+        "label": "v. 23",
+        "destination": "Lev.20.23"
+      },
+      {
+        "slot": 304,
+        "label": "v. 22",
+        "destination": "Lev.20.22"
+      },
+      {
+        "slot": 306,
+        "label": "ch. xviii. 28",
+        "destination": "Lev.18.28"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 64,
+        "reference": "Heb.2.1"
+      },
+      {
+        "slot": 66,
+        "reference": "Job.33.14"
+      },
+      {
+        "slot": 74,
+        "reference": "Mic.6.7; 2Cor.4.4; Eph.2.2"
+      },
+      {
+        "slot": 85,
+        "reference": "2Cor.6.16"
+      },
+      {
+        "slot": 112,
+        "reference": "Rev.2.24"
+      },
+      {
+        "slot": 127,
+        "reference": "Matt.12.33"
+      },
+      {
+        "slot": 135,
+        "reference": "2Cor.6.1"
+      },
+      {
+        "slot": 140,
+        "reference": "Phil.2.12-Phil.2.13"
+      },
+      {
+        "slot": 233,
+        "reference": "1Thess.4.4"
+      },
+      {
+        "slot": 234,
+        "reference": "1Pet.3.7"
+      },
+      {
+        "slot": 264,
+        "reference": "Acts.7.38; Isa.28.15"
+      },
+      {
+        "slot": 307,
+        "reference": "Rom.11.21; Matt.21.43"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "source_text_unchanged": true,
+    "refs": true,
+    "only_expected_destinations_changed": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
