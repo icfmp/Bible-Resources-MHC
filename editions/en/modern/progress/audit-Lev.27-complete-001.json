@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "cohort": "recovery-010",
+  "chapter": "Lev.27",
+  "scope": "Entire Leviticus 27",
+  "reviewed_slot_range": [
+    1,
+    382
+  ],
+  "pinned_operational_words": 4047,
+  "source_blob": "74299d2de5d22ec08754f348237e7c2cb10b5823",
+  "previous_modern_blob": "1784b8418fd64fda64f510072a31d3e00813b977",
+  "modern_blob": "c29ff090c397b0e3d6daf275635c6ce3b147d4dd",
+  "preview_blob": "99775350e37e2e3a7fbb1eed2a2e1d5cd56be30e",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 106,
+      "before": "which gave rise to (as Bishop Patrick quotes it here) this saying among them",
+      "after": "which gave rise to this saying among them (as Bishop Patrick quotes it here)",
+      "reason": "Restore natural syntax without changing attribution."
+    },
+    {
+      "slot": 194,
+      "before": "the proceeds of its sale was",
+      "after": "the proceeds of its sale were",
+      "reason": "Correct agreement."
+    },
+    {
+      "slot": 201,
+      "before": "for the fickle and capricious man, and whose second thoughts",
+      "after": "for the fickle and capricious man whose second thoughts",
+      "reason": "Remove broken coordination."
+    },
+    {
+      "slot": 354,
+      "before": "peculiar to the Jewish order",
+      "after": "peculiar to the Jewish religious system",
+      "reason": "Clarify the historical sense of economy."
+    },
+    {
+      "slot": 357,
+      "before": "the gospel is preached as well as to them,",
+      "after": "the gospel is preached just as it was to them,",
+      "reason": "Restore inverted sentence as idiomatic English while preserving emphasis."
+    },
+    {
+      "slot": 379,
+      "before": "have our hearts more open to making freewill offerings",
+      "after": "have our hearts enlarged all the more in making freewill offerings",
+      "reason": "Preserve the author's emphasis on an enlarged heart rather than mere receptivity."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 133,
+      "note": "Classic 'way what they will stand to' is interpreted as 'say what they will stand by' in existing modern draft; historical collation required."
+    },
+    {
+      "slot": 379,
+      "note": "Classic 'hearts more enlarge' appears to be a transcription error for 'enlarged'; modern wording records this interpretation without modifying the classic."
+    },
+    {
+      "slot": 119,
+      "note": "Luke 21:4 is an indirect illustration of the principle more explicitly expressed in 2 Corinthians 8:12; retain the author's printed reference."
+    },
+    {
+      "slot": 8,
+      "note": "The introduction's reference begins with v. 15 although the house valuation begins at v. 14. Retain the printed range pending documentary evidence."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "last verse of the foregoing chapter",
+        "destination": "Lev.26.46"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 2-8",
+        "destination": "Lev.27.2-Lev.27.8"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 9-13",
+        "destination": "Lev.27.9-Lev.27.13"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 15-25",
+        "destination": "Lev.27.15-Lev.27.25"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 26, 27",
+        "destination": "Lev.27.26-Lev.27.27"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 28, 29",
+        "destination": "Lev.27.28-Lev.27.29"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 30",
+        "destination": "Lev.27.30-Lev.27.34"
+      },
+      {
+        "slot": 80,
+        "label": "Isa. xxxii. 8",
+        "destination": "Isa.32.8"
+      },
+      {
+        "slot": 83,
+        "label": "v. 2",
+        "destination": "Lev.27.2"
+      },
+      {
+        "slot": 90,
+        "label": "2 Chron. vi. 8",
+        "destination": "2Chr.6.8"
+      },
+      {
+        "slot": 92,
+        "label": "2 Kings xii. 14",
+        "destination": "2Kgs.12.14"
+      },
+      {
+        "slot": 96,
+        "label": "v. 3, 4",
+        "destination": "Lev.27.3-Lev.27.4"
+      },
+      {
+        "slot": 99,
+        "label": "Gal. iii. 28",
+        "destination": "Gal.3.28"
+      },
+      {
+        "slot": 101,
+        "label": "v. 5",
+        "destination": "Lev.27.5"
+      },
+      {
+        "slot": 103,
+        "label": "v. 6",
+        "destination": "Lev.27.6"
+      },
+      {
+        "slot": 105,
+        "label": "v. 7",
+        "destination": "Lev.27.7"
+      },
+      {
+        "slot": 110,
+        "label": "Tit. ii. 3",
+        "destination": "Titus.2.3"
+      },
+      {
+        "slot": 112,
+        "label": "v. 8",
+        "destination": "Lev.27.8"
+      },
+      {
+        "slot": 115,
+        "label": "Eccl. v. 4",
+        "destination": "Eccl.5.4"
+      },
+      {
+        "slot": 119,
+        "label": "Luke xxi. 4",
+        "destination": "Luke.21.4"
+      },
+      {
+        "slot": 123,
+        "label": "v. 9, 10",
+        "destination": "Lev.27.9-Lev.27.10"
+      },
+      {
+        "slot": 126,
+        "label": "Prov. xx. 25",
+        "destination": "Prov.20.25"
+      },
+      {
+        "slot": 128,
+        "label": "2 Cor. ix. 7",
+        "destination": "2Cor.9.7"
+      },
+      {
+        "slot": 132,
+        "label": "v. 11-13",
+        "destination": "Lev.27.11-Lev.27.13"
+      },
+      {
+        "slot": 193,
+        "label": "v. 14",
+        "destination": "Lev.27.14"
+      },
+      {
+        "slot": 196,
+        "label": "1 Kings xv. 15",
+        "destination": "1Kgs.15.15"
+      },
+      {
+        "slot": 198,
+        "label": "v. 15",
+        "destination": "Lev.27.15"
+      },
+      {
+        "slot": 200,
+        "label": "v. 8",
+        "destination": "Lev.27.8"
+      },
+      {
+        "slot": 206,
+        "label": "v. 16",
+        "destination": "Lev.27.16"
+      },
+      {
+        "slot": 212,
+        "label": "Ezek. xlv. 11",
+        "destination": "Ezek.45.11"
+      },
+      {
+        "slot": 216,
+        "label": "Exod. xvi. 36",
+        "destination": "Exod.16.36"
+      },
+      {
+        "slot": 218,
+        "label": "v. 16",
+        "destination": "Lev.27.16"
+      },
+      {
+        "slot": 220,
+        "label": "v. 17",
+        "destination": "Lev.27.17"
+      },
+      {
+        "slot": 222,
+        "label": "v. 18",
+        "destination": "Lev.27.18"
+      },
+      {
+        "slot": 224,
+        "label": "v. 19",
+        "destination": "Lev.27.19"
+      },
+      {
+        "slot": 226,
+        "label": "v. 20, 21",
+        "destination": "Lev.27.20-Lev.27.21"
+      },
+      {
+        "slot": 229,
+        "label": "v. 22",
+        "destination": "Lev.27.22"
+      },
+      {
+        "slot": 231,
+        "label": "24",
+        "destination": "Lev.27.24"
+      },
+      {
+        "slot": 234,
+        "label": "1 Cor. xvi. 2",
+        "destination": "1Cor.16.2"
+      },
+      {
+        "slot": 237,
+        "label": "Mark vii. 11",
+        "destination": "Mark.7.11"
+      },
+      {
+        "slot": 241,
+        "label": "v. 25",
+        "destination": "Lev.27.25"
+      },
+      {
+        "slot": 243,
+        "label": "Exod. xxx. 13",
+        "destination": "Exod.30.13"
+      },
+      {
+        "slot": 245,
+        "label": "Ezek. xlv. 12",
+        "destination": "Ezek.45.12"
+      },
+      {
+        "slot": 312,
+        "label": "v. 26",
+        "destination": "Lev.27.26"
+      },
+      {
+        "slot": 314,
+        "label": "v. 27",
+        "destination": "Lev.27.27"
+      },
+      {
+        "slot": 316,
+        "label": "v. 11, 12",
+        "destination": "Lev.27.11-Lev.27.12"
+      },
+      {
+        "slot": 319,
+        "label": "v. 28",
+        "destination": "Lev.27.28"
+      },
+      {
+        "slot": 321,
+        "label": "v. 29",
+        "destination": "Lev.27.29"
+      },
+      {
+        "slot": 323,
+        "label": "Josh. vi. 17",
+        "destination": "Josh.6.17"
+      },
+      {
+        "slot": 325,
+        "label": "Judg. xxi. 9, 10",
+        "destination": "Judg.21.9-Judg.21.10"
+      },
+      {
+        "slot": 328,
+        "label": "Gen. xiv. 20",
+        "destination": "Gen.14.20"
+      },
+      {
+        "slot": 330,
+        "label": "Gen. xxviii. 22",
+        "destination": "Gen.28.22"
+      },
+      {
+        "slot": 332,
+        "label": "v. 30",
+        "destination": "Lev.27.30"
+      },
+      {
+        "slot": 334,
+        "label": "32",
+        "destination": "Lev.27.32"
+      },
+      {
+        "slot": 338,
+        "label": "Prov. iii. 9",
+        "destination": "Prov.3.9"
+      },
+      {
+        "slot": 342,
+        "label": "Gal. vi. 6",
+        "destination": "Gal.6.6"
+      },
+      {
+        "slot": 344,
+        "label": "1 Cor. ix. 11",
+        "destination": "1Cor.9.11"
+      },
+      {
+        "slot": 346,
+        "label": "v. 33",
+        "destination": "Lev.27.33"
+      },
+      {
+        "slot": 348,
+        "label": "v. 31",
+        "destination": "Lev.27.31"
+      },
+      {
+        "slot": 351,
+        "label": "last verse",
+        "destination": "Lev.27.34"
+      },
+      {
+        "slot": 358,
+        "label": "Heb. iv. 2",
+        "destination": "Heb.4.2"
+      },
+      {
+        "slot": 361,
+        "label": "Heb. xii. 18",
+        "destination": "Heb.12.18"
+      },
+      {
+        "slot": 366,
+        "label": "Rom. x. 4",
+        "destination": "Rom.10.4"
+      },
+      {
+        "slot": 372,
+        "label": "Heb. ix. 10",
+        "destination": "Heb.9.10"
+      },
+      {
+        "slot": 376,
+        "label": "Acts xv. 10",
+        "destination": "Acts.15.10"
+      }
+    ],
+    "open_source_references": [
+      {
+        "chapter": "Lev.27",
+        "slot": 92,
+        "label": "2 Kings xii. 14",
+        "source_destination": "2Kgs.12.14",
+        "proposed_label": "2 Kings 12:4",
+        "proposed_destination": "2Kgs.12.4",
+        "status": "proposed; not applied; historical witness required"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 239,
+        "reference": "Isa.61.8"
+      },
+      {
+        "slot": 201,
+        "reference": "Josh.24.15; Col.4.15"
+      },
+      {
+        "slot": 368,
+        "reference": "1Cor.2.2"
+      },
+      {
+        "slot": 378,
+        "reference": "John.4.23"
+      },
+      {
+        "slot": 380,
+        "reference": "Heb.10.19-Heb.10.22"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

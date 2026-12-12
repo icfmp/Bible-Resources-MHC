@@ -1,0 +1,96 @@
+{
+  "chapter": "Lev.27",
+  "headings": [
+    {
+      "slot": 77,
+      "level": 3,
+      "title": "The purpose of special vows"
+    },
+    {
+      "slot": 82,
+      "level": 3,
+      "title": "Persons vowed to God"
+    },
+    {
+      "slot": 121,
+      "level": 3,
+      "title": "Animals vowed to God"
+    },
+    {
+      "slot": 189,
+      "level": 3,
+      "title": "Property dedicated to God"
+    },
+    {
+      "slot": 190,
+      "level": 3,
+      "title": "The dedication of houses"
+    },
+    {
+      "slot": 202,
+      "level": 3,
+      "title": "The dedication of land"
+    },
+    {
+      "slot": 203,
+      "level": 3,
+      "title": "Inherited land"
+    },
+    {
+      "slot": 228,
+      "level": 3,
+      "title": "Purchased land"
+    },
+    {
+      "slot": 311,
+      "level": 3,
+      "title": "Firstborn animals already belong to God"
+    },
+    {
+      "slot": 318,
+      "level": 3,
+      "title": "Things and persons irrevocably devoted"
+    },
+    {
+      "slot": 327,
+      "level": 3,
+      "title": "The law of tithes"
+    },
+    {
+      "slot": 350,
+      "level": 3,
+      "title": "The law in the light of the gospel"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 133,
+      "note": "Classic 'way what they will stand to' is interpreted as 'say what they will stand by' in existing modern draft; historical collation required."
+    },
+    {
+      "slot": 379,
+      "note": "Classic 'hearts more enlarge' appears to be a transcription error for 'enlarged'; modern wording records this interpretation without modifying the classic."
+    },
+    {
+      "slot": 119,
+      "note": "Luke 21:4 is an indirect illustration of the principle more explicitly expressed in 2 Corinthians 8:12; retain the author's printed reference."
+    },
+    {
+      "slot": 8,
+      "note": "The introduction's reference begins with v. 15 although the house valuation begins at v. 14. Retain the printed range pending documentary evidence."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Lev.27",
+      "slot": 92,
+      "label": "2 Kings xii. 14",
+      "source_destination": "2Kgs.12.14",
+      "proposed_label": "2 Kings 12:4",
+      "proposed_destination": "2Kgs.12.4",
+      "status": "proposed; not applied; historical witness required"
+    }
+  ]
+}
