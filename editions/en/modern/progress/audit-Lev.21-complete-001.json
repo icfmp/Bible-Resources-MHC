@@ -1,0 +1,321 @@
+{
+  "schema": 1,
+  "cohort": "recovery-010",
+  "chapter": "Lev.21",
+  "scope": "Entire Leviticus 21",
+  "reviewed_slot_range": [
+    1,
+    260
+  ],
+  "pinned_operational_words": 3508,
+  "source_blob": "3ca92bb3acf08688c8f9f2c78f8208b11ceeaf20",
+  "previous_modern_blob": "fd9d7ded6294139fa3d4712f5ac181efcf8dfdc5",
+  "modern_blob": "d71577b10cdf6ee8d22858d68f29e1c4655a0745",
+  "preview_blob": "642437e2c01e00ac2373a2ee9caab2318091eb99",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 56,
+      "before": "this disqualification from being able to come into the sanctuary",
+      "after": "this disqualification from entering the sanctuary",
+      "reason": "Remove redundant wording while preserving the restriction."
+    },
+    {
+      "slot": 69,
+      "before": "grieve as those who have no hope",
+      "after": "not grieve as those who have no hope",
+      "reason": "Restore omitted negation, essential to the meaning and biblical quotation."
+    },
+    {
+      "slot": 58,
+      "before": "the wife of his bosom",
+      "after": "his beloved wife",
+      "reason": "Modernize the idiom while retaining the affection."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 177,
+      "note": "Classic 'altar the property of death' rendered 'alter the nature of death'; probable transcription error; historical collation pending."
+    },
+    {
+      "slot": 202,
+      "note": "Author's statement that Jehoiada married within his tribe retained; historical question not silently corrected."
+    },
+    {
+      "slot": 177,
+      "note": "Classic reads 'altar the property of death'; modern already reads 'alter the nature of death'. Historical collation required before changing classic."
+    },
+    {
+      "slot": 256,
+      "note": "Historical judgments about appearance and disability retained as authorial content; note the explicit qualification concerning ministry under the gospel at slot 257."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "Mal. ii. 1",
+        "destination": "Mal.2.1"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1-9",
+        "destination": "Lev.21.1-Lev.21.9"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 10-15",
+        "destination": "Lev.21.10-Lev.21.15"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 16",
+        "destination": "Lev.21.16-Lev.21.24"
+      },
+      {
+        "slot": 50,
+        "label": "ch. x. 10, 11",
+        "destination": "Lev.10.10-Lev.10.11"
+      },
+      {
+        "slot": 52,
+        "label": "1 Tim. iv. 12",
+        "destination": "1Tim.4.12"
+      },
+      {
+        "slot": 55,
+        "label": "Num. xix. 14",
+        "destination": "Num.19.14"
+      },
+      {
+        "slot": 57,
+        "label": "v. 1-3",
+        "destination": "Lev.21.1-Lev.21.3"
+      },
+      {
+        "slot": 59,
+        "label": "Ezek. xxiv. 17",
+        "destination": "Ezek.24.17"
+      },
+      {
+        "slot": 63,
+        "label": "v. 4",
+        "destination": "Lev.21.4"
+      },
+      {
+        "slot": 67,
+        "label": "v. 5",
+        "destination": "Lev.21.5"
+      },
+      {
+        "slot": 71,
+        "label": "1 Thess. iv. 13",
+        "destination": "1Thess.4.13"
+      },
+      {
+        "slot": 73,
+        "label": "ch. xix. 27, 28",
+        "destination": "Lev.19.27-Lev.19.28"
+      },
+      {
+        "slot": 75,
+        "label": "v. 6",
+        "destination": "Lev.21.6"
+      },
+      {
+        "slot": 84,
+        "label": "v. 7",
+        "destination": "Lev.21.7"
+      },
+      {
+        "slot": 86,
+        "label": "1 Tim. iii. 11",
+        "destination": "1Tim.3.11"
+      },
+      {
+        "slot": 94,
+        "label": "Mal. ii. 15",
+        "destination": "Mal.2.15"
+      },
+      {
+        "slot": 96,
+        "label": "v. 8",
+        "destination": "Lev.21.8"
+      },
+      {
+        "slot": 104,
+        "label": "v. 7",
+        "destination": "Lev.21.7"
+      },
+      {
+        "slot": 110,
+        "label": "1 Thess. v. 13",
+        "destination": "1Thess.5.13"
+      },
+      {
+        "slot": 113,
+        "label": "v. 9",
+        "destination": "Lev.21.9"
+      },
+      {
+        "slot": 151,
+        "label": "v. 10",
+        "destination": "Lev.21.10"
+      },
+      {
+        "slot": 155,
+        "label": "v. 12",
+        "destination": "Lev.21.12"
+      },
+      {
+        "slot": 164,
+        "label": "v. 11",
+        "destination": "Lev.21.11"
+      },
+      {
+        "slot": 168,
+        "label": "v. 10",
+        "destination": "Lev.21.10"
+      },
+      {
+        "slot": 173,
+        "label": "Deut. xxxiii. 8, 9",
+        "destination": "Deut.33.8-Deut.33.9"
+      },
+      {
+        "slot": 176,
+        "label": "v. 11",
+        "destination": "Lev.21.11"
+      },
+      {
+        "slot": 180,
+        "label": "v. 12",
+        "destination": "Lev.21.12"
+      },
+      {
+        "slot": 183,
+        "label": "Matt. xii. 48",
+        "destination": "Matt.12.48"
+      },
+      {
+        "slot": 186,
+        "label": "v. 13, 14",
+        "destination": "Lev.21.13-Lev.21.14"
+      },
+      {
+        "slot": 189,
+        "label": "2 Cor. xi. 2",
+        "destination": "2Cor.11.2"
+      },
+      {
+        "slot": 191,
+        "label": "Ezek. xliv. 22",
+        "destination": "Ezek.44.22"
+      },
+      {
+        "slot": 195,
+        "label": "Cant. i. 3",
+        "destination": "Song.1.3"
+      },
+      {
+        "slot": 198,
+        "label": "Rev. xiv. 4",
+        "destination": "Rev.14.4"
+      },
+      {
+        "slot": 201,
+        "label": "v. 15",
+        "destination": "Lev.21.15"
+      },
+      {
+        "slot": 203,
+        "label": "2 Chron. xxii. 11",
+        "destination": "2Chr.22.11"
+      },
+      {
+        "slot": 241,
+        "label": "v. 22",
+        "destination": "Lev.21.22"
+      },
+      {
+        "slot": 251,
+        "label": "v. 17",
+        "destination": "Lev.21.17"
+      },
+      {
+        "slot": 253,
+        "label": "21",
+        "destination": "Lev.21.21"
+      },
+      {
+        "slot": 255,
+        "label": "23",
+        "destination": "Lev.21.23"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 65,
+        "reference": "Prov.18.24"
+      },
+      {
+        "slot": 72,
+        "reference": "2Cor.1.4"
+      },
+      {
+        "slot": 82,
+        "reference": "1Pet.1.15"
+      },
+      {
+        "slot": 90,
+        "reference": "2Cor.6.3"
+      },
+      {
+        "slot": 152,
+        "reference": "John.3.34"
+      },
+      {
+        "slot": 157,
+        "reference": "Isa.28.5"
+      },
+      {
+        "slot": 169,
+        "reference": "Heb.5.2"
+      },
+      {
+        "slot": 177,
+        "reference": "Mark.5.41; Luke.7.14; John.11.43"
+      },
+      {
+        "slot": 204,
+        "reference": "2Cor.6.14"
+      },
+      {
+        "slot": 257,
+        "reference": "1Sam.2.17"
+      },
+      {
+        "slot": 258,
+        "reference": "Eph.1.4"
+      },
+      {
+        "slot": 260,
+        "reference": "Eph.5.27"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

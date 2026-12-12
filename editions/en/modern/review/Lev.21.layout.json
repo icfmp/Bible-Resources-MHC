@@ -1,0 +1,81 @@
+{
+  "chapter": "Lev.21",
+  "headings": [
+    {
+      "slot": 48,
+      "level": 3,
+      "title": "The example of the priests"
+    },
+    {
+      "slot": 54,
+      "level": 3,
+      "title": "Mourning for the dead"
+    },
+    {
+      "slot": 83,
+      "level": 3,
+      "title": "The priests' marriages"
+    },
+    {
+      "slot": 112,
+      "level": 3,
+      "title": "The conduct of their children"
+    },
+    {
+      "slot": 146,
+      "level": 3,
+      "title": "The dignity of the high priest"
+    },
+    {
+      "slot": 161,
+      "level": 3,
+      "title": "Restrictions on mourning"
+    },
+    {
+      "slot": 185,
+      "level": 3,
+      "title": "The high priest's marriage"
+    },
+    {
+      "slot": 200,
+      "level": 3,
+      "title": "His offspring"
+    },
+    {
+      "slot": 237,
+      "level": 3,
+      "title": "Physical blemishes and priestly service"
+    },
+    {
+      "slot": 238,
+      "level": 3,
+      "title": "The provisions of the law"
+    },
+    {
+      "slot": 257,
+      "level": 3,
+      "title": "Application under the gospel"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 177,
+      "note": "Classic 'altar the property of death' rendered 'alter the nature of death'; probable transcription error; historical collation pending."
+    },
+    {
+      "slot": 202,
+      "note": "Author's statement that Jehoiada married within his tribe retained; historical question not silently corrected."
+    },
+    {
+      "slot": 177,
+      "note": "Classic reads 'altar the property of death'; modern already reads 'alter the nature of death'. Historical collation required before changing classic."
+    },
+    {
+      "slot": 256,
+      "note": "Historical judgments about appearance and disability retained as authorial content; note the explicit qualification concerning ministry under the gospel at slot 257."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; candidate allusions not inserted.",
+  "reference_repairs": [],
+  "open_source_references": []
+}
