@@ -1,0 +1,77 @@
+{
+  "chapter": "Lev.18",
+  "headings": [
+    {
+      "slot": 35,
+      "level": 3,
+      "title": "The authority and purpose of the moral law"
+    },
+    {
+      "slot": 172,
+      "level": 3,
+      "title": "Marriage and prohibited relationships"
+    },
+    {
+      "slot": 176,
+      "level": 3,
+      "title": "The scope of the prohibition"
+    },
+    {
+      "slot": 188,
+      "level": 3,
+      "title": "The relatives specified in the law"
+    },
+    {
+      "slot": 254,
+      "level": 3,
+      "title": "The honor of marriage"
+    },
+    {
+      "slot": 259,
+      "level": 3,
+      "title": "The prohibition of idolatry"
+    },
+    {
+      "slot": 269,
+      "level": 3,
+      "title": "Other prohibitions"
+    },
+    {
+      "slot": 274,
+      "level": 3,
+      "title": "The reasons for these prohibitions"
+    },
+    {
+      "slot": 317,
+      "level": 3,
+      "title": "Keeping God's ordinances"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 38,
+      "note": "The quoted formula 'I am the Lord your God' appears in Lev.18.2, not Lev.18.1; reference repair proposed only."
+    },
+    {
+      "slot": 269,
+      "note": "Historical theological terminology and author's judgments retained; no doctrinal revision."
+    },
+    {
+      "slot": 311,
+      "note": "Author's interpretation of Romans 11 preserved, not reinterpreted."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; printed citation correction requires documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "chapter": "Lev.18",
+      "slot": 38,
+      "label": "v. 1",
+      "source_destination": "Lev.18.1",
+      "proposed_label": "v. 2",
+      "proposed_destination": "Lev.18.2",
+      "status": "proposed; not applied"
+    }
+  ]
+}

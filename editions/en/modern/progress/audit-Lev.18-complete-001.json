@@ -1,0 +1,378 @@
+{
+  "schema": 1,
+  "cohort": "recovery-010",
+  "chapter": "Lev.18",
+  "scope": "Entire Leviticus 18",
+  "reviewed_slot_range": [
+    1,
+    322
+  ],
+  "pinned_operational_words": 3995,
+  "source_blob": "8797749a4b909a7bd8052b0ae3727dfccd6ccac5",
+  "previous_modern_blob": "cdbf06826b51f98102d102ab4bcb4d508b414eae",
+  "modern_blob": "3f301495eb6218b2cf34936c0fce165d4c251055",
+  "preview_blob": "98ee89a1cfaf4f646258edbfafc419d6abafd072",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 54,
+      "before": "their place of their bondage",
+      "after": "their house of bondage",
+      "reason": "Remove duplicated possessive and retain the biblical expression."
+    },
+    {
+      "slot": 233,
+      "before": "(For all these abominations the men of the land have done, who",
+      "after": "(For all these abominations have been done by the men of the land who",
+      "reason": "Restore natural sentence order across the fixed slot boundary."
+    },
+    {
+      "slot": 279,
+      "before": "2. \"",
+      "after": "2. ",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 285,
+      "before": "3. \"",
+      "after": "3. ",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 294,
+      "before": "instruments: \"",
+      "after": "instruments:",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 308,
+      "before": "says God, \"",
+      "after": "says God,",
+      "reason": "Remove introduced unmatched opening quotation mark."
+    },
+    {
+      "slot": 322,
+      "before": "desires of their own heart",
+      "after": "lusts of their own heart",
+      "reason": "Retain the moral force of the author's wording."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 38,
+      "note": "The quoted formula 'I am the Lord your God' appears in Lev.18.2, not Lev.18.1; reference repair proposed only."
+    },
+    {
+      "slot": 269,
+      "note": "Historical theological terminology and author's judgments retained; no doctrinal revision."
+    },
+    {
+      "slot": 311,
+      "note": "Author's interpretation of Romans 11 preserved, not reinterpreted."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Lev.18.1-Lev.18.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6-18",
+        "destination": "Lev.18.6-Lev.18.18"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 19-23",
+        "destination": "Lev.18.19-Lev.18.23"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 24-30",
+        "destination": "Lev.18.24-Lev.18.30"
+      },
+      {
+        "slot": 38,
+        "label": "v. 1",
+        "destination": "Lev.18.1"
+      },
+      {
+        "slot": 40,
+        "label": "4",
+        "destination": "Lev.18.4"
+      },
+      {
+        "slot": 42,
+        "label": "30",
+        "destination": "Lev.18.30"
+      },
+      {
+        "slot": 45,
+        "label": "v. 5, 6",
+        "destination": "Lev.18.5-Lev.18.6"
+      },
+      {
+        "slot": 47,
+        "label": "21",
+        "destination": "Lev.18.21"
+      },
+      {
+        "slot": 49,
+        "label": "v. 3",
+        "destination": "Lev.18.3"
+      },
+      {
+        "slot": 60,
+        "label": "v. 4, 5",
+        "destination": "Lev.18.4-Lev.18.5"
+      },
+      {
+        "slot": 62,
+        "label": "119th Psalm",
+        "destination": "Ps.119"
+      },
+      {
+        "slot": 67,
+        "label": "Ps. ciii. 18",
+        "destination": "Ps.103.18"
+      },
+      {
+        "slot": 72,
+        "label": "1 Tim. iv. 8",
+        "destination": "1Tim.4.8"
+      },
+      {
+        "slot": 85,
+        "label": "Rom. x. 5",
+        "destination": "Rom.10.5"
+      },
+      {
+        "slot": 88,
+        "label": "Gal. iii. 12",
+        "destination": "Gal.3.12"
+      },
+      {
+        "slot": 100,
+        "label": "Gal. iii. 21, 22",
+        "destination": "Gal.3.21-Gal.3.22"
+      },
+      {
+        "slot": 174,
+        "label": "1 Cor. v. 1",
+        "destination": "1Cor.5.1"
+      },
+      {
+        "slot": 178,
+        "label": "v. 6",
+        "destination": "Lev.18.6"
+      },
+      {
+        "slot": 189,
+        "label": "v. 16",
+        "destination": "Lev.18.16"
+      },
+      {
+        "slot": 191,
+        "label": "Deut. xxv. 5",
+        "destination": "Deut.25.5"
+      },
+      {
+        "slot": 193,
+        "label": "v. 18",
+        "destination": "Lev.18.18"
+      },
+      {
+        "slot": 197,
+        "label": "Exod. xxi. 10",
+        "destination": "Exod.21.10"
+      },
+      {
+        "slot": 199,
+        "label": "Deut. xxi. 15",
+        "destination": "Deut.21.15"
+      },
+      {
+        "slot": 255,
+        "label": "v. 19",
+        "destination": "Lev.18.19"
+      },
+      {
+        "slot": 257,
+        "label": "v. 20",
+        "destination": "Lev.18.20"
+      },
+      {
+        "slot": 261,
+        "label": "v. 21",
+        "destination": "Lev.18.21"
+      },
+      {
+        "slot": 263,
+        "label": "Ezek. xvi. 20",
+        "destination": "Ezek.16.20"
+      },
+      {
+        "slot": 270,
+        "label": "v. 22, 23",
+        "destination": "Lev.18.22-Lev.18.23"
+      },
+      {
+        "slot": 272,
+        "label": "Rom. i. 24",
+        "destination": "Rom.1.24"
+      },
+      {
+        "slot": 278,
+        "label": "v. 24",
+        "destination": "Lev.18.24"
+      },
+      {
+        "slot": 281,
+        "label": "v. 29",
+        "destination": "Lev.18.29"
+      },
+      {
+        "slot": 284,
+        "label": "1 Cor. iii. 17",
+        "destination": "1Cor.3.17"
+      },
+      {
+        "slot": 287,
+        "label": "v. 25",
+        "destination": "Lev.18.25"
+      },
+      {
+        "slot": 289,
+        "label": "v. 24",
+        "destination": "Lev.18.24"
+      },
+      {
+        "slot": 291,
+        "label": "27",
+        "destination": "Lev.18.27"
+      },
+      {
+        "slot": 293,
+        "label": "Gen. xv. 16",
+        "destination": "Gen.15.16"
+      },
+      {
+        "slot": 296,
+        "label": "v. 25",
+        "destination": "Lev.18.25"
+      },
+      {
+        "slot": 298,
+        "label": "v. 25",
+        "destination": "Lev.18.25"
+      },
+      {
+        "slot": 303,
+        "label": "Isa. i. 24",
+        "destination": "Isa.1.24"
+      },
+      {
+        "slot": 307,
+        "label": "Rev. iii. 16",
+        "destination": "Rev.3.16"
+      },
+      {
+        "slot": 310,
+        "label": "v. 28",
+        "destination": "Lev.18.28"
+      },
+      {
+        "slot": 312,
+        "label": "Rom. xi. 19",
+        "destination": "Rom.11.19"
+      },
+      {
+        "slot": 315,
+        "label": "Heb. iv. 11",
+        "destination": "Heb.4.11"
+      },
+      {
+        "slot": 319,
+        "label": "v. 30",
+        "destination": "Lev.18.30"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 54,
+        "reference": "Exod.20.2"
+      },
+      {
+        "slot": 74,
+        "reference": "Prov.7.2"
+      },
+      {
+        "slot": 76,
+        "reference": "Rom.8.13"
+      },
+      {
+        "slot": 94,
+        "reference": "Rom.8.3"
+      },
+      {
+        "slot": 98,
+        "reference": "Gal.2.20"
+      },
+      {
+        "slot": 102,
+        "reference": "Hab.2.4"
+      },
+      {
+        "slot": 181,
+        "reference": "Heb.13.4"
+      },
+      {
+        "slot": 183,
+        "reference": "Rom.12.5"
+      },
+      {
+        "slot": 184,
+        "reference": "Rom.2.14"
+      },
+      {
+        "slot": 186,
+        "reference": "2Cor.2.11"
+      },
+      {
+        "slot": 271,
+        "reference": "Rom.1.26-Rom.1.27"
+      },
+      {
+        "slot": 275,
+        "reference": "Hos.11.4"
+      },
+      {
+        "slot": 285,
+        "reference": "1Pet.2.11"
+      },
+      {
+        "slot": 305,
+        "reference": "Job.15.16"
+      },
+      {
+        "slot": 322,
+        "reference": "Ps.81.12"
+      }
+    ],
+    "note": "Candidates only; not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "pinned_source": true,
+    "production_blob_match": true,
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
