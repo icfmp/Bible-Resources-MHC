@@ -1,0 +1,104 @@
+{
+  "chapter": "Lev.23",
+  "headings": [
+    {
+      "slot": 43,
+      "level": 3,
+      "title": "The holy times appointed by God"
+    },
+    {
+      "slot": 67,
+      "level": 3,
+      "title": "The weekly Sabbath"
+    },
+    {
+      "slot": 141,
+      "level": 3,
+      "title": "The annual feasts"
+    },
+    {
+      "slot": 152,
+      "level": 3,
+      "title": "The Passover"
+    },
+    {
+      "slot": 164,
+      "level": 3,
+      "title": "The offering of the firstfruits"
+    },
+    {
+      "slot": 238,
+      "level": 3,
+      "title": "The Feast of Pentecost"
+    },
+    {
+      "slot": 265,
+      "level": 3,
+      "title": "Provision for the poor"
+    },
+    {
+      "slot": 316,
+      "level": 3,
+      "title": "The Feast of Trumpets"
+    },
+    {
+      "slot": 345,
+      "level": 3,
+      "title": "The day of atonement"
+    },
+    {
+      "slot": 445,
+      "level": 3,
+      "title": "The Feast of Tabernacles"
+    },
+    {
+      "slot": 446,
+      "level": 3,
+      "title": "The observance of the feast"
+    },
+    {
+      "slot": 481,
+      "level": 3,
+      "title": "The purpose of the feast"
+    },
+    {
+      "slot": 512,
+      "level": 3,
+      "title": "The conclusion of the institutions"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 180,
+      "note": "Repeated list number retained; historical calendrical statements and conjectures remain the author's."
+    },
+    {
+      "slot": 180,
+      "note": "Classic and modern repeat enumeration '1.' before the next point '3.'; retained pending historical collation."
+    },
+    {
+      "slot": 499,
+      "note": "Modern 'make his dwelling among us' preserves the sense of 'tabernacle among us', but the lexical echo of the feast's name is less apparent; independent editorial review should consider the wording."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented anchor repair; candidates not inserted.",
+  "reference_repairs": [
+    {
+      "slot": 179,
+      "before": "Lev.23.12",
+      "after": "Josh.5.12",
+      "reason": "The preceding explicit reference is Joshua 5:11; Joshua 5:12 describes the cessation of manna. Printed label unchanged."
+    }
+  ],
+  "open_source_references": [
+    {
+      "chapter": "Lev.23",
+      "slot": 319,
+      "label": "ch. xxv. 8",
+      "source_destination": "Lev.25.8",
+      "proposed_label": "ch. 25:9",
+      "proposed_destination": "Lev.25.9",
+      "status": "proposed; not applied"
+    }
+  ]
+}

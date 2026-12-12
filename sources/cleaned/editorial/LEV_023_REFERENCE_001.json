@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "chapter": "Lev.23",
+  "source_blob": "af360a3b00b4aa943f030bbab43c1ac4bf6494e0",
+  "repaired_blob": "fffc1e0c65ce37945716ecf3a6d6faf7a051e9aa",
+  "repairs": [],
+  "reference_repairs": [
+    {
+      "slot": 179,
+      "before": "Lev.23.12",
+      "after": "Josh.5.12",
+      "reason": "The preceding explicit reference is Joshua 5:11; Joshua 5:12 describes the cessation of manna. Printed label unchanged."
+    }
+  ],
+  "verification": "Contextual destination correction only; classic wording unchanged; OSIS repinning pending.",
+  "publication": false
+}
