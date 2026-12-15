@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "edition": "en/modern",
+  "status": "contextual comparison in progress; not a completed cohort",
+  "base_audit_commit": "a959d954c5626683b9b9028c86f3775d227c1e04",
+  "planned_scope": {
+    "cache_commit": "5d546510fba0234d948633fc52a0510cc403c8fd",
+    "selection_rule": "Take consecutive complete articles in biblical order until reaching or exceeding 60,000 source words, then remove the last article to stay strictly below 60,000; an oversized first article is processed alone. Processing batches are not cohorts.",
+    "planned_articles": [
+      {
+        "chapter": "Num.3",
+        "words": 4095,
+        "slots": 347,
+        "paragraphs": 14,
+        "references": 45,
+        "markdown_sha256": "4dea55507d35c56600706795eff833760bac17f48ec97d32b5145bd39c0422e3"
+      },
+      {
+        "chapter": "Num.4",
+        "words": 3950,
+        "slots": 279,
+        "paragraphs": 14,
+        "references": 42,
+        "markdown_sha256": "76e388eca2e63603bde2481e540e9446e7d55192827a23c5f46178c6618076c5"
+      },
+      {
+        "chapter": "Num.5",
+        "words": 4395,
+        "slots": 343,
+        "paragraphs": 13,
+        "references": 53,
+        "markdown_sha256": "7e6e4f126fe4c152307ce84f969e6072d3b60ac0138935c5f49b7ad16a50e436"
+      },
+      {
+        "chapter": "Num.6",
+        "words": 4600,
+        "slots": 349,
+        "paragraphs": 15,
+        "references": 61,
+        "markdown_sha256": "d46d27d18e9ebd3cce3a8bdaaf52dbb6b7837bb8ff053d12c81ed0aebbf6adcc"
+      },
+      {
+        "chapter": "Num.7",
+        "words": 4943,
+        "slots": 429,
+        "paragraphs": 19,
+        "references": 26,
+        "markdown_sha256": "02ab5dbe2a855e8c8f72ea1b9fca7a11e82e4da150f40f97c366a3068a38b5ac"
+      },
+      {
+        "chapter": "Num.8",
+        "words": 3259,
+        "slots": 273,
+        "paragraphs": 12,
+        "references": 42,
+        "markdown_sha256": "17a86a1fb4af735eaf25d8acb0f3777f4d689040fb9ee694ff5be15ed8f8dd01"
+      },
+      {
+        "chapter": "Num.9",
+        "words": 3769,
+        "slots": 261,
+        "paragraphs": 14,
+        "references": 42,
+        "markdown_sha256": "3b3b29f44278aa764121f88e19a48120fe1578d018635663d3132773e4d48732"
+      },
+      {
+        "chapter": "Num.10",
+        "words": 4733,
+        "slots": 397,
+        "paragraphs": 14,
+        "references": 62,
+        "markdown_sha256": "6704fb3eb82e5845a327222b41e850ff391fac41cb2f01b377791ace2dd29a63"
+      },
+      {
+        "chapter": "Num.11",
+        "words": 7648,
+        "slots": 540,
+        "paragraphs": 35,
+        "references": 80,
+        "markdown_sha256": "1efc61a8a0c3e3fb62f6dc8cb452adbdff058cac5e4a6751b00b523ffe3dadcc"
+      },
+      {
+        "chapter": "Num.12",
+        "words": 4396,
+        "slots": 291,
+        "paragraphs": 16,
+        "references": 46,
+        "markdown_sha256": "b60ab33368439c2ac562ae5017a81f9b03bca0fcb3fbee5bbd8e509eb4e71bec"
+      },
+      {
+        "chapter": "Num.13",
+        "words": 3998,
+        "slots": 314,
+        "paragraphs": 15,
+        "references": 44,
+        "markdown_sha256": "355642070cb6a8ed697dc8ca388ab1a3bff3e5ffae977803ca3fe52dd8d1a569"
+      },
+      {
+        "chapter": "Num.14",
+        "words": 9748,
+        "slots": 682,
+        "paragraphs": 45,
+        "references": 107,
+        "markdown_sha256": "484e1a46297955170dbe86be9454c1d49d55da795d82849758cbeb1b1048dd01"
+      }
+    ],
+    "source_words": 59534,
+    "slots": 4505,
+    "paragraphs": 226,
+    "references": 650,
+    "first_excluded_article": {
+      "chapter": "Num.15",
+      "words": 4699,
+      "slots": 411,
+      "paragraphs": 14,
+      "references": 57,
+      "markdown_sha256": "dc315a59fde10b8ba31d1b2a9500ad5a3dfe59a74137a1c668d28414d2973da8"
+    },
+    "next_cohort_start": "Num.15"
+  },
+  "completed_chapters": [],
+  "contextually_reviewed_chapters": [
+    {
+      "chapter": "Num.3",
+      "pinned_operational_words": 4095,
+      "slots": 347,
+      "references": 45,
+      "modern_corrections": 3,
+      "classic_corrections": 0,
+      "source_blob": "dbe706846d588e5e8b2607a77d9d46e17709a2f2",
+      "target_blob": "f32eda714cbc4f0c7f1e82326dc45453d8ff05b8",
+      "preview_blob": "580f07c0a9bb23c4a5a283de51cbacecc746c4fc",
+      "audit_receipt": "editions/en/modern/progress/audit-Num.3-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    }
+  ],
+  "next": {
+    "chapter": "Num.4",
+    "slot": 1
+  },
+  "publication": false,
+  "independent_acceptance": false
+}

@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "chapter": "Num.3",
+  "scope": "Entire Numbers 3",
+  "reviewed_slot_range": [
+    1,
+    347
+  ],
+  "pinned_operational_words": 4095,
+  "source_blob": "dbe706846d588e5e8b2607a77d9d46e17709a2f2",
+  "previous_modern_blob": "a0dd162c96119d98288ce0156ff6006f0023e357",
+  "modern_blob": "f32eda714cbc4f0c7f1e82326dc45453d8ff05b8",
+  "preview_blob": "580f07c0a9bb23c4a5a283de51cbacecc746c4fc",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 93,
+      "before": "though, as appeared afterward and as God knew, that two of them were wise and two were foolish",
+      "after": "though, as appeared afterward and as God knew, two of them were wise and two were foolish",
+      "reason": "Remove introduced redundant conjunction."
+    },
+    {
+      "slot": 270,
+      "before": "one of those who carried away the bodies of Nadab and Abihu",
+      "after": "one of the bearers at the funeral of Nadab and Abihu",
+      "reason": "Preserve the author's funeral characterization."
+    },
+    {
+      "slot": 322,
+      "before": "those in excess of the number is to be redeemed",
+      "after": "those in excess of the number are to be redeemed",
+      "reason": "Correct agreement."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 110,
+      "note": "Classic 'prices' and 'his will find help' interpreted as 'princes' and 'he will also find help' in existing modern draft; historical collation required."
+    },
+    {
+      "slot": 246,
+      "note": "Classic 'out God' interpreted as 'our God' in existing modern draft."
+    },
+    {
+      "slot": 279,
+      "note": "Classic 'Moses himself though it' interpreted as 'Moses himself thought it' in existing modern draft."
+    },
+    {
+      "slot": 286,
+      "note": "Author's explanation for the 300 difference between family totals (22,300) and reported total (22,000) is explicitly conjectural and retained."
+    },
+    {
+      "slot": 240,
+      "note": "Author's application to enrolling children among disciples retained without doctrinal harmonization."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-4",
+        "destination": "Num.3.1-Num.3.4"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 10",
+        "destination": "Num.3.10"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 5-9",
+        "destination": "Num.3.5-Num.3.9"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 14-16",
+        "destination": "Num.3.14-Num.3.16"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 39",
+        "destination": "Num.3.39"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 17-26",
+        "destination": "Num.3.17-Num.3.26"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 27-32",
+        "destination": "Num.3.27-Num.3.32"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 33-39",
+        "destination": "Num.3.33-Num.3.39"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 11-13",
+        "destination": "Num.3.11-Num.3.13"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 40-45",
+        "destination": "Num.3.40-Num.3.45"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 46",
+        "destination": "Num.3.46-Num.3.51"
+      },
+      {
+        "slot": 76,
+        "label": "v. 10",
+        "destination": "Num.3.10"
+      },
+      {
+        "slot": 80,
+        "label": "Rom. xii. 7",
+        "destination": "Rom.12.7"
+      },
+      {
+        "slot": 84,
+        "label": "ch. i. 51",
+        "destination": "Num.1.51"
+      },
+      {
+        "slot": 92,
+        "label": "v. 3",
+        "destination": "Num.3.3"
+      },
+      {
+        "slot": 94,
+        "label": "v. 4",
+        "destination": "Num.3.4"
+      },
+      {
+        "slot": 105,
+        "label": "3 John 4",
+        "destination": "3John.1.4"
+      },
+      {
+        "slot": 109,
+        "label": "v. 9",
+        "destination": "Num.3.9"
+      },
+      {
+        "slot": 113,
+        "label": "v. 6",
+        "destination": "Num.3.6"
+      },
+      {
+        "slot": 117,
+        "label": "v. 7",
+        "destination": "Num.3.7"
+      },
+      {
+        "slot": 121,
+        "label": "v. 13",
+        "destination": "Num.3.13"
+      },
+      {
+        "slot": 125,
+        "label": "v. 12",
+        "destination": "Num.3.12"
+      },
+      {
+        "slot": 235,
+        "label": "v. 15",
+        "destination": "Num.3.15"
+      },
+      {
+        "slot": 239,
+        "label": "ch. iv. 47, 48",
+        "destination": "Num.4.47-Num.4.48"
+      },
+      {
+        "slot": 241,
+        "label": "ch. xviii. 15, 16",
+        "destination": "Num.18.15-Num.18.16"
+      },
+      {
+        "slot": 247,
+        "label": "2 Tim. i. 5",
+        "destination": "2Tim.1.5"
+      },
+      {
+        "slot": 250,
+        "label": "v. 17-20",
+        "destination": "Num.3.17-Num.3.20"
+      },
+      {
+        "slot": 253,
+        "label": "v. 23",
+        "destination": "Num.3.23"
+      },
+      {
+        "slot": 255,
+        "label": "v. 29",
+        "destination": "Num.3.29"
+      },
+      {
+        "slot": 257,
+        "label": "v. 35",
+        "destination": "Num.3.35"
+      },
+      {
+        "slot": 259,
+        "label": "v. 38",
+        "destination": "Num.3.38"
+      },
+      {
+        "slot": 263,
+        "label": "Ps. xxxiv. 7",
+        "destination": "Ps.34.7"
+      },
+      {
+        "slot": 265,
+        "label": "v. 24",
+        "destination": "Num.3.24"
+      },
+      {
+        "slot": 267,
+        "label": "v. 30",
+        "destination": "Num.3.30"
+      },
+      {
+        "slot": 269,
+        "label": "Lev. x. 4",
+        "destination": "Lev.10.4"
+      },
+      {
+        "slot": 271,
+        "label": "v. 35",
+        "destination": "Num.3.35"
+      },
+      {
+        "slot": 273,
+        "label": "v. 25, 26",
+        "destination": "Num.3.25-Num.3.26"
+      },
+      {
+        "slot": 275,
+        "label": "v. 31, 32",
+        "destination": "Num.3.31-Num.3.32"
+      },
+      {
+        "slot": 277,
+        "label": "v. 36, 37",
+        "destination": "Num.3.36-Num.3.37"
+      },
+      {
+        "slot": 280,
+        "label": "v. 1",
+        "destination": "Num.3.1"
+      },
+      {
+        "slot": 283,
+        "label": "v. 39",
+        "destination": "Num.3.39"
+      },
+      {
+        "slot": 285,
+        "label": "v. 43",
+        "destination": "Num.3.43"
+      },
+      {
+        "slot": 336,
+        "label": "v. 42, 43",
+        "destination": "Num.3.42-Num.3.43"
+      },
+      {
+        "slot": 338,
+        "label": "Exod. xiii. 2",
+        "destination": "Exod.13.2"
+      },
+      {
+        "slot": 341,
+        "label": "Deut. xxxii. 8",
+        "destination": "Deut.32.8"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 89,
+        "reference": "2Sam.6.7"
+      },
+      {
+        "slot": 127,
+        "reference": "Rom.8.32"
+      },
+      {
+        "slot": 240,
+        "reference": "Matt.21.16; Matt.19.14"
+      },
+      {
+        "slot": 342,
+        "reference": "Acts.15.18"
+      },
+      {
+        "slot": 345,
+        "reference": "Heb.12.23"
+      },
+      {
+        "slot": 347,
+        "reference": "1Pet.1.18-1Pet.1.19"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

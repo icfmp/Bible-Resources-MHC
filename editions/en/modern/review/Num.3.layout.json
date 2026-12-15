@@ -1,0 +1,80 @@
+{
+  "chapter": "Num.3",
+  "headings": [
+    {
+      "slot": 75,
+      "level": 3,
+      "title": "The priestly office of Aaron's family"
+    },
+    {
+      "slot": 91,
+      "level": 3,
+      "title": "The sons of Aaron"
+    },
+    {
+      "slot": 107,
+      "level": 3,
+      "title": "The Levites assigned to the priests"
+    },
+    {
+      "slot": 232,
+      "level": 3,
+      "title": "The census of the Levites"
+    },
+    {
+      "slot": 233,
+      "level": 3,
+      "title": "Who was counted"
+    },
+    {
+      "slot": 249,
+      "level": 3,
+      "title": "The three families of Levi"
+    },
+    {
+      "slot": 252,
+      "level": 3,
+      "title": "Their numbers, stations and duties"
+    },
+    {
+      "slot": 279,
+      "level": 3,
+      "title": "The honor of the Kohathites"
+    },
+    {
+      "slot": 282,
+      "level": 3,
+      "title": "The total number of Levites"
+    },
+    {
+      "slot": 335,
+      "level": 3,
+      "title": "The redemption of the firstborn"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 110,
+      "note": "Classic 'prices' and 'his will find help' interpreted as 'princes' and 'he will also find help' in existing modern draft; historical collation required."
+    },
+    {
+      "slot": 246,
+      "note": "Classic 'out God' interpreted as 'our God' in existing modern draft."
+    },
+    {
+      "slot": 279,
+      "note": "Classic 'Moses himself though it' interpreted as 'Moses himself thought it' in existing modern draft."
+    },
+    {
+      "slot": 286,
+      "note": "Author's explanation for the 300 difference between family totals (22,300) and reported total (22,000) is explicitly conjectural and retained."
+    },
+    {
+      "slot": 240,
+      "note": "Author's application to enrolling children among disciples retained without doctrinal harmonization."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": []
+}
