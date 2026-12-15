@@ -1,0 +1,340 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "chapter": "Num.4",
+  "scope": "Entire Numbers 4",
+  "reviewed_slot_range": [
+    1,
+    279
+  ],
+  "pinned_operational_words": 3950,
+  "source_blob": "7933fb4c74ae1dcc18843e35242f22072d06c20e",
+  "previous_modern_blob": "4efc9fac0a78162cbb4471defc35aadb87f2dd37",
+  "modern_blob": "ffbba6bfe7a8b741edf47d411c9b91f9c5bd5838",
+  "preview_blob": "a7c7a821fe8e6a6a746972e8f2567011d2eac034",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 80,
+      "before": "in honoring of him",
+      "after": "in honoring him",
+      "reason": "Correct introduced grammatical error."
+    },
+    {
+      "slot": 117,
+      "before": "that law is relaxed here",
+      "after": "an exception to that law is made here",
+      "reason": "Preserve the specific dispensation described by the author."
+    },
+    {
+      "slot": 132,
+      "before": "appear honorable in the eyes of people",
+      "after": "appear beautiful before others",
+      "reason": "Restore the author's metaphor of beauty, which leads into the quotation about adorning the doctrine."
+    },
+    {
+      "slot": 155,
+      "before": "preventing their approaching irreverently at the wrong time to the most holy things",
+      "after": "preventing them from approaching the most holy things irreverently or at the wrong time",
+      "reason": "Repair awkward syntax while preserving the two qualifications."
+    },
+    {
+      "slot": 276,
+      "before": "but of these only 2,750 men fit for service",
+      "after": "but of these only 2,750 were fit for service",
+      "reason": "Restore finite verb."
+    },
+    {
+      "slot": 276,
+      "before": "of whom only 2,630 men fit for service",
+      "after": "of whom only 2,630 were fit for service",
+      "reason": "Restore finite verb."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 167,
+      "note": "Classic 'hands have handles' is interpreted as 'hands have handled' in existing modern draft, consistent with 1 John 1:1; historical collation required."
+    },
+    {
+      "slot": 144,
+      "note": "The reference label contains a trailing comma followed by a further comma in the following slot. Retain the source punctuation pending documentary collation."
+    },
+    {
+      "slot": 231,
+      "note": "Classic 'chief of the congregation' is pluralized in prior modern draft, consistent with the usual KJV reading of Num.4.34; documentary collation required."
+    },
+    {
+      "slot": 265,
+      "note": "Classic 'chief of Israel' is pluralized in prior modern draft, consistent with the usual KJV reading of Num.4.46; documentary collation required."
+    },
+    {
+      "slot": 87,
+      "note": "Author's inference of a five- or ten-year training period is preserved as his interpretation rather than harmonized with the underlying passages."
+    },
+    {
+      "slot": 28,
+      "note": "The source's historical rendering 'badgers' skins' is retained; no substitution of a modern Bible translation."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 2-20",
+        "destination": "Num.4.2-Num.4.20"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 24-28",
+        "destination": "Num.4.24-Num.4.28"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 29-33",
+        "destination": "Num.4.29-Num.4.33"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 34",
+        "destination": "Num.4.34-Num.4.49"
+      },
+      {
+        "slot": 82,
+        "label": "ch. viii. 24",
+        "destination": "Num.8.24"
+      },
+      {
+        "slot": 84,
+        "label": "1 Chron. xxiii. 24",
+        "destination": "1Chr.23.24"
+      },
+      {
+        "slot": 86,
+        "label": "Ezra iii. 8",
+        "destination": "Ezra.3.8"
+      },
+      {
+        "slot": 88,
+        "label": "1 Tim. iii. 6",
+        "destination": "1Tim.3.6"
+      },
+      {
+        "slot": 91,
+        "label": "1 Tim. iii. 10",
+        "destination": "1Tim.3.10"
+      },
+      {
+        "slot": 101,
+        "label": "1 Tim. iii. 1",
+        "destination": "1Tim.3.1"
+      },
+      {
+        "slot": 104,
+        "label": "1 Tim. i. 18",
+        "destination": "1Tim.1.18"
+      },
+      {
+        "slot": 109,
+        "label": "2 Tim. ii. 3",
+        "destination": "2Tim.2.3"
+      },
+      {
+        "slot": 112,
+        "label": "ch. iii. 31",
+        "destination": "Num.3.31"
+      },
+      {
+        "slot": 114,
+        "label": "v. 5",
+        "destination": "Num.4.5"
+      },
+      {
+        "slot": 116,
+        "label": "Lev. xvi. 2",
+        "destination": "Lev.16.2"
+      },
+      {
+        "slot": 120,
+        "label": "v. 13",
+        "destination": "Num.4.13"
+      },
+      {
+        "slot": 125,
+        "label": "Isa. iv. 5, 6",
+        "destination": "Isa.4.5-Isa.4.6"
+      },
+      {
+        "slot": 129,
+        "label": "v. 6",
+        "destination": "Num.4.6"
+      },
+      {
+        "slot": 131,
+        "label": "Job xxvi. 9",
+        "destination": "Job.26.9"
+      },
+      {
+        "slot": 135,
+        "label": "Heb. x. 1",
+        "destination": "Heb.10.1"
+      },
+      {
+        "slot": 138,
+        "label": "Isa. xxv. 7",
+        "destination": "Isa.25.7"
+      },
+      {
+        "slot": 140,
+        "label": "v. 6",
+        "destination": "Num.4.6"
+      },
+      {
+        "slot": 142,
+        "label": "8",
+        "destination": "Num.4.8"
+      },
+      {
+        "slot": 144,
+        "label": "11,",
+        "destination": "Num.4.11"
+      },
+      {
+        "slot": 146,
+        "label": "14",
+        "destination": "Num.4.14"
+      },
+      {
+        "slot": 148,
+        "label": "v. 10",
+        "destination": "Num.4.10"
+      },
+      {
+        "slot": 150,
+        "label": "12",
+        "destination": "Num.4.12"
+      },
+      {
+        "slot": 153,
+        "label": "v. 16",
+        "destination": "Num.4.16"
+      },
+      {
+        "slot": 157,
+        "label": "v. 18",
+        "destination": "Num.4.18"
+      },
+      {
+        "slot": 159,
+        "label": "v. 20",
+        "destination": "Num.4.20"
+      },
+      {
+        "slot": 163,
+        "label": "v. 15",
+        "destination": "Num.4.15"
+      },
+      {
+        "slot": 169,
+        "label": "1 John i. 1",
+        "destination": "1John.1.1"
+      },
+      {
+        "slot": 211,
+        "label": "v. 22-26",
+        "destination": "Num.4.22-Num.4.26"
+      },
+      {
+        "slot": 213,
+        "label": "v. 27",
+        "destination": "Num.4.27"
+      },
+      {
+        "slot": 215,
+        "label": "v. 28",
+        "destination": "Num.4.28"
+      },
+      {
+        "slot": 217,
+        "label": "v. 31, 32",
+        "destination": "Num.4.31-Num.4.32"
+      },
+      {
+        "slot": 220,
+        "label": "John x. 3",
+        "destination": "John.10.3"
+      },
+      {
+        "slot": 222,
+        "label": "Hag. i. 4",
+        "destination": "Hag.1.4"
+      },
+      {
+        "slot": 224,
+        "label": "9",
+        "destination": "Hag.1.9"
+      },
+      {
+        "slot": 226,
+        "label": "2 Cor. v. 1",
+        "destination": "2Cor.5.1"
+      },
+      {
+        "slot": 228,
+        "label": "2 Pet. i. 14",
+        "destination": "2Pet.1.14"
+      },
+      {
+        "slot": 277,
+        "label": "Phil. ii. 20, 21",
+        "destination": "Phil.2.20-Phil.2.21"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 87,
+        "reference": "Luke.3.23"
+      },
+      {
+        "slot": 89,
+        "reference": "1Cor.13.11"
+      },
+      {
+        "slot": 133,
+        "reference": "Titus.2.10"
+      },
+      {
+        "slot": 151,
+        "reference": "Heb.12.28"
+      },
+      {
+        "slot": 164,
+        "reference": "2Sam.6.7"
+      },
+      {
+        "slot": 171,
+        "reference": "Heb.4.16"
+      },
+      {
+        "slot": 229,
+        "reference": "Phil.3.21"
+      },
+      {
+        "slot": 279,
+        "reference": "1Tim.6.12"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

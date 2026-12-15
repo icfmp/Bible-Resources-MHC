@@ -1,0 +1,84 @@
+{
+  "chapter": "Num.4",
+  "headings": [
+    {
+      "slot": 79,
+      "level": 3,
+      "title": "The second census of Levi"
+    },
+    {
+      "slot": 80,
+      "level": 3,
+      "title": "The age for service"
+    },
+    {
+      "slot": 81,
+      "level": 3,
+      "title": "Preparation for ministry"
+    },
+    {
+      "slot": 93,
+      "level": 3,
+      "title": "Release from strenuous duties"
+    },
+    {
+      "slot": 94,
+      "level": 3,
+      "title": "The work and warfare of ministry"
+    },
+    {
+      "slot": 111,
+      "level": 3,
+      "title": "The transport of the holy things"
+    },
+    {
+      "slot": 152,
+      "level": 3,
+      "title": "Eleazar's oversight"
+    },
+    {
+      "slot": 155,
+      "level": 3,
+      "title": "Safeguards for the Kohathites"
+    },
+    {
+      "slot": 210,
+      "level": 3,
+      "title": "The duties of Gershon and Merari"
+    },
+    {
+      "slot": 276,
+      "level": 3,
+      "title": "The numbers fit for service"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 167,
+      "note": "Classic 'hands have handles' is interpreted as 'hands have handled' in existing modern draft, consistent with 1 John 1:1; historical collation required."
+    },
+    {
+      "slot": 144,
+      "note": "The reference label contains a trailing comma followed by a further comma in the following slot. Retain the source punctuation pending documentary collation."
+    },
+    {
+      "slot": 231,
+      "note": "Classic 'chief of the congregation' is pluralized in prior modern draft, consistent with the usual KJV reading of Num.4.34; documentary collation required."
+    },
+    {
+      "slot": 265,
+      "note": "Classic 'chief of Israel' is pluralized in prior modern draft, consistent with the usual KJV reading of Num.4.46; documentary collation required."
+    },
+    {
+      "slot": 87,
+      "note": "Author's inference of a five- or ten-year training period is preserved as his interpretation rather than harmonized with the underlying passages."
+    },
+    {
+      "slot": 28,
+      "note": "The source's historical rendering 'badgers' skins' is retained; no substitution of a modern Bible translation."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": []
+}
