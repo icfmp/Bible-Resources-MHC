@@ -146,10 +146,23 @@
       "preview_blob": "a7c7a821fe8e6a6a746972e8f2567011d2eac034",
       "audit_receipt": "editions/en/modern/progress/audit-Num.4-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Num.5",
+      "pinned_operational_words": 4395,
+      "slots": 343,
+      "references": 53,
+      "modern_corrections": 5,
+      "classic_corrections": 1,
+      "source_blob": "95c9c85e08eec2ce178a222fd81b20a7f4f9d7c8",
+      "target_blob": "cb276bff9e0233d454c6b39f8e0cffd990800cbd",
+      "preview_blob": "1def13d5315da1bced0eaa73f12e5e58c6e1cb96",
+      "audit_receipt": "editions/en/modern/progress/audit-Num.5-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "next": {
-    "chapter": "Num.5",
+    "chapter": "Num.6",
     "slot": 1
   },
   "publication": false,

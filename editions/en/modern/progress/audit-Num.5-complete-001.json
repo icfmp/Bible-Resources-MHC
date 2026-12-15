@@ -1,0 +1,406 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "chapter": "Num.5",
+  "scope": "Entire Numbers 5",
+  "reviewed_slot_range": [
+    1,
+    343
+  ],
+  "pinned_operational_words": 4395,
+  "previous_source_blob": "9d25571f3fec3c6855fc593b615f230b5f3ba9a8",
+  "source_blob": "95c9c85e08eec2ce178a222fd81b20a7f4f9d7c8",
+  "previous_modern_blob": "c0fdc5f389ebc0dc1f7ace100f33b9f4b7e76550",
+  "modern_blob": "cb276bff9e0233d454c6b39f8e0cffd990800cbd",
+  "preview_blob": "1def13d5315da1bced0eaa73f12e5e58c6e1cb96",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 65,
+      "before": "distinguish between the precious and the vile",
+      "after": "separate the precious from the vile",
+      "reason": "Preserve the active separation in the author's application to church discipline."
+    },
+    {
+      "slot": 173,
+      "before": "an handful",
+      "after": "a handful",
+      "reason": "Modernize the archaic indefinite article."
+    },
+    {
+      "slot": 231,
+      "before": "The course prescribed in this case, so that",
+      "after": "The course prescribed in this case was intended to ensure that",
+      "reason": "Restore a complete grammatical construction."
+    },
+    {
+      "slot": 281,
+      "before": "would enter her body with the water",
+      "after": "would enter her bowels with the water",
+      "reason": "Preserve the specific image used by the author."
+    },
+    {
+      "slot": 325,
+      "before": "sooner or later it will be called to account",
+      "after": "sooner or later those responsible will be called to account for it",
+      "reason": "Restore the meaning of the author's 'reckoned for' rather than attributing accountability to an act."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 302,
+      "before": "Num.5.4",
+      "after": "Prov.5.4",
+      "reason": "The preceding reference is Prov. 9:17; the following 'ch. v. 4' refers to Proverbs 5:4, which contains 'bitter as wormwood'. Printed label unchanged."
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 67,
+      "note": "The reference to 1 Corinthians 5:8 is retained as printed; the phrase 'purge out ... old leaven' more directly echoes verse 7. Historical collation required before any proposed label change."
+    },
+    {
+      "slot": 95,
+      "note": "Classic 'prayers not tears' is interpreted as 'prayers or tears' in prior modern draft; documentary collation required."
+    },
+    {
+      "slot": 101,
+      "note": "Classic 'conscience to themselves' interpreted as 'conscious' in prior modern draft."
+    },
+    {
+      "slot": 312,
+      "note": "Classic 'he belly swelled' interpreted as 'his belly swelled' in prior modern draft. Author's historical medical and theological assertions and reported rabbinic traditions are retained as attributed statements; not present-day medical guidance."
+    },
+    {
+      "slot": 218,
+      "note": "Author's historical interpretation of the law and attributed rabbinic traditions retained, without editorial endorsement or doctrinal harmonization."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-4",
+        "destination": "Num.5.1-Num.5.4"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 5-8",
+        "destination": "Num.5.5-Num.5.8"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 9, 10",
+        "destination": "Num.5.9-Num.5.10"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 11",
+        "destination": "Num.5.11-Num.5.31"
+      },
+      {
+        "slot": 50,
+        "label": "v. 2, 3",
+        "destination": "Num.5.2-Num.5.3"
+      },
+      {
+        "slot": 53,
+        "label": "v. 4",
+        "destination": "Num.5.4"
+      },
+      {
+        "slot": 58,
+        "label": "Job xxii. 23",
+        "destination": "Job.22.23"
+      },
+      {
+        "slot": 62,
+        "label": "1 Cor. iii. 16, 17",
+        "destination": "1Cor.3.16-1Cor.3.17"
+      },
+      {
+        "slot": 67,
+        "label": "1 Cor. v. 8",
+        "destination": "1Cor.5.8"
+      },
+      {
+        "slot": 69,
+        "label": "13",
+        "destination": "1Cor.5.13"
+      },
+      {
+        "slot": 71,
+        "label": "Heb. xii. 15",
+        "destination": "Heb.12.15"
+      },
+      {
+        "slot": 78,
+        "label": "Rev. xxi. 27",
+        "destination": "Rev.21.27"
+      },
+      {
+        "slot": 83,
+        "label": "v. 6",
+        "destination": "Num.5.6"
+      },
+      {
+        "slot": 92,
+        "label": "v. 8",
+        "destination": "Num.5.8"
+      },
+      {
+        "slot": 94,
+        "label": "v. 7",
+        "destination": "Num.5.7"
+      },
+      {
+        "slot": 96,
+        "label": "Lev. vi. 4",
+        "destination": "Lev.6.4"
+      },
+      {
+        "slot": 98,
+        "label": "v. 8",
+        "destination": "Num.5.8"
+      },
+      {
+        "slot": 104,
+        "label": "v. 9, 10",
+        "destination": "Num.5.9-Num.5.10"
+      },
+      {
+        "slot": 200,
+        "label": "v. 12-14",
+        "destination": "Num.5.12-Num.5.14"
+      },
+      {
+        "slot": 202,
+        "label": "Prov. ii. 17",
+        "destination": "Prov.2.17"
+      },
+      {
+        "slot": 205,
+        "label": "Job xxiv. 15",
+        "destination": "Job.24.15"
+      },
+      {
+        "slot": 208,
+        "label": "Prov. vii. 19",
+        "destination": "Prov.7.19"
+      },
+      {
+        "slot": 214,
+        "label": "Prov. vi. 34",
+        "destination": "Prov.6.34"
+      },
+      {
+        "slot": 217,
+        "label": "Cant. viii. 6",
+        "destination": "Song.8.6"
+      },
+      {
+        "slot": 219,
+        "label": "Lev. xx. 10",
+        "destination": "Lev.20.10"
+      },
+      {
+        "slot": 226,
+        "label": "1 Cor. xiii. 5",
+        "destination": "1Cor.13.5"
+      },
+      {
+        "slot": 229,
+        "label": "Prov. xxxi. 11",
+        "destination": "Prov.31.11"
+      },
+      {
+        "slot": 245,
+        "label": "John viii. 6",
+        "destination": "John.8.6"
+      },
+      {
+        "slot": 250,
+        "label": "Ezek. xxiii. 48",
+        "destination": "Ezek.23.48"
+      },
+      {
+        "slot": 252,
+        "label": "v. 19-22",
+        "destination": "Num.5.19-Num.5.22"
+      },
+      {
+        "slot": 254,
+        "label": "v. 19",
+        "destination": "Num.5.19"
+      },
+      {
+        "slot": 258,
+        "label": "v. 21, 22",
+        "destination": "Num.5.21-Num.5.22"
+      },
+      {
+        "slot": 262,
+        "label": "Deut. xxvii. 15-26",
+        "destination": "Deut.27.15-Deut.27.26"
+      },
+      {
+        "slot": 272,
+        "label": "v. 23",
+        "destination": "Num.5.23"
+      },
+      {
+        "slot": 274,
+        "label": "Isa. xliii. 25",
+        "destination": "Isa.43.25"
+      },
+      {
+        "slot": 278,
+        "label": "Ps. li. 9",
+        "destination": "Ps.51.9"
+      },
+      {
+        "slot": 284,
+        "label": "Ps. cix. 18",
+        "destination": "Ps.109.18"
+      },
+      {
+        "slot": 286,
+        "label": "Zech. v. 4",
+        "destination": "Zech.5.4"
+      },
+      {
+        "slot": 288,
+        "label": "v. 24",
+        "destination": "Num.5.24"
+      },
+      {
+        "slot": 295,
+        "label": "Jer. ii. 19",
+        "destination": "Jer.2.19"
+      },
+      {
+        "slot": 300,
+        "label": "Prov. ix. 17",
+        "destination": "Prov.9.17"
+      },
+      {
+        "slot": 302,
+        "label": "ch. v. 4",
+        "destination": "Prov.5.4"
+      },
+      {
+        "slot": 304,
+        "label": "v. 25, 26",
+        "destination": "Num.5.25-Num.5.26"
+      },
+      {
+        "slot": 308,
+        "label": "v. 27",
+        "destination": "Num.5.27"
+      },
+      {
+        "slot": 311,
+        "label": "Prov. v. 11",
+        "destination": "Prov.5.11"
+      },
+      {
+        "slot": 313,
+        "label": "Hos. iv. 14",
+        "destination": "Hos.4.14"
+      },
+      {
+        "slot": 318,
+        "label": "v. 28",
+        "destination": "Num.5.28"
+      },
+      {
+        "slot": 322,
+        "label": "Rom. ii. 16",
+        "destination": "Rom.2.16"
+      },
+      {
+        "slot": 327,
+        "label": "1 Cor. iii. 17",
+        "destination": "1Cor.3.17"
+      },
+      {
+        "slot": 333,
+        "label": "Tit. i. 15",
+        "destination": "Titus.1.15"
+      },
+      {
+        "slot": 337,
+        "label": "Jer. xxiv. 5",
+        "destination": "Jer.24.5"
+      },
+      {
+        "slot": 339,
+        "label": "8",
+        "destination": "Jer.24.8"
+      },
+      {
+        "slot": 341,
+        "label": "9",
+        "destination": "Jer.24.9"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 55,
+        "reference": "Jas.3.17"
+      },
+      {
+        "slot": 65,
+        "reference": "Jer.15.19"
+      },
+      {
+        "slot": 73,
+        "reference": "Matt.3.12"
+      },
+      {
+        "slot": 75,
+        "reference": "Matt.13.41"
+      },
+      {
+        "slot": 99,
+        "reference": "Isa.61.8"
+      },
+      {
+        "slot": 221,
+        "reference": "Jas.3.5"
+      },
+      {
+        "slot": 242,
+        "reference": "Lam.3.29"
+      },
+      {
+        "slot": 268,
+        "reference": "Hos.4.11"
+      },
+      {
+        "slot": 324,
+        "reference": "Heb.13.4"
+      },
+      {
+        "slot": 335,
+        "reference": "2Cor.2.16"
+      },
+      {
+        "slot": 343,
+        "reference": "Isa.55.11"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

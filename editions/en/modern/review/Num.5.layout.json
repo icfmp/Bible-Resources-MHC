@@ -1,0 +1,87 @@
+{
+  "chapter": "Num.5",
+  "headings": [
+    {
+      "slot": 49,
+      "level": 3,
+      "title": "The purification of the camp"
+    },
+    {
+      "slot": 52,
+      "level": 3,
+      "title": "Israel's immediate obedience"
+    },
+    {
+      "slot": 64,
+      "level": 3,
+      "title": "The spiritual significance of purification"
+    },
+    {
+      "slot": 80,
+      "level": 3,
+      "title": "Confession, atonement and restitution"
+    },
+    {
+      "slot": 102,
+      "level": 3,
+      "title": "Gifts dedicated to the priests"
+    },
+    {
+      "slot": 198,
+      "level": 3,
+      "title": "The law concerning jealousy"
+    },
+    {
+      "slot": 199,
+      "level": 3,
+      "title": "The circumstances of the case"
+    },
+    {
+      "slot": 231,
+      "level": 3,
+      "title": "The prescribed trial"
+    },
+    {
+      "slot": 232,
+      "level": 3,
+      "title": "The course of the trial"
+    },
+    {
+      "slot": 320,
+      "level": 3,
+      "title": "Lessons drawn from the law"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 67,
+      "note": "The reference to 1 Corinthians 5:8 is retained as printed; the phrase 'purge out ... old leaven' more directly echoes verse 7. Historical collation required before any proposed label change."
+    },
+    {
+      "slot": 95,
+      "note": "Classic 'prayers not tears' is interpreted as 'prayers or tears' in prior modern draft; documentary collation required."
+    },
+    {
+      "slot": 101,
+      "note": "Classic 'conscience to themselves' interpreted as 'conscious' in prior modern draft."
+    },
+    {
+      "slot": 312,
+      "note": "Classic 'he belly swelled' interpreted as 'his belly swelled' in prior modern draft. Author's historical medical and theological assertions and reported rabbinic traditions are retained as attributed statements; not present-day medical guidance."
+    },
+    {
+      "slot": 218,
+      "note": "Author's historical interpretation of the law and attributed rabbinic traditions retained, without editorial endorsement or doctrinal harmonization."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repair; printed citation corrections require documentary collation.",
+  "reference_repairs": [
+    {
+      "slot": 302,
+      "before": "Num.5.4",
+      "after": "Prov.5.4",
+      "reason": "The preceding reference is Prov. 9:17; the following 'ch. v. 4' refers to Proverbs 5:4, which contains 'bitter as wormwood'. Printed label unchanged."
+    }
+  ],
+  "open_source_references": []
+}
