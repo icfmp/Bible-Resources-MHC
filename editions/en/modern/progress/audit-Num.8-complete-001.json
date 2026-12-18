@@ -1,0 +1,371 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "chapter": "Num.8",
+  "scope": "Entire Numbers 8",
+  "reviewed_slot_range": [
+    1,
+    273
+  ],
+  "pinned_operational_words": 3259,
+  "previous_source_blob": "b70e45e2bac53a12dc100a3f3f89739f9db947bc",
+  "source_blob": "cae9435578ba7857860efcf4993ee2ef4dcd7486",
+  "previous_modern_blob": "742322b2c9798cfb580a2d5bffd3add1b2c5b09a",
+  "modern_blob": "d9e2cb001c8ec077b674b70c6d1227e32cbd07f5",
+  "preview_blob": "5e45c835e6e51b21999ee9b123a5ce94ada9652c",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 11,
+      "before": "as their attendants",
+      "after": "to serve them as ministers",
+      "reason": "Preserve the ministerial wording of the summary."
+    },
+    {
+      "slot": 141,
+      "before": "so the children of Israel did to them.",
+      "after": "the children of Israel did accordingly to them.",
+      "reason": "Improve grammatical flow of the modernized biblical quotation without changing its content."
+    },
+    {
+      "slot": 149,
+      "before": "so they did to them.",
+      "after": "so they acted accordingly toward them.",
+      "reason": "Improve archaic syntax without changing the action."
+    },
+    {
+      "slot": 207,
+      "before": "any joyful communion",
+      "after": "any comforting communion",
+      "reason": "Retain the sense of consolation in 'comfortable communion'."
+    },
+    {
+      "slot": 235,
+      "before": "All whom God acknowledges he employs",
+      "after": "All whom God claims as his own he employs",
+      "reason": "Preserve the author's emphasis on belonging to God."
+    },
+    {
+      "slot": 248,
+      "before": "the Levites, who would be brought up for this work, were appointed to perform it under their parents from infancy",
+      "after": "the Levites were appointed to perform this service, and they would be trained for it by their parents from infancy",
+      "reason": "Restore parentally supervised preparation from infancy, rather than actual appointment to perform duties at that age."
+    },
+    {
+      "slot": 266,
+      "before": "any service which may exhaust them",
+      "after": "any service which may greatly tire them",
+      "reason": "Retain the author's concern with burdensome fatigue rather than only exhaustion."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 228,
+      "before": "Num.3.4",
+      "after": "Num.3.41",
+      "reason": "The printed citation 'ch. iii. 41' and the discussion of the Levites replacing the firstborn agree with Numbers 3:41; only the truncated hyperlink destination changes."
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 42,
+      "note": "The printed citation 'Exod. xxxviii. 17' concerns the court pillars, not the golden lampstand. Exodus 37:17 describes the lampstand and Exodus 25:40 the pattern. Source citation and destination are retained pending historical collation."
+    },
+    {
+      "slot": 174,
+      "note": "Classic 'Christian musts be baptized' is interpreted as 'Christians must be baptized' in the prior draft; verify the historical reading."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-4",
+        "destination": "Num.8.1-Num.8.4"
+      },
+      {
+        "slot": 4,
+        "label": "Lev. viii",
+        "destination": "Lev.8.1-Lev.8.36"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 5-8",
+        "destination": "Num.8.5-Num.8.8"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 9, 10",
+        "destination": "Num.8.9-Num.8.10"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 11-18",
+        "destination": "Num.8.11-Num.8.18"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 19",
+        "destination": "Num.8.19"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 20-22",
+        "destination": "Num.8.20-Num.8.22"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 23",
+        "destination": "Num.8.23-Num.8.26"
+      },
+      {
+        "slot": 40,
+        "label": "Exod. xxv. 31",
+        "destination": "Exod.25.31"
+      },
+      {
+        "slot": 42,
+        "label": "Exod. xxxviii. 17",
+        "destination": "Exod.38.17"
+      },
+      {
+        "slot": 45,
+        "label": "v. 3",
+        "destination": "Num.8.3"
+      },
+      {
+        "slot": 47,
+        "label": "Ps. xviii. 28",
+        "destination": "Ps.18.28"
+      },
+      {
+        "slot": 52,
+        "label": "ch. vi. 25",
+        "destination": "Num.6.25"
+      },
+      {
+        "slot": 55,
+        "label": "Prov. vi. 23",
+        "destination": "Prov.6.23"
+      },
+      {
+        "slot": 58,
+        "label": "2 Pet. i. 19",
+        "destination": "2Pet.1.19"
+      },
+      {
+        "slot": 64,
+        "label": "Rev. iv. 5",
+        "destination": "Rev.4.5"
+      },
+      {
+        "slot": 70,
+        "label": "Matt. v. 15",
+        "destination": "Matt.5.15"
+      },
+      {
+        "slot": 167,
+        "label": "ch. iii. 6",
+        "destination": "Num.3.6"
+      },
+      {
+        "slot": 169,
+        "label": "15",
+        "destination": "Num.3.15"
+      },
+      {
+        "slot": 171,
+        "label": "v. 6",
+        "destination": "Num.8.6"
+      },
+      {
+        "slot": 173,
+        "label": "v. 20",
+        "destination": "Num.8.20"
+      },
+      {
+        "slot": 180,
+        "label": "Lev. xiv. 8",
+        "destination": "Lev.14.8"
+      },
+      {
+        "slot": 195,
+        "label": "v. 10",
+        "destination": "Num.8.10"
+      },
+      {
+        "slot": 204,
+        "label": "v. 12",
+        "destination": "Num.8.12"
+      },
+      {
+        "slot": 210,
+        "label": "v. 19",
+        "destination": "Num.8.19"
+      },
+      {
+        "slot": 212,
+        "label": "v. 10",
+        "destination": "Num.8.10"
+      },
+      {
+        "slot": 218,
+        "label": "v. 11",
+        "destination": "Num.8.11"
+      },
+      {
+        "slot": 224,
+        "label": "v. 14",
+        "destination": "Num.8.14"
+      },
+      {
+        "slot": 226,
+        "label": "v. 16-18",
+        "destination": "Num.8.16-Num.8.18"
+      },
+      {
+        "slot": 228,
+        "label": "ch. iii. 41",
+        "destination": "Num.3.41"
+      },
+      {
+        "slot": 232,
+        "label": "v. 15",
+        "destination": "Num.8.15"
+      },
+      {
+        "slot": 237,
+        "label": "v. 19",
+        "destination": "Num.8.19"
+      },
+      {
+        "slot": 239,
+        "label": "v. 11",
+        "destination": "Num.8.11"
+      },
+      {
+        "slot": 241,
+        "label": "v. 19",
+        "destination": "Num.8.19"
+      },
+      {
+        "slot": 250,
+        "label": "Eph. iv. 8",
+        "destination": "Eph.4.8"
+      },
+      {
+        "slot": 252,
+        "label": "11",
+        "destination": "Eph.4.11"
+      },
+      {
+        "slot": 254,
+        "label": "12",
+        "destination": "Eph.4.12"
+      },
+      {
+        "slot": 257,
+        "label": "v. 24",
+        "destination": "Num.8.24"
+      },
+      {
+        "slot": 259,
+        "label": "ch. iv. 3",
+        "destination": "Num.4.3"
+      },
+      {
+        "slot": 261,
+        "label": "v. 25",
+        "destination": "Num.8.25"
+      },
+      {
+        "slot": 268,
+        "label": "1 Tim. iii. 13",
+        "destination": "1Tim.3.13"
+      },
+      {
+        "slot": 270,
+        "label": "Job xxxii. 9",
+        "destination": "Job.32.9"
+      }
+    ],
+    "open_source_references": [
+      {
+        "slot": 42,
+        "label": "Exod. xxxviii. 17",
+        "destination": "Exod.38.17",
+        "proposed": "Exod.37.17",
+        "status": "printed citation requires historical collation"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 3,
+        "reference": "John.5.35"
+      },
+      {
+        "slot": 60,
+        "reference": "Rev.3.1"
+      },
+      {
+        "slot": 67,
+        "reference": "2Tim.3.15"
+      },
+      {
+        "slot": 174,
+        "reference": "Heb.5.4"
+      },
+      {
+        "slot": 174,
+        "reference": "2Cor.8.5"
+      },
+      {
+        "slot": 183,
+        "reference": "Gen.27.11"
+      },
+      {
+        "slot": 184,
+        "reference": "2Cor.7.1"
+      },
+      {
+        "slot": 187,
+        "reference": "Isa.52.11"
+      },
+      {
+        "slot": 189,
+        "reference": "Heb.9.14"
+      },
+      {
+        "slot": 189,
+        "reference": "Heb.10.22"
+      },
+      {
+        "slot": 197,
+        "reference": "Rom.12.1"
+      },
+      {
+        "slot": 229,
+        "reference": "1Cor.7.25"
+      },
+      {
+        "slot": 260,
+        "reference": "1Tim.3.6"
+      },
+      {
+        "slot": 272,
+        "reference": "1Cor.12.11"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

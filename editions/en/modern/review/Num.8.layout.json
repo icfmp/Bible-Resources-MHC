@@ -1,0 +1,78 @@
+{
+  "chapter": "Num.8",
+  "headings": [
+    {
+      "slot": 39,
+      "level": 3,
+      "title": "The lamps and the ministry of the Word"
+    },
+    {
+      "slot": 166,
+      "level": 3,
+      "title": "The solemn ordination of the Levites"
+    },
+    {
+      "slot": 175,
+      "level": 3,
+      "title": "Their cleansing"
+    },
+    {
+      "slot": 190,
+      "level": 3,
+      "title": "The people's presentation of the Levites"
+    },
+    {
+      "slot": 203,
+      "level": 3,
+      "title": "Sacrifices and atonement"
+    },
+    {
+      "slot": 214,
+      "level": 3,
+      "title": "The Levites offered to God"
+    },
+    {
+      "slot": 222,
+      "level": 3,
+      "title": "God accepts them for his service"
+    },
+    {
+      "slot": 236,
+      "level": 3,
+      "title": "Given to the priests for the people"
+    },
+    {
+      "slot": 256,
+      "level": 3,
+      "title": "The age and responsibilities of service"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 42,
+      "note": "The printed citation 'Exod. xxxviii. 17' concerns the court pillars, not the golden lampstand. Exodus 37:17 describes the lampstand and Exodus 25:40 the pattern. Source citation and destination are retained pending historical collation."
+    },
+    {
+      "slot": 174,
+      "note": "Classic 'Christian musts be baptized' is interpreted as 'Christians must be baptized' in the prior draft; verify the historical reading."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repair; printed citation corrections require documentary collation.",
+  "reference_repairs": [
+    {
+      "slot": 228,
+      "before": "Num.3.4",
+      "after": "Num.3.41",
+      "reason": "The printed citation 'ch. iii. 41' and the discussion of the Levites replacing the firstborn agree with Numbers 3:41; only the truncated hyperlink destination changes."
+    }
+  ],
+  "open_source_references": [
+    {
+      "slot": 42,
+      "label": "Exod. xxxviii. 17",
+      "destination": "Exod.38.17",
+      "proposed": "Exod.37.17",
+      "status": "printed citation requires historical collation"
+    }
+  ]
+}
