@@ -1,0 +1,300 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "chapter": "Num.7",
+  "scope": "Entire Numbers 7",
+  "reviewed_slot_range": [
+    1,
+    429
+  ],
+  "pinned_operational_words": 4943,
+  "previous_source_blob": "093f5a9f93bb6e1b785d03912957de58764869de",
+  "source_blob": "093f5a9f93bb6e1b785d03912957de58764869de",
+  "previous_modern_blob": "ebb6bdeb6807b03d5a4c0c00296ade85f5368b85",
+  "modern_blob": "a672c634ad08ea7963f5bbf0881c22df85c44d5b",
+  "preview_blob": "9228a19a783d3d29e8c304e453f8af9bac46b80e",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 45,
+      "before": "The higher anyone is raised, the more is expected of him, on account of the greater opportunity they have",
+      "after": "The higher anyone is raised, the more is expected of them, on account of the greater opportunity they have",
+      "reason": "Consistent grammatical number."
+    },
+    {
+      "slot": 50,
+      "before": "a militant and transient state",
+      "after": "a state of spiritual warfare and continual movement",
+      "reason": "Retain the author's contrast of militant and movable life with settled conditions."
+    },
+    {
+      "slot": 62,
+      "before": ") probably they carried those on their backs",
+      "after": "), they probably carried those on their backs",
+      "reason": "Complete the punctuation of the parenthetical citation and improve word order."
+    },
+    {
+      "slot": 82,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 106,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 129,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 171,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 215,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 256,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 278,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 297,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 320,
+      "before": "the its weight",
+      "after": "its weight",
+      "reason": "Remove duplicated determiner in the modernized biblical quotation."
+    },
+    {
+      "slot": 405,
+      "before": "with everyone's name recorded alongside his gift",
+      "after": "with everyone's name recorded before his gift",
+      "reason": "Retain the specific authorial image of the name prefixed to the recorded offering."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 385,
+      "note": "The classic sequence 'the former ... the latter ... the former ... the latter' and 'The latter was God's table' appears ambiguous. Retained as transmitted; historical collation required before any proposed revision. The author's historical estimates of weights are retained."
+    },
+    {
+      "slot": 417,
+      "note": "Classic 'his freewill-offerings' is retained in the modern draft. The antecedent appears ambiguous in context; historical collation required before changing the pronoun."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-9",
+        "destination": "Num.7.1-Num.7.9"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 10-88",
+        "destination": "Num.7.10-Num.7.88"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 89",
+        "destination": "Num.7.89"
+      },
+      {
+        "slot": 40,
+        "label": "v. 1",
+        "destination": "Num.7.1"
+      },
+      {
+        "slot": 44,
+        "label": "v. 2",
+        "destination": "Num.7.2"
+      },
+      {
+        "slot": 47,
+        "label": "v. 3",
+        "destination": "Num.7.3"
+      },
+      {
+        "slot": 49,
+        "label": "Tit. i. 5",
+        "destination": "Titus.1.5"
+      },
+      {
+        "slot": 53,
+        "label": "Exod. xxxv. 27",
+        "destination": "Exod.35.27"
+      },
+      {
+        "slot": 57,
+        "label": "v. 7",
+        "destination": "Num.7.7"
+      },
+      {
+        "slot": 59,
+        "label": "v. 8",
+        "destination": "Num.7.8"
+      },
+      {
+        "slot": 61,
+        "label": "2 Kings v. 23",
+        "destination": "2Kgs.5.23"
+      },
+      {
+        "slot": 65,
+        "label": "1 Cor. x. 13",
+        "destination": "1Cor.10.13"
+      },
+      {
+        "slot": 67,
+        "label": "v. 9",
+        "destination": "Num.7.9"
+      },
+      {
+        "slot": 71,
+        "label": "1 Chron. xv. 13",
+        "destination": "1Chr.15.13"
+      },
+      {
+        "slot": 377,
+        "label": "Lev. viii. 10, 11",
+        "destination": "Lev.8.10-Lev.8.11"
+      },
+      {
+        "slot": 382,
+        "label": "Ps. cxxxviii. 4, 5",
+        "destination": "Ps.138.4-Ps.138.5"
+      },
+      {
+        "slot": 390,
+        "label": "v. 11",
+        "destination": "Num.7.11"
+      },
+      {
+        "slot": 396,
+        "label": "Jam. ii. 1",
+        "destination": "Jas.2.1"
+      },
+      {
+        "slot": 400,
+        "label": "1 Cor. xv. 23",
+        "destination": "1Cor.15.23"
+      },
+      {
+        "slot": 402,
+        "label": "v. 12",
+        "destination": "Num.7.12"
+      },
+      {
+        "slot": 411,
+        "label": "Heb. vi. 10",
+        "destination": "Heb.6.10"
+      },
+      {
+        "slot": 413,
+        "label": "Mark xii. 41",
+        "destination": "Mark.12.41"
+      },
+      {
+        "slot": 416,
+        "label": "v. 84-88",
+        "destination": "Num.7.84-Num.7.88"
+      },
+      {
+        "slot": 419,
+        "label": "v. 89",
+        "destination": "Num.7.89"
+      },
+      {
+        "slot": 421,
+        "label": "ch. xii. 8",
+        "destination": "Num.12.8"
+      },
+      {
+        "slot": 423,
+        "label": "Ps. ciii. 7",
+        "destination": "Ps.103.7"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 50,
+        "reference": "Eccl.10.10"
+      },
+      {
+        "slot": 55,
+        "reference": "Gal.6.9"
+      },
+      {
+        "slot": 380,
+        "reference": "Heb.13.17"
+      },
+      {
+        "slot": 404,
+        "reference": "Gen.49.10"
+      },
+      {
+        "slot": 405,
+        "reference": "Prov.19.17"
+      },
+      {
+        "slot": 405,
+        "reference": "Prov.22.2"
+      },
+      {
+        "slot": 406,
+        "reference": "Matt.10.42"
+      },
+      {
+        "slot": 414,
+        "reference": "Luke.14.14"
+      },
+      {
+        "slot": 418,
+        "reference": "Exod.33.11"
+      },
+      {
+        "slot": 425,
+        "reference": "Heb.1.1-Heb.1.2"
+      },
+      {
+        "slot": 429,
+        "reference": "Heb.13.8"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
