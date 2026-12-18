@@ -1,0 +1,463 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "chapter": "Num.6",
+  "scope": "Entire Numbers 6",
+  "reviewed_slot_range": [
+    1,
+    349
+  ],
+  "pinned_operational_words": 4600,
+  "previous_source_blob": "c0a39e8631626e1dc2a41fd922e883848c65c0c5",
+  "source_blob": "c0a39e8631626e1dc2a41fd922e883848c65c0c5",
+  "previous_modern_blob": "660f7699747ebde00f125447d359499fe223063a",
+  "modern_blob": "8905eefd1945f0d45d38da460cda645db39c5290",
+  "preview_blob": "5ae4529ba3fc01889d02635fa4f7b0368e6075e9",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 117,
+      "before": "for exposing and shaming of those",
+      "after": "for exposing and shaming those",
+      "reason": "Repair grammatical construction."
+    },
+    {
+      "slot": 119,
+      "before": "were distinguished by that title",
+      "after": "were renowned by that title",
+      "reason": "Retain the public esteem expressed by 'celebrated' rather than distinction alone."
+    },
+    {
+      "slot": 150,
+      "before": "a virtue deserving praise",
+      "after": "a mark of excellence deserving praise",
+      "reason": "Retain the author's explicit evaluative force of 'perfection and praise'."
+    },
+    {
+      "slot": 154,
+      "before": "temperance and self-denial",
+      "after": "temperance and mortification",
+      "reason": "Preserve the distinction between temperance and the mortification of bodily desires explained in the following sentence."
+    },
+    {
+      "slot": 293,
+      "before": "to bless with uplifted hands his disciples",
+      "after": "to bless his disciples with uplifted hands",
+      "reason": "Natural modern syntax without modifying the action."
+    },
+    {
+      "slot": 298,
+      "before": "blessing is pronounced upon each individual person",
+      "after": "blessing is commanded upon each individual person",
+      "reason": "Retain divine command, not merely pronunciation, in the author's exposition."
+    },
+    {
+      "slot": 300,
+      "before": "then each would find enough in it to make each of them happy",
+      "after": "then each would find enough in it to make them happy",
+      "reason": "Remove duplicated distributive phrase."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 139,
+      "note": "Classic 'yet in his this type' is interpreted as 'yet this type was fulfilled in him' in the prior modern draft; verify the historical reading."
+    },
+    {
+      "slot": 148,
+      "note": "Classic 'string drink' is interpreted as 'strong drink' in the existing modern draft; documentary collation pending. The identification of the forbidden tree with the vine is retained expressly as Dr. Lightfoot's conjecture."
+    },
+    {
+      "slot": 289,
+      "note": "Classic 'the priests of himself' is interpreted as singular 'the priest in himself' in the prior draft; verify historical punctuation and reading."
+    },
+    {
+      "slot": 294,
+      "note": "Printed reference 'Num xxiv. 50, 51' and its existing destination are impossible: Numbers 24 ends at verse 25. The described ascension blessing is Luke 24:50–51. Source label and destination retained pending documentary collation and approved correction."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-8",
+        "destination": "Num.6.1-Num.6.8"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 9-12",
+        "destination": "Num.6.9-Num.6.12"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 13-21",
+        "destination": "Num.6.13-Num.6.21"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 22",
+        "destination": "Num.6.22-Num.6.27"
+      },
+      {
+        "slot": 120,
+        "label": "Gen. xlix. 26",
+        "destination": "Gen.49.26"
+      },
+      {
+        "slot": 124,
+        "label": "v. 2",
+        "destination": "Num.6.2"
+      },
+      {
+        "slot": 126,
+        "label": "Judg. xiii. 5",
+        "destination": "Judg.13.5"
+      },
+      {
+        "slot": 128,
+        "label": "Luke i. 15",
+        "destination": "Luke.1.15"
+      },
+      {
+        "slot": 130,
+        "label": "1 Sam. i. 11",
+        "destination": "1Sam.1.11"
+      },
+      {
+        "slot": 132,
+        "label": "ch. xxx. 3",
+        "destination": "Num.30.3"
+      },
+      {
+        "slot": 135,
+        "label": "Amos ii. 11",
+        "destination": "Amos.2.11"
+      },
+      {
+        "slot": 138,
+        "label": "Lam. iv. 7",
+        "destination": "Lam.4.7"
+      },
+      {
+        "slot": 141,
+        "label": "Acts xxi. 24, 25",
+        "destination": "Acts.21.24-Acts.21.25"
+      },
+      {
+        "slot": 147,
+        "label": "v. 3, 4",
+        "destination": "Num.6.3-Num.6.4"
+      },
+      {
+        "slot": 149,
+        "label": "Amos ii. 12",
+        "destination": "Amos.2.12"
+      },
+      {
+        "slot": 151,
+        "label": "Jer. xxxv. 6",
+        "destination": "Jer.35.6"
+      },
+      {
+        "slot": 157,
+        "label": "1 Tim. v. 23",
+        "destination": "1Tim.5.23"
+      },
+      {
+        "slot": 165,
+        "label": "Prov. xxxi. 5",
+        "destination": "Prov.31.5"
+      },
+      {
+        "slot": 168,
+        "label": "Isa. xxviii. 7",
+        "destination": "Isa.28.7"
+      },
+      {
+        "slot": 171,
+        "label": "1 Thess. v. 22",
+        "destination": "1Thess.5.22"
+      },
+      {
+        "slot": 175,
+        "label": "v. 5",
+        "destination": "Num.6.5"
+      },
+      {
+        "slot": 178,
+        "label": "2 Sam. xix. 24",
+        "destination": "2Sam.19.24"
+      },
+      {
+        "slot": 180,
+        "label": "1 Cor. xi. 5",
+        "destination": "1Cor.11.5"
+      },
+      {
+        "slot": 182,
+        "label": "v. 9",
+        "destination": "Num.6.9"
+      },
+      {
+        "slot": 184,
+        "label": "Jer. vii. 29",
+        "destination": "Jer.7.29"
+      },
+      {
+        "slot": 187,
+        "label": "v. 6, 7",
+        "destination": "Num.6.6-Num.6.7"
+      },
+      {
+        "slot": 191,
+        "label": "Matt. viii. 21, 22",
+        "destination": "Matt.8.21-Matt.8.22"
+      },
+      {
+        "slot": 197,
+        "label": "v. 8",
+        "destination": "Num.6.8"
+      },
+      {
+        "slot": 200,
+        "label": "v. 9",
+        "destination": "Num.6.9"
+      },
+      {
+        "slot": 204,
+        "label": "v. 9",
+        "destination": "Num.6.9"
+      },
+      {
+        "slot": 207,
+        "label": "v. 10, 11",
+        "destination": "Num.6.10-Num.6.11"
+      },
+      {
+        "slot": 209,
+        "label": "1 John ii. 1, 2",
+        "destination": "1John.2.1-1John.2.2"
+      },
+      {
+        "slot": 211,
+        "label": "v. 12",
+        "destination": "Num.6.12"
+      },
+      {
+        "slot": 215,
+        "label": "Ezek. xxxiii. 13",
+        "destination": "Ezek.33.13"
+      },
+      {
+        "slot": 217,
+        "label": "Gal. iii. 4",
+        "destination": "Gal.3.4"
+      },
+      {
+        "slot": 220,
+        "label": "Acts xxi. 27",
+        "destination": "Acts.21.27"
+      },
+      {
+        "slot": 222,
+        "label": "Acts xviii. 18",
+        "destination": "Acts.18.18"
+      },
+      {
+        "slot": 226,
+        "label": "v. 13",
+        "destination": "Num.6.13"
+      },
+      {
+        "slot": 228,
+        "label": "v. 14",
+        "destination": "Num.6.14"
+      },
+      {
+        "slot": 230,
+        "label": "v. 14",
+        "destination": "Num.6.14"
+      },
+      {
+        "slot": 232,
+        "label": "v. 16",
+        "destination": "Num.6.16"
+      },
+      {
+        "slot": 238,
+        "label": "v. 15",
+        "destination": "Num.6.15"
+      },
+      {
+        "slot": 240,
+        "label": "17",
+        "destination": "Num.6.17"
+      },
+      {
+        "slot": 242,
+        "label": "v. 19, 20",
+        "destination": "Num.6.19-Num.6.20"
+      },
+      {
+        "slot": 245,
+        "label": "v. 21",
+        "destination": "Num.6.21"
+      },
+      {
+        "slot": 248,
+        "label": "Acts xxi. 24",
+        "destination": "Acts.21.24"
+      },
+      {
+        "slot": 254,
+        "label": "v. 18",
+        "destination": "Num.6.18"
+      },
+      {
+        "slot": 284,
+        "label": "v. 23",
+        "destination": "Num.6.23"
+      },
+      {
+        "slot": 286,
+        "label": "Deut. xxi. 5",
+        "destination": "Deut.21.5"
+      },
+      {
+        "slot": 292,
+        "label": "Acts iii. 26",
+        "destination": "Acts.3.26"
+      },
+      {
+        "slot": 294,
+        "label": "Num xxiv. 50, 51",
+        "destination": "Num.24.50-Num.24.51"
+      },
+      {
+        "slot": 297,
+        "label": "v. 24-26",
+        "destination": "Num.6.24-Num.6.26"
+      },
+      {
+        "slot": 302,
+        "label": "Deut. xxviii. 3",
+        "destination": "Deut.28.3"
+      },
+      {
+        "slot": 308,
+        "label": "2 Cor. xiii. 14",
+        "destination": "2Cor.13.14"
+      },
+      {
+        "slot": 317,
+        "label": "Ps. iv. 7, 8",
+        "destination": "Ps.4.7-Ps.4.8"
+      },
+      {
+        "slot": 319,
+        "label": "v. 24",
+        "destination": "Num.6.24"
+      },
+      {
+        "slot": 325,
+        "label": "Ps. cxxi. 4",
+        "destination": "Ps.121.4"
+      },
+      {
+        "slot": 329,
+        "label": "v. 25",
+        "destination": "Num.6.25"
+      },
+      {
+        "slot": 335,
+        "label": "v. 26",
+        "destination": "Num.6.26"
+      },
+      {
+        "slot": 339,
+        "label": "v. 27",
+        "destination": "Num.6.27"
+      },
+      {
+        "slot": 345,
+        "label": "Luke x. 5, 6",
+        "destination": "Luke.10.5-Luke.10.6"
+      }
+    ],
+    "open_source_references": [
+      {
+        "slot": 294,
+        "label": "Num xxiv. 50, 51",
+        "destination": "Num.24.50-Num.24.51",
+        "proposed": "Luke.24.50-Luke.24.51",
+        "status": "printed citation requires historical collation"
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 137,
+        "reference": "Lam.4.7"
+      },
+      {
+        "slot": 161,
+        "reference": "Rom.8.4"
+      },
+      {
+        "slot": 190,
+        "reference": "Heb.9.14"
+      },
+      {
+        "slot": 190,
+        "reference": "2Cor.6.17"
+      },
+      {
+        "slot": 218,
+        "reference": "Rev.2.5"
+      },
+      {
+        "slot": 234,
+        "reference": "Lam.4.7"
+      },
+      {
+        "slot": 256,
+        "reference": "Ps.76.11"
+      },
+      {
+        "slot": 258,
+        "reference": "Eccl.5.4"
+      },
+      {
+        "slot": 288,
+        "reference": "Heb.7.7"
+      },
+      {
+        "slot": 306,
+        "reference": "2Cor.13.14"
+      },
+      {
+        "slot": 327,
+        "reference": "1Pet.1.5"
+      },
+      {
+        "slot": 341,
+        "reference": "Jer.14.9"
+      },
+      {
+        "slot": 347,
+        "reference": "Exod.20.24"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

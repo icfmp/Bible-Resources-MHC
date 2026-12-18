@@ -1,0 +1,94 @@
+{
+  "chapter": "Num.6",
+  "headings": [
+    {
+      "slot": 117,
+      "level": 3,
+      "title": "The purpose of the Nazirite law"
+    },
+    {
+      "slot": 122,
+      "level": 3,
+      "title": "The character of a Nazirite"
+    },
+    {
+      "slot": 144,
+      "level": 3,
+      "title": "The obligations of the vow"
+    },
+    {
+      "slot": 145,
+      "level": 3,
+      "title": "Abstaining from the fruit of the vine"
+    },
+    {
+      "slot": 173,
+      "level": 3,
+      "title": "Letting the hair grow"
+    },
+    {
+      "slot": 186,
+      "level": 3,
+      "title": "Avoiding contact with the dead"
+    },
+    {
+      "slot": 193,
+      "level": 3,
+      "title": "Holiness to the Lord"
+    },
+    {
+      "slot": 199,
+      "level": 3,
+      "title": "Purification after accidental defilement"
+    },
+    {
+      "slot": 219,
+      "level": 3,
+      "title": "Release from the vow"
+    },
+    {
+      "slot": 282,
+      "level": 3,
+      "title": "The priests bless the people"
+    },
+    {
+      "slot": 296,
+      "level": 3,
+      "title": "The prescribed form of blessing"
+    },
+    {
+      "slot": 337,
+      "level": 3,
+      "title": "God confirms the blessing"
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 139,
+      "note": "Classic 'yet in his this type' is interpreted as 'yet this type was fulfilled in him' in the prior modern draft; verify the historical reading."
+    },
+    {
+      "slot": 148,
+      "note": "Classic 'string drink' is interpreted as 'strong drink' in the existing modern draft; documentary collation pending. The identification of the forbidden tree with the vine is retained expressly as Dr. Lightfoot's conjecture."
+    },
+    {
+      "slot": 289,
+      "note": "Classic 'the priests of himself' is interpreted as singular 'the priest in himself' in the prior draft; verify historical punctuation and reading."
+    },
+    {
+      "slot": 294,
+      "note": "Printed reference 'Num xxiv. 50, 51' and its existing destination are impossible: Numbers 24 ends at verse 25. The described ascension blessing is Luke 24:50–51. Source label and destination retained pending documentary collation and approved correction."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "slot": 294,
+      "label": "Num xxiv. 50, 51",
+      "destination": "Num.24.50-Num.24.51",
+      "proposed": "Luke.24.50-Luke.24.51",
+      "status": "printed citation requires historical collation"
+    }
+  ]
+}
