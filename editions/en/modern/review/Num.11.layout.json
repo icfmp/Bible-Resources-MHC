@@ -1,0 +1,179 @@
+{
+  "chapter": "Num.11",
+  "headings": [
+    {
+      "slot": 43,
+      "title": "Israel's first complaint",
+      "level": 3
+    },
+    {
+      "slot": 55,
+      "title": "God hears their complaints",
+      "level": 3
+    },
+    {
+      "slot": 62,
+      "title": "The fire of judgment",
+      "level": 3
+    },
+    {
+      "slot": 75,
+      "title": "The appeal to Moses",
+      "level": 3
+    },
+    {
+      "slot": 81,
+      "title": "Moses' intercession",
+      "level": 3
+    },
+    {
+      "slot": 87,
+      "title": "The memorial at Taberah",
+      "level": 3
+    },
+    {
+      "slot": 145,
+      "title": "Discontent with the manna",
+      "level": 3
+    },
+    {
+      "slot": 146,
+      "title": "The people's complaints",
+      "level": 3
+    },
+    {
+      "slot": 149,
+      "title": "Those who began the rebellion",
+      "level": 3
+    },
+    {
+      "slot": 168,
+      "title": "The nature of their sin",
+      "level": 3
+    },
+    {
+      "slot": 214,
+      "title": "Moses' distress",
+      "level": 3
+    },
+    {
+      "slot": 273,
+      "title": "God answers the complaints",
+      "level": 3
+    },
+    {
+      "slot": 274,
+      "title": "Relief for Moses",
+      "level": 3
+    },
+    {
+      "slot": 281,
+      "title": "Choosing the elders",
+      "level": 3
+    },
+    {
+      "slot": 291,
+      "title": "God equips those he calls",
+      "level": 3
+    },
+    {
+      "slot": 307,
+      "title": "God's response to the people's cravings",
+      "level": 3
+    },
+    {
+      "slot": 315,
+      "title": "The promised abundance and its danger",
+      "level": 3
+    },
+    {
+      "slot": 322,
+      "title": "Moses' objection",
+      "level": 3
+    },
+    {
+      "slot": 335,
+      "title": "The power of the Lord",
+      "level": 3
+    },
+    {
+      "slot": 394,
+      "title": "God fulfills his promise to Moses",
+      "level": 3
+    },
+    {
+      "slot": 395,
+      "title": "The seventy elders receive the Spirit",
+      "level": 3
+    },
+    {
+      "slot": 412,
+      "title": "Eldad and Medad",
+      "level": 3
+    },
+    {
+      "slot": 417,
+      "title": "Their absence from the tabernacle",
+      "level": 3
+    },
+    {
+      "slot": 422,
+      "title": "The Spirit's work outside the tabernacle",
+      "level": 3
+    },
+    {
+      "slot": 430,
+      "title": "The report to Moses",
+      "level": 3
+    },
+    {
+      "slot": 435,
+      "title": "Joshua's objection",
+      "level": 3
+    },
+    {
+      "slot": 441,
+      "title": "Moses' generous response",
+      "level": 3
+    },
+    {
+      "slot": 464,
+      "title": "The elders enter their service",
+      "level": 3
+    },
+    {
+      "slot": 496,
+      "title": "The quails and the plague",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 57,
+      "note": "Classic 'What he took notice of his was much displeased with' is interpreted as 'He was much displeased with what he noticed' in the prior draft."
+    },
+    {
+      "slot": 278,
+      "note": "Classic 'lesson or eclipse' is interpreted as 'lessen or eclipse' in the prior modern draft."
+    },
+    {
+      "slot": 517,
+      "note": "The transition from 'God often grants the desires of his own people in love' to the quotation appears abrupt. Retained as transmitted; historical collation required. Henry's historical conjecture about the plague and its cause is retained as a conjecture."
+    },
+    {
+      "slot": 521,
+      "note": "The printed label 'Ps. xvi. 15' is impossible (Psalm 16 ends at verse 11); the quotation is Psalm 106:15. Retained pending collation and approved printed citation correction."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "slot": 521,
+      "label": "Ps. xvi. 15",
+      "destination": "Ps.16.15",
+      "proposed": "Ps.106.15",
+      "status": "printed citation requires historical collation"
+    }
+  ]
+}

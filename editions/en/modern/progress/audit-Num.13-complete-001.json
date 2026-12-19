@@ -1,0 +1,328 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "chapter": "Num.13",
+  "scope": "Entire Numbers 13",
+  "reviewed_slot_range": [
+    1,
+    314
+  ],
+  "pinned_operational_words": 3998,
+  "previous_source_blob": "934424def26b7dfe5c0c59ead827c06597165ee2",
+  "source_blob": "934424def26b7dfe5c0c59ead827c06597165ee2",
+  "previous_modern_blob": "ab5fd7f3c50c9ce60eca2c94c713695878d8de17",
+  "modern_blob": "f8c93bf9041e9f61ce7f5c68f839653df7ad3c1d",
+  "preview_blob": "7ab64f352e0b3fc2fd5d9d37c7afe5f7c36021ec",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 93,
+      "before": "the reports and impressions of the senses",
+      "after": "the reports and representations of the senses",
+      "reason": "Preserve the epistemic contrast of sensory representations with divine revelation."
+    },
+    {
+      "slot": 142,
+      "before": "the country made into open country",
+      "after": "the land cleared into open country",
+      "reason": "Remove the unnecessary repetition while preserving the contrast with woodland."
+    },
+    {
+      "slot": 266,
+      "before": "many a smaller army has perhaps accomplished more than the conquest of Canaan would require",
+      "after": "many a smaller army has accomplished perhaps more than the conquest of Canaan would require",
+      "reason": "Retain the placement of Henry's qualification of the scale of the conquest rather than of the historical accomplishments."
+    },
+    {
+      "slot": 303,
+      "before": "was courageous himself, and would have made the people courageous too",
+      "after": "was stouthearted himself, and would have made the people stouthearted too",
+      "reason": "Preserve the author's wordplay connecting Caleb's name with his character."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 102,
+      "note": "Classic 'rulers, person of figure' is interpreted as 'rulers, persons of prominence' in the prior draft."
+    },
+    {
+      "slot": 271,
+      "note": "Classic 'a might advantage' is interpreted as 'a great advantage' in the prior draft; historical collation pending."
+    },
+    {
+      "slot": 303,
+      "note": "The author's explanation of Caleb's name and the wordplay are preserved as his interpretation."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "Ps. xcv. 7",
+        "destination": "Ps.95.7-Ps.95.11"
+      },
+      {
+        "slot": 4,
+        "label": "Heb. iii. 7",
+        "destination": "Heb.3.7-Heb.3.19"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 1-16",
+        "destination": "Num.13.1-Num.13.16"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 17-20",
+        "destination": "Num.13.17-Num.13.20"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 21-25",
+        "destination": "Num.13.21-Num.13.25"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 26",
+        "destination": "Num.13.26-Num.13.33"
+      },
+      {
+        "slot": 88,
+        "label": "v. 1, 2",
+        "destination": "Num.13.1-Num.13.2"
+      },
+      {
+        "slot": 90,
+        "label": "Deut. i. 22",
+        "destination": "Deut.1.22"
+      },
+      {
+        "slot": 101,
+        "label": "v. 4",
+        "destination": "Num.13.4-Num.13.15"
+      },
+      {
+        "slot": 103,
+        "label": "v. 16",
+        "destination": "Num.13.16"
+      },
+      {
+        "slot": 120,
+        "label": "Deut. xxxii. 44",
+        "destination": "Deut.32.44"
+      },
+      {
+        "slot": 126,
+        "label": "Zech. vi. 11",
+        "destination": "Zech.6.11"
+      },
+      {
+        "slot": 129,
+        "label": "v. 17",
+        "destination": "Num.13.17"
+      },
+      {
+        "slot": 133,
+        "label": "v. 18",
+        "destination": "Num.13.18"
+      },
+      {
+        "slot": 135,
+        "label": "v. 19",
+        "destination": "Num.13.19"
+      },
+      {
+        "slot": 139,
+        "label": "v. 20",
+        "destination": "Num.13.20"
+      },
+      {
+        "slot": 161,
+        "label": "v. 21",
+        "destination": "Num.13.21"
+      },
+      {
+        "slot": 163,
+        "label": "ch. xxxiv. 3",
+        "destination": "Num.34.3"
+      },
+      {
+        "slot": 165,
+        "label": "8",
+        "destination": "Num.34.8"
+      },
+      {
+        "slot": 167,
+        "label": "v. 22",
+        "destination": "Num.13.22"
+      },
+      {
+        "slot": 169,
+        "label": "Gen. xxiii. 2",
+        "destination": "Gen.23.2"
+      },
+      {
+        "slot": 173,
+        "label": "Josh. xiv. 9",
+        "destination": "Josh.14.9"
+      },
+      {
+        "slot": 175,
+        "label": "12",
+        "destination": "Josh.14.12"
+      },
+      {
+        "slot": 177,
+        "label": "13",
+        "destination": "Josh.14.13"
+      },
+      {
+        "slot": 179,
+        "label": "v. 33",
+        "destination": "Num.13.33"
+      },
+      {
+        "slot": 181,
+        "label": "v. 23, 24",
+        "destination": "Num.13.23-Num.13.24"
+      },
+      {
+        "slot": 220,
+        "label": "v. 27",
+        "destination": "Num.13.27"
+      },
+      {
+        "slot": 222,
+        "label": "v. 32",
+        "destination": "Num.13.32"
+      },
+      {
+        "slot": 227,
+        "label": "ch. xiv. 37",
+        "destination": "Num.14.37"
+      },
+      {
+        "slot": 229,
+        "label": "v. 28",
+        "destination": "Num.13.28"
+      },
+      {
+        "slot": 233,
+        "label": "v. 32",
+        "destination": "Num.13.32"
+      },
+      {
+        "slot": 236,
+        "label": "v. 31",
+        "destination": "Num.13.31"
+      },
+      {
+        "slot": 241,
+        "label": "v. 28",
+        "destination": "Num.13.28"
+      },
+      {
+        "slot": 245,
+        "label": "v. 28",
+        "destination": "Num.13.28"
+      },
+      {
+        "slot": 252,
+        "label": "v. 33",
+        "destination": "Num.13.33"
+      },
+      {
+        "slot": 256,
+        "label": "Job xxxix. 20",
+        "destination": "Job.39.20"
+      },
+      {
+        "slot": 264,
+        "label": "v. 31",
+        "destination": "Num.13.31"
+      },
+      {
+        "slot": 267,
+        "label": "v. 29",
+        "destination": "Num.13.29"
+      },
+      {
+        "slot": 272,
+        "label": "Gen. xv. 18",
+        "destination": "Gen.15.18"
+      },
+      {
+        "slot": 274,
+        "label": "xvii. 8",
+        "destination": "Gen.17.8"
+      },
+      {
+        "slot": 280,
+        "label": "Exod. xxxiii. 2",
+        "destination": "Exod.33.2"
+      },
+      {
+        "slot": 283,
+        "label": "Exod. xxiii. 30",
+        "destination": "Exod.23.30"
+      },
+      {
+        "slot": 287,
+        "label": "Ps. cvi. 24",
+        "destination": "Ps.106.24"
+      },
+      {
+        "slot": 294,
+        "label": "v. 30",
+        "destination": "Num.13.30"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 93,
+        "reference": "2Cor.5.7"
+      },
+      {
+        "slot": 96,
+        "reference": "1John.5.9"
+      },
+      {
+        "slot": 142,
+        "reference": "Matt.11.2-Matt.11.3"
+      },
+      {
+        "slot": 184,
+        "reference": "Eph.1.14"
+      },
+      {
+        "slot": 218,
+        "reference": "2Thess.2.10-2Thess.2.11"
+      },
+      {
+        "slot": 271,
+        "reference": "Gen.18.14"
+      },
+      {
+        "slot": 310,
+        "reference": "Prov.28.1"
+      },
+      {
+        "slot": 312,
+        "reference": "Mark.9.23"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

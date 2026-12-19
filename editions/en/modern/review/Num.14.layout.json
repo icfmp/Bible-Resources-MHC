@@ -1,0 +1,240 @@
+{
+  "chapter": "Num.14",
+  "headings": [
+    {
+      "slot": 29,
+      "title": "The consequences of the spies' report",
+      "level": 3
+    },
+    {
+      "slot": 30,
+      "title": "The people's distress",
+      "level": 3
+    },
+    {
+      "slot": 38,
+      "title": "Rebellion against Moses and Aaron",
+      "level": 3
+    },
+    {
+      "slot": 59,
+      "title": "The decision to return to Egypt",
+      "level": 3
+    },
+    {
+      "slot": 106,
+      "title": "The appeal of Israel's faithful leaders",
+      "level": 3
+    },
+    {
+      "slot": 107,
+      "title": "Efforts to quiet the rebellion",
+      "level": 3
+    },
+    {
+      "slot": 108,
+      "title": "Moses and Aaron plead with the people",
+      "level": 3
+    },
+    {
+      "slot": 117,
+      "title": "Caleb and Joshua intervene",
+      "level": 3
+    },
+    {
+      "slot": 120,
+      "title": "The goodness of the promised land",
+      "level": 3
+    },
+    {
+      "slot": 131,
+      "title": "The apparent obstacles",
+      "level": 3
+    },
+    {
+      "slot": 147,
+      "title": "The danger of rebellion against God",
+      "level": 3
+    },
+    {
+      "slot": 160,
+      "title": "The people's violent refusal",
+      "level": 3
+    },
+    {
+      "slot": 238,
+      "title": "God's just sentence",
+      "level": 3
+    },
+    {
+      "slot": 243,
+      "title": "The seriousness of Israel's sin",
+      "level": 3
+    },
+    {
+      "slot": 271,
+      "title": "The threatened judgment",
+      "level": 3
+    },
+    {
+      "slot": 280,
+      "title": "Moses intercedes for Israel",
+      "level": 3
+    },
+    {
+      "slot": 287,
+      "title": "The petition for pardon",
+      "level": 3
+    },
+    {
+      "slot": 294,
+      "title": "The grounds of Moses' prayer",
+      "level": 3
+    },
+    {
+      "slot": 295,
+      "title": "The glory of God's name",
+      "level": 3
+    },
+    {
+      "slot": 331,
+      "title": "God's revealed character",
+      "level": 3
+    },
+    {
+      "slot": 352,
+      "title": "The experience of previous pardons",
+      "level": 3
+    },
+    {
+      "slot": 424,
+      "title": "God answers Moses' prayer",
+      "level": 3
+    },
+    {
+      "slot": 429,
+      "title": "The judgment is mitigated",
+      "level": 3
+    },
+    {
+      "slot": 449,
+      "title": "God will glorify his name",
+      "level": 3
+    },
+    {
+      "slot": 462,
+      "title": "The aggravating circumstances of Israel's sin",
+      "level": 3
+    },
+    {
+      "slot": 489,
+      "title": "The sentence of wandering in the wilderness",
+      "level": 3
+    },
+    {
+      "slot": 540,
+      "title": "Mercy amid judgment",
+      "level": 3
+    },
+    {
+      "slot": 541,
+      "title": "Mercy to Caleb and Joshua",
+      "level": 3
+    },
+    {
+      "slot": 554,
+      "title": "Mercy to Israel's children",
+      "level": 3
+    },
+    {
+      "slot": 612,
+      "title": "The death of the evil spies",
+      "level": 3
+    },
+    {
+      "slot": 616,
+      "title": "God's particular displeasure at the spies",
+      "level": 3
+    },
+    {
+      "slot": 627,
+      "title": "A pledge of the coming judgment",
+      "level": 3
+    },
+    {
+      "slot": 630,
+      "title": "The preservation of Caleb and Joshua",
+      "level": 3
+    },
+    {
+      "slot": 636,
+      "title": "The announcement to the people",
+      "level": 3
+    },
+    {
+      "slot": 646,
+      "title": "The presumptuous attempt to enter Canaan",
+      "level": 3
+    },
+    {
+      "slot": 647,
+      "title": "The people's belated determination",
+      "level": 3
+    },
+    {
+      "slot": 654,
+      "title": "Moses warns them not to go",
+      "level": 3
+    },
+    {
+      "slot": 674,
+      "title": "Their continuing disobedience",
+      "level": 3
+    },
+    {
+      "slot": 678,
+      "title": "The defeat of the expedition",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 29,
+      "note": "Classic 'according to his pose' is interpreted as 'in accordance with his position' in the prior draft; historical collation pending."
+    },
+    {
+      "slot": 327,
+      "note": "Classic 'I feareth' is interpreted as 'I feared' in the prior draft; historical collation pending."
+    },
+    {
+      "slot": 475,
+      "note": "The printed v. 2 is retained, though the statement about having seen God's miracles corresponds to v. 22. Historical collation required before changing the label."
+    },
+    {
+      "slot": 637,
+      "note": "The printed v. 36 is retained, although Moses' announcement and the people's mourning are in Numbers 14:39. Historical collation required before changing the label."
+    },
+    {
+      "slot": 633,
+      "note": "Henry's account of the nature and timing of the plague is retained as the author's historical inference, not a medical finding."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "slot": 475,
+      "label": "v. 2",
+      "destination": "Num.14.2",
+      "proposed": "Num.14.22",
+      "status": "printed citation requires historical collation"
+    },
+    {
+      "slot": 637,
+      "label": "v. 36",
+      "destination": "Num.14.36",
+      "proposed": "Num.14.39",
+      "status": "printed citation requires historical collation"
+    }
+  ]
+}

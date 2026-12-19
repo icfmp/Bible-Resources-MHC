@@ -1,0 +1,90 @@
+{
+  "chapter": "Num.12",
+  "headings": [
+    {
+      "slot": 30,
+      "title": "Miriam and Aaron oppose Moses",
+      "level": 3
+    },
+    {
+      "slot": 58,
+      "title": "The meekness of Moses",
+      "level": 3
+    },
+    {
+      "slot": 107,
+      "title": "God defends his servant",
+      "level": 3
+    },
+    {
+      "slot": 111,
+      "title": "The parties are summoned",
+      "level": 3
+    },
+    {
+      "slot": 120,
+      "title": "Moses' unique calling",
+      "level": 3
+    },
+    {
+      "slot": 174,
+      "title": "The danger of speaking against God's servant",
+      "level": 3
+    },
+    {
+      "slot": 185,
+      "title": "God's displeasure",
+      "level": 3
+    },
+    {
+      "slot": 221,
+      "title": "Miriam's judgment",
+      "level": 3
+    },
+    {
+      "slot": 234,
+      "title": "Aaron's repentance",
+      "level": 3
+    },
+    {
+      "slot": 249,
+      "title": "Moses intercedes for Miriam",
+      "level": 3
+    },
+    {
+      "slot": 264,
+      "title": "Mercy and justice",
+      "level": 3
+    },
+    {
+      "slot": 281,
+      "title": "Israel waits for Miriam's restoration",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 164,
+      "note": "Printed 'Exod. xxx. 11' does not contain the words about speaking face to face as a friend; Exodus 33:11 does. Retained pending collation and approved printed citation correction."
+    },
+    {
+      "slot": 227,
+      "note": "The author's historical interpretation of the disease and its spiritual applications are retained as attributed statements, not modern medical conclusions."
+    },
+    {
+      "slot": 255,
+      "note": "Classic 'injury she had one him' is interpreted as 'injury she had done him' in the prior draft; historical collation pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "slot": 164,
+      "label": "Exod. xxx. 11",
+      "destination": "Exod.30.11",
+      "proposed": "Exod.33.11",
+      "status": "printed citation requires historical collation"
+    }
+  ]
+}
