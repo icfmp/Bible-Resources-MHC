@@ -1,0 +1,80 @@
+{
+  "chapter": "Num.9",
+  "headings": [
+    {
+      "slot": 59,
+      "title": "Observing the Passover in the wilderness",
+      "level": 3
+    },
+    {
+      "slot": 60,
+      "title": "God's command and Israel's obedience",
+      "level": 3
+    },
+    {
+      "slot": 80,
+      "title": "Provision for those who were unclean",
+      "level": 3
+    },
+    {
+      "slot": 83,
+      "title": "The difficulty that arose",
+      "level": 3
+    },
+    {
+      "slot": 92,
+      "title": "The appeal to Moses",
+      "level": 3
+    },
+    {
+      "slot": 100,
+      "title": "Seeking God's direction",
+      "level": 3
+    },
+    {
+      "slot": 109,
+      "title": "God's provisions for exceptional cases",
+      "level": 3
+    },
+    {
+      "slot": 194,
+      "title": "The pillar of cloud and fire",
+      "level": 3
+    },
+    {
+      "slot": 197,
+      "title": "God's presence in the tabernacle",
+      "level": 3
+    },
+    {
+      "slot": 203,
+      "title": "The constancy of God's presence",
+      "level": 3
+    },
+    {
+      "slot": 211,
+      "title": "Following God's guidance",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 77,
+      "note": "Classic 'or stated services' and 'God\\' Israel' are understood as 'our regular services' and 'God\\'s Israel' in the previous modern draft; historical collation pending."
+    },
+    {
+      "slot": 103,
+      "note": "Classic 'weighted' is interpreted as 'weighed' in the existing modern draft; historical collation pending."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [
+    {
+      "slot": 123,
+      "before": "Num.9.19-Num.9.20",
+      "after": "2Chr.30.19-2Chr.30.20",
+      "reason": "The preceding explicit citation is 2 Chronicles 30:15; the reference to purification and Hezekiah's prayer is 2 Chronicles 30:19–20. Printed label unchanged."
+    }
+  ],
+  "open_source_references": []
+}

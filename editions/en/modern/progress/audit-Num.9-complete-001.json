@@ -1,0 +1,335 @@
+{
+  "schema": 1,
+  "cohort": "recovery-011",
+  "chapter": "Num.9",
+  "scope": "Entire Numbers 9",
+  "reviewed_slot_range": [
+    1,
+    261
+  ],
+  "pinned_operational_words": 3769,
+  "previous_source_blob": "c6b1e44e3f31a81a8b6a7b66cf1d25e071a1b0fe",
+  "source_blob": "ab9e9e47c644be089058f691df3c0ce35aee5a49",
+  "previous_modern_blob": "ca21aae65af2e2e68b3d09a81862d74aff18a3a1",
+  "modern_blob": "ac1c661e9f07ba3a4507bf325793f7279198912e",
+  "preview_blob": "04ee18f3520b46a4bfaa4b4a377f163151167f64",
+  "method": "Same-editor contextual comparison of every paired slot and existing explicit links; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 63,
+      "before": "there was no Passover until",
+      "after": "there was no further Passover until",
+      "reason": "The context distinguishes the Passover just described from later observances."
+    },
+    {
+      "slot": 73,
+      "before": "Civil authorities must give reminders",
+      "after": "Civil authorities must be admonishers",
+      "reason": "Preserve their active responsibility to remind and admonish."
+    },
+    {
+      "slot": 97,
+      "before": "in accordance with our prayers",
+      "after": "in pursuit of what we pray for",
+      "reason": "Preserve the active pursuit of the ends of prayer."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 123,
+      "before": "Num.9.19-Num.9.20",
+      "after": "2Chr.30.19-2Chr.30.20",
+      "reason": "The preceding explicit citation is 2 Chronicles 30:15; the reference to purification and Hezekiah's prayer is 2 Chronicles 30:19–20. Printed label unchanged."
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 77,
+      "note": "Classic 'or stated services' and 'God\\' Israel' are understood as 'our regular services' and 'God\\'s Israel' in the previous modern draft; historical collation pending."
+    },
+    {
+      "slot": 103,
+      "note": "Classic 'weighted' is interpreted as 'weighed' in the existing modern draft; historical collation pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-5",
+        "destination": "Num.9.1-Num.9.5"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 6-14",
+        "destination": "Num.9.6-Num.9.14"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 15",
+        "destination": "Num.9.15"
+      },
+      {
+        "slot": 62,
+        "label": "Exod. xii. 25",
+        "destination": "Exod.12.25"
+      },
+      {
+        "slot": 64,
+        "label": "Josh. v. 10",
+        "destination": "Josh.5.10"
+      },
+      {
+        "slot": 68,
+        "label": "v. 4",
+        "destination": "Num.9.4"
+      },
+      {
+        "slot": 72,
+        "label": "1 Cor. xi. 23",
+        "destination": "1Cor.11.23"
+      },
+      {
+        "slot": 76,
+        "label": "v. 5",
+        "destination": "Num.9.5"
+      },
+      {
+        "slot": 78,
+        "label": "ch. vii.",
+        "destination": "Num.7.1-Num.7.89"
+      },
+      {
+        "slot": 86,
+        "label": "v. 6",
+        "destination": "Num.9.6"
+      },
+      {
+        "slot": 88,
+        "label": "ch. xix. 11",
+        "destination": "Num.19.11"
+      },
+      {
+        "slot": 90,
+        "label": "Lev. vii. 20",
+        "destination": "Lev.7.20"
+      },
+      {
+        "slot": 93,
+        "label": "v. 7",
+        "destination": "Num.9.7"
+      },
+      {
+        "slot": 96,
+        "label": "Mal. ii. 7",
+        "destination": "Mal.2.7"
+      },
+      {
+        "slot": 98,
+        "label": "Ps. xlii. 1, 2",
+        "destination": "Ps.42.1-Ps.42.2"
+      },
+      {
+        "slot": 102,
+        "label": "v. 8",
+        "destination": "Num.9.8"
+      },
+      {
+        "slot": 111,
+        "label": "v. 10, 11",
+        "destination": "Num.9.10-Num.9.11"
+      },
+      {
+        "slot": 118,
+        "label": "Matt. v. 23, 24",
+        "destination": "Matt.5.23-Matt.5.24"
+      },
+      {
+        "slot": 120,
+        "label": "2 Chron. xxx. 15",
+        "destination": "2Chr.30.15"
+      },
+      {
+        "slot": 123,
+        "label": "v. 19, 20",
+        "destination": "2Chr.30.19-2Chr.30.20"
+      },
+      {
+        "slot": 125,
+        "label": "v. 12",
+        "destination": "Num.9.12"
+      },
+      {
+        "slot": 127,
+        "label": "v. 13",
+        "destination": "Num.9.13"
+      },
+      {
+        "slot": 135,
+        "label": "v. 14",
+        "destination": "Num.9.14"
+      },
+      {
+        "slot": 137,
+        "label": "Exod. xii. 48, 49",
+        "destination": "Exod.12.48-Exod.12.49"
+      },
+      {
+        "slot": 141,
+        "label": "Acts x. 34, 35",
+        "destination": "Acts.10.34-Acts.10.35"
+      },
+      {
+        "slot": 199,
+        "label": "Ps. xxvii. 4",
+        "destination": "Ps.27.4"
+      },
+      {
+        "slot": 201,
+        "label": "Ezek. xxxvii. 26, 27",
+        "destination": "Ezek.37.26-Ezek.37.27"
+      },
+      {
+        "slot": 205,
+        "label": "Isa. xxvii. 3",
+        "destination": "Isa.27.3"
+      },
+      {
+        "slot": 207,
+        "label": "Ps. cxxi. 6",
+        "destination": "Ps.121.6"
+      },
+      {
+        "slot": 212,
+        "label": "v. 22",
+        "destination": "Num.9.22"
+      },
+      {
+        "slot": 214,
+        "label": "v. 17",
+        "destination": "Num.9.17"
+      },
+      {
+        "slot": 216,
+        "label": "v. 21",
+        "destination": "Num.9.21"
+      },
+      {
+        "slot": 222,
+        "label": "v. 17",
+        "destination": "Num.9.17"
+      },
+      {
+        "slot": 224,
+        "label": "Ps. cv. 39",
+        "destination": "Ps.105.39"
+      },
+      {
+        "slot": 226,
+        "label": "Neh. ix. 19",
+        "destination": "Neh.9.19"
+      },
+      {
+        "slot": 228,
+        "label": "Isa. lxiii. 14",
+        "destination": "Isa.63.14"
+      },
+      {
+        "slot": 234,
+        "label": "Ps. cvii. 7",
+        "destination": "Ps.107.7"
+      },
+      {
+        "slot": 238,
+        "label": "Ps. lxxiii. 24",
+        "destination": "Ps.73.24"
+      },
+      {
+        "slot": 242,
+        "label": "Ps. xlviii. 14",
+        "destination": "Ps.48.14"
+      },
+      {
+        "slot": 246,
+        "label": "Rom. viii. 14",
+        "destination": "Rom.8.14"
+      },
+      {
+        "slot": 251,
+        "label": "Prov. iii. 6",
+        "destination": "Prov.3.6"
+      },
+      {
+        "slot": 254,
+        "label": "Ps. xxxvii. 23",
+        "destination": "Ps.37.23"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 66,
+        "reference": "Isa.51.1"
+      },
+      {
+        "slot": 74,
+        "reference": "2Pet.3.1"
+      },
+      {
+        "slot": 81,
+        "reference": "Ps.26.6"
+      },
+      {
+        "slot": 104,
+        "reference": "Isa.8.20"
+      },
+      {
+        "slot": 106,
+        "reference": "John.16.13"
+      },
+      {
+        "slot": 108,
+        "reference": "1Sam.12.23"
+      },
+      {
+        "slot": 133,
+        "reference": "Gal.6.7"
+      },
+      {
+        "slot": 195,
+        "reference": "Job.37.16"
+      },
+      {
+        "slot": 209,
+        "reference": "Ps.16.8"
+      },
+      {
+        "slot": 213,
+        "reference": "Isa.28.16"
+      },
+      {
+        "slot": 219,
+        "reference": "2Cor.5.1"
+      },
+      {
+        "slot": 235,
+        "reference": "Ps.91.4"
+      },
+      {
+        "slot": 256,
+        "reference": "Matt.6.10"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
