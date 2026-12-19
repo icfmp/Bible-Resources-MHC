@@ -1,0 +1,109 @@
+{
+  "chapter": "Num.21",
+  "headings": [
+    {
+      "slot": 27,
+      "title": "The victory over Arad",
+      "level": 3
+    },
+    {
+      "slot": 75,
+      "title": "The weariness of the journey",
+      "level": 3
+    },
+    {
+      "slot": 79,
+      "title": "Israel's unbelief and grumbling",
+      "level": 3
+    },
+    {
+      "slot": 88,
+      "title": "The judgment of the fiery serpents",
+      "level": 3
+    },
+    {
+      "slot": 105,
+      "title": "Repentance and intercession",
+      "level": 3
+    },
+    {
+      "slot": 117,
+      "title": "God provides the bronze serpent",
+      "level": 3
+    },
+    {
+      "slot": 130,
+      "title": "The disease and its spiritual counterpart",
+      "level": 3
+    },
+    {
+      "slot": 144,
+      "title": "The remedy and its fulfillment in Christ",
+      "level": 3
+    },
+    {
+      "slot": 170,
+      "title": "Applying the remedy by faith",
+      "level": 3
+    },
+    {
+      "slot": 227,
+      "title": "Israel's journey toward Moab",
+      "level": 3
+    },
+    {
+      "slot": 232,
+      "title": "God's provision near the Arnon",
+      "level": 3
+    },
+    {
+      "slot": 265,
+      "title": "The well at Beer",
+      "level": 3
+    },
+    {
+      "slot": 373,
+      "title": "The victories over the Amorite kings",
+      "level": 3
+    },
+    {
+      "slot": 377,
+      "title": "The defeat of Sihon",
+      "level": 3
+    },
+    {
+      "slot": 427,
+      "title": "The defeat of Og",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 42,
+      "note": "Classic 'tribe of God' is likely a transcription error for Gad, as indicated by Genesis 49:19; modern reads Gad."
+    },
+    {
+      "slot": 158,
+      "note": "Classic 'his was made' appears corrupt; modern reads 'he was made'."
+    },
+    {
+      "slot": 325,
+      "note": "Classic 'probable' appears to be a grammatical transcription error; modern uses 'probably'."
+    },
+    {
+      "slot": 417,
+      "note": "Classic 'is would' is a probable transcription error; modern reads 'it would'."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "slot": 299,
+      "label": "Isa. xi. 3",
+      "destination": "Isa.11.3",
+      "proposed": "Isa.12.3",
+      "status": "Context quotes drawing water with joy from the wells of salvation (Isa. 12:3); printed citation and matching destination remain unchanged pending source collation."
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "schema": 1,
+  "cohort": "recovery-012",
+  "chapter": "Num.21",
+  "scope": "Entire Numbers 21",
+  "reviewed_slot_range": [
+    1,
+    439
+  ],
+  "pinned_operational_words": 6467,
+  "previous_source_blob": "75f555df902d2ae539477aab4dda15229392b0e2",
+  "source_blob": "75f555df902d2ae539477aab4dda15229392b0e2",
+  "previous_modern_blob": "bb206488181ee10213af814dafb64880421c2142",
+  "modern_blob": "73194096e24946d8e23658b013f6f6132943e819",
+  "preview_blob": "a7be2c802a464f15a0640071116dffe6e1eb77fe",
+  "method": "Same-editor contextual comparison of paired slots and existing explicit links using compact word diffs; identical slots checked by identity; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 104,
+      "before": "humbled and brought low them",
+      "after": "humbled and brought them low",
+      "reason": "Repair modern word order."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 42,
+      "note": "Classic 'tribe of God' is likely a transcription error for Gad, as indicated by Genesis 49:19; modern reads Gad."
+    },
+    {
+      "slot": 158,
+      "note": "Classic 'his was made' appears corrupt; modern reads 'he was made'."
+    },
+    {
+      "slot": 325,
+      "note": "Classic 'probable' appears to be a grammatical transcription error; modern uses 'probably'."
+    },
+    {
+      "slot": 417,
+      "note": "Classic 'is would' is a probable transcription error; modern reads 'it would'."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-3",
+        "destination": "Num.21.1-Num.21.3"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 4-9",
+        "destination": "Num.21.4-Num.21.9"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 10-20",
+        "destination": "Num.21.10-Num.21.20"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 21-32",
+        "destination": "Num.21.21-Num.21.32"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 33-35",
+        "destination": "Num.21.33-Num.21.35"
+      },
+      {
+        "slot": 31,
+        "label": "Eccl. vii. 17",
+        "destination": "Eccl.7.17"
+      },
+      {
+        "slot": 33,
+        "label": "v. 1",
+        "destination": "Num.21.1"
+      },
+      {
+        "slot": 35,
+        "label": "v. 2",
+        "destination": "Num.21.2"
+      },
+      {
+        "slot": 39,
+        "label": "v. 3",
+        "destination": "Num.21.3"
+      },
+      {
+        "slot": 45,
+        "label": "Rev. xvi. 16",
+        "destination": "Rev.16.16"
+      },
+      {
+        "slot": 77,
+        "label": "v. 4",
+        "destination": "Num.21.4"
+      },
+      {
+        "slot": 80,
+        "label": "v. 5",
+        "destination": "Num.21.5"
+      },
+      {
+        "slot": 89,
+        "label": "v. 6",
+        "destination": "Num.21.6"
+      },
+      {
+        "slot": 93,
+        "label": "Deut. viii. 15",
+        "destination": "Deut.8.15"
+      },
+      {
+        "slot": 97,
+        "label": "v. 5",
+        "destination": "Num.21.5"
+      },
+      {
+        "slot": 103,
+        "label": "Isa. xiv. 29",
+        "destination": "Isa.14.29"
+      },
+      {
+        "slot": 106,
+        "label": "v. 7",
+        "destination": "Num.21.7"
+      },
+      {
+        "slot": 118,
+        "label": "v. 8, 9",
+        "destination": "Num.21.8-Num.21.9"
+      },
+      {
+        "slot": 122,
+        "label": "v. 7",
+        "destination": "Num.21.7"
+      },
+      {
+        "slot": 124,
+        "label": "John iii. 14, 15",
+        "destination": "John.3.14-John.3.15"
+      },
+      {
+        "slot": 131,
+        "label": "Rev. xii. 3",
+        "destination": "Rev.12.3"
+      },
+      {
+        "slot": 136,
+        "label": "Eph. vi. 16",
+        "destination": "Eph.6.16"
+      },
+      {
+        "slot": 149,
+        "label": "John v. 4-6",
+        "destination": "John.5.4-John.5.6"
+      },
+      {
+        "slot": 153,
+        "label": "Rom. viii. 3",
+        "destination": "Rom.8.3"
+      },
+      {
+        "slot": 155,
+        "label": "John ix. 24",
+        "destination": "John.9.24"
+      },
+      {
+        "slot": 157,
+        "label": "John xii. 33, 34",
+        "destination": "John.12.33-John.12.34"
+      },
+      {
+        "slot": 166,
+        "label": "Isa. xi. 10",
+        "destination": "Isa.11.10"
+      },
+      {
+        "slot": 168,
+        "label": "Col. ii. 15",
+        "destination": "Col.2.15"
+      },
+      {
+        "slot": 171,
+        "label": "Heb. xii. 2",
+        "destination": "Heb.12.2"
+      },
+      {
+        "slot": 174,
+        "label": "Isa. xlv. 22",
+        "destination": "Isa.45.22"
+      },
+      {
+        "slot": 178,
+        "label": "2 Kings xviii. 4",
+        "destination": "2Kgs.18.4"
+      },
+      {
+        "slot": 230,
+        "label": "v. 10",
+        "destination": "Num.21.10"
+      },
+      {
+        "slot": 233,
+        "label": "v. 13-15",
+        "destination": "Num.21.13-Num.21.15"
+      },
+      {
+        "slot": 235,
+        "label": "Deut. ii. 4, 5",
+        "destination": "Deut.2.4-Deut.2.5"
+      },
+      {
+        "slot": 237,
+        "label": "Deut. ii. 9",
+        "destination": "Deut.2.9"
+      },
+      {
+        "slot": 239,
+        "label": "v. 13",
+        "destination": "Num.21.13"
+      },
+      {
+        "slot": 241,
+        "label": "v. 26, 27",
+        "destination": "Num.21.26-Num.21.27"
+      },
+      {
+        "slot": 243,
+        "label": "Judg. xi. 15",
+        "destination": "Judg.11.15-Judg.11.23"
+      },
+      {
+        "slot": 247,
+        "label": "Exod. xvii. 14",
+        "destination": "Exod.17.14"
+      },
+      {
+        "slot": 268,
+        "label": "v. 16",
+        "destination": "Num.21.16"
+      },
+      {
+        "slot": 274,
+        "label": "v. 10",
+        "destination": "Num.21.10"
+      },
+      {
+        "slot": 280,
+        "label": "Gen. xxi. 15",
+        "destination": "Gen.21.15"
+      },
+      {
+        "slot": 288,
+        "label": "v. 16",
+        "destination": "Num.21.16"
+      },
+      {
+        "slot": 294,
+        "label": "v. 17",
+        "destination": "Num.21.17"
+      },
+      {
+        "slot": 299,
+        "label": "Isa. xi. 3",
+        "destination": "Isa.11.3"
+      },
+      {
+        "slot": 302,
+        "label": "John vii. 38",
+        "destination": "John.7.38"
+      },
+      {
+        "slot": 308,
+        "label": "Cant. iv. 15",
+        "destination": "Song.4.15"
+      },
+      {
+        "slot": 310,
+        "label": "Isa. xli. 17, 18",
+        "destination": "Isa.41.17-Isa.41.18"
+      },
+      {
+        "slot": 314,
+        "label": "v. 18",
+        "destination": "Num.21.18"
+      },
+      {
+        "slot": 324,
+        "label": "Ps. lxxxiv. 6",
+        "destination": "Ps.84.6"
+      },
+      {
+        "slot": 375,
+        "label": "Ps. cxxxvi. 19, 20",
+        "destination": "Ps.136.19-Ps.136.20"
+      },
+      {
+        "slot": 378,
+        "label": "v. 21",
+        "destination": "Num.21.21"
+      },
+      {
+        "slot": 380,
+        "label": "ch. xx. 18",
+        "destination": "Num.20.18"
+      },
+      {
+        "slot": 382,
+        "label": "20",
+        "destination": "Num.20.20"
+      },
+      {
+        "slot": 386,
+        "label": "v. 23",
+        "destination": "Num.21.23"
+      },
+      {
+        "slot": 388,
+        "label": "Judg. xi. 20",
+        "destination": "Judg.11.20"
+      },
+      {
+        "slot": 393,
+        "label": "Deut. ii. 30",
+        "destination": "Deut.2.30"
+      },
+      {
+        "slot": 395,
+        "label": "v. 24, 25",
+        "destination": "Num.21.24-Num.21.25"
+      },
+      {
+        "slot": 397,
+        "label": "Gen. xv. 16",
+        "destination": "Gen.15.16"
+      },
+      {
+        "slot": 399,
+        "label": "Judg. xi. 23, 24",
+        "destination": "Judg.11.23-Judg.11.24"
+      },
+      {
+        "slot": 403,
+        "label": "Deut. ii. 9",
+        "destination": "Deut.2.9"
+      },
+      {
+        "slot": 405,
+        "label": "v. 26",
+        "destination": "Num.21.26"
+      },
+      {
+        "slot": 410,
+        "label": "Deut. xxxii. 8",
+        "destination": "Deut.32.8"
+      },
+      {
+        "slot": 412,
+        "label": "v. 27-30",
+        "destination": "Num.21.27-Num.21.30"
+      },
+      {
+        "slot": 414,
+        "label": "v. 27",
+        "destination": "Num.21.27"
+      },
+      {
+        "slot": 416,
+        "label": "v. 30",
+        "destination": "Num.21.30"
+      },
+      {
+        "slot": 418,
+        "label": "v. 28",
+        "destination": "Num.21.28"
+      },
+      {
+        "slot": 420,
+        "label": "v. 29",
+        "destination": "Num.21.29"
+      },
+      {
+        "slot": 422,
+        "label": "v. 26",
+        "destination": "Num.21.26"
+      },
+      {
+        "slot": 425,
+        "label": "Job xxiv. 24",
+        "destination": "Job.24.24"
+      },
+      {
+        "slot": 428,
+        "label": "Deut. iii. 11",
+        "destination": "Deut.3.11"
+      },
+      {
+        "slot": 430,
+        "label": "v. 33",
+        "destination": "Num.21.33"
+      },
+      {
+        "slot": 434,
+        "label": "Deut. xxxii. 14",
+        "destination": "Deut.32.14"
+      },
+      {
+        "slot": 438,
+        "label": "v. 34",
+        "destination": "Num.21.34"
+      }
+    ],
+    "open_source_references": [
+      {
+        "slot": 299,
+        "label": "Isa. xi. 3",
+        "destination": "Isa.11.3",
+        "proposed": "Isa.12.3",
+        "status": "Context quotes drawing water with joy from the wells of salvation (Isa. 12:3); printed citation and matching destination remain unchanged pending source collation."
+      }
+    ],
+    "unlinked_candidates": [
+      {
+        "slot": 42,
+        "reference": "Gen.49.19"
+      },
+      {
+        "slot": 101,
+        "reference": "Rom.3.13"
+      },
+      {
+        "slot": 112,
+        "reference": "Ps.78.34"
+      },
+      {
+        "slot": 139,
+        "reference": "Prov.23.32"
+      },
+      {
+        "slot": 143,
+        "reference": "Deut.32.33"
+      },
+      {
+        "slot": 148,
+        "reference": "Gal.3.24"
+      },
+      {
+        "slot": 158,
+        "reference": "1Cor.4.9"
+      },
+      {
+        "slot": 179,
+        "reference": "2Cor.4.10"
+      },
+      {
+        "slot": 325,
+        "reference": "2Cor.4.7"
+      },
+      {
+        "slot": 421,
+        "reference": "Job.20.5"
+      },
+      {
+        "slot": 439,
+        "reference": "Zech.4.10"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

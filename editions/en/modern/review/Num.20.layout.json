@@ -1,0 +1,144 @@
+{
+  "chapter": "Num.20",
+  "headings": [
+    {
+      "slot": 70,
+      "title": "Israel's return to Kadesh",
+      "level": 3
+    },
+    {
+      "slot": 73,
+      "title": "The death of Miriam",
+      "level": 3
+    },
+    {
+      "slot": 85,
+      "title": "The second Meribah",
+      "level": 3
+    },
+    {
+      "slot": 92,
+      "title": "The lack of water",
+      "level": 3
+    },
+    {
+      "slot": 96,
+      "title": "The rebellion of the people",
+      "level": 3
+    },
+    {
+      "slot": 121,
+      "title": "Moses and Aaron seek God",
+      "level": 3
+    },
+    {
+      "slot": 129,
+      "title": "God's response in grace",
+      "level": 3
+    },
+    {
+      "slot": 167,
+      "title": "The fault of Moses and Aaron",
+      "level": 3
+    },
+    {
+      "slot": 170,
+      "title": "The nature of their transgression",
+      "level": 3
+    },
+    {
+      "slot": 222,
+      "title": "Lessons from their punishment",
+      "level": 3
+    },
+    {
+      "slot": 281,
+      "title": "Israel's request to Edom",
+      "level": 3
+    },
+    {
+      "slot": 282,
+      "title": "The ambassadors' instructions",
+      "level": 3
+    },
+    {
+      "slot": 305,
+      "title": "Edom's refusal",
+      "level": 3
+    },
+    {
+      "slot": 351,
+      "title": "The death of Aaron",
+      "level": 3
+    },
+    {
+      "slot": 352,
+      "title": "God's command to Aaron",
+      "level": 3
+    },
+    {
+      "slot": 363,
+      "title": "Aaron submits to God's command",
+      "level": 3
+    },
+    {
+      "slot": 364,
+      "title": "Aaron ascends Mount Hor",
+      "level": 3
+    },
+    {
+      "slot": 371,
+      "title": "Moses removes the priestly garments",
+      "level": 3
+    },
+    {
+      "slot": 372,
+      "title": "Eleazar receives the priesthood",
+      "level": 3
+    },
+    {
+      "slot": 380,
+      "title": "Aaron dies",
+      "level": 3
+    },
+    {
+      "slot": 383,
+      "title": "Aaron is buried",
+      "level": 3
+    },
+    {
+      "slot": 388,
+      "title": "Israel mourns Aaron",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 143,
+      "note": "Classic 'thought the manner' is an apparent transcription error for 'though the manner'."
+    },
+    {
+      "slot": 145,
+      "note": "Classic 'straits an in' and 'all alike' have grammatical omissions; modern supplies intended grammar."
+    },
+    {
+      "slot": 243,
+      "note": "Classic 'in the' appears incomplete; modern reads 'in them', consistent with Num. 20:13, pending collation."
+    },
+    {
+      "slot": 391,
+      "note": "Classic 'fitter from public service that Aaron' appears corrupt; modern restores the evident comparison."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": [
+    {
+      "slot": 164,
+      "label": "v. 8, 11",
+      "destination": "Num.20.8",
+      "proposed": "Both verses 8 and 11",
+      "status": "Existing link omits the second explicit verse; preserve until a validated discontiguous-reference representation is available."
+    }
+  ]
+}

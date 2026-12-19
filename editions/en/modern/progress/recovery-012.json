@@ -177,10 +177,36 @@
       "preview_blob": "f21a5f8dbb48c73665982c4b058773eb954b0492",
       "audit_receipt": "editions/en/modern/progress/audit-Num.19-complete-001.json",
       "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Num.20",
+      "pinned_operational_words": 5892,
+      "slots": 391,
+      "references": 63,
+      "modern_corrections": 2,
+      "classic_corrections": 0,
+      "source_blob": "26aab7cedd62e9ae3fd04a69487925a4f597fe80",
+      "target_blob": "f0d7d19ae5ef3a896196f6aa3c8c40a30697b6d1",
+      "preview_blob": "65fb2e4dc4d151d91e99574373bd335e2b96d2b7",
+      "audit_receipt": "editions/en/modern/progress/audit-Num.20-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
+    },
+    {
+      "chapter": "Num.21",
+      "pinned_operational_words": 6467,
+      "slots": 439,
+      "references": 74,
+      "modern_corrections": 1,
+      "classic_corrections": 0,
+      "source_blob": "75f555df902d2ae539477aab4dda15229392b0e2",
+      "target_blob": "73194096e24946d8e23658b013f6f6132943e819",
+      "preview_blob": "a7be2c802a464f15a0640071116dffe6e1eb77fe",
+      "audit_receipt": "editions/en/modern/progress/audit-Num.21-complete-001.json",
+      "status": "contextual comparison complete; independent acceptance pending"
     }
   ],
   "next": {
-    "chapter": "Num.20",
+    "chapter": "Num.22",
     "slot": 1
   },
   "publication": false,
