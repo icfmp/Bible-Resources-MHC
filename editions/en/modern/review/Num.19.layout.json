@@ -1,0 +1,91 @@
+{
+  "chapter": "Num.19",
+  "headings": [
+    {
+      "slot": 57,
+      "title": "The ordinance of the red heifer",
+      "level": 3
+    },
+    {
+      "slot": 58,
+      "title": "The choice of the heifer",
+      "level": 3
+    },
+    {
+      "slot": 65,
+      "title": "The ceremony of burning",
+      "level": 3
+    },
+    {
+      "slot": 70,
+      "title": "The sacrifice outside the camp",
+      "level": 3
+    },
+    {
+      "slot": 74,
+      "title": "The sprinkling of blood",
+      "level": 3
+    },
+    {
+      "slot": 87,
+      "title": "The burning of the heifer",
+      "level": 3
+    },
+    {
+      "slot": 93,
+      "title": "The preservation and significance of the ashes",
+      "level": 3
+    },
+    {
+      "slot": 110,
+      "title": "The ceremonial uncleanness of the participants",
+      "level": 3
+    },
+    {
+      "slot": 178,
+      "title": "The use of the ashes",
+      "level": 3
+    },
+    {
+      "slot": 179,
+      "title": "The cases requiring purification",
+      "level": 3
+    },
+    {
+      "slot": 186,
+      "title": "The difficulty of avoiding defilement",
+      "level": 3
+    },
+    {
+      "slot": 193,
+      "title": "Death as the consequence of sin",
+      "level": 3
+    },
+    {
+      "slot": 200,
+      "title": "The application of the water of purification",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 60,
+      "note": "Classic 'it must a red heifer' lacks 'be'; modern restores grammar."
+    },
+    {
+      "slot": 185,
+      "note": "Classic 'much bear' appears to be a transcription error for 'must bear'; modern reads 'must'."
+    },
+    {
+      "slot": 186,
+      "note": "Classic 'unavoidable' and 'all defiled' are grammatical irregularities; modern renders intended sense."
+    },
+    {
+      "slot": 215,
+      "note": "Classic 'were are' is a probable transcription error; modern uses 'we are'."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

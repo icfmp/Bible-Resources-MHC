@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "cohort": "recovery-012",
+  "chapter": "Num.18",
+  "scope": "Entire Numbers 18",
+  "reviewed_slot_range": [
+    1,
+    346
+  ],
+  "pinned_operational_words": 4494,
+  "previous_source_blob": "821cfd76e57f92160f1140b149b26bb96623e212",
+  "source_blob": "821cfd76e57f92160f1140b149b26bb96623e212",
+  "previous_modern_blob": "e19da24e5f979461265e32e5ac9b1c38ecd22770",
+  "modern_blob": "004764f35064fcd46dc7e15c72705ed72ec66e24",
+  "preview_blob": "a75274a6dd98b886204bc1fdfc5d7c280f533b4d",
+  "method": "Same-editor contextual comparison of paired slots and existing explicit links using compact word diffs; identical slots checked by identity; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 3,
+      "before": "The privileges or fees",
+      "after": "The benefits or fees",
+      "reason": "Perquisites specifically denote benefits attached to office."
+    },
+    {
+      "slot": 344,
+      "before": "without reverent fear",
+      "after": "without fear",
+      "reason": "Retain the original unspecific fear of the table becoming a snare."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 170,
+      "note": "Repeated clause in the classic operational text; modern compresses the duplicated words without substantive loss. Documentary confirmation remains pending."
+    },
+    {
+      "slot": 179,
+      "note": "Printed Lev. 21:10 links to Lev. 21:10–12; the broader span is relevant to the passage but the printed citation remains narrower."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-7",
+        "destination": "Num.18.1-Num.18.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 8-19",
+        "destination": "Num.18.8-Num.18.19"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 20-24",
+        "destination": "Num.18.20-Num.18.24"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 25-32",
+        "destination": "Num.18.25-Num.18.32"
+      },
+      {
+        "slot": 44,
+        "label": "v. 1",
+        "destination": "Num.18.1"
+      },
+      {
+        "slot": 55,
+        "label": "v. 2",
+        "destination": "Num.18.2"
+      },
+      {
+        "slot": 60,
+        "label": "v. 7",
+        "destination": "Num.18.7"
+      },
+      {
+        "slot": 66,
+        "label": "v. 2-4",
+        "destination": "Num.18.2-Num.18.4"
+      },
+      {
+        "slot": 69,
+        "label": "v. 2",
+        "destination": "Num.18.2"
+      },
+      {
+        "slot": 71,
+        "label": "v. 4",
+        "destination": "Num.18.4"
+      },
+      {
+        "slot": 75,
+        "label": "v. 6",
+        "destination": "Num.18.6"
+      },
+      {
+        "slot": 83,
+        "label": "v. 4",
+        "destination": "Num.18.4"
+      },
+      {
+        "slot": 85,
+        "label": "v. 7",
+        "destination": "Num.18.7"
+      },
+      {
+        "slot": 89,
+        "label": "v. 5",
+        "destination": "Num.18.5"
+      },
+      {
+        "slot": 165,
+        "label": "1 Cor. ix. 13, 14",
+        "destination": "1Cor.9.13-1Cor.9.14"
+      },
+      {
+        "slot": 167,
+        "label": "v. 8",
+        "destination": "Num.18.8"
+      },
+      {
+        "slot": 175,
+        "label": "v. 9, 10",
+        "destination": "Num.18.9-Num.18.10"
+      },
+      {
+        "slot": 177,
+        "label": "v. 11-13",
+        "destination": "Num.18.11-Num.18.13"
+      },
+      {
+        "slot": 179,
+        "label": "Lev. xxi. 10",
+        "destination": "Lev.21.10-Lev.21.12"
+      },
+      {
+        "slot": 187,
+        "label": "v. 12",
+        "destination": "Num.18.12"
+      },
+      {
+        "slot": 192,
+        "label": "v. 8",
+        "destination": "Num.18.8"
+      },
+      {
+        "slot": 196,
+        "label": "v. 8",
+        "destination": "Num.18.8"
+      },
+      {
+        "slot": 199,
+        "label": "v. 19",
+        "destination": "Num.18.19"
+      },
+      {
+        "slot": 274,
+        "label": "v. 20",
+        "destination": "Num.18.20"
+      },
+      {
+        "slot": 276,
+        "label": "v. 23",
+        "destination": "Num.18.23"
+      },
+      {
+        "slot": 278,
+        "label": "v. 24",
+        "destination": "Num.18.24"
+      },
+      {
+        "slot": 288,
+        "label": "Lam. iii. 24",
+        "destination": "Lam.3.24"
+      },
+      {
+        "slot": 292,
+        "label": "v. 22",
+        "destination": "Num.18.22"
+      },
+      {
+        "slot": 301,
+        "label": "v. 21",
+        "destination": "Num.18.21"
+      },
+      {
+        "slot": 316,
+        "label": "v. 26",
+        "destination": "Num.18.26"
+      },
+      {
+        "slot": 322,
+        "label": "v. 28",
+        "destination": "Num.18.28"
+      },
+      {
+        "slot": 324,
+        "label": "v. 30",
+        "destination": "Num.18.30"
+      },
+      {
+        "slot": 332,
+        "label": "v. 31",
+        "destination": "Num.18.31"
+      },
+      {
+        "slot": 334,
+        "label": "v. 32",
+        "destination": "Num.18.32"
+      },
+      {
+        "slot": 339,
+        "label": "2 Thess. iii. 10",
+        "destination": "2Thess.3.10"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 42,
+        "reference": "Rom.11.20"
+      },
+      {
+        "slot": 152,
+        "reference": "1Cor.9.7"
+      },
+      {
+        "slot": 159,
+        "reference": "Ps.34.10"
+      },
+      {
+        "slot": 170,
+        "reference": "Matt.6.34"
+      },
+      {
+        "slot": 289,
+        "reference": "Matt.6.26-28"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

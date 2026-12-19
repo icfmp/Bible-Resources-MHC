@@ -1,0 +1,63 @@
+{
+  "chapter": "Num.18",
+  "headings": [
+    {
+      "slot": 39,
+      "title": "The priesthood confirmed",
+      "level": 3
+    },
+    {
+      "slot": 40,
+      "title": "The people's fears addressed",
+      "level": 3
+    },
+    {
+      "slot": 41,
+      "title": "Aaron reminded of his responsibilities",
+      "level": 3
+    },
+    {
+      "slot": 43,
+      "title": "The dangers of the priestly office",
+      "level": 3
+    },
+    {
+      "slot": 52,
+      "title": "The duties of priests and Levites",
+      "level": 3
+    },
+    {
+      "slot": 150,
+      "title": "The provision assigned to the priests",
+      "level": 3
+    },
+    {
+      "slot": 269,
+      "title": "The provision for priests and Levites",
+      "level": 3
+    },
+    {
+      "slot": 270,
+      "title": "No inheritance in the land",
+      "level": 3
+    },
+    {
+      "slot": 300,
+      "title": "The tithes of the land",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 170,
+      "note": "Repeated clause in the classic operational text; modern compresses the duplicated words without substantive loss. Documentary confirmation remains pending."
+    },
+    {
+      "slot": 179,
+      "note": "Printed Lev. 21:10 links to Lev. 21:10–12; the broader span is relevant to the passage but the printed citation remains narrower."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [],
+  "open_source_references": []
+}

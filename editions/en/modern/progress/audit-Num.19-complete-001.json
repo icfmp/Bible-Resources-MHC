@@ -1,0 +1,260 @@
+{
+  "schema": 1,
+  "cohort": "recovery-012",
+  "chapter": "Num.19",
+  "scope": "Entire Numbers 19",
+  "reviewed_slot_range": [
+    1,
+    252
+  ],
+  "pinned_operational_words": 3928,
+  "previous_source_blob": "407bf69e9592e8a378cf29f611cb0a740fbddc07",
+  "source_blob": "407bf69e9592e8a378cf29f611cb0a740fbddc07",
+  "previous_modern_blob": "56080ca66c6e23916852b5ee2da3f3aa8817d706",
+  "modern_blob": "c70cc7d4898d3ccb83eb6028cbd447e2848e2c9c",
+  "preview_blob": "f21a5f8dbb48c73665982c4b058773eb954b0492",
+  "method": "Same-editor contextual comparison of paired slots and existing explicit links using compact word diffs; identical slots checked by identity; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 192,
+      "before": "faults of which we are not aware of our own guilt",
+      "after": "faults of which we are not aware that we are guilty",
+      "reason": "Repair malformed syntax while preserving unrecognized guilt."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 60,
+      "note": "Classic 'it must a red heifer' lacks 'be'; modern restores grammar."
+    },
+    {
+      "slot": 185,
+      "note": "Classic 'much bear' appears to be a transcription error for 'must bear'; modern reads 'must'."
+    },
+    {
+      "slot": 186,
+      "note": "Classic 'unavoidable' and 'all defiled' are grammatical irregularities; modern renders intended sense."
+    },
+    {
+      "slot": 215,
+      "note": "Classic 'were are' is a probable transcription error; modern uses 'we are'."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ch. xvii. 13",
+        "destination": "Num.17.13"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 1-10",
+        "destination": "Num.19.1-Num.19.10"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 11-16",
+        "destination": "Num.19.11-Num.19.16"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 17-22",
+        "destination": "Num.19.17-Num.19.22"
+      },
+      {
+        "slot": 10,
+        "label": "Heb. ix. 13, 14",
+        "destination": "Heb.9.13-Heb.9.14"
+      },
+      {
+        "slot": 59,
+        "label": "v. 2",
+        "destination": "Num.19.2"
+      },
+      {
+        "slot": 68,
+        "label": "v. 8",
+        "destination": "Num.19.8"
+      },
+      {
+        "slot": 72,
+        "label": "Heb. xiii. 12",
+        "destination": "Heb.13.12"
+      },
+      {
+        "slot": 77,
+        "label": "v. 4",
+        "destination": "Num.19.4"
+      },
+      {
+        "slot": 81,
+        "label": "Luke xi. 20",
+        "destination": "Luke.11.20"
+      },
+      {
+        "slot": 89,
+        "label": "v. 5",
+        "destination": "Num.19.5"
+      },
+      {
+        "slot": 91,
+        "label": "Lev. xiv. 6, 7",
+        "destination": "Lev.14.6-Lev.14.7"
+      },
+      {
+        "slot": 94,
+        "label": "v. 9",
+        "destination": "Num.19.9"
+      },
+      {
+        "slot": 101,
+        "label": "1 John i. 7",
+        "destination": "1John.1.7"
+      },
+      {
+        "slot": 103,
+        "label": "v. 10",
+        "destination": "Num.19.10"
+      },
+      {
+        "slot": 106,
+        "label": "1 John ii. 2",
+        "destination": "1John.2.2"
+      },
+      {
+        "slot": 108,
+        "label": "Zech. xiii. 1",
+        "destination": "Zech.13.1"
+      },
+      {
+        "slot": 111,
+        "label": "v. 7",
+        "destination": "Num.19.7"
+      },
+      {
+        "slot": 115,
+        "label": "v. 8",
+        "destination": "Num.19.8"
+      },
+      {
+        "slot": 119,
+        "label": "v. 10",
+        "destination": "Num.19.10"
+      },
+      {
+        "slot": 123,
+        "label": "Acts ii. 23",
+        "destination": "Acts.2.23"
+      },
+      {
+        "slot": 126,
+        "label": "2 Cor. v. 21",
+        "destination": "2Cor.5.21"
+      },
+      {
+        "slot": 180,
+        "label": "v. 11",
+        "destination": "Num.19.11"
+      },
+      {
+        "slot": 182,
+        "label": "14-16",
+        "destination": "Num.19.14-Num.19.16"
+      },
+      {
+        "slot": 191,
+        "label": "Luke xi. 44",
+        "destination": "Luke.11.44"
+      },
+      {
+        "slot": 204,
+        "label": "1 Cor. vi. 11",
+        "destination": "1Cor.6.11"
+      },
+      {
+        "slot": 206,
+        "label": "1 Pet. i. 2",
+        "destination": "1Pet.1.2"
+      },
+      {
+        "slot": 208,
+        "label": "v. 18",
+        "destination": "Num.19.18"
+      },
+      {
+        "slot": 214,
+        "label": "Heb. xii. 24",
+        "destination": "Heb.12.24"
+      },
+      {
+        "slot": 218,
+        "label": "Heb. x. 22",
+        "destination": "Heb.10.22"
+      },
+      {
+        "slot": 221,
+        "label": "Isa. lii. 15",
+        "destination": "Isa.52.15"
+      },
+      {
+        "slot": 226,
+        "label": "v. 12-19",
+        "destination": "Num.19.12-Num.19.19"
+      },
+      {
+        "slot": 237,
+        "label": "v. 20",
+        "destination": "Num.19.20"
+      },
+      {
+        "slot": 247,
+        "label": "v. 21, 22",
+        "destination": "Num.19.21-Num.19.22"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 63,
+        "reference": "Heb.10.7"
+      },
+      {
+        "slot": 186,
+        "reference": "2Cor.11.23"
+      },
+      {
+        "slot": 187,
+        "reference": "Eccl.7.20"
+      },
+      {
+        "slot": 192,
+        "reference": "Ps.19.12"
+      },
+      {
+        "slot": 196,
+        "reference": "Heb.10.1"
+      },
+      {
+        "slot": 207,
+        "reference": "Matt.19.6"
+      },
+      {
+        "slot": 231,
+        "reference": "2Kgs.5.14"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
