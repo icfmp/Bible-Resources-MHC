@@ -1,0 +1,70 @@
+{
+  "chapter": "Num.15",
+  "headings": [
+    {
+      "slot": 117,
+      "title": "Instructions for sacrifices and offerings",
+      "level": 3
+    },
+    {
+      "slot": 118,
+      "title": "The grain and drink offerings",
+      "level": 3
+    },
+    {
+      "slot": 136,
+      "title": "One law for Israelites and strangers",
+      "level": 3
+    },
+    {
+      "slot": 145,
+      "title": "The offering of the first dough",
+      "level": 3
+    },
+    {
+      "slot": 207,
+      "title": "Sacrifices for sins of ignorance",
+      "level": 3
+    },
+    {
+      "slot": 302,
+      "title": "The judgment of presumptuous sin",
+      "level": 3
+    },
+    {
+      "slot": 330,
+      "title": "The example of Sabbath-breaking",
+      "level": 3
+    },
+    {
+      "slot": 381,
+      "title": "Fringes as reminders of God's law",
+      "level": 3
+    },
+    {
+      "slot": 407,
+      "title": "The call to holiness",
+      "level": 3
+    }
+  ],
+  "source_notes": [
+    {
+      "slot": 120,
+      "note": "Classic 'they you shall do so' is interpreted as 'then you shall do so' in the prior draft; historical collation pending."
+    },
+    {
+      "slot": 129,
+      "note": "Henry's estimates of ancient measures are retained as his own estimates."
+    }
+  ],
+  "source_reference_policy": "Existing explicit references retained except documented destination-only repairs; printed citation corrections require documentary collation.",
+  "reference_repairs": [
+    {
+      "slot": 345,
+      "before": "Num.35.2",
+      "after": "Exod.35.2",
+      "reason": "The preceding explicit reference is Exodus 31:14 and Exodus 35:2 prescribes death for Sabbath-breaking; the printed contextual citation is unchanged."
+    }
+  ],
+  "open_source_references": []
+}

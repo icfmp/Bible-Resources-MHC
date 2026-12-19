@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "cohort": "recovery-012",
+  "chapter": "Num.17",
+  "scope": "Entire Numbers 17",
+  "reviewed_slot_range": [
+    1,
+    131
+  ],
+  "pinned_operational_words": 2536,
+  "previous_source_blob": "572cf41591e93e0f581127f77a86d6a9d0678736",
+  "source_blob": "572cf41591e93e0f581127f77a86d6a9d0678736",
+  "previous_modern_blob": "a93385dc2cd97923332018bf8a86c47de3dcb9ad",
+  "modern_blob": "8564227f410d257ef0b073f5a40733b49b66f71b",
+  "preview_blob": "78e5d433f7cf45e46de8c351078ce44cc4d788c1",
+  "method": "Same-editor contextual comparison of paired slots and existing explicit links using compact word diffs; identical slots checked by identity; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 55,
+      "before": "offer assurance to a people who were willingly blind",
+      "after": "offer convincing proof to a people who were willingly blind",
+      "reason": "Preserve the evidentiary sense of satisfying their doubts."
+    },
+    {
+      "slot": 77,
+      "before": "shall we all die and be consumed?",
+      "after": "shall we all be consumed by death?",
+      "reason": "Render the emphatic question idiomatically while retaining the image of being consumed."
+    },
+    {
+      "slot": 119,
+      "before": "are meant to cure of a disease",
+      "after": "are meant to cure us of a disease",
+      "reason": "Restore the missing object of the verb."
+    },
+    {
+      "slot": 125,
+      "before": "Shall we all die and be consumed?",
+      "after": "Shall we all be consumed by death?",
+      "reason": "Keep the repeated quotation consistent with the earlier passage."
+    },
+    {
+      "slot": 130,
+      "before": "so that they may not all be consumed with dying",
+      "after": "so that they may not all be consumed by death",
+      "reason": "Use the same expression as in the quoted question."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 130,
+      "note": "Classic 'over come' is joined as 'overcome' in the prior draft."
+    },
+    {
+      "slot": 48,
+      "note": "Henry's description of the material of the rods and their number is retained as his conjecture."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-7",
+        "destination": "Num.17.1-Num.17.7"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 8, 9",
+        "destination": "Num.17.8-Num.17.9"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 10, 11",
+        "destination": "Num.17.10-Num.17.11"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 12, 13",
+        "destination": "Num.17.12-Num.17.13"
+      },
+      {
+        "slot": 42,
+        "label": "ch. xxxiv. 13",
+        "destination": "Num.34.13"
+      },
+      {
+        "slot": 45,
+        "label": "v. 5",
+        "destination": "Num.17.5"
+      },
+      {
+        "slot": 47,
+        "label": "ch. xxi. 18",
+        "destination": "Num.21.18"
+      },
+      {
+        "slot": 49,
+        "label": "v. 5",
+        "destination": "Num.17.5"
+      },
+      {
+        "slot": 52,
+        "label": "v. 7",
+        "destination": "Num.17.7"
+      },
+      {
+        "slot": 79,
+        "label": "v. 8, 9",
+        "destination": "Num.17.8-Num.17.9"
+      },
+      {
+        "slot": 82,
+        "label": "Ps. xcii. 12-14",
+        "destination": "Ps.92.12-Ps.92.14"
+      },
+      {
+        "slot": 86,
+        "label": "John xv. 16",
+        "destination": "John.15.16"
+      },
+      {
+        "slot": 88,
+        "label": "Eccl. xii. 5",
+        "destination": "Eccl.12.5"
+      },
+      {
+        "slot": 91,
+        "label": "Heb. viii. 13",
+        "destination": "Heb.8.13"
+      },
+      {
+        "slot": 98,
+        "label": "Zech. vi. 12",
+        "destination": "Zech.6.12"
+      },
+      {
+        "slot": 103,
+        "label": "Isa. liii. 2",
+        "destination": "Isa.53.2"
+      },
+      {
+        "slot": 107,
+        "label": "v. 10, 11",
+        "destination": "Num.17.10-Num.17.11"
+      },
+      {
+        "slot": 109,
+        "label": "Ps. i. 3",
+        "destination": "Ps.1.3"
+      },
+      {
+        "slot": 114,
+        "label": "1 John ii. 1",
+        "destination": "1John.2.1"
+      },
+      {
+        "slot": 120,
+        "label": "Heb. ix. 4",
+        "destination": "Heb.9.4"
+      },
+      {
+        "slot": 123,
+        "label": "v. 12, 13",
+        "destination": "Num.17.12-Num.17.13"
+      },
+      {
+        "slot": 129,
+        "label": "Isa. li. 20",
+        "destination": "Isa.51.20"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 43,
+        "reference": "Rom.3.19"
+      },
+      {
+        "slot": 46,
+        "reference": "Matt.12.39-Matt.12.40"
+      },
+      {
+        "slot": 87,
+        "reference": "Ps.22.30"
+      },
+      {
+        "slot": 116,
+        "reference": "1John.3.5"
+      },
+      {
+        "slot": 130,
+        "reference": "Rom.3.4"
+      },
+      {
+        "slot": 130,
+        "reference": "Exod.18.11"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

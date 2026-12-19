@@ -1,0 +1,376 @@
+{
+  "schema": 1,
+  "cohort": "recovery-012",
+  "chapter": "Num.15",
+  "scope": "Entire Numbers 15",
+  "reviewed_slot_range": [
+    1,
+    411
+  ],
+  "pinned_operational_words": 4699,
+  "previous_source_blob": "7badc266d83a2ce1531131983e9b7fa393d96115",
+  "source_blob": "4d4f4ec06e79b5d2ec6f416193b2ce724bf096d3",
+  "previous_modern_blob": "b9042cc613532410220e5728c90b77b1b3e6af3e",
+  "modern_blob": "6ff82d2056bd39171395991c0a813904592ca434",
+  "preview_blob": "951be59add53f61a1a299252a4a5c6268461a5de",
+  "method": "Same-editor contextual comparison of paired slots and existing explicit links using compact word diffs; identical slots checked by identity; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 135,
+      "before": "governed by the rule of proportion, as well as by other rules",
+      "after": "governed not only by other rules but also by the rule of proportion",
+      "reason": "Restore the explicit parallel between proportion and other rules."
+    },
+    {
+      "slot": 256,
+      "before": "could have known their Lord's will but did not do it",
+      "after": "could have known their Lord's will and did not do it",
+      "reason": "Preserve the distinction between ignorance and disobedience without introducing an adversative nuance."
+    }
+  ],
+  "source_repairs": [
+    {
+      "slot": 345,
+      "before": "Num.35.2",
+      "after": "Exod.35.2",
+      "reason": "The preceding explicit reference is Exodus 31:14 and Exodus 35:2 prescribes death for Sabbath-breaking; the printed contextual citation is unchanged."
+    }
+  ],
+  "source_questions": [
+    {
+      "slot": 120,
+      "note": "Classic 'they you shall do so' is interpreted as 'then you shall do so' in the prior draft; historical collation pending."
+    },
+    {
+      "slot": 129,
+      "note": "Henry's estimates of ancient measures are retained as his own estimates."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ch. xiv.",
+        "destination": "Num.14.1-Num.14.45"
+      },
+      {
+        "slot": 4,
+        "label": "ch. xvi.",
+        "destination": "Num.16.1-Num.16.50"
+      },
+      {
+        "slot": 6,
+        "label": "Ps. lxviii. 18",
+        "destination": "Ps.68.18"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 1-12",
+        "destination": "Num.15.1-Num.15.12"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 13-16",
+        "destination": "Num.15.13-Num.15.16"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 17-21",
+        "destination": "Num.15.17-Num.15.21"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 22-29",
+        "destination": "Num.15.22-Num.15.29"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 30, 31",
+        "destination": "Num.15.30-Num.15.31"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 32-36",
+        "destination": "Num.15.32-Num.15.36"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 37",
+        "destination": "Num.15.37-Num.15.41"
+      },
+      {
+        "slot": 121,
+        "label": "v. 2",
+        "destination": "Num.15.2"
+      },
+      {
+        "slot": 123,
+        "label": "Lev. ii. 1",
+        "destination": "Lev.2.1-Lev.2.16"
+      },
+      {
+        "slot": 125,
+        "label": "v. 3",
+        "destination": "Num.15.3"
+      },
+      {
+        "slot": 128,
+        "label": "1 Kings iv. 22",
+        "destination": "1Kgs.4.22"
+      },
+      {
+        "slot": 130,
+        "label": "v. 3-5",
+        "destination": "Num.15.3-Num.15.5"
+      },
+      {
+        "slot": 132,
+        "label": "v. 6, 7",
+        "destination": "Num.15.6-Num.15.7"
+      },
+      {
+        "slot": 134,
+        "label": "v. 8-10",
+        "destination": "Num.15.8-Num.15.10"
+      },
+      {
+        "slot": 137,
+        "label": "v. 13-16",
+        "destination": "Num.15.13-Num.15.16"
+      },
+      {
+        "slot": 143,
+        "label": "Isa. lvi. 3",
+        "destination": "Isa.56.3"
+      },
+      {
+        "slot": 147,
+        "label": "v. 18",
+        "destination": "Num.15.18"
+      },
+      {
+        "slot": 149,
+        "label": "v. 20, 21",
+        "destination": "Num.15.20-Num.15.21"
+      },
+      {
+        "slot": 151,
+        "label": "Hag. i. 9",
+        "destination": "Hag.1.9"
+      },
+      {
+        "slot": 157,
+        "label": "1 Kings xvii. 13",
+        "destination": "1Kgs.17.13"
+      },
+      {
+        "slot": 161,
+        "label": "Ezek. xliv. 30",
+        "destination": "Ezek.44.30"
+      },
+      {
+        "slot": 209,
+        "label": "v. 22, 23",
+        "destination": "Num.15.22-Num.15.23"
+      },
+      {
+        "slot": 211,
+        "label": "v. 24",
+        "destination": "Num.15.24"
+      },
+      {
+        "slot": 215,
+        "label": "v. 25",
+        "destination": "Num.15.25"
+      },
+      {
+        "slot": 219,
+        "label": "v. 25, 26",
+        "destination": "Num.15.25-Num.15.26"
+      },
+      {
+        "slot": 227,
+        "label": "Lev. iv. 13",
+        "destination": "Lev.4.13"
+      },
+      {
+        "slot": 229,
+        "label": "21",
+        "destination": "Lev.4.21"
+      },
+      {
+        "slot": 233,
+        "label": "v. 24",
+        "destination": "Num.15.24"
+      },
+      {
+        "slot": 241,
+        "label": "2 Chron. xxix. 21",
+        "destination": "2Chr.29.21"
+      },
+      {
+        "slot": 244,
+        "label": "v. 24",
+        "destination": "Num.15.24"
+      },
+      {
+        "slot": 246,
+        "label": "Ezra viii. 35",
+        "destination": "Ezra.8.35"
+      },
+      {
+        "slot": 250,
+        "label": "v. 27",
+        "destination": "Num.15.27"
+      },
+      {
+        "slot": 252,
+        "label": "Lev. iv. 27",
+        "destination": "Lev.4.27-Lev.4.35"
+      },
+      {
+        "slot": 255,
+        "label": "v. 28",
+        "destination": "Num.15.28"
+      },
+      {
+        "slot": 259,
+        "label": "Ps. xix. 12",
+        "destination": "Ps.19.12"
+      },
+      {
+        "slot": 263,
+        "label": "1 Tim. i. 13",
+        "destination": "1Tim.1.13"
+      },
+      {
+        "slot": 267,
+        "label": "v. 29",
+        "destination": "Num.15.29"
+      },
+      {
+        "slot": 305,
+        "label": "v. 30",
+        "destination": "Num.15.30"
+      },
+      {
+        "slot": 307,
+        "label": "Job xv. 25",
+        "destination": "Job.15.25"
+      },
+      {
+        "slot": 311,
+        "label": "v. 30",
+        "destination": "Num.15.30"
+      },
+      {
+        "slot": 314,
+        "label": "v. 31",
+        "destination": "Num.15.31"
+      },
+      {
+        "slot": 320,
+        "label": "v. 30",
+        "destination": "Num.15.30"
+      },
+      {
+        "slot": 324,
+        "label": "v. 31",
+        "destination": "Num.15.31"
+      },
+      {
+        "slot": 331,
+        "label": "v. 32",
+        "destination": "Num.15.32"
+      },
+      {
+        "slot": 333,
+        "label": "Exod. xvi. 23",
+        "destination": "Exod.16.23"
+      },
+      {
+        "slot": 335,
+        "label": "v. 33, 34",
+        "destination": "Num.15.33-Num.15.34"
+      },
+      {
+        "slot": 343,
+        "label": "Exod. xxxi. 14",
+        "destination": "Exod.31.14"
+      },
+      {
+        "slot": 345,
+        "label": "ch. xxxv. 2",
+        "destination": "Exod.35.2"
+      },
+      {
+        "slot": 348,
+        "label": "v. 35",
+        "destination": "Num.15.35"
+      },
+      {
+        "slot": 350,
+        "label": "v. 36",
+        "destination": "Num.15.36"
+      },
+      {
+        "slot": 356,
+        "label": "Neh. xiii. 17",
+        "destination": "Neh.13.17"
+      },
+      {
+        "slot": 382,
+        "label": "v. 38",
+        "destination": "Num.15.38"
+      },
+      {
+        "slot": 384,
+        "label": "Matt. ix. 20",
+        "destination": "Matt.9.20"
+      },
+      {
+        "slot": 390,
+        "label": "2 Pet. iii. 1",
+        "destination": "2Pet.3.1"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 158,
+        "reference": "1Kgs.17.13"
+      },
+      {
+        "slot": 144,
+        "reference": "Eph.2.14-Eph.2.16"
+      },
+      {
+        "slot": 317,
+        "reference": "1Sam.15.23"
+      },
+      {
+        "slot": 329,
+        "reference": "Matt.12.31"
+      },
+      {
+        "slot": 383,
+        "reference": "Matt.9.20"
+      },
+      {
+        "slot": 385,
+        "reference": "Matt.23.5"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}

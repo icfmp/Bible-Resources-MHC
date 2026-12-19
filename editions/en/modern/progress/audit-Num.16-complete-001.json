@@ -1,0 +1,537 @@
+{
+  "schema": 1,
+  "cohort": "recovery-012",
+  "chapter": "Num.16",
+  "scope": "Entire Numbers 16",
+  "reviewed_slot_range": [
+    1,
+    606
+  ],
+  "pinned_operational_words": 10365,
+  "previous_source_blob": "4a6d6188a322d4f0ecc3d0c34f872776993caaa9",
+  "source_blob": "4a6d6188a322d4f0ecc3d0c34f872776993caaa9",
+  "previous_modern_blob": "a173623167ae31af02bfecbc38c75f49fa2bb94b",
+  "modern_blob": "a2b472628a0c14d100111ce4e36b8d0e5ee319a3",
+  "preview_blob": "84ccd7019c05baea71eaaf9a3babe4dd0d465a94",
+  "method": "Same-editor contextual comparison of paired slots and existing explicit links using compact word diffs; identical slots checked by identity; reader preview and layout; in-memory checks, no independent review.",
+  "changes": [
+    {
+      "slot": 252,
+      "before": "This submission of the case he had agreed to before",
+      "after": "He had already agreed to submit the case to God",
+      "reason": "Clarify the syntax while retaining the judicial sense of the reference."
+    },
+    {
+      "slot": 595,
+      "before": "he put his own life into his hand",
+      "after": "he took his own life in his hands",
+      "reason": "Use the familiar modern English idiom for risking his own life while retaining the image."
+    },
+    {
+      "slot": 602,
+      "before": "did great execution in a very little time",
+      "after": "did its devastating work in a very short time",
+      "reason": "Modernize the archaic expression without changing the judgment described."
+    }
+  ],
+  "source_repairs": [],
+  "source_questions": [
+    {
+      "slot": 19,
+      "note": "Classic 'God stayed in the insurrection' appears grammatically anomalous; prior modern draft reads 'God stopped the insurrection'. Verify the historical reading."
+    },
+    {
+      "slot": 437,
+      "note": "Henry's historical theological explanation of the judgment is preserved as his argument, without editorial expansion."
+    },
+    {
+      "slot": 519,
+      "note": "Classic 'the divine patience and submission' is interpreted as 'God's patience and permission' in the prior draft; historical collation pending."
+    }
+  ],
+  "references": {
+    "existing": [
+      {
+        "slot": 2,
+        "label": "ver. 1-15",
+        "destination": "Num.16.1-Num.16.15"
+      },
+      {
+        "slot": 4,
+        "label": "ver. 3",
+        "destination": "Num.16.3"
+      },
+      {
+        "slot": 6,
+        "label": "ver. 4-11",
+        "destination": "Num.16.4-Num.16.11"
+      },
+      {
+        "slot": 8,
+        "label": "ver. 12-15",
+        "destination": "Num.16.12-Num.16.15"
+      },
+      {
+        "slot": 10,
+        "label": "ver. 16-22",
+        "destination": "Num.16.16-Num.16.22"
+      },
+      {
+        "slot": 12,
+        "label": "ver. 23-34",
+        "destination": "Num.16.23-Num.16.34"
+      },
+      {
+        "slot": 14,
+        "label": "ver. 35",
+        "destination": "Num.16.35"
+      },
+      {
+        "slot": 16,
+        "label": "ver. 37-40",
+        "destination": "Num.16.37-Num.16.40"
+      },
+      {
+        "slot": 18,
+        "label": "ver. 41-43",
+        "destination": "Num.16.41-Num.16.43"
+      },
+      {
+        "slot": 20,
+        "label": "ver. 45",
+        "destination": "Num.16.45"
+      },
+      {
+        "slot": 22,
+        "label": "ver. 46-50",
+        "destination": "Num.16.46-Num.16.50"
+      },
+      {
+        "slot": 92,
+        "label": "Jude 11",
+        "destination": "Jude.1.11"
+      },
+      {
+        "slot": 96,
+        "label": "ch. iii. 30",
+        "destination": "Num.3.30"
+      },
+      {
+        "slot": 100,
+        "label": "v. 1",
+        "destination": "Num.16.1"
+      },
+      {
+        "slot": 108,
+        "label": "v. 2",
+        "destination": "Num.16.2"
+      },
+      {
+        "slot": 110,
+        "label": "Gen. vi. 4",
+        "destination": "Gen.6.4"
+      },
+      {
+        "slot": 113,
+        "label": "v. 3",
+        "destination": "Num.16.3"
+      },
+      {
+        "slot": 121,
+        "label": "Heb. v. 4",
+        "destination": "Heb.5.4"
+      },
+      {
+        "slot": 127,
+        "label": "v. 4",
+        "destination": "Num.16.4"
+      },
+      {
+        "slot": 129,
+        "label": "ch. xiv. 5",
+        "destination": "Num.14.5"
+      },
+      {
+        "slot": 136,
+        "label": "v. 5-7",
+        "destination": "Num.16.5-Num.16.7"
+      },
+      {
+        "slot": 138,
+        "label": "ch. xi. 29",
+        "destination": "Num.11.29"
+      },
+      {
+        "slot": 143,
+        "label": "v. 7",
+        "destination": "Num.16.7"
+      },
+      {
+        "slot": 145,
+        "label": "v. 8",
+        "destination": "Num.16.8"
+      },
+      {
+        "slot": 151,
+        "label": "v. 9, 10",
+        "destination": "Num.16.9-Num.16.10"
+      },
+      {
+        "slot": 173,
+        "label": "v. 11",
+        "destination": "Num.16.11"
+      },
+      {
+        "slot": 209,
+        "label": "v. 12",
+        "destination": "Num.16.12"
+      },
+      {
+        "slot": 214,
+        "label": "v. 13",
+        "destination": "Num.16.13"
+      },
+      {
+        "slot": 220,
+        "label": "v. 14",
+        "destination": "Num.16.14"
+      },
+      {
+        "slot": 227,
+        "label": "Prov. xix. 3",
+        "destination": "Prov.19.3"
+      },
+      {
+        "slot": 232,
+        "label": "v. 15",
+        "destination": "Num.16.15"
+      },
+      {
+        "slot": 244,
+        "label": "Gen. iv. 5",
+        "destination": "Gen.4.5"
+      },
+      {
+        "slot": 248,
+        "label": "Jude 11",
+        "destination": "Jude.1.11"
+      },
+      {
+        "slot": 251,
+        "label": "v. 16, 17",
+        "destination": "Num.16.16-Num.16.17"
+      },
+      {
+        "slot": 253,
+        "label": "v. 6, 7",
+        "destination": "Num.16.6-Num.16.7"
+      },
+      {
+        "slot": 259,
+        "label": "v. 18, 19",
+        "destination": "Num.16.18-Num.16.19"
+      },
+      {
+        "slot": 265,
+        "label": "v. 19",
+        "destination": "Num.16.19"
+      },
+      {
+        "slot": 269,
+        "label": "v. 19",
+        "destination": "Num.16.19"
+      },
+      {
+        "slot": 271,
+        "label": "Lev. ix. 23",
+        "destination": "Lev.9.23"
+      },
+      {
+        "slot": 275,
+        "label": "ch. xiv. 10",
+        "destination": "Num.14.10"
+      },
+      {
+        "slot": 279,
+        "label": "v. 21",
+        "destination": "Num.16.21"
+      },
+      {
+        "slot": 282,
+        "label": "v. 22",
+        "destination": "Num.16.22"
+      },
+      {
+        "slot": 290,
+        "label": "Ps. cvi. 23",
+        "destination": "Ps.106.23"
+      },
+      {
+        "slot": 295,
+        "label": "Zech. xii. 1",
+        "destination": "Zech.12.1"
+      },
+      {
+        "slot": 298,
+        "label": "Heb. xii. 9",
+        "destination": "Heb.12.9"
+      },
+      {
+        "slot": 300,
+        "label": "Ps. xxxiii. 15",
+        "destination": "Ps.33.15"
+      },
+      {
+        "slot": 303,
+        "label": "Ezek. xviii. 4",
+        "destination": "Ezek.18.4"
+      },
+      {
+        "slot": 309,
+        "label": "Gen. xviii. 23",
+        "destination": "Gen.18.23"
+      },
+      {
+        "slot": 375,
+        "label": "v. 24",
+        "destination": "Num.16.24"
+      },
+      {
+        "slot": 377,
+        "label": "27",
+        "destination": "Num.16.27"
+      },
+      {
+        "slot": 380,
+        "label": "v. 24",
+        "destination": "Num.16.24"
+      },
+      {
+        "slot": 386,
+        "label": "v. 25",
+        "destination": "Num.16.25"
+      },
+      {
+        "slot": 388,
+        "label": "v. 12",
+        "destination": "Num.16.12"
+      },
+      {
+        "slot": 392,
+        "label": "v. 26",
+        "destination": "Num.16.26"
+      },
+      {
+        "slot": 400,
+        "label": "Rev. xviii. 4",
+        "destination": "Rev.18.4"
+      },
+      {
+        "slot": 403,
+        "label": "v. 27",
+        "destination": "Num.16.27"
+      },
+      {
+        "slot": 412,
+        "label": "v. 28-30",
+        "destination": "Num.16.28-Num.16.30"
+      },
+      {
+        "slot": 419,
+        "label": "v. 31",
+        "destination": "Num.16.31"
+      },
+      {
+        "slot": 423,
+        "label": "v. 32",
+        "destination": "Num.16.32"
+      },
+      {
+        "slot": 426,
+        "label": "v. 33",
+        "destination": "Num.16.33"
+      },
+      {
+        "slot": 440,
+        "label": "Ps. xc. 11",
+        "destination": "Ps.90.11"
+      },
+      {
+        "slot": 445,
+        "label": "Job xxxi. 3",
+        "destination": "Job.31.3"
+      },
+      {
+        "slot": 455,
+        "label": "Ps. ix. 15",
+        "destination": "Ps.9.15"
+      },
+      {
+        "slot": 458,
+        "label": "Ps. lv. 15",
+        "destination": "Ps.55.15"
+      },
+      {
+        "slot": 464,
+        "label": "Ps. lxix. 2-15",
+        "destination": "Ps.69.2-Ps.69.15"
+      },
+      {
+        "slot": 468,
+        "label": "v. 34",
+        "destination": "Num.16.34"
+      },
+      {
+        "slot": 503,
+        "label": "v. 35",
+        "destination": "Num.16.35"
+      },
+      {
+        "slot": 510,
+        "label": "Heb. x. 27-31",
+        "destination": "Heb.10.27-Heb.10.31"
+      },
+      {
+        "slot": 518,
+        "label": "v. 37",
+        "destination": "Num.16.37"
+      },
+      {
+        "slot": 527,
+        "label": "v. 38-40",
+        "destination": "Num.16.38-Num.16.40"
+      },
+      {
+        "slot": 563,
+        "label": "v. 41",
+        "destination": "Num.16.41"
+      },
+      {
+        "slot": 576,
+        "label": "v. 42",
+        "destination": "Num.16.42"
+      },
+      {
+        "slot": 578,
+        "label": "Ps. xxvii. 5",
+        "destination": "Ps.27.5"
+      },
+      {
+        "slot": 580,
+        "label": "xxxi. 20",
+        "destination": "Ps.31.20"
+      },
+      {
+        "slot": 582,
+        "label": "v. 43",
+        "destination": "Num.16.43"
+      },
+      {
+        "slot": 585,
+        "label": "v. 45",
+        "destination": "Num.16.45"
+      },
+      {
+        "slot": 588,
+        "label": "Rom. xi. 2",
+        "destination": "Rom.11.2"
+      },
+      {
+        "slot": 594,
+        "label": "v. 46",
+        "destination": "Num.16.46"
+      },
+      {
+        "slot": 603,
+        "label": "v. 49",
+        "destination": "Num.16.49"
+      }
+    ],
+    "open_source_references": [],
+    "unlinked_candidates": [
+      {
+        "slot": 93,
+        "reference": "Matt.10.36"
+      },
+      {
+        "slot": 122,
+        "reference": "Rom.13.1"
+      },
+      {
+        "slot": 211,
+        "reference": "2Cor.4.4"
+      },
+      {
+        "slot": 240,
+        "reference": "1John.3.21"
+      },
+      {
+        "slot": 285,
+        "reference": "John.10.11"
+      },
+      {
+        "slot": 319,
+        "reference": "Jas.2.13"
+      },
+      {
+        "slot": 389,
+        "reference": "2Tim.2.25"
+      },
+      {
+        "slot": 398,
+        "reference": "Acts.2.40"
+      },
+      {
+        "slot": 407,
+        "reference": "2Tim.2.26"
+      },
+      {
+        "slot": 451,
+        "reference": "Ps.5.9"
+      },
+      {
+        "slot": 512,
+        "reference": "Jude.1.6"
+      },
+      {
+        "slot": 533,
+        "reference": "1Cor.10.11"
+      },
+      {
+        "slot": 560,
+        "reference": "Isa.1.2"
+      },
+      {
+        "slot": 565,
+        "reference": "Zech.3.2"
+      },
+      {
+        "slot": 595,
+        "reference": "Acts.20.24"
+      },
+      {
+        "slot": 596,
+        "reference": "Heb.5.1"
+      },
+      {
+        "slot": 599,
+        "reference": "Matt.20.26"
+      },
+      {
+        "slot": 606,
+        "reference": "Hab.3.2"
+      }
+    ],
+    "note": "Candidates only, not exhaustive; no new links inserted."
+  },
+  "checks": {
+    "slots": true,
+    "skeleton": true,
+    "classic_visible_text": true,
+    "refs": true,
+    "headings": true,
+    "preview_normalized": true
+  },
+  "independent_acceptance": false,
+  "publication": false
+}
